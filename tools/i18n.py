@@ -23,7 +23,7 @@ PAGES += GUIDE
 # Menu dimostrativi della pagina Modelli (mdc-*, demo-*): piatti e testi negli script
 # Modelli v2 (mdc-101 e seguenti): pagine generate in tutte le lingue dal motore di dsmenu
 # (node tools/v2-demo-dsfabio.mjs ../dsfabio, da eseguire nella cartella di dsmenu): qui non si traducono
-V2_DEMOS = {f[:-5] for f in os.listdir(ROOT) if re.match(r'mdc-1\d\d\.html$', f)}
+V2_DEMOS = {f[:-5] for f in os.listdir(ROOT) if re.match(r'mdc-\d{3}\.html$', f)}
 DEMOS = sorted(f[:-5] for f in os.listdir(ROOT) if re.match(r'(mdc|demo)-[\w-]+\.html$', f) and f[:-5] not in V2_DEMOS)
 PAGES += DEMOS
 # pagine di servizio (dopo il pagamento): tradotte ma fuori dalla sitemap

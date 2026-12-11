@@ -89,9 +89,6 @@
       font-size: 9px; line-height: 1.35; font-weight: 700; color: #1d1630; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; box-shadow: 0 2px 8px rgba(0, 0, 0, .15); }
     .dsf-page .phone-url::before { content: '🔒 '; }
     .dsf-page .phone-img { position: absolute; inset: 20px 0 0; width: 100%; height: calc(100% - 20px); object-fit: cover; object-position: top; transition: opacity .35s; }
-    .dsf-page .phone-logo { position: absolute; z-index: 1; left: 2.4%; top: 11.4%; width: 20.3%; aspect-ratio: 1; height: auto; border-radius: 50%; padding: 1.5%;
-      background: linear-gradient(45deg, #feda75, #fa7e1e, #d62976, #962fbf, #4f5bd5); box-sizing: border-box; animation: dsf-pop .35s both; }
-    .dsf-page .phone-logo img { position: static; display: block; width: 100%; height: 100%; border-radius: 50%; object-fit: contain; padding: 9%; background: #fff; border: 2px solid #fff; box-sizing: border-box; }
     @keyframes dsf-pop { from { opacity: 0; transform: scale(.85); } to { opacity: 1; transform: none; } }
     .dsf-page .phone-any { position: absolute; inset: 0; display: grid; place-content: center; gap: 8px; padding: 20px; background: var(--grad); color: #fff; font-weight: 800; font-size: 14px; }
     .dsf-page .phone-any b { font-size: 44px; line-height: 1; }
@@ -297,6 +294,19 @@
               #dsf-assistenza .dsf-tg-l { display: flex; align-items: center; gap: 8px; margin: 16px 0 6px; font-weight: 700; font-size: .92em; }
               #dsf-assistenza .dsf-tg-n { margin-left: auto; font-size: .82em; font-weight: 700; color: #8a82a0; font-variant-numeric: tabular-nums; }
               #dsf-assistenza .dsf-tg-n.full { color: #dc2626; }
+              /* colore del locale */
+              #dsf-assistenza .dsf-col { border: 0; margin: 16px 0 0; padding: 0; min-width: 0; }
+              #dsf-assistenza .dsf-col legend { font-weight: 700; font-size: .92em; margin-bottom: 8px; padding: 0; }
+              #dsf-assistenza .dsf-col-row { display: flex; flex-wrap: wrap; gap: 8px; }
+              #dsf-assistenza .dsf-sw { position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px; width: 64px; cursor: pointer; }
+              #dsf-assistenza .dsf-sw input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+              #dsf-assistenza .dsf-sw span { width: 40px; height: 40px; border-radius: 50%; background: var(--c, #fff); box-shadow: inset 0 0 0 1px rgba(0,0,0,.12); transition: transform .12s; }
+              #dsf-assistenza .dsf-sw-auto span { background: conic-gradient(#a9351a 0 25%, #1d5a34 0 50%, #1e4fa8 0 75%, #b07a12 0); }
+              #dsf-assistenza .dsf-sw-any span { background: conic-gradient(red, yellow, lime, aqua, blue, magenta, red); }
+              #dsf-assistenza .dsf-sw b { font-size: .72em; font-weight: 600; color: #5b5470; text-align: center; line-height: 1.2; }
+              #dsf-assistenza .dsf-sw input:checked + span { box-shadow: 0 0 0 3px #fff, 0 0 0 5px var(--acc, #6d4aff); transform: scale(1.04); }
+              #dsf-assistenza .dsf-sw input:focus-visible + span { outline: 3px solid #1a1a1a; outline-offset: 5px; }
+              #dsf-assistenza #f-color { margin-top: 10px; width: 64px; height: 40px; border: 0; padding: 0; background: none; cursor: pointer; }
               /* logo e copertina */
               #dsf-assistenza .dsf-brand { display: grid; grid-template-columns: 130px minmax(0, 1fr); gap: 12px; }
               #dsf-assistenza .dsf-bt { position: relative; }
@@ -308,8 +318,8 @@
               #dsf-assistenza .dsf-bt-img { display: grid; place-items: center; overflow: hidden; background: linear-gradient(135deg, #f1ecff, #ffe9f5); color: #6d4aff; font-size: 26px; font-style: normal; }
               #dsf-assistenza .dsf-bt-img i { font-style: normal; }
               #dsf-assistenza .dsf-bt-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
-              #dsf-assistenza .dsf-bt-round { width: 72px; height: 72px; border-radius: 50%; padding: 3px; background: linear-gradient(45deg, #feda75, #fa7e1e, #d62976, #962fbf, #4f5bd5); }
-              #dsf-assistenza .dsf-bt-round i, #dsf-assistenza .dsf-bt-round img { width: 100%; height: 100%; border-radius: 50%; border: 3px solid #fff; background: #fff; display: grid; place-items: center; box-sizing: border-box; }
+              #dsf-assistenza .dsf-bt-round { width: 72px; height: 72px; border-radius: 50%; padding: 0; background: #f1ecff; box-shadow: inset 0 0 0 1px #e4dcf7; }
+              #dsf-assistenza .dsf-bt-round i, #dsf-assistenza .dsf-bt-round img { width: 100%; height: 100%; border-radius: 50%; border: 0; background: #fff; display: grid; place-items: center; box-sizing: border-box; }
               #dsf-assistenza .dsf-bt-round img { border: 0; object-fit: cover; }
               #dsf-assistenza .dsf-bt-land { width: 100%; max-width: 220px; height: 72px; border-radius: 12px; }
               #dsf-assistenza .dsf-bt.has .dsf-bt-pick { border-style: solid; border-color: #9be3b6; }
@@ -438,7 +448,6 @@
                   <div class="dsf-minilive" id="dsf-minilive">
                     <div class="mini-phone"><div class="mini-screen">
                       <img id="mini-img" alt="" hidden>
-                      <span class="phone-logo" id="mini-logo" hidden><img alt=""></span>
                       <div class="mini-any" id="mini-any">✨</div>
                     </div></div>
                     <div class="mini-txt">
@@ -452,8 +461,8 @@
                 </div>
 
                 <div class="dsf-block">
-                  <div class="dsf-q"><span class="dsf-ico">🖼️</span> Logo et couverture <em class="dsf-opt">facultatifs</em></div>
-                  <p class="dsf-sub">Si vous les avez, chargez-les ici : nous les ajoutons au menu. Le logo va dans le rond en haut au centre et en bas du menu ; la couverture derrière le nom de l’établissement. Ils conviennent à tous les modèles.</p>
+                  <div class="dsf-q"><span class="dsf-ico">🖼️</span> Logo, couverture et couleur <em class="dsf-opt">facultatifs</em></div>
+                  <p class="dsf-sub">Le nom de l'établissement est composé par le modèle, toujours lisible ; le logo se place à côté, en petit. La photo de couverture ferme l'en-tête. La couleur remplace celle du modèle : nous l'ajustons juste ce qu'il faut pour qu'elle reste lisible.</p>
                   <div class="dsf-brand">
                     <div class="dsf-bt">
                       <label class="dsf-bt-pick" for="dsf-logo"><span class="dsf-bt-img dsf-bt-round" id="bt-logo"><i>＋</i></span><b>Logo</b><small>carré de préférence</small></label>
@@ -464,7 +473,24 @@
                       <button type="button" class="dsf-bt-x" id="bt-cover-x" aria-label="Retirer la couverture" hidden>×</button>
                     </div>
                   </div>
-                  <button type="button" class="dsf-bt-see" id="bt-see" hidden>👁 Voir votre menu avec logo et couverture</button>
+                  <fieldset class="dsf-col" id="dsf-col">
+                    <legend>Couleur de l'établissement</legend>
+                    <div class="dsf-col-row" id="dsf-col-row">
+                      <label class="dsf-sw dsf-sw-auto"><input type="radio" name="brand_color" value="" checked><span aria-hidden="true"></span><b>Celle du modèle</b></label>
+                      <label class="dsf-sw" id="dsf-sw-logo" hidden><input type="radio" name="brand_color" value=""><span aria-hidden="true"></span><b>Du logo</b></label>
+                      <label class="dsf-sw"><input type="radio" name="brand_color" value="#a9351a"><span aria-hidden="true" style="--c:#a9351a"></span><b>Terre cuite</b></label>
+                      <label class="dsf-sw"><input type="radio" name="brand_color" value="#c8102e"><span aria-hidden="true" style="--c:#c8102e"></span><b>Rouge</b></label>
+                      <label class="dsf-sw"><input type="radio" name="brand_color" value="#1d5a34"><span aria-hidden="true" style="--c:#1d5a34"></span><b>Vert</b></label>
+                      <label class="dsf-sw"><input type="radio" name="brand_color" value="#1e4fa8"><span aria-hidden="true" style="--c:#1e4fa8"></span><b>Bleu</b></label>
+                      <label class="dsf-sw"><input type="radio" name="brand_color" value="#0f6f78"><span aria-hidden="true" style="--c:#0f6f78"></span><b>Bleu pétrole</b></label>
+                      <label class="dsf-sw"><input type="radio" name="brand_color" value="#b07a12"><span aria-hidden="true" style="--c:#b07a12"></span><b>Ocre</b></label>
+                      <label class="dsf-sw"><input type="radio" name="brand_color" value="#b23f5a"><span aria-hidden="true" style="--c:#b23f5a"></span><b>Framboise</b></label>
+                      <label class="dsf-sw"><input type="radio" name="brand_color" value="#5b3a8c"><span aria-hidden="true" style="--c:#5b3a8c"></span><b>Violet</b></label>
+                      <label class="dsf-sw dsf-sw-any"><input type="radio" name="brand_color" value="" id="dsf-sw-any"><span aria-hidden="true"></span><b>Autre…</b></label>
+                    </div>
+                    <input type="color" id="f-color" value="#a9351a" aria-label="Choisir une autre couleur" hidden>
+                  </fieldset>
+                  <button type="button" class="dsf-bt-see" id="bt-see" hidden>👁 Voir votre menu avec logo, couverture et couleur</button>
                   <input class="dsf-hidden-input" id="dsf-logo" type="file" accept="image/jpeg,image/png,image/webp">
                   <input class="dsf-hidden-input" id="dsf-cover" type="file" accept="image/jpeg,image/png,image/webp">
                 </div>
@@ -639,7 +665,7 @@
               <div class="phone-screen">
                 <div class="phone-url" id="live-url">dsmenu.it/votre-etablissement</div>
                 <img class="phone-img" id="live-img" alt="" hidden>
-                <span class="phone-logo" id="live-logo" hidden><img alt=""></span>
+                
                 <div class="phone-any" id="live-any"><b>✨</b>Nous choisissons le style adapté à votre établissement</div>
               </div>
             </div>
@@ -858,28 +884,28 @@
                 ['mdc-104', 'Washi', 'sushi, épuré japonais, menu en 4 langues', 'mdc-104'],
                 ['mdc-105', 'Smash', 'burger, néo-brutaliste, menu en 4 langues', 'mdc-105'],
                 ['mdc-106', 'Vetrina', 'café pâtisserie, pastel, menu en 4 langues', 'mdc-106'],
+                ['mdc-001', 'Gusto 360°', 'élégant, restaurant, menu en 4 langues', 'mdc-001'],
+                ['mdc-002', 'Bella Napoli', 'pizzeria, faïences, menu en 4 langues', 'mdc-002'],
+                ['mdc-003', 'Verde & Arancio', 'bistrot frais, menu en 4 langues', 'mdc-003'],
+                ['mdc-004', 'Bistrot Urbano', 'bar et café, horaires, menu en 4 langues', 'mdc-004'],
+                ['mdc-005', 'Osteria del Borgo', 'trattoria, ardoise, menu en 4 langues', 'mdc-005'],
+                ['mdc-006', 'Onda Blu', 'poisson, vagues, menu en 4 langues', 'mdc-006'],
+                ['mdc-007', 'Hop House', 'pub, bière pression, menu en 4 langues', 'mdc-007'],
+                ['mdc-008', 'Forno Rosso', 'pizzeria, four à bois, menu en 4 langues', 'mdc-008'],
+                ['mdc-009', 'Ice Lounge', 'bar à cocktails élégant, menu en 4 langues', 'mdc-009'],
+                ['mdc-010', 'Smash Lab', 'burger, street food, menu en 4 langues', 'mdc-010'],
+                ['mdc-011', 'Smoke & Steel', 'barbecue et fumoir, menu en 4 langues', 'mdc-011'],
+                ['mdc-012', 'Al Testo', 'piadineria, menu en 4 langues', 'mdc-012'],
+                ['mdc-013', 'Bosforo Kebab', 'kebab et street food, menu en 4 langues', 'mdc-013'],
+                ['mdc-014', 'Fuoco & Brace', 'pizzeria et grill, menu en 4 langues', 'mdc-014'],
+                ['mdc-015', 'Sakura Neon', 'sushi, néon, menu en 4 langues', 'mdc-015'],
+                ['mdc-016', 'Aura', 'restaurant moderne, plats dessinés, menu en 4 langues', 'mdc-016'],
+                ['mdc-017', 'Il Focolare', 'trattoria rustique, plats dessinés, menu en 4 langues', 'mdc-017'],
+                ['mdc-018', 'Vesuvio', 'pizzeria, nappe à carreaux, menu en 4 langues', 'mdc-018'],
+                ['mdc-019', 'La Piadaia', 'piadineria, plats dessinés, menu en 4 langues', 'mdc-019'],
+                ['mdc-020', 'Zucchero Velo', 'café pâtisserie, douceurs dessinées, menu en 4 langues', 'mdc-020'],
+                ['mdc-021', 'The Copper Fox', 'pub, enseigne néon, menu en 4 langues', 'mdc-021'],
                 // modelli v2: fine
-                ['mdc-016', 'Aura', 'restaurant moderne, animé', 'mdc-014'],
-                ['mdc-017', 'Il Focolare', 'trattoria rustique, animé', 'mdc-015'],
-                ['mdc-018', 'Vesuvio', 'pizzeria, roue à pizza', 'mdc-016'],
-                ['mdc-019', 'La Piadaia', 'piadineria, jeu de cartes', 'mdc-017'],
-                ['mdc-020', 'Zucchero Velo', 'bar-pâtisserie, animé', 'mdc-018'],
-                ['mdc-021', 'The Copper Fox', 'pub, tireuses à bière', 'mdc-019'],
-                ['mdc-001', 'Gusto 360°', 'élégant, restaurant', 'mdc-001'],
-                ['mdc-002', 'Bella Napoli', 'pizzeria, faïences animées', 'mdc-002'],
-                ['mdc-003', 'Verde & Arancio', 'bistrot, filtres par régime', 'mdc-003'],
-                ['mdc-004', 'Bistrot Urbano', 'bar/café, sections avec horaires', 'mdc-004'],
-                ['mdc-005', 'Osteria del Borgo', 'trattoria, rustique', 'mdc-005'],
-                ['mdc-006', 'Onda Blu', 'poisson, fiches à faire défiler', 'mdc-006'],
-                ['mdc-007', 'Hop House', 'pub, une fiche par section', 'mdc-007'],
-                ['mdc-008', 'Forno Rosso', 'pizzeria, four à bois', 'mdc-008'],
-                ['mdc-009', 'Ice Lounge', 'bar à cocktails élégant', 'mdc-009'],
-                ['mdc-010', 'Smash Lab', 'burgers street food', 'mdc-010'],
-                ['mdc-011', 'Smoke & Steel', 'BBQ, filtre épicé', 'mdc-011'],
-                ['mdc-012', 'Al Testo', 'piadineria', 'mdc-012'],
-                ['mdc-013', 'Bosforo', 'kebab et street food', 'mdc-013'],
-                ['mdc-014', 'Fuoco & Brace', 'pizzeria/grill, animé', 'demo-fuoco-brace'],
-                ['mdc-015', 'Sakura Neon', 'sushi, néon', 'demo-sakura-neon']
               ];
               var themesBox = $('dsf-themes'), chosen = $('dsf-theme-chosen');
               function el(tag, cls, text) { var n = document.createElement(tag); if (cls) n.className = cls; if (text) n.textContent = text; return n; }
@@ -889,7 +915,7 @@
                 input.type = 'radio'; input.name = 'theme'; input.value = t ? t[0] : ''; input.id = 'th-' + (t ? t[0] : 'any');
                 var label = document.createElement('label'); label.htmlFor = input.id;
                 var pic = el('span', 'dsf-theme-img' + (t ? '' : ' dsf-any'));
-                if (t) { var img = document.createElement('img'); img.src = '/assets/anteprime/' + t[3] + '.jpg?v=20261115c'; img.alt = ''; img.loading = 'lazy'; img.decoding = 'async'; img.width = 390; img.height = 520; pic.appendChild(img); }
+                if (t) { var img = document.createElement('img'); img.src = '/assets/anteprime/' + t[3] + '.jpg?v=20261211'; img.alt = ''; img.loading = 'lazy'; img.decoding = 'async'; img.width = 390; img.height = 520; pic.appendChild(img); }
                 else pic.textContent = '✨';
                 label.appendChild(pic);
                 label.appendChild(el('b', '', t ? t[1] : 'Conseillez-moi'));
@@ -944,76 +970,7 @@
 
               // anteprima del modello in una finestra a misura di telefono
               var lastFocus = null;
-              // anteprima con logo, copertina e nome del ristoratore, su tutti i modelli.
-              // Stessa tabella di dsmenu/api/menu.js (BRAND_LOOK): at = intestazione dietro cui va la copertina,
-              // tint = velo del colore del modello, logo 'h1' = tondo sopra al nome, mono = tondo già presente nel modello
-              // stessa tabella di dsmenu/api/menu.js (BRAND_LOOK, BRAND_CSS): copiata da lì, tenerle uguali
-              var BRAND_LOOK = {
-                'mdc-001': { at: 'header.hero', rgb: '250,246,238', a: 0.52, tx: 'lt' },
-                'mdc-002': { at: 'header.hero', rgb: '16,40,90', a: 0.36, tx: 'dk' },
-                'mdc-003': { at: 'header.top', rgb: '255,250,242', a: 0.52, tx: 'lt' },
-                'mdc-004': { at: 'header.top', rgb: '18,18,20', a: 0.4, tx: 'dk' },
-                'mdc-005': { at: 'header.top', rgb: '52,32,20', a: 0.4, tx: 'dk' },
-                'mdc-006': { at: 'header.top', rgb: '12,52,104', a: 0.36, tx: 'dk' },
-                'mdc-007': { at: 'header.top', rgb: '18,16,14', a: 0.4, tx: 'dk' },
-                'mdc-008': { at: 'header.hero', rgb: '18,10,8', a: 0.4, tx: 'dk' },
-                'mdc-009': { at: 'header.hero', rgb: '8,12,28', a: 0.42, tx: 'dk' },
-                'mdc-010': { at: 'header.hero', rgb: '17,17,17', a: 0.36, tx: 'dk' },
-                'mdc-011': { at: 'header.hero', rgb: '14,14,14', a: 0.4, tx: 'dk' },
-                'mdc-012': { at: 'header.hero', rgb: '250,240,222', a: 0.52, tx: 'lt' },
-                'mdc-013': { at: 'header.hero', rgb: '12,26,62', a: 0.4, tx: 'dk' },
-                'mdc-014': { at: 'header.hero', rgb: '16,34,26', a: 0.38, tx: 'dk' },
-                'mdc-015': { at: 'header.top', rgb: '30,12,54', a: 0.4, tx: 'dk', h1: false },
-                'mdc-016': { at: 'header.hero', rgb: '52,62,22', a: 0.4, tx: 'dk' },
-                'mdc-017': { at: 'header.top', rgb: '40,22,12', a: 0.36, tx: 'dk' },
-                'mdc-018': { at: 'header.hero', rgb: '20,14,12', a: 0.32, tx: 'dk' },
-                'mdc-019': { at: 'header.hero', rgb: '250,243,228', a: 0.5, tx: 'lt' },
-                'mdc-020': { at: 'header.hero', rgb: '253,238,242', a: 0.48, tx: 'lt' },
-                'mdc-021': { at: 'header.wall', rgb: '16,10,8', a: 0.4, tx: 'dk' },
-              };
-              var BRAND_CSS = ':where(.dsm-cov){position:relative}.dsm-cov{isolation:isolate}'
-                // foto + velo; in basso sfuma nello sfondo del modello, così non c'è uno stacco netto
-                + '.dsm-cov>.dsm-cov-bg{position:absolute;inset:0;z-index:-1;pointer-events:none;border-radius:inherit;'
-                + 'background:linear-gradient(var(--dsm-tint),var(--dsm-tint)),var(--dsm-cover) center center/cover no-repeat;'
-                + '-webkit-mask-image:linear-gradient(180deg,#000 0,#000 60%,rgba(0,0,0,.55) 80%,rgba(0,0,0,.15) 92%,transparent 100%);mask-image:linear-gradient(180deg,#000 0,#000 60%,rgba(0,0,0,.55) 80%,rgba(0,0,0,.15) 92%,transparent 100%)}'
-                // con la copertina la testata non ha più un suo sfondo: la foto sfuma direttamente nello sfondo della pagina del modello
-                + '.dsm-cov{background:transparent!important;background-image:none!important;box-shadow:none!important}.dsm-cov::before,.dsm-cov::after{display:none!important}'
-                + '.dsm-cov .dsm-hd{padding-bottom:130px!important}@media (max-width:600px){.dsm-cov .dsm-hd{padding-bottom:112px!important}}'
-                // testi sempre leggibili sulla foto
-                + '.dsm-cov-dk p,.dsm-cov-dk small,.dsm-cov-dk .kick,.dsm-cov-dk .kicker,.dsm-cov-dk .est{text-shadow:0 1px 3px rgba(0,0,0,.6),0 2px 16px rgba(0,0,0,.45)}'
-                + ':where(.dsm-cov-dk:not(.dsm-cov-noh1)) h1{text-shadow:0 2px 4px rgba(0,0,0,.35),0 4px 24px rgba(0,0,0,.45)}'
-                + '.dsm-cov-lt p,.dsm-cov-lt small,.dsm-cov-lt .kick,.dsm-cov-lt .kicker{text-shadow:0 0 2px rgba(255,255,255,.9),0 0 14px rgba(255,255,255,.85)}'
-                + ':where(.dsm-cov-lt:not(.dsm-cov-noh1)) h1{text-shadow:0 0 18px rgba(255,255,255,.85)}'
-                + '';
-              // come è scritto il nome nei modelli (per metterci quello del locale nell'anteprima)
-              var NAME_MODE = { 'mdc-004': 'br', 'mdc-008': 'span', 'mdc-011': 'span', 'mdc-014': 'lines', 'mdc-016': 'i', 'mdc-020': 'em', 'mdc-021': 'span' };
-              // dove sta il tondo del logo nelle miniature (assets/anteprime): sinistra, alto, larghezza in % della larghezza
-              var LOGO_POS = {"demo-fuoco-brace": [40.26, 6.67, 19.49], "demo-sakura-neon": [40.26, 6.67, 19.49], "mdc-001": [40.26, 6.67, 19.49], "mdc-002": [40.26, 6.67, 19.49], "mdc-003": [40.26, 6.67, 19.49], "mdc-004": [40.26, 6.67, 19.49], "mdc-005": [40.26, 6.67, 19.49], "mdc-006": [40.26, 6.67, 19.49], "mdc-007": [40.26, 6.67, 19.49], "mdc-008": [40.26, 6.67, 19.49], "mdc-009": [40.26, 6.67, 19.49], "mdc-010": [40.26, 6.67, 19.49], "mdc-011": [40.26, 6.67, 19.49], "mdc-012": [40.26, 18.46, 19.49], "mdc-013": [40.26, 6.67, 19.49], "mdc-014": [40.26, 6.67, 19.49], "mdc-015": [40.26, 6.67, 19.49], "mdc-016": [40.26, 6.67, 19.49], "mdc-017": [40.26, 16.92, 19.49], "mdc-018": [40.26, 6.67, 19.49], "mdc-019": [40.26, 6.67, 19.49]};
-              function ringLogo(doc, url) {
-                var ring = doc.createElement('span'); ring.className = 'dsm-logo';
-                ring.style.cssText = 'display:inline-block;box-sizing:border-box;width:100%;height:100%;padding:3px;border-radius:50%;background:linear-gradient(45deg,#feda75,#fa7e1e,#d62976,#962fbf,#4f5bd5);vertical-align:middle';
-                var im = doc.createElement('img'); im.src = url; im.alt = 'Logo';
-                im.style.cssText = 'display:block;box-sizing:border-box;width:100%;height:100%;border-radius:50%;object-fit:cover;background:#fff';
-                ring.appendChild(im); return ring;
-              }
-              function setName(doc, h1, name, mode) {
-                var w = name.split(/\s+/), a = w.length > 1 ? w.slice(0, -1).join(' ') : name, b = w.length > 1 ? w[w.length - 1] : '';
-                if (h1.hasAttribute('aria-label')) h1.setAttribute('aria-label', name);
-                if (mode === 'first') { for (var n = h1.firstChild; n; n = n.nextSibling) if (n.nodeType === 3 && n.nodeValue.trim()) { n.nodeValue = name; return; } return; }
-                if (mode === 'lines') {
-                  var cls = (h1.querySelector('.line') || {}).className || 'line';
-                  h1.textContent = '';
-                  w.forEach(function (x) { var sp = doc.createElement('span'); sp.className = cls; sp.setAttribute('aria-hidden', 'true'); sp.textContent = x; h1.appendChild(sp); });
-                  return;
-                }
-                h1.textContent = mode && b ? a : name;
-                if (!mode || !b) return;
-                if (mode === 'br') { h1.appendChild(doc.createElement('br')); var s1 = doc.createElement('span'); s1.textContent = b; h1.appendChild(s1); return; }
-                var e = doc.createElement(mode); e.textContent = ' ' + b;
-                h1.appendChild(e);
-              }
-              // anteprima con logo, copertina e nome del ristoratore: la copertina è uguale in tutti i modelli
-              // modelli v2 (mdc-101 e seguenti, motore di dsmenu/engine): testata diversa, stessi dati
+              // anteprima con logo, copertina, colore e nome del ristoratore: tutti i modelli hanno la stessa testata (motore di dsmenu/engine)
               function personalizeV2(doc) {
                 var head = doc.querySelector('header.mast'); if (!head) return;
                 var logo = brand.logo && brand.logo.url, cover = brand.cover && brand.cover.url, name = $('f-business').value.trim();
@@ -1059,49 +1016,90 @@
                   head.classList.add('has-cover');
                 } else if (fig) { fig.remove(); head.classList.remove('has-cover'); }
               }
-              function personalize(doc, t) {
-                if (/^mdc-1\d\d$/.test(t[0])) { if (doc) { personalizeV2(doc); fitTitle(doc); } return; }
-                // si può riapplicare a ogni modifica: rimette com'era quello che il ristoratore ha tolto
-                var cfg = BRAND_LOOK[t[0]];
-                if (!doc || !cfg) return;
-                var logo = brand.logo && brand.logo.url, cover = brand.cover && brand.cover.url, name = $('f-business').value.trim();
-                var head = doc.querySelector(cfg.at);
-                if (!head) return;
-                var st = doc.getElementById('dsf-brand-css');
-                if (!st) { st = doc.createElement('style'); st.id = 'dsf-brand-css'; st.textContent = BRAND_CSS + (cfg.css || ''); doc.head.appendChild(st); }
-                var bg = head.querySelector('.dsm-cov-bg');
-                if (cover) {
-                  head.classList.add('dsm-cov', 'dsm-cov-' + cfg.tx);
-                  if (cfg.h1 === false) head.classList.add('dsm-cov-noh1');
-                  head.style.setProperty('--dsm-tint', 'rgba(' + cfg.rgb + ',' + cfg.a + ')'); head.style.setProperty('--dsm-cover', 'url("' + cover + '")');
-                  if (!bg) { bg = doc.createElement('span'); bg.className = 'dsm-cov-bg'; bg.setAttribute('aria-hidden', 'true'); head.insertBefore(bg, head.firstChild); }
+              // ---- colore del locale (facoltativo): stessa regola di dsmenu/engine/color.js ----
+              var HEXC = /^#[0-9a-f]{6}$/i;
+              function rgbOf(h) { var n = parseInt(h.slice(1), 16); return [(n >> 16) & 255, (n >> 8) & 255, n & 255]; }
+              function hexOf(c) { return '#' + c.map(function (v) { return Math.round(Math.max(0, Math.min(255, v))).toString(16).padStart(2, '0'); }).join(''); }
+              function lumOf(c) { var l = c.map(function (v) { v /= 255; return v <= 0.03928 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4); }); return 0.2126 * l[0] + 0.7152 * l[1] + 0.0722 * l[2]; }
+              function ratio(a, b) { var x = lumOf(rgbOf(a)), y = lumOf(rgbOf(b)); return (Math.max(x, y) + 0.05) / (Math.min(x, y) + 0.05); }
+              // fill: il colore fa solo da fondo (es. Smash, <html data-accent="fill">)
+              function brandColors(color, bg, fill) {
+                if (!HEXC.test(color || '') || !HEXC.test(bg || '')) return null;
+                var base = rgbOf(color.toLowerCase()), out = hexOf(base), i = 0, target;
+                var onOf = function (c) { return ratio(c, '#ffffff') >= ratio(c, '#111111') ? '#ffffff' : '#111111'; };
+                var step = function (n) { return hexOf(base.map(function (v, k) { return v + (target[k] - v) * n * 0.05; })); };
+                if (!fill) {
+                  target = lumOf(rgbOf(bg)) < 0.25 ? [255, 255, 255] : [0, 0, 0];
+                  while (i < 20 && ratio(out, bg) < 5) out = step(++i);
+                  while (i < 20 && ratio(out, onOf(out)) < 4.5) out = step(++i);
                 } else {
-                  head.classList.remove('dsm-cov', 'dsm-cov-dk', 'dsm-cov-lt', 'dsm-cov-noh1');
-                  if (bg) bg.remove();
+                  target = onOf(out) === '#ffffff' ? [0, 0, 0] : [255, 255, 255];
+                  while (i < 20 && ratio(out, onOf(out)) < 4.5) out = step(++i);
                 }
-                var slot = head.querySelector('.dsm-hd-logo');
-                if (slot) {
-                  if (slot.dataset.orig == null) slot.dataset.orig = slot.innerHTML;
-                  var cur = slot.querySelector('img');
-                  if (logo) { if (!cur || cur.getAttribute('src') !== logo) { slot.textContent = ''; slot.appendChild(ringLogo(doc, logo)); } }
-                  else if (cur) slot.innerHTML = slot.dataset.orig;
-                }
-                var h1 = head.querySelector('.dsm-hd h1');
-                if (h1) {
-                  if (h1.dataset.orig == null) { h1.dataset.orig = h1.innerHTML; h1.dataset.origLabel = h1.getAttribute('aria-label') || ''; }
-                  if (name) setName(doc, h1, name, NAME_MODE[t[0]]);
-                  else { h1.innerHTML = h1.dataset.orig; if (h1.dataset.origLabel) h1.setAttribute('aria-label', h1.dataset.origLabel); }
-                }
-                // slogan sotto il nome
-                var hd = head.querySelector('.dsm-hd'), tgv = ($('f-tagline') || { value: '' }).value.trim();
-                if (hd) {
-                  var pp = hd.querySelector(':scope > p');
-                  if (hd.dataset.tg == null) hd.dataset.tg = pp ? pp.textContent : '\u0000';
-                  if (tgv) { if (!pp) { pp = doc.createElement('p'); hd.appendChild(pp); } pp.textContent = tgv; }
-                  else if (hd.dataset.tg === '\u0000') { if (pp) pp.remove(); }
-                  else if (pp) pp.textContent = hd.dataset.tg;
-                }
-                fitTitle(doc);
+                return { accent: out, onAccent: onOf(out) };
+              }
+              function brandColor() {
+                var c = form.querySelector('input[name=brand_color]:checked');
+                if (!c) return null;
+                if (c.id === 'dsf-sw-any') return $('f-color').value.toLowerCase();
+                return HEXC.test(c.value) ? c.value.toLowerCase() : null;
+              }
+              function applyColor(doc) {
+                var st = doc.getElementById('dsf-color'), c = brandColor();
+                if (!c) { if (st) st.remove(); return; }
+                // lo sfondo del modello: dal colore di fondo della pagina
+                var m = (doc.defaultView.getComputedStyle(doc.body).backgroundColor || '').match(/\d+(\.\d+)?/g);
+                var bg = m && (m.length < 4 || +m[3] > 0) ? hexOf(m.slice(0, 3).map(Number)) : '#ffffff';
+                var b = brandColors(c, bg, doc.documentElement.getAttribute('data-accent') === 'fill'); if (!b) return;
+                if (!st) { st = doc.createElement('style'); st.id = 'dsf-color'; doc.head.appendChild(st); }
+                st.textContent = ':root{--accent:' + b.accent + ';--on-accent:' + b.onAccent + '}';
+              }
+              // colore del logo: il più presente tra quelli vivi (niente bianco, nero e grigi)
+              function logoColor(url) {
+                return new Promise(function (res) {
+                  var im = new Image();
+                  im.onload = function () {
+                    try {
+                      var c = document.createElement('canvas'), s = 48; c.width = s; c.height = s;
+                      var x = c.getContext('2d', { willReadFrequently: true }); x.drawImage(im, 0, 0, s, s);
+                      var d = x.getImageData(0, 0, s, s).data, bins = {};
+                      for (var i = 0; i < d.length; i += 4) {
+                        if (d[i + 3] < 200) continue;
+                        var r = d[i], g = d[i + 1], b = d[i + 2], mx = Math.max(r, g, b), mn = Math.min(r, g, b);
+                        if (mx < 40 || mx - mn < 50) continue; // troppo scuro o grigio
+                        var k = (r >> 5) + ',' + (g >> 5) + ',' + (b >> 5), e = bins[k] || (bins[k] = [0, 0, 0, 0]);
+                        e[0] += r; e[1] += g; e[2] += b; e[3]++;
+                      }
+                      var best = null; Object.keys(bins).forEach(function (k) { if (!best || bins[k][3] > best[3]) best = bins[k]; });
+                      res(best && best[3] >= 20 ? hexOf([best[0] / best[3], best[1] / best[3], best[2] / best[3]]) : null);
+                    } catch (e) { res(null); }
+                  };
+                  im.onerror = function () { res(null); };
+                  im.src = url;
+                });
+              }
+              var colorTouched = false;
+              function suggestFromLogo() {
+                var sw = $('dsf-sw-logo'), inp = sw.querySelector('input'), url = brand.logo && brand.logo.url;
+                if (!url) { if (inp.checked) form.querySelector('.dsf-sw-auto input').checked = true; sw.hidden = true; inp.value = ''; refreshLive(); return; }
+                logoColor(url).then(function (c) {
+                  if (!brand.logo || brand.logo.url !== url) return;
+                  if (!c) { sw.hidden = true; inp.value = ''; return; }
+                  inp.value = c; sw.querySelector('span').style.setProperty('--c', c); sw.hidden = false;
+                  if (!colorTouched) { inp.checked = true; refreshLive(); }
+                });
+              }
+              $('dsf-col-row').addEventListener('change', function (e) {
+                colorTouched = true;
+                $('f-color').hidden = e.target.id !== 'dsf-sw-any';
+                if (e.target.id === 'dsf-sw-any') $('f-color').click();
+                refreshLive();
+              });
+              $('f-color').addEventListener('input', function () { $('dsf-sw-any').checked = true; refreshLive(); });
+
+              function personalize(doc, t) {
+                if (!doc || !t) return;
+                personalizeV2(doc); applyColor(doc); fitTitle(doc);
               }
               // nome del locale sempre dentro lo schermo dell'anteprima (stessa funzione di dsmenu/assets/v2/fit-title.js)
               var fitTitle = (function () {
@@ -1309,7 +1307,7 @@
                   business_name: business, owner_name: owner, address: address, postal_code: cap5, city: city, province: prov, country: country()[0],
                   mobile: mobile, email: email,
                   website_url: val('f-web') || null, instagram_url: val('f-ig') || null, facebook_url: val('f-fb') || null,
-                  notes: withLang($('f-notes').value.trim()) || null, lang: (document.documentElement.lang || 'it').slice(0, 2), theme: selectedTheme(), privacy: true, vat: vat || null, tagline: $('f-tagline').value.trim() || null,
+                  notes: withLang($('f-notes').value.trim()) || null, lang: (document.documentElement.lang || 'it').slice(0, 2), theme: selectedTheme(), brand_color: brandColor(), privacy: true, vat: vat || null, tagline: $('f-tagline').value.trim() || null,
                   source: $('f-source').value || null, source_detail: arrivedFrom,
                   company_site: $('dsf-company').value || '', elapsed_ms: Date.now() - startedAt,
                 };
@@ -1336,12 +1334,13 @@
               function setBrand(kind, file) {
                 var old = brand[kind]; if (old && old.url) URL.revokeObjectURL(old.url);
                 brand[kind] = null; drawBrand();
-                if (!file) return;
+                if (!file) { if (kind === 'logo') suggestFromLogo(); return; }
                 var item = { file: file, working: true }; brand[kind] = item; drawBrand();
                 prepare(file).then(function (f) {
                   if (brand[kind] !== item) return;
                   item.file = new File([f], (kind === 'logo' ? 'logo-' : 'copertina-') + f.name, { type: f.type });
                   item.url = URL.createObjectURL(item.file); item.working = false; drawBrand();
+                  if (kind === 'logo') suggestFromLogo();
                 }, function (err) { if (brand[kind] === item) { brand[kind] = null; drawBrand(); } showError(err.message); });
               }
               function drawBrand() {
@@ -1361,7 +1360,7 @@
               $('bt-see').addEventListener('click', function () {
                 // il modello scelto con il tuo logo e la tua copertina (se non l'hai ancora scelto: Aura, poi scegli tu)
                 var id = selectedTheme();
-                openPreview(THEMES.filter(function (x) { return x[0] === (BRAND_LOOK[id] || /^mdc-1\d\d$/.test(id || '') ? id : 'mdc-016'); })[0], this);
+                openPreview(THEMES.filter(function (x) { return x[0] === (id || 'mdc-101'); })[0], this);
               });
               $('bt-logo-x').addEventListener('click', function () { setBrand('logo', null); });
               $('bt-cover-x').addEventListener('click', function () { setBrand('cover', null); });
@@ -1370,18 +1369,17 @@
               var bumpT;
               function bump() { var ph = document.querySelector('.phone'); if (!ph) return; ph.classList.remove('bump'); void ph.offsetWidth; ph.classList.add('bump'); }
               function livePhone(t) {
-                ['live-logo', 'mini-logo'].forEach(function (id) { var b = $(id); if (b) b.hidden = true; });
                 if (typeof refreshLive === 'function') refreshLive();
                 var mi = $('mini-img'), ma = $('mini-any');
                 if (mi) {
-                  if (t) { mi.src = '/assets/anteprime/' + t[3] + '.jpg?v=20261115c'; mi.hidden = false; ma.hidden = true; $('mini-theme').textContent = 'Modèle «' + t[1] + '»'; }
+                  if (t) { mi.src = '/assets/anteprime/' + t[3] + '.jpg?v=20261211'; mi.hidden = false; ma.hidden = true; $('mini-theme').textContent = 'Modèle «' + t[1] + '»'; }
                   else { mi.hidden = true; ma.hidden = false; $('mini-theme').textContent = 'Nous choisissons le style pour vous'; }
                   $('mini-open').hidden = !t;
                   $('mini-open').onclick = t ? function () { openPreview(t, $('mini-open')); } : null;
                   var mp = document.querySelector('.mini-phone'); if (mp) { mp.classList.remove('bump'); void mp.offsetWidth; mp.classList.add('bump'); }
                 }
                 var img = $('live-img'), any = $('live-any'); if (!img) return;
-                if (t) { img.src = '/assets/anteprime/' + t[3] + '.jpg?v=20261115c'; img.hidden = false; any.hidden = true; $('live-theme').textContent = 'Modèle «' + t[1] + '» · ' + t[2]; }
+                if (t) { img.src = '/assets/anteprime/' + t[3] + '.jpg?v=20261211'; img.hidden = false; any.hidden = true; $('live-theme').textContent = 'Modèle «' + t[1] + '» · ' + t[2]; }
                 else { img.hidden = true; any.hidden = false; $('live-theme').textContent = 'Nous choisissons le style pour vous'; }
                 bump();
               }

@@ -134,6 +134,13 @@ abbr[title]{text-decoration:none}
 .foot-soc a{display:grid;place-items:center;width:44px;height:44px}.foot-soc svg{width:20px;height:20px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 @media print{.bar,.picks-bar,.lang-hint,.dish-add,dialog,.skip,.langs{display:none!important}.dish{break-inside:avoid}}
+.dish-add.dish-add.dish-add{background:none;border:0;box-shadow:none;border-radius:50%;color:var(--ink-2);transform:none}
+.dish-add.dish-add.dish-add::before,.dish-add.dish-add.dish-add::after{content:none;display:none}
+.dish-add.dish-add.dish-add svg{position:static;width:24px;height:24px;stroke-width:1.8}
+.dish-add.dish-add.dish-add:hover{color:#e0245e}
+.dish-add.dish-add.dish-add[aria-pressed=true]{color:#e0245e}
+@media (prefers-reduced-motion:no-preference){.dish-add[aria-pressed=true] svg+svg{animation:like .4s cubic-bezier(.2,1.6,.4,1)}}
+@keyframes like{0%{transform:scale(.4)}60%{transform:scale(1.25)}100%{transform:scale(1)}}
 @font-face {
 font-family: 'Cormorant Garamond';
 font-style: italic;
@@ -422,7 +429,7 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
     </div>
     <p class="dish-d">Jaune mariné, noisettes grillées, moutarde à l’ancienne</p>
     <div class="dish-meta"><span class="flag f-consigliato">Conseillé</span><ul class="al" aria-label="Allergènes: Œufs, Fruits à coque, Moutarde"><li title="Œufs"><span class="al-t">Œufs</span></li><li title="Fruits à coque"><span class="al-t">Fruits à coque</span></li><li title="Moutarde"><span class="al-t">Moutarde</span></li></ul></div>
-    <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Tartare de bœuf fassona"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Tartare de bœuf fassona"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
 <li class="dish" id="d-s-antipasti-a2" data-al="molluschi latte frutta" data-p="18" data-q="saint-jacques snackee creme de topinambour, noisettes, truffe noire capasanta scottata crema di topinambur, nocciole, tartufo nero mollusques lait fruits a coque">
@@ -434,7 +441,7 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
     </div>
     <p class="dish-d">Crème de topinambour, noisettes, truffe noire</p>
     <div class="dish-meta"><span class="flag f-stagione">De saison</span><ul class="al" aria-label="Allergènes: Mollusques, Lait, Fruits à coque"><li title="Mollusques"><span class="al-t">Mollusques</span></li><li title="Lait"><span class="al-t">Lait</span></li><li title="Fruits à coque"><span class="al-t">Fruits à coque</span></li></ul></div>
-    <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Saint-Jacques snackée"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Saint-Jacques snackée"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
 <li class="dish" id="d-s-antipasti-a3" data-al="uova latte" data-diet="veg" data-p="14" data-q="œuf parfait pommes de terre fumees, epinards, parmesan 36 mois uovo morbido patate affumicate, spinaci, parmigiano 36 mesi œufs lait">
@@ -446,7 +453,7 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
     </div>
     <p class="dish-d">Pommes de terre fumées, épinards, parmesan 36 mois</p>
     <div class="dish-meta"><span class="tag tag-veg"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C5 10 10 5 20 4c-.5 9.5-5.5 15-15 15z"/><path d="M5 19c3-4 6-7 10-9.5"/></svg>Végétarien</span><ul class="al" aria-label="Allergènes: Œufs, Lait"><li title="Œufs"><span class="al-t">Œufs</span></li><li title="Lait"><span class="al-t">Lait</span></li></ul></div>
-    <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Œuf parfait"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Œuf parfait"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
   </ul>
@@ -468,7 +475,7 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
     </div>
     <p class="dish-d">Moelle rôtie, gremolata</p>
     <div class="dish-meta"><span class="flag f-consigliato">Conseillé</span><ul class="al" aria-label="Allergènes: Lait, Céleri"><li title="Lait"><span class="al-t">Lait</span></li><li title="Céleri"><span class="al-t">Céleri</span></li></ul></div>
-    <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Risotto au safran"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Risotto au safran"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
 <li class="dish" id="d-s-primi-p2" data-al="glutine uova latte frutta" data-diet="veg" data-p="19" data-q="tortelli a la courge beurre noisette, sauge, amaretto tortelli di zucca burro nocciola, salvia, amaretto gluten œufs lait fruits a coque">
@@ -480,7 +487,7 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
     </div>
     <p class="dish-d">Beurre noisette, sauge, amaretto</p>
     <div class="dish-meta"><span class="tag tag-veg"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C5 10 10 5 20 4c-.5 9.5-5.5 15-15 15z"/><path d="M5 19c3-4 6-7 10-9.5"/></svg>Végétarien</span><ul class="al" aria-label="Allergènes: Gluten, Œufs, Lait, Fruits à coque"><li title="Gluten"><span class="al-t">Gluten</span></li><li title="Œufs"><span class="al-t">Œufs</span></li><li title="Lait"><span class="al-t">Lait</span></li><li title="Fruits à coque"><span class="al-t">Fruits à coque</span></li></ul></div>
-    <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Tortelli à la courge"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Tortelli à la courge"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
 <li class="dish" id="d-s-primi-p3" data-al="glutine uova sedano" data-p="20" data-q="tagliolini au ragu de basse-cour ragu blanc de pintade et lapin tagliolini al ragu di cortile ragu bianco di faraona e coniglio gluten œufs celeri">
@@ -492,7 +499,7 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
     </div>
     <p class="dish-d">Ragù blanc de pintade et lapin</p>
     <div class="dish-meta"><ul class="al" aria-label="Allergènes: Gluten, Œufs, Céleri"><li title="Gluten"><span class="al-t">Gluten</span></li><li title="Œufs"><span class="al-t">Œufs</span></li><li title="Céleri"><span class="al-t">Céleri</span></li></ul></div>
-    <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Tagliolini au ragù de basse-cour"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Tagliolini au ragù de basse-cour"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
   </ul>
@@ -514,7 +521,7 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
     </div>
     <p class="dish-d">Braisée au Barolo, purée de céleri-rave</p>
     <div class="dish-meta"><ul class="al" aria-label="Allergènes: Sulfites, Céleri, Lait"><li title="Sulfites"><span class="al-t">Sulfites</span></li><li title="Céleri"><span class="al-t">Céleri</span></li><li title="Lait"><span class="al-t">Lait</span></li></ul></div>
-    <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Joue de veau"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Joue de veau"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
 <li class="dish" id="d-s-secondi-s2" data-al="pesce" data-p="32" data-q="turbot en croute de sel legumes de saison, huile au citron rombo in crosta di sale verdure di stagione, olio al limone poisson">
@@ -526,7 +533,7 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
     </div>
     <p class="dish-d">Légumes de saison, huile au citron</p>
     <div class="dish-meta"><ul class="al" aria-label="Allergènes: Poisson"><li title="Poisson"><span class="al-t">Poisson</span></li></ul></div>
-    <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Turbot en croûte de sel"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Turbot en croûte de sel"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
   </ul>
@@ -555,7 +562,7 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
     </div>
     <p class="dish-d">Biscuits à la cuillère maison</p>
     <div class="dish-meta"><span class="tag tag-veg"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C5 10 10 5 20 4c-.5 9.5-5.5 15-15 15z"/><path d="M5 19c3-4 6-7 10-9.5"/></svg>Végétarien</span><ul class="al" aria-label="Allergènes: Gluten, Œufs, Lait"><li title="Gluten"><span class="al-t">Gluten</span></li><li title="Œufs"><span class="al-t">Œufs</span></li><li title="Lait"><span class="al-t">Lait</span></li></ul></div>
-    <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Tiramisù à la cuillère"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Tiramisù à la cuillère"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
 <li class="dish" id="d-s-dolci-d2" data-al="latte uova" data-diet="veg" data-p="10" data-q="chocolat et framboise cremeux noir, sorbet framboise cioccolato e lampone cremoso fondente, sorbetto al lampone lait œufs">
@@ -567,7 +574,7 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
     </div>
     <p class="dish-d">Crémeux noir, sorbet framboise</p>
     <div class="dish-meta"><span class="tag tag-veg"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C5 10 10 5 20 4c-.5 9.5-5.5 15-15 15z"/><path d="M5 19c3-4 6-7 10-9.5"/></svg>Végétarien</span><ul class="al" aria-label="Allergènes: Lait, Œufs"><li title="Lait"><span class="al-t">Lait</span></li><li title="Œufs"><span class="al-t">Œufs</span></li></ul></div>
-    <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Chocolat et framboise"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Chocolat et framboise"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
   </ul>

@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex, follow">
 <title>Vesuvio · Plantilla de menú digital (ejemplo) | DS Service</title>
-<meta name="description" content="Pizzería napolitana: mantel de cuadros rojos en la cabecera, letras gruesas y pizzas en fichas claras. Pruébala en el móvil, 30 días gratis.">
-<meta name="theme-color" content="#fff4e0">
+<meta name="description" content="Pizza frita y freiduría: la cabecera es una postal de Nápoles con sello y matasellos, las secciones son sellos y los precios sellos rojos. Pruébala en el móvil, 30 días gratis.">
+<meta name="theme-color" content="#f2ecdf">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="DS Service">
 <meta property="og:title" content="Vesuvio · Plantilla de menú digital (ejemplo) | DS Service">
-<meta property="og:description" content="Pizzería napolitana: mantel de cuadros rojos en la cabecera, letras gruesas y pizzas en fichas claras. Pruébala en el móvil, 30 días gratis.">
+<meta property="og:description" content="Pizza frita y freiduría: la cabecera es una postal de Nápoles con sello y matasellos, las secciones son sellos y los precios sellos rojos. Pruébala en el móvil, 30 días gratis.">
 <meta property="og:url" content="https://dsfabio.com/es/mdc-018">
 <meta property="og:image" content="https://dsfabio.com/og-image.png">
 <meta property="og:locale" content="es_ES">
@@ -24,7 +24,7 @@
 <link rel="alternate" hreflang="fr" href="https://dsfabio.com/fr/mdc-018">
 <link rel="alternate" hreflang="x-default" href="https://dsfabio.com/mdc-018">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="preload" href="/assets/fonts/bowlbyone-8fce5fc7.woff2" as="font" type="font/woff2" crossorigin>
+
 <style>
 :root{
 --bg:#fff;--bg-2:#f4f4f4;--ink:#111;--ink-2:#555;--line:rgba(0,0,0,.14);--accent:#b5381a;--on-accent:#fff;
@@ -134,6 +134,13 @@ abbr[title]{text-decoration:none}
 .foot-soc a{display:grid;place-items:center;width:44px;height:44px}.foot-soc svg{width:20px;height:20px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 @media print{.bar,.picks-bar,.lang-hint,.dish-add,dialog,.skip,.langs{display:none!important}.dish{break-inside:avoid}}
+.dish-add.dish-add.dish-add{background:none;border:0;box-shadow:none;border-radius:50%;color:var(--ink-2);transform:none}
+.dish-add.dish-add.dish-add::before,.dish-add.dish-add.dish-add::after{content:none;display:none}
+.dish-add.dish-add.dish-add svg{position:static;width:24px;height:24px;stroke-width:1.8}
+.dish-add.dish-add.dish-add:hover{color:#e0245e}
+.dish-add.dish-add.dish-add[aria-pressed=true]{color:#e0245e}
+@media (prefers-reduced-motion:no-preference){.dish-add[aria-pressed=true] svg+svg{animation:like .4s cubic-bezier(.2,1.6,.4,1)}}
+@keyframes like{0%{transform:scale(.4)}60%{transform:scale(1.25)}100%{transform:scale(1)}}
 @font-face {
 font-family: 'Bowlby One';
 font-style: normal;
@@ -206,149 +213,115 @@ font-display: swap;
 src: url(/assets/fonts/inter-1ab1ad55.woff2) format('woff2');
 unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
-:root{
---bg:#fff4e0;--bg-2:#fbe6c2;--card:#fffaf0;--ink:#2a1610;--ink-2:#6c4e40;--line:#ecd2a8;--line-2:#d2ad74;
---accent:#c8221a;--on-accent:#fff;--acc2:#237523;--on-acc2:#fff;
---mast-bg:linear-gradient(45deg,rgba(255,255,255,.22) 25%,transparent 25% 75%,rgba(255,255,255,.22) 75%) 0 0/40px 40px,linear-gradient(45deg,rgba(255,255,255,.22) 25%,transparent 25% 75%,rgba(255,255,255,.22) 75%) 20px 20px/40px 40px,#c8221a;--mast-ink:#fff;--foot-bg:#a91a14;--foot-ink:#fff4e0;
---f-display:'Bowlby One',Impact,sans-serif;--f-text:'Inter',system-ui,-apple-system,"Segoe UI",sans-serif;--f-ui:'Inter',system-ui,-apple-system,"Segoe UI",sans-serif;--f-num:'Bowlby One',Impact,sans-serif;
---r-1:4px;--r-2:10px;--r-pill:999px;--card-r:22px;--bar-h:58px;
-color-scheme:light;
-}
-body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
+body{font:400 1rem/1.55 var(--f-text)}
 ::selection{background:var(--accent);color:var(--on-accent)}
-.mast{position:relative;overflow:clip;padding:var(--s-4) var(--gutter) clamp(36px,8vw,72px)}
-.mast>*{position:relative;max-width:calc(var(--wrap) - 2 * var(--gutter));margin-inline:auto}
+.mast{position:relative;max-width:var(--wrap);margin:0 auto;padding:var(--s-4) var(--gutter) var(--s-6)}
 .mast-top{display:flex;align-items:center;justify-content:space-between;gap:var(--s-3)}
-.mast-kicker{display:flex;align-items:center;gap:var(--s-3);min-width:0;font:700 .74rem/1.4 var(--f-ui);letter-spacing:.16em;text-transform:uppercase;color:#fff}
-.mast-logo{height:48px;width:auto;max-width:130px;object-fit:contain;border-radius:50%;background:#fff}
-.langs{display:flex;align-items:center;gap:4px;font:600 .76rem/1 var(--f-ui);letter-spacing:.06em}
+.mast-kicker{display:flex;align-items:center;gap:var(--s-2);min-width:0;font:600 .74rem/1.3 var(--f-ui);letter-spacing:.14em;text-transform:uppercase}
+.mast-logo{width:40px;height:40px;border-radius:50%;object-fit:cover;flex:none;background:#fff}
+.langs{display:flex;align-items:center;gap:4px;font:600 .76rem/1 var(--f-ui)}
 .langs>svg{width:16px;height:16px;opacity:.7}
 .langs ul{display:flex;gap:2px;list-style:none}
-.langs a{display:grid;place-items:center;min-width:38px;min-height:38px;border-radius:var(--r-pill);text-decoration:none;opacity:.8}
-.langs a[aria-current]{opacity:1;background:var(--accent);color:var(--on-accent)}
-.mast-name{margin-top:clamp(20px,6vw,44px);font:400 clamp(3.2rem,15vw,7.4rem)/.92 var(--f-display);letter-spacing:-.01em;text-transform:uppercase;color:inherit;text-shadow:0 5px 0 #7d120d;text-wrap:balance}
+.langs a{display:grid;place-items:center;min-width:36px;min-height:36px;border-radius:var(--r-pill);text-decoration:none;color:inherit}
+.langs a[aria-current]{background:var(--ink);color:var(--bg)}
+.mast-name{text-wrap:balance}
 .mast-name .w{display:inline-block}
-.mast-rule{display:none}
-.mast-tag{max-width:36ch;margin-top:var(--s-4);font:700 clamp(1.05rem,3.6vw,1.25rem)/1.4 var(--f-text);color:inherit;text-wrap:balance}
-.mast-meta{margin-top:var(--s-3);font:600 .74rem/1.5 var(--f-ui);letter-spacing:.14em;text-transform:uppercase;opacity:.85}
-@media (prefers-reduced-motion:no-preference){.mast-name .w{animation:r-in .8s var(--ease) both;animation-delay:calc(var(--i) * 90ms + 60ms)}}
-@keyframes r-in{from{opacity:0;transform:translateY(.25em)}}
-.bar{background:color-mix(in srgb,var(--bg) 92%,transparent);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.mast-tag{max-width:36ch;margin-top:var(--s-3);text-wrap:balance}
+.mast-meta{margin-top:var(--s-3);font:600 .72rem/1.5 var(--f-ui);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2)}
+.bar{background:var(--bar-bg);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
 .idx ol{gap:6px;padding-block:8px}
-.idx a{min-height:40px;padding:0 var(--s-4);border-radius:var(--r-pill);font:600 .92rem/1 var(--f-ui);letter-spacing:0;text-transform:none;color:var(--ink-2);transition:background .25s,color .25s}
-.idx .n{font:700 .66rem/1 var(--f-ui);color:var(--accent);margin-right:4px}
-.idx a[aria-current]{background:var(--accent);color:var(--on-accent)}
-.idx a[aria-current] .n{color:inherit;opacity:.8}
-.idx a.is-now::after{content:"";width:7px;height:7px;margin-left:6px;border-radius:50%;background:#3cb371}
-.tool{color:var(--ink)}.tool:hover,.tool[aria-expanded=true]{background:var(--bg-2)}
-.tool-badge{background:var(--accent);color:var(--on-accent)}
-.q{border-top:1px solid var(--line)}
-.q input{font:500 1.05rem/1 var(--f-text)}
-.q input::placeholder{color:var(--ink-2)}
+.idx a{min-height:40px;padding:0 var(--s-3);font:600 .86rem/1 var(--f-ui);color:var(--ink-2);text-decoration:none}
+.idx .n{font:600 .7rem/1 var(--f-num);opacity:.7}
+.tool{color:var(--ink)}
 .note{max-width:var(--wrap);margin:var(--s-6) auto 0;padding:0 var(--gutter)}
-.note p{max-width:62ch;padding:var(--s-3) var(--s-4);border-radius:var(--r-2);background:var(--bg-2);border-left:4px solid var(--accent);font:400 .98rem/1.5 var(--f-text)}
-.sec{max-width:var(--wrap);margin:clamp(48px,9vw,96px) auto 0;padding:0 var(--gutter)}
-.sec-h{margin-bottom:var(--s-5)}
-.sec-no{font:700 1rem/1 var(--f-ui);color:var(--accent)}
-.sec-h h2{font:400 clamp(2rem,9vw,3.2rem)/1 var(--f-display);letter-spacing:0;text-transform:uppercase;color:var(--ink)}
-.sec-sub{margin-top:var(--s-2);font:400 1rem/1.45 var(--f-text);color:var(--ink-2)}
-.sec-meta{display:flex;flex-wrap:wrap;gap:var(--s-2) var(--s-3);margin-top:var(--s-3);font:600 .7rem/1 var(--f-ui);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-2)}
+.note p{max-width:60ch;font:400 .98rem/1.5 var(--f-text)}
+.sec{max-width:var(--wrap);margin:clamp(48px,10vw,96px) auto 0;padding:0 var(--gutter)}
+.sec-h{margin-bottom:var(--s-4)}
+.sec-sub{margin-top:var(--s-1);color:var(--ink-2)}
+.sec-meta{display:flex;flex-wrap:wrap;gap:var(--s-2) var(--s-3);margin-top:var(--s-2);font:600 .7rem/1 var(--f-ui);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-2)}
 .sec-hours{display:inline-flex;align-items:center;gap:5px}.sec-hours svg{width:13px;height:13px}
 .sec-now{color:var(--accent)}
-.sec-now::before{content:"●";margin-right:5px}
-.dish-n{font:800 1.12rem/1.2 var(--f-text);letter-spacing:0;text-transform:none}
-.dish-p{font:400 1.05rem/1 var(--f-num);color:var(--accent);font-variant-numeric:tabular-nums;white-space:nowrap}
-.dish-d{margin-top:5px;max-width:52ch;font:400 .95rem/1.45 var(--f-text);color:var(--ink-2)}
-.dish-meta{margin-top:var(--s-3);gap:6px 8px}
-.al{color:var(--ink-2)}
-.flag,.tag{font:700 .64rem/1 var(--f-ui);letter-spacing:.08em;text-transform:uppercase;padding:5px 8px;border-radius:var(--r-1)}
-.flag{background:var(--bg-2);color:var(--ink)}
-.f-consigliato{background:var(--accent);color:var(--on-accent)}
-.f-novita{background:var(--acc2);color:var(--on-acc2)}
-.f-esaurito{background:var(--bg-2);color:var(--ink-2)}
-.tag{padding-inline:2px}.tag-veg{color:#2f7a3a}.tag-hot{color:#c0392b}.tag-lb{color:var(--ink-2)}
-.is-so .dish-in{opacity:1}.is-so .dish-n,.is-so .dish-p,.is-so .dish-d{color:var(--ink-2)}.is-so .dish-p{text-decoration:line-through}
+.dish-in{display:grid;grid-template-columns:1fr 44px;column-gap:var(--s-2)}
+.dish-head,.dish-d,.dish-meta{grid-column:1}
+.dish-add{grid-column:2;grid-row:1/span 3;align-self:start;margin:-8px -6px 0 0}
+.dish-head{grid-template-columns:minmax(0,1fr) auto;align-items:baseline}
+.dish-lead{display:none}
+.dish-p{font-variant-numeric:tabular-nums;white-space:nowrap}
+.dish-d{margin-top:4px;color:var(--ink-2)}
+.dish-meta{margin-top:var(--s-2)}
 .dish-open{text-decoration:none}
-.dish-add{color:var(--accent)}
-.dish-add::before{content:"";position:absolute;inset:7px;border-radius:50%;border:1.5px solid currentColor;transition:background .2s,transform .25s var(--ease)}
-.dish-add svg{position:relative;width:16px;height:16px;stroke-width:2.2}
-.dish-add:hover::before{background:var(--bg-2)}
-.dish-add[aria-pressed=true]{color:var(--on-accent)}
-.dish-add[aria-pressed=true]::before{background:var(--accent);border-color:var(--accent)}
+.al{color:var(--ink-2)}
+.flag,.tag{font:700 .64rem/1 var(--f-ui);letter-spacing:.07em;text-transform:uppercase;padding:5px 8px}
+.tag{padding-inline:2px}
+.f-consigliato{background:var(--accent);color:var(--on-accent)}
+.flag:not(.f-consigliato){background:var(--bg-2);color:var(--ink)}
+.tag-veg{color:var(--veg)}.tag-hot{color:var(--hot)}.tag-lb{color:var(--ink-2)}
+.is-so .dish-p{text-decoration:line-through}
 .is-picked .dish-n{color:var(--accent)}
-@supports (animation-timeline:view()){@media (prefers-reduced-motion:no-preference){.dish{animation:r-up linear both;animation-timeline:view();animation-range:entry 0% entry 45%}}}
-@keyframes r-up{from{opacity:0;transform:translateY(20px)}}
-.tasting{max-width:calc(var(--wrap) - 2 * var(--gutter));margin:clamp(48px,9vw,96px) var(--gutter) 0;padding:clamp(24px,6vw,48px);border-radius:var(--card-r);background:var(--accent);color:var(--on-accent)}
-@media (min-width:1260px){.tasting{margin-inline:auto}}
-.tasting-k{font:700 .7rem/1 var(--f-ui);letter-spacing:.16em;text-transform:uppercase;opacity:.85}
-.tasting h2{margin-top:var(--s-2);font:400 clamp(2rem,9vw,3.2rem)/1 var(--f-display);letter-spacing:0;text-transform:uppercase}
-.tasting ol{margin-top:var(--s-4)}.tasting li{padding:var(--s-2) 0;border-top:1px solid color-mix(in srgb,currentColor 25%,transparent);font:500 1.05rem/1.35 var(--f-text)}
-.tasting-p{margin-top:var(--s-4);font:400 1.05rem/1 var(--f-num);font-size:1.6rem}.tasting-p span{font:400 .95rem var(--f-text);opacity:.85}
-.tasting-n{margin-top:var(--s-2);opacity:.9}
-.hidden-note{font:600 .8rem/1.4 var(--f-ui)}.hidden-note button{color:var(--accent)}
-.empty{font:500 1.1rem/1.5 var(--f-text)}
-.foot{margin-top:clamp(64px,12vw,128px);background:var(--foot-bg);color:var(--foot-ink);padding:clamp(40px,8vw,80px) 0 calc(96px + env(safe-area-inset-bottom))}
+.tasting{max-width:560px;margin:clamp(48px,10vw,96px) auto 0;padding:var(--s-6) var(--s-5);text-align:center;background:var(--card)}
+.tasting-k{font:700 .7rem/1 var(--f-ui);letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.tasting h2{margin-top:var(--s-2);font:400 2rem/1.1 var(--f-display)}
+.tasting li{padding:var(--s-2) 0}
+.tasting-p{margin-top:var(--s-3);font:700 1.3rem/1 var(--f-num)}
+.tasting-n{margin-top:var(--s-2);color:var(--ink-2)}
+.hidden-note{text-align:center}
+.empty{text-align:center}
+.foot{margin-top:clamp(64px,12vw,120px);background:var(--foot-bg);color:var(--foot-ink);padding:clamp(48px,9vw,88px) 0 calc(96px + env(safe-area-inset-bottom))}
 .foot-in{max-width:var(--wrap);margin:0 auto;padding:0 var(--gutter)}
-.foot-name{font:400 clamp(3.2rem,15vw,7.4rem)/.92 var(--f-display);font-size:clamp(2.4rem,10vw,5rem);letter-spacing:-.01em;text-transform:uppercase;line-height:1}
-.foot-info{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:var(--s-4) var(--s-6);margin-top:var(--s-5)}
-.foot-info dt{font:700 .68rem/1 var(--f-ui);letter-spacing:.14em;text-transform:uppercase;opacity:.8;margin-bottom:6px}
+.foot-info{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:var(--s-4);margin-top:var(--s-5)}
+.foot-info dt{display:flex;align-items:center;gap:6px;font:700 .68rem/1 var(--f-ui);letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px;opacity:.8}
 .foot-info dt svg{width:14px;height:14px}
-.foot-info dd{font:400 1rem/1.45 var(--f-text)}
+.foot-info dd{font:400 1rem/1.5 var(--f-text)}
 .foot-info a{color:inherit;text-underline-offset:3px}
 .foot-act{margin-top:var(--s-5)}
-.act{padding:0 var(--s-4);border-radius:var(--r-pill);border:1.5px solid currentColor;font:700 .8rem/1 var(--f-ui);letter-spacing:.04em;transition:background .2s,color .2s}
-.act:hover{background:var(--foot-ink);color:var(--foot-bg)}
-.foot-soc{margin-top:var(--s-3);margin-left:-10px}.foot-soc a{border-radius:50%;color:inherit}
-.foot-al{max-width:70ch;margin-top:var(--s-6);padding-top:var(--s-4);border-top:1px solid color-mix(in srgb,currentColor 22%,transparent);font:400 .88rem/1.55 var(--f-text)}
-.foot-by{margin-top:var(--s-4);font:500 .74rem/1.5 var(--f-ui)}.foot-by a{color:inherit}
+.act{padding:0 var(--s-4);border:1px solid currentColor;border-radius:var(--r-pill);color:inherit;font:600 .84rem/1 var(--f-ui)}
+.foot-soc{margin-top:var(--s-3)}.foot-soc a{color:inherit;border-radius:50%}
+.foot-al{max-width:64ch;margin-top:var(--s-6);font:400 .86rem/1.55 var(--f-text);opacity:.85}
+.foot-by{margin-top:var(--s-4);font:400 .76rem/1.5 var(--f-ui);opacity:.75}.foot-by a{color:inherit}
 .foot :focus-visible{outline-color:currentColor}
-.sheet{background:var(--card);color:var(--ink);border-radius:var(--card-r) var(--card-r) 0 0}
-@media (min-width:700px){.sheet{border-radius:var(--card-r)}}
-.sheet::backdrop{background:rgba(0,0,0,.55)}
-@media (prefers-reduced-motion:no-preference){.sheet[open]{animation:r-sheet .4s var(--ease)}}
-@keyframes r-sheet{from{transform:translateY(40px);opacity:0}}
-.sheet-h h2{font:400 clamp(2rem,9vw,3.2rem)/1 var(--f-display);font-size:1.9rem;letter-spacing:0;text-transform:uppercase}
-.sheet-hint{font:400 .93rem/1.5 var(--f-text);color:var(--ink-2)}
+.sheet{background:var(--sheet-bg);border-radius:var(--r-sheet) var(--r-sheet) 0 0}
+@media (min-width:700px){.sheet{border-radius:var(--r-sheet)}}
+.sheet-h h2{font:400 1.9rem/1 var(--f-display)}
 .sheet legend{font:700 .7rem/1 var(--f-ui);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2)}
-.sheet label span{border-radius:var(--r-2);border:1.5px solid var(--line-2);font:500 .95rem/1.2 var(--f-text)}
-.sheet label input:checked+span{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
+.sheet label span{border-radius:var(--r-2);background:var(--bg-2);font:500 .95rem/1.2 var(--f-ui)}
+.sheet label input:checked+span{background:var(--ink);color:var(--bg)}
 .sheet label input:focus-visible+span{outline:2px solid var(--accent);outline-offset:2px}
-.sheet-f{background:var(--card);border-top:1px solid var(--line)}
-.btn,.btn-ghost{font:700 .88rem/1 var(--f-ui);border-radius:var(--r-pill)}
-.btn{background:var(--accent);color:var(--on-accent)}.btn:hover{filter:brightness(1.08)}
+.sheet-f{background:var(--sheet-bg);border-top:1px solid var(--line)}
+.btn,.btn-ghost{font:700 .9rem/1 var(--f-ui)}
+.btn{background:var(--accent);color:var(--on-accent)}
 .btn-ghost{border-color:var(--line-2);color:var(--ink)}
-.sd-k0{font:700 .7rem/1 var(--f-ui);letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
-.sd-n{font:800 1.12rem/1.2 var(--f-text);font-size:clamp(1.8rem,7vw,2.4rem);line-height:1.05;letter-spacing:0;text-transform:none}
-.sd-p{margin-top:var(--s-2);font:400 1.05rem/1 var(--f-num);font-size:1.3rem;color:var(--accent)}
-.sd-d{margin-top:var(--s-3);font:400 1.02rem/1.5 var(--f-text);color:var(--ink-2)}
-.sd-tags{display:flex;flex-wrap:wrap;gap:6px 10px;margin-top:var(--s-3)}
-.sd-k{margin-top:var(--s-5);padding-top:var(--s-3);border-top:1px solid var(--line);font:700 .7rem/1 var(--f-ui);letter-spacing:.14em;text-transform:uppercase}
-.sd-al{margin-top:var(--s-3)}.sd-al li{font:500 .98rem/1.3 var(--f-text)}.sd-none{margin-top:var(--s-3);color:var(--ink-2)}
-.pk-n{font:800 1.12rem/1.2 var(--f-text);font-size:1.05rem;text-transform:none}
-.pk-q button{border-color:var(--line-2);color:var(--ink)}
-.picks li{border-color:var(--line)}
-.picks-total{border-top:2px solid var(--ink);font:700 .76rem/1 var(--f-ui);letter-spacing:.1em;text-transform:uppercase}.picks-total strong{font:400 1.05rem/1 var(--f-num);font-size:1.3rem;color:var(--accent)}
-.picks-empty{color:var(--ink-2)}
-.picks-bar{background:var(--accent);color:var(--on-accent);font:700 .88rem/1 var(--f-ui);box-shadow:0 14px 34px rgba(0,0,0,.35)}
-.picks-bar-n{background:var(--on-accent);color:var(--accent)}
-.lang-hint{background:var(--card);color:var(--ink);border-color:var(--line-2);font:600 .82rem/1 var(--f-ui)}
-.mast{background:var(--mast-bg);color:var(--mast-ink);border-radius:0 0 var(--mast-r,0) var(--mast-r,0);overflow:hidden}
-.mast .langs a[aria-current]{background:var(--mast-ink);color:var(--mast-bg-solid,var(--accent))}
+.sd-k0{font:700 .7rem/1 var(--f-ui);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2)}
+.picks-bar{background:var(--ink);color:var(--bg);font:700 .86rem/1 var(--f-ui)}
+:root{--bg:#f2ecdf;--bg-2:#e4dcc9;--card:#fffdf7;--ink:#1b2a5e;--ink-2:#47527a;--line:rgba(27,42,94,.16);--line-2:rgba(27,42,94,.35);
+--accent:#c8202f;--on-accent:#fff;--veg:#2b6a3a;--hot:#c8202f;--sun:#f2b441;
+--f-display:"Bowlby One",Impact,sans-serif;--f-text:"Inter",system-ui,sans-serif;--f-ui:"Inter",system-ui,sans-serif;--f-num:"Bowlby One",Impact,sans-serif;
+--bar-bg:rgba(242,236,223,.95);--foot-bg:#1b2a5e;--foot-ink:#f2ecdf;--sheet-bg:#fffdf7;--r-2:8px;--r-sheet:18px}
+.mast{margin-top:var(--s-3);background:var(--card);border-radius:4px;box-shadow:0 18px 40px -24px rgba(27,42,94,.5);margin-inline:var(--gutter);padding:var(--s-4) var(--s-4) var(--s-6)}
+@media (min-width:1280px){.mast{margin-inline:auto}}
+.mast::before{content:"";position:absolute;right:18px;top:60px;width:58px;height:70px;background:radial-gradient(circle at 50% 120%,var(--sun) 0 30%,transparent 31%),linear-gradient(var(--accent),var(--accent));border:4px solid var(--card);outline:2px dashed var(--ink-2);transform:rotate(4deg)}
+.mast::after{content:"NAPOLI";position:absolute;right:66px;top:78px;display:grid;place-items:center;width:64px;height:64px;border:2px solid rgba(27,42,94,.4);border-radius:50%;font:700 .52rem/1 var(--f-ui);letter-spacing:.2em;color:rgba(27,42,94,.55);transform:rotate(-14deg)}
+.mast-kicker{color:var(--accent)}
+.mast-name{position:relative;z-index:1;margin-top:clamp(96px,26vw,120px);font:400 clamp(3rem,15vw,7rem)/.92 var(--f-display);color:var(--ink)}
+.mast-rule{height:10px;margin-top:var(--s-4);background:repeating-linear-gradient(90deg,var(--accent) 0 14px,var(--card) 14px 20px,var(--ink) 20px 34px,var(--card) 34px 40px)}
+.mast-tag{font:600 1.05rem/1.45 var(--f-text);color:var(--ink-2)}
+.idx a{border-radius:999px;color:var(--ink)}
+.idx a[aria-current]{background:var(--ink);color:#fff}
+.note p{padding:var(--s-3) var(--s-4);background:var(--sun);color:var(--ink);border-radius:8px;font-weight:600}
 .sec-h{display:grid;grid-template-columns:auto 1fr;column-gap:var(--s-3);align-items:center}
 .sec-h>:not(.sec-no){grid-column:2}
-.sec-no{grid-row:1/span 3;display:grid;place-items:center;width:48px;height:48px;border-radius:var(--r-2);background:var(--accent);color:var(--on-accent)!important;font-size:1.1rem!important}
-.dishes{display:grid;gap:var(--s-4)}
-@media (min-width:680px){.dishes{grid-template-columns:1fr 1fr}}
-@media (min-width:1080px){.dishes{grid-template-columns:repeat(3,1fr)}}
-.dish{background:var(--card);border-radius:var(--card-r);box-shadow:0 1px 0 var(--line),0 12px 28px -18px rgba(0,0,0,.45);overflow:hidden;transition:transform .25s var(--ease)}
-@media (hover:hover){.dish:hover{transform:translateY(-3px)}}
-.dish-in{display:grid;grid-template-columns:1fr 44px;column-gap:var(--s-2);padding:var(--s-4)}
-.dish-head,.dish-d,.dish-meta{grid-column:1}
-.dish-add{grid-column:2;grid-row:1/span 3;align-self:start;margin:-6px -6px 0 0}
-.dish-head{grid-template-columns:1fr auto;align-items:baseline}
-.dish-lead{display:none}
-.mast{--mast-r:28px}
-.dish{border:2px solid #ecd2a8}
+.sec-no{grid-row:1/span 3;display:grid;place-items:center;width:54px;height:62px;background:var(--accent);color:#fff;font:400 1.2rem/1 var(--f-display);outline:2px dashed var(--accent);outline-offset:3px;transform:rotate(-3deg)}
+.sec-h h2{font:400 clamp(1.9rem,8vw,2.8rem)/1 var(--f-display);color:var(--ink)}
+.sec-sub{font:600 .95rem/1.4 var(--f-text)}
+.dishes{background:var(--card);border-radius:6px;padding:var(--s-2) var(--s-4);box-shadow:0 14px 30px -22px rgba(27,42,94,.55)}
+.dish{padding:var(--s-4) 0;border-bottom:1.5px dashed var(--line-2)}.dish:last-child{border-bottom:0}
+.dish-n{font:400 1.2rem/1.15 var(--f-display);color:var(--ink)}
+.dish-p{display:grid;place-items:center;min-width:62px;height:30px;padding:0 8px;border-radius:999px;background:var(--accent);color:#fff;font:400 .95rem/1 var(--f-num)}
+.dish-d{font:500 .94rem/1.45 var(--f-text)}
+@media (min-width:900px){.dishes{display:grid;grid-template-columns:1fr 1fr;column-gap:var(--s-7)}.dish:nth-last-child(2){border-bottom:0}}
+.flag{border-radius:999px}
+.tasting{border-radius:6px}
+.foot-name{font:400 clamp(2.4rem,11vw,4.2rem)/1 var(--f-display)}
+.foot::before{content:"";display:block;height:12px;margin:calc(-1 * clamp(48px,9vw,88px)) 0 clamp(40px,8vw,72px);background:repeating-linear-gradient(90deg,var(--accent) 0 14px,var(--foot-bg) 14px 20px,#f2ecdf 20px 34px,var(--foot-bg) 34px 40px)}
 .demo{background:var(--ink);color:var(--bg);text-align:center;font:500 .7rem/1.4 var(--f-ui);letter-spacing:.06em;padding:8px 12px}
 </style>
 
@@ -359,16 +332,16 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
 
 <header class="mast">
   <div class="mast-top">
-    <p class="mast-kicker">Pizzería napolitana</p>
+    <p class="mast-kicker">Pizza frita y freiduría</p>
     <nav class="langs" aria-label="Idioma"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.4 2.4 3.4 5.2 3.4 8.5s-1 6.1-3.4 8.5c-2.4-2.4-3.4-5.2-3.4-8.5s1-6.1 3.4-8.5z"/></svg><ul><li><a href="/mdc-018" hreflang="it" lang="it" data-lang="it"><abbr title="Italiano">IT</abbr></a></li><li><a href="/fr/mdc-018" hreflang="fr" lang="fr" data-lang="fr"><abbr title="Français">FR</abbr></a></li><li><a href="/en/mdc-018" hreflang="en" lang="en" data-lang="en"><abbr title="English">EN</abbr></a></li><li><a href="/es/mdc-018" hreflang="es" lang="es" data-lang="es" aria-current="true"><abbr title="Español">ES</abbr></a></li></ul></nav>
   </div>
   <h1 class="mast-name" aria-label="Vesuvio"><span aria-hidden="true"><span class="w" style="--i:0">Vesuvio</span></span></h1>
   <div class="mast-rule" aria-hidden="true"></div>
-  <p class="mast-tag">Masa de larga fermentación, horno de leña a 450 grados.</p>
-  <p class="mast-meta">Napoli<span aria-hidden="true"> · </span>Todos los días 19–24 h</p>
+  <p class="mast-tag">Frita como en el Pallonetto, para comer doblada.</p>
+  <p class="mast-meta">Napoli<span aria-hidden="true"> · </span>Todos los días 12–24 h</p>
 </header>
 <div class="bar" data-bar>
-  <nav class="idx" aria-label="Secciones del menú"><ol><li><a href="#s-classiche"><span class="n" aria-hidden="true">01</span>Las clásicas</a></li><li><a href="#s-speciali"><span class="n" aria-hidden="true">02</span>Las especiales</a></li><li><a href="#s-fritti"><span class="n" aria-hidden="true">03</span>Fritos</a></li><li><a href="#s-bere"><span class="n" aria-hidden="true">04</span>Bebidas y postres</a></li></ol></nav>
+  <nav class="idx" aria-label="Secciones del menú"><ol><li><a href="#s-fritte"><span class="n" aria-hidden="true">01</span>Pizzas fritas</a></li><li><a href="#s-cuoppo"><span class="n" aria-hidden="true">02</span>El cuoppo</a></li><li><a href="#s-bibite"><span class="n" aria-hidden="true">03</span>Bebidas</a></li></ol></nav>
   <div class="bar-tools">
     <button type="button" class="tool" data-search-toggle aria-expanded="false" aria-controls="q-box"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5.5 5.5"/></svg><span class="tool-l">Buscar</span></button>
     <button type="button" class="tool" data-filters-open aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M7 12h10M10 18h4"/></svg><span class="tool-l">Necesidades</span><span class="tool-badge" data-filter-count hidden></span></button>
@@ -381,199 +354,129 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
 </div>
 <p class="hidden-note" data-hidden-note hidden><span data-hidden-text></span> <button type="button" data-show-all>Mostrar todo</button></p>
 <main id="menu" tabindex="-1">
-<aside class="note" aria-label="A tener en cuenta"><p>Masa <b>sin gluten</b> bajo pedido, horneada en un horno aparte.</p></aside>
-<section class="sec" id="s-classiche" aria-labelledby="s-classiche-t">
+
+<section class="sec" id="s-fritte" aria-labelledby="s-fritte-t">
   <header class="sec-h">
     <p class="sec-no" aria-hidden="true">01</p>
-    <h2 id="s-classiche-t">Las clásicas</h2>
-    <p class="sec-sub">Como se han hecho siempre en Nápoles</p>
-    <p class="sec-meta"><span>4 propuestas</span></p>
+    <h2 id="s-fritte-t">Pizzas fritas</h2>
+    <p class="sec-sub">Masa de 24 horas, fritas al momento</p>
+    <p class="sec-meta"><span>3 propuestas</span></p>
   </header>
   <ul class="dishes" role="list">
-<li class="dish" id="d-s-classiche-c1" data-al="glutine" data-diet="vegan" data-p="6" data-q="marinara tomate san marzano, ajo, oregano, aceite de oliva virgen extra marinara pomodoro san marzano, aglio, origano, olio extravergine gluten">
-  <article class="dish-in" aria-labelledby="d-s-classiche-c1-n">
+<li class="dish" id="d-s-fritte-f1" data-al="glutine latte" data-diet="veg" data-p="6" data-q="montanara tomate, parmesano, albahaca montanara pomodoro, parmigiano, basilico gluten leche">
+  <article class="dish-in" aria-labelledby="d-s-fritte-f1-n">
     <div class="dish-head">
-      <h3 class="dish-n" id="d-s-classiche-c1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Marinara</button></h3>
+      <h3 class="dish-n" id="d-s-fritte-f1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Montanara</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
       <p class="dish-p"><data value="6">6,00 €</data></p>
     </div>
-    <p class="dish-d">Tomate San Marzano, ajo, orégano, aceite de oliva virgen extra</p>
-    <div class="dish-meta"><span class="tag tag-veg"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C5 10 10 5 20 4c-.5 9.5-5.5 15-15 15z"/><path d="M5 19c3-4 6-7 10-9.5"/></svg>Vegano</span><ul class="al" aria-label="Alérgenos: Gluten"><li title="Gluten"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V8"/><path d="M12 8c-2.4-.4-3.6-2-3.6-4.4C10.8 4 12 5.6 12 8z"/><path d="M12 8c2.4-.4 3.6-2 3.6-4.4C13.2 4 12 5.6 12 8z"/><path d="M12 12.5c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 12.5c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2zM12 17c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 17c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2z"/></svg><span class="al-t">Gluten</span></li></ul></div>
-    <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Marinara"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
+    <p class="dish-d">Tomate, parmesano, albahaca</p>
+    <div class="dish-meta"><span class="flag f-consigliato">Recomendado</span><span class="tag tag-veg"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C5 10 10 5 20 4c-.5 9.5-5.5 15-15 15z"/><path d="M5 19c3-4 6-7 10-9.5"/></svg>Vegetariano</span><ul class="al" aria-label="Alérgenos: Gluten, Leche"><li title="Gluten"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V8"/><path d="M12 8c-2.4-.4-3.6-2-3.6-4.4C10.8 4 12 5.6 12 8z"/><path d="M12 8c2.4-.4 3.6-2 3.6-4.4C13.2 4 12 5.6 12 8z"/><path d="M12 12.5c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 12.5c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2zM12 17c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 17c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2z"/></svg><span class="al-t">Gluten</span></li><li title="Leche"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 3h5M10 3v3L7.5 9.5V20a1 1 0 0 0 1 1h7a1 1 0 0 0 1-1V9.5L14 6V3"/><path d="M7.5 13h9"/></svg><span class="al-t">Leche</span></li></ul></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Montanara"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-classiche-c2" data-al="glutine latte" data-diet="veg" data-p="7" data-q="margarita tomate san marzano, fior di latte, albahaca margherita pomodoro san marzano, fior di latte, basilico gluten leche">
-  <article class="dish-in" aria-labelledby="d-s-classiche-c2-n">
+<li class="dish" id="d-s-fritte-f2" data-al="glutine latte" data-p="7" data-q="rellena clasica ricotta, chicharrones, provola, pimienta ripieno classico ricotta, cicoli, provola, pepe gluten leche">
+  <article class="dish-in" aria-labelledby="d-s-fritte-f2-n">
     <div class="dish-head">
-      <h3 class="dish-n" id="d-s-classiche-c2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Margarita</button></h3>
+      <h3 class="dish-n" id="d-s-fritte-f2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Rellena clásica</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
       <p class="dish-p"><data value="7">7,00 €</data></p>
     </div>
-    <p class="dish-d">Tomate San Marzano, fior di latte, albahaca</p>
-    <div class="dish-meta"><span class="flag f-consigliato">Recomendado</span><span class="tag tag-veg"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C5 10 10 5 20 4c-.5 9.5-5.5 15-15 15z"/><path d="M5 19c3-4 6-7 10-9.5"/></svg>Vegetariano</span><ul class="al" aria-label="Alérgenos: Gluten, Leche"><li title="Gluten"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V8"/><path d="M12 8c-2.4-.4-3.6-2-3.6-4.4C10.8 4 12 5.6 12 8z"/><path d="M12 8c2.4-.4 3.6-2 3.6-4.4C13.2 4 12 5.6 12 8z"/><path d="M12 12.5c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 12.5c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2zM12 17c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 17c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2z"/></svg><span class="al-t">Gluten</span></li><li title="Leche"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 3h5M10 3v3L7.5 9.5V20a1 1 0 0 0 1 1h7a1 1 0 0 0 1-1V9.5L14 6V3"/><path d="M7.5 13h9"/></svg><span class="al-t">Leche</span></li></ul></div>
-    <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Margarita"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
-  </article>
-</li>
-<li class="dish" id="d-s-classiche-c3" data-al="glutine latte" data-hot data-p="9" data-q="diavola tomate, fior di latte, salami picante, aceite de guindilla diavola pomodoro, fior di latte, salame piccante, olio al peperoncino gluten leche">
-  <article class="dish-in" aria-labelledby="d-s-classiche-c3-n">
-    <div class="dish-head">
-      <h3 class="dish-n" id="d-s-classiche-c3-n"><button type="button" class="dish-open" aria-haspopup="dialog">Diavola</button></h3>
-      <span class="dish-lead" aria-hidden="true"></span>
-      <p class="dish-p"><data value="9">9,00 €</data></p>
-    </div>
-    <p class="dish-d">Tomate, fior di latte, salami picante, aceite de guindilla</p>
-    <div class="dish-meta"><span class="tag tag-hot"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6.5c-1.6 0-2.6 1.2-3 3-1 4.6-3.6 8-8 9.5 6 1.6 12.6-1 14-7 .6-3-.8-5.5-3-5.5z"/><path d="M15 6.5c0-1.6.8-3 2.5-3.5"/></svg>Picante</span><ul class="al" aria-label="Alérgenos: Gluten, Leche"><li title="Gluten"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V8"/><path d="M12 8c-2.4-.4-3.6-2-3.6-4.4C10.8 4 12 5.6 12 8z"/><path d="M12 8c2.4-.4 3.6-2 3.6-4.4C13.2 4 12 5.6 12 8z"/><path d="M12 12.5c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 12.5c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2zM12 17c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 17c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2z"/></svg><span class="al-t">Gluten</span></li><li title="Leche"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 3h5M10 3v3L7.5 9.5V20a1 1 0 0 0 1 1h7a1 1 0 0 0 1-1V9.5L14 6V3"/><path d="M7.5 13h9"/></svg><span class="al-t">Leche</span></li></ul></div>
-    <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Diavola"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
-  </article>
-</li>
-<li class="dish" id="d-s-classiche-c4" data-al="glutine latte" data-p="10" data-q="capricciosa tomate, fior di latte, jamon cocido, setas, alcachofas, aceitunas capricciosa pomodoro, fior di latte, prosciutto cotto, funghi, carciofi, olive gluten leche">
-  <article class="dish-in" aria-labelledby="d-s-classiche-c4-n">
-    <div class="dish-head">
-      <h3 class="dish-n" id="d-s-classiche-c4-n"><button type="button" class="dish-open" aria-haspopup="dialog">Capricciosa</button></h3>
-      <span class="dish-lead" aria-hidden="true"></span>
-      <p class="dish-p"><data value="10">10,00 €</data></p>
-    </div>
-    <p class="dish-d">Tomate, fior di latte, jamón cocido, setas, alcachofas, aceitunas</p>
+    <p class="dish-d">Ricotta, chicharrones, provola, pimienta</p>
     <div class="dish-meta"><ul class="al" aria-label="Alérgenos: Gluten, Leche"><li title="Gluten"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V8"/><path d="M12 8c-2.4-.4-3.6-2-3.6-4.4C10.8 4 12 5.6 12 8z"/><path d="M12 8c2.4-.4 3.6-2 3.6-4.4C13.2 4 12 5.6 12 8z"/><path d="M12 12.5c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 12.5c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2zM12 17c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 17c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2z"/></svg><span class="al-t">Gluten</span></li><li title="Leche"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 3h5M10 3v3L7.5 9.5V20a1 1 0 0 0 1 1h7a1 1 0 0 0 1-1V9.5L14 6V3"/><path d="M7.5 13h9"/></svg><span class="al-t">Leche</span></li></ul></div>
-    <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Capricciosa"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Rellena clásica"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
+  </article>
+</li>
+<li class="dish" id="d-s-fritte-f3" data-al="glutine" data-diet="vegan" data-p="7" data-q="escarola escarola, aceitunas, alcaparras, pasas scarola scarola, olive, capperi, uvetta gluten">
+  <article class="dish-in" aria-labelledby="d-s-fritte-f3-n">
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-fritte-f3-n"><button type="button" class="dish-open" aria-haspopup="dialog">Escarola</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="7">7,00 €</data></p>
+    </div>
+    <p class="dish-d">Escarola, aceitunas, alcaparras, pasas</p>
+    <div class="dish-meta"><span class="tag tag-veg"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C5 10 10 5 20 4c-.5 9.5-5.5 15-15 15z"/><path d="M5 19c3-4 6-7 10-9.5"/></svg>Vegano</span><ul class="al" aria-label="Alérgenos: Gluten"><li title="Gluten"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V8"/><path d="M12 8c-2.4-.4-3.6-2-3.6-4.4C10.8 4 12 5.6 12 8z"/><path d="M12 8c2.4-.4 3.6-2 3.6-4.4C13.2 4 12 5.6 12 8z"/><path d="M12 12.5c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 12.5c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2zM12 17c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 17c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2z"/></svg><span class="al-t">Gluten</span></li></ul></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Escarola"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
   </ul>
 </section>
-<section class="sec" id="s-speciali" aria-labelledby="s-speciali-t">
+<section class="sec" id="s-cuoppo" aria-labelledby="s-cuoppo-t">
   <header class="sec-h">
     <p class="sec-no" aria-hidden="true">02</p>
-    <h2 id="s-speciali-t">Las especiales</h2>
-    <p class="sec-sub">Cambian con las estaciones</p>
+    <h2 id="s-cuoppo-t">El cuoppo</h2>
+    <p class="sec-sub">El cucurucho de papel de la fritura napolitana</p>
     <p class="sec-meta"><span>3 propuestas</span></p>
   </header>
   <ul class="dishes" role="list">
-<li class="dish" id="d-s-speciali-s1" data-al="glutine latte" data-hot data-p="12" data-q="fornace provola ahumada, salchicha, friarielli, guindilla fornace provola affumicata, salsiccia, friarielli, peperoncino gluten leche">
-  <article class="dish-in" aria-labelledby="d-s-speciali-s1-n">
+<li class="dish" id="d-s-cuoppo-c1" data-al="glutine latte uova" data-p="8" data-q="cuoppo de tierra croquetas, arancini, bunuelos, frittatina cuoppo di terra crocche, arancini, zeppoline, frittatina gluten leche huevos">
+  <article class="dish-in" aria-labelledby="d-s-cuoppo-c1-n">
     <div class="dish-head">
-      <h3 class="dish-n" id="d-s-speciali-s1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Fornace</button></h3>
+      <h3 class="dish-n" id="d-s-cuoppo-c1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Cuoppo de tierra</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="8">8,00 €</data></p>
+    </div>
+    <p class="dish-d">Croquetas, arancini, buñuelos, frittatina</p>
+    <div class="dish-meta"><span class="flag f-consigliato">Recomendado</span><ul class="al" aria-label="Alérgenos: Gluten, Leche, Huevos"><li title="Gluten"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V8"/><path d="M12 8c-2.4-.4-3.6-2-3.6-4.4C10.8 4 12 5.6 12 8z"/><path d="M12 8c2.4-.4 3.6-2 3.6-4.4C13.2 4 12 5.6 12 8z"/><path d="M12 12.5c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 12.5c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2zM12 17c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 17c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2z"/></svg><span class="al-t">Gluten</span></li><li title="Leche"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 3h5M10 3v3L7.5 9.5V20a1 1 0 0 0 1 1h7a1 1 0 0 0 1-1V9.5L14 6V3"/><path d="M7.5 13h9"/></svg><span class="al-t">Leche</span></li><li title="Huevos"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c-3.6 0-6.2 5.4-6.2 9.6A6.2 6.2 0 0 0 12 19a6.2 6.2 0 0 0 6.2-6.4C18.2 8.4 15.6 3 12 3z" transform="translate(0 1)"/></svg><span class="al-t">Huevos</span></li></ul></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Cuoppo de tierra"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
+  </article>
+</li>
+<li class="dish" id="d-s-cuoppo-c2" data-al="glutine pesce molluschi crostacei" data-p="12" data-q="cuoppo de mar boquerones, calamares, gambas cuoppo di mare alici, calamari, gamberi gluten pescado moluscos crustaceos">
+  <article class="dish-in" aria-labelledby="d-s-cuoppo-c2-n">
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-cuoppo-c2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Cuoppo de mar</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
       <p class="dish-p"><data value="12">12,00 €</data></p>
     </div>
-    <p class="dish-d">Provola ahumada, salchicha, friarielli, guindilla</p>
-    <div class="dish-meta"><span class="flag f-consigliato">Recomendado</span><span class="tag tag-hot"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6.5c-1.6 0-2.6 1.2-3 3-1 4.6-3.6 8-8 9.5 6 1.6 12.6-1 14-7 .6-3-.8-5.5-3-5.5z"/><path d="M15 6.5c0-1.6.8-3 2.5-3.5"/></svg>Picante</span><ul class="al" aria-label="Alérgenos: Gluten, Leche"><li title="Gluten"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V8"/><path d="M12 8c-2.4-.4-3.6-2-3.6-4.4C10.8 4 12 5.6 12 8z"/><path d="M12 8c2.4-.4 3.6-2 3.6-4.4C13.2 4 12 5.6 12 8z"/><path d="M12 12.5c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 12.5c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2zM12 17c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 17c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2z"/></svg><span class="al-t">Gluten</span></li><li title="Leche"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 3h5M10 3v3L7.5 9.5V20a1 1 0 0 0 1 1h7a1 1 0 0 0 1-1V9.5L14 6V3"/><path d="M7.5 13h9"/></svg><span class="al-t">Leche</span></li></ul></div>
-    <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Fornace"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
+    <p class="dish-d">Boquerones, calamares, gambas</p>
+    <div class="dish-meta"><ul class="al" aria-label="Alérgenos: Gluten, Pescado, Moluscos, Crustáceos"><li title="Gluten"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V8"/><path d="M12 8c-2.4-.4-3.6-2-3.6-4.4C10.8 4 12 5.6 12 8z"/><path d="M12 8c2.4-.4 3.6-2 3.6-4.4C13.2 4 12 5.6 12 8z"/><path d="M12 12.5c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 12.5c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2zM12 17c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 17c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2z"/></svg><span class="al-t">Gluten</span></li><li title="Pescado"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12c3-4.2 6.6-6 10.2-6 3.8 0 6.8 2.3 8.3 6-1.5 3.7-4.5 6-8.3 6-3.6 0-7.2-1.8-10.2-6z"/><path d="M2.5 12 1 7.8M2.5 12 1 16.2"/><path d="M13.6 8.2c1 2.4 1 5.2 0 7.6"/><circle cx="17.2" cy="11" r="1" fill="currentColor" stroke="none"/></svg><span class="al-t">Pescado</span></li><li title="Moluscos"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20 4.6 11.4C4 7 7.4 4 12 4s8 3 7.4 7.4z"/><path d="M12 20V4.5M12 20 8.2 5M12 20l3.8-15M12 20 5.4 8M12 20l6.6-12"/><path d="M10 20h4"/></svg><span class="al-t">Moluscos</span></li><li title="Crustáceos"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M18.5 6.5C14 4 7 5.5 5.5 11c-1 3.7 1.5 7 5 7.5"/><path d="M18.5 6.5c.6 3.8-2 7-5.8 7.4-2 .2-3.4 1.3-3.7 3.1"/><path d="M10.5 18.5 8 21M10.5 18.5 12.6 21"/><path d="M18.5 6.5 21 3M17 5.6 18 2.5"/><path d="M9 9.3l2 1.5M8 12.6l2.3.6"/></svg><span class="al-t">Crustáceos</span></li></ul></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Cuoppo de mar"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-speciali-s2" data-al="glutine latte" data-p="12" data-q="calabaza y guanciale crema de calabaza, fior di latte, guanciale crujiente, pecorino zucca e guanciale crema di zucca, fior di latte, guanciale croccante, pecorino gluten leche">
-  <article class="dish-in" aria-labelledby="d-s-speciali-s2-n">
+<li class="dish" id="d-s-cuoppo-c3" data-al="glutine latte uova" data-p="4" data-q="frittatina de pasta bucatini, bechamel, guisantes frittatina di pasta bucatini, besciamella, piselli gluten leche huevos">
+  <article class="dish-in" aria-labelledby="d-s-cuoppo-c3-n">
     <div class="dish-head">
-      <h3 class="dish-n" id="d-s-speciali-s2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Calabaza y guanciale</button></h3>
+      <h3 class="dish-n" id="d-s-cuoppo-c3-n"><button type="button" class="dish-open" aria-haspopup="dialog">Frittatina de pasta</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
-      <p class="dish-p"><data value="12">12,00 €</data></p>
+      <p class="dish-p"><data value="4">4,00 €</data></p>
     </div>
-    <p class="dish-d">Crema de calabaza, fior di latte, guanciale crujiente, pecorino</p>
-    <div class="dish-meta"><span class="flag f-stagione">De temporada</span><ul class="al" aria-label="Alérgenos: Gluten, Leche"><li title="Gluten"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V8"/><path d="M12 8c-2.4-.4-3.6-2-3.6-4.4C10.8 4 12 5.6 12 8z"/><path d="M12 8c2.4-.4 3.6-2 3.6-4.4C13.2 4 12 5.6 12 8z"/><path d="M12 12.5c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 12.5c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2zM12 17c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 17c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2z"/></svg><span class="al-t">Gluten</span></li><li title="Leche"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 3h5M10 3v3L7.5 9.5V20a1 1 0 0 0 1 1h7a1 1 0 0 0 1-1V9.5L14 6V3"/><path d="M7.5 13h9"/></svg><span class="al-t">Leche</span></li></ul></div>
-    <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Calabaza y guanciale"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
-  </article>
-</li>
-<li class="dish" id="d-s-speciali-s3" data-al="glutine latte" data-diet="veg" data-p="13" data-q="bufala y tomates cherry tomates cherry del piennolo, mozzarella de bufala en crudo, albahaca bufala e pomodorini pomodorini del piennolo, mozzarella di bufala a crudo, basilico gluten leche">
-  <article class="dish-in" aria-labelledby="d-s-speciali-s3-n">
-    <div class="dish-head">
-      <h3 class="dish-n" id="d-s-speciali-s3-n"><button type="button" class="dish-open" aria-haspopup="dialog">Búfala y tomates cherry</button></h3>
-      <span class="dish-lead" aria-hidden="true"></span>
-      <p class="dish-p"><data value="13">13,00 €</data></p>
-    </div>
-    <p class="dish-d">Tomates cherry del piennolo, mozzarella de búfala en crudo, albahaca</p>
-    <div class="dish-meta"><span class="flag f-novita">Novedad</span><span class="tag tag-veg"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C5 10 10 5 20 4c-.5 9.5-5.5 15-15 15z"/><path d="M5 19c3-4 6-7 10-9.5"/></svg>Vegetariano</span><ul class="al" aria-label="Alérgenos: Gluten, Leche"><li title="Gluten"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V8"/><path d="M12 8c-2.4-.4-3.6-2-3.6-4.4C10.8 4 12 5.6 12 8z"/><path d="M12 8c2.4-.4 3.6-2 3.6-4.4C13.2 4 12 5.6 12 8z"/><path d="M12 12.5c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 12.5c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2zM12 17c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 17c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2z"/></svg><span class="al-t">Gluten</span></li><li title="Leche"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 3h5M10 3v3L7.5 9.5V20a1 1 0 0 0 1 1h7a1 1 0 0 0 1-1V9.5L14 6V3"/><path d="M7.5 13h9"/></svg><span class="al-t">Leche</span></li></ul></div>
-    <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Búfala y tomates cherry"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
+    <p class="dish-d">Bucatini, bechamel, guisantes</p>
+    <div class="dish-meta"><ul class="al" aria-label="Alérgenos: Gluten, Leche, Huevos"><li title="Gluten"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V8"/><path d="M12 8c-2.4-.4-3.6-2-3.6-4.4C10.8 4 12 5.6 12 8z"/><path d="M12 8c2.4-.4 3.6-2 3.6-4.4C13.2 4 12 5.6 12 8z"/><path d="M12 12.5c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 12.5c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2zM12 17c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 17c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2z"/></svg><span class="al-t">Gluten</span></li><li title="Leche"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 3h5M10 3v3L7.5 9.5V20a1 1 0 0 0 1 1h7a1 1 0 0 0 1-1V9.5L14 6V3"/><path d="M7.5 13h9"/></svg><span class="al-t">Leche</span></li><li title="Huevos"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c-3.6 0-6.2 5.4-6.2 9.6A6.2 6.2 0 0 0 12 19a6.2 6.2 0 0 0 6.2-6.4C18.2 8.4 15.6 3 12 3z" transform="translate(0 1)"/></svg><span class="al-t">Huevos</span></li></ul></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Frittatina de pasta"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
   </ul>
 </section>
-<section class="sec" id="s-fritti" aria-labelledby="s-fritti-t">
+<section class="sec" id="s-bibite" aria-labelledby="s-bibite-t">
   <header class="sec-h">
     <p class="sec-no" aria-hidden="true">03</p>
-    <h2 id="s-fritti-t">Fritos</h2>
-    <p class="sec-sub">Para empezar, al estilo napolitano</p>
-    <p class="sec-meta"><span>3 propuestas</span></p>
+    <h2 id="s-bibite-t">Bebidas</h2>
+    
+    <p class="sec-meta"><span>2 propuestas</span></p>
   </header>
   <ul class="dishes" role="list">
-<li class="dish" id="d-s-fritti-f1" data-al="glutine latte uova" data-p="4" data-q="frittatina de pasta bucatini, bechamel, guisantes y carne frittatina di pasta bucatini, besciamella, piselli e carne gluten leche huevos">
-  <article class="dish-in" aria-labelledby="d-s-fritti-f1-n">
+<li class="dish" id="d-s-bibite-b1" data-al="glutine" data-p="3" data-q="cerveza peroni botella 0,33 l birra peroni bottiglia 0,33 l gluten">
+  <article class="dish-in" aria-labelledby="d-s-bibite-b1-n">
     <div class="dish-head">
-      <h3 class="dish-n" id="d-s-fritti-f1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Frittatina de pasta</button></h3>
-      <span class="dish-lead" aria-hidden="true"></span>
-      <p class="dish-p"><data value="4">4,00 €</data></p>
-    </div>
-    <p class="dish-d">Bucatini, bechamel, guisantes y carne</p>
-    <div class="dish-meta"><ul class="al" aria-label="Alérgenos: Gluten, Leche, Huevos"><li title="Gluten"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V8"/><path d="M12 8c-2.4-.4-3.6-2-3.6-4.4C10.8 4 12 5.6 12 8z"/><path d="M12 8c2.4-.4 3.6-2 3.6-4.4C13.2 4 12 5.6 12 8z"/><path d="M12 12.5c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 12.5c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2zM12 17c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 17c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2z"/></svg><span class="al-t">Gluten</span></li><li title="Leche"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 3h5M10 3v3L7.5 9.5V20a1 1 0 0 0 1 1h7a1 1 0 0 0 1-1V9.5L14 6V3"/><path d="M7.5 13h9"/></svg><span class="al-t">Leche</span></li><li title="Huevos"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c-3.6 0-6.2 5.4-6.2 9.6A6.2 6.2 0 0 0 12 19a6.2 6.2 0 0 0 6.2-6.4C18.2 8.4 15.6 3 12 3z" transform="translate(0 1)"/></svg><span class="al-t">Huevos</span></li></ul></div>
-    <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Frittatina de pasta"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
-  </article>
-</li>
-<li class="dish" id="d-s-fritti-f2" data-al="glutine latte" data-diet="veg" data-p="4" data-q="montanara pizzeta frita con tomate y parmesano montanara pizzetta fritta con pomodoro e parmigiano gluten leche">
-  <article class="dish-in" aria-labelledby="d-s-fritti-f2-n">
-    <div class="dish-head">
-      <h3 class="dish-n" id="d-s-fritti-f2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Montanara</button></h3>
-      <span class="dish-lead" aria-hidden="true"></span>
-      <p class="dish-p"><data value="4">4,00 €</data></p>
-    </div>
-    <p class="dish-d">Pizzeta frita con tomate y parmesano</p>
-    <div class="dish-meta"><span class="tag tag-veg"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C5 10 10 5 20 4c-.5 9.5-5.5 15-15 15z"/><path d="M5 19c3-4 6-7 10-9.5"/></svg>Vegetariano</span><ul class="al" aria-label="Alérgenos: Gluten, Leche"><li title="Gluten"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V8"/><path d="M12 8c-2.4-.4-3.6-2-3.6-4.4C10.8 4 12 5.6 12 8z"/><path d="M12 8c2.4-.4 3.6-2 3.6-4.4C13.2 4 12 5.6 12 8z"/><path d="M12 12.5c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 12.5c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2zM12 17c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 17c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2z"/></svg><span class="al-t">Gluten</span></li><li title="Leche"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 3h5M10 3v3L7.5 9.5V20a1 1 0 0 0 1 1h7a1 1 0 0 0 1-1V9.5L14 6V3"/><path d="M7.5 13h9"/></svg><span class="al-t">Leche</span></li></ul></div>
-    <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Montanara"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
-  </article>
-</li>
-<li class="dish" id="d-s-fritti-f3" data-al="glutine latte uova" data-diet="veg" data-p="3" data-q="croquetas de patata patata, fior di latte, pimienta crocche di patate patate, fior di latte, pepe gluten leche huevos">
-  <article class="dish-in" aria-labelledby="d-s-fritti-f3-n">
-    <div class="dish-head">
-      <h3 class="dish-n" id="d-s-fritti-f3-n"><button type="button" class="dish-open" aria-haspopup="dialog">Croquetas de patata</button></h3>
+      <h3 class="dish-n" id="d-s-bibite-b1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Cerveza Peroni</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
       <p class="dish-p"><data value="3">3,00 €</data></p>
     </div>
-    <p class="dish-d">Patata, fior di latte, pimienta</p>
-    <div class="dish-meta"><span class="tag tag-veg"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C5 10 10 5 20 4c-.5 9.5-5.5 15-15 15z"/><path d="M5 19c3-4 6-7 10-9.5"/></svg>Vegetariano</span><ul class="al" aria-label="Alérgenos: Gluten, Leche, Huevos"><li title="Gluten"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V8"/><path d="M12 8c-2.4-.4-3.6-2-3.6-4.4C10.8 4 12 5.6 12 8z"/><path d="M12 8c2.4-.4 3.6-2 3.6-4.4C13.2 4 12 5.6 12 8z"/><path d="M12 12.5c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 12.5c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2zM12 17c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 17c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2z"/></svg><span class="al-t">Gluten</span></li><li title="Leche"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 3h5M10 3v3L7.5 9.5V20a1 1 0 0 0 1 1h7a1 1 0 0 0 1-1V9.5L14 6V3"/><path d="M7.5 13h9"/></svg><span class="al-t">Leche</span></li><li title="Huevos"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c-3.6 0-6.2 5.4-6.2 9.6A6.2 6.2 0 0 0 12 19a6.2 6.2 0 0 0 6.2-6.4C18.2 8.4 15.6 3 12 3z" transform="translate(0 1)"/></svg><span class="al-t">Huevos</span></li></ul></div>
-    <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Croquetas de patata"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
-  </article>
-</li>
-  </ul>
-</section>
-<section class="sec" id="s-bere" aria-labelledby="s-bere-t">
-  <header class="sec-h">
-    <p class="sec-no" aria-hidden="true">04</p>
-    <h2 id="s-bere-t">Bebidas y postres</h2>
-    
-    <p class="sec-meta"><span>3 propuestas</span></p>
-  </header>
-  <ul class="dishes" role="list">
-<li class="dish" id="d-s-bere-b1" data-al="glutine" data-p="6" data-q="cerveza artesanal rubia, 0,4 l birra artigianale bionda, 0,4 l gluten">
-  <article class="dish-in" aria-labelledby="d-s-bere-b1-n">
-    <div class="dish-head">
-      <h3 class="dish-n" id="d-s-bere-b1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Cerveza artesanal</button></h3>
-      <span class="dish-lead" aria-hidden="true"></span>
-      <p class="dish-p"><data value="6">6,00 €</data></p>
-    </div>
-    <p class="dish-d">Rubia, 0,4 l</p>
+    <p class="dish-d">Botella 0,33 l</p>
     <div class="dish-meta"><ul class="al" aria-label="Alérgenos: Gluten"><li title="Gluten"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V8"/><path d="M12 8c-2.4-.4-3.6-2-3.6-4.4C10.8 4 12 5.6 12 8z"/><path d="M12 8c2.4-.4 3.6-2 3.6-4.4C13.2 4 12 5.6 12 8z"/><path d="M12 12.5c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 12.5c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2zM12 17c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 17c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2z"/></svg><span class="al-t">Gluten</span></li></ul></div>
-    <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Cerveza artesanal"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Cerveza Peroni"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-bere-b2" data-al="glutine uova latte" data-p="6" data-q="baba al ron con crema y guindas baba al rum con crema e amarene gluten huevos leche">
-  <article class="dish-in" aria-labelledby="d-s-bere-b2-n">
+<li class="dish" id="d-s-bibite-b2" data-al="" data-p="3.5" data-q="limonada limones de sorrento limonata limoni di sorrento">
+  <article class="dish-in" aria-labelledby="d-s-bibite-b2-n">
     <div class="dish-head">
-      <h3 class="dish-n" id="d-s-bere-b2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Babá al ron</button></h3>
+      <h3 class="dish-n" id="d-s-bibite-b2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Limonada</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
-      <p class="dish-p"><data value="6">6,00 €</data></p>
+      <p class="dish-p"><data value="3.5">3,50 €</data></p>
     </div>
-    <p class="dish-d">Con crema y guindas</p>
-    <div class="dish-meta"><ul class="al" aria-label="Alérgenos: Gluten, Huevos, Leche"><li title="Gluten"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V8"/><path d="M12 8c-2.4-.4-3.6-2-3.6-4.4C10.8 4 12 5.6 12 8z"/><path d="M12 8c2.4-.4 3.6-2 3.6-4.4C13.2 4 12 5.6 12 8z"/><path d="M12 12.5c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 12.5c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2zM12 17c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 17c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2z"/></svg><span class="al-t">Gluten</span></li><li title="Huevos"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c-3.6 0-6.2 5.4-6.2 9.6A6.2 6.2 0 0 0 12 19a6.2 6.2 0 0 0 6.2-6.4C18.2 8.4 15.6 3 12 3z" transform="translate(0 1)"/></svg><span class="al-t">Huevos</span></li><li title="Leche"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 3h5M10 3v3L7.5 9.5V20a1 1 0 0 0 1 1h7a1 1 0 0 0 1-1V9.5L14 6V3"/><path d="M7.5 13h9"/></svg><span class="al-t">Leche</span></li></ul></div>
-    <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Babá al ron"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
-  </article>
-</li>
-<li class="dish" id="d-s-bere-b3" data-al="" data-p="2.5" data-q="agua 0,75 l acqua 0,75 l">
-  <article class="dish-in" aria-labelledby="d-s-bere-b3-n">
-    <div class="dish-head">
-      <h3 class="dish-n" id="d-s-bere-b3-n"><button type="button" class="dish-open" aria-haspopup="dialog">Agua</button></h3>
-      <span class="dish-lead" aria-hidden="true"></span>
-      <p class="dish-p"><data value="2.5">2,50 €</data></p>
-    </div>
-    <p class="dish-d">0,75 l</p>
+    <p class="dish-d">Limones de Sorrento</p>
     
-    <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Agua"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Limonada"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
   </ul>
@@ -583,8 +486,8 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
 <footer class="foot">
   <div class="foot-in">
     <p class="foot-name">Vesuvio</p>
-    <dl class="foot-info"><div><dt>Dónde estamos</dt><dd>Via dei Tribunali 59, Napoli</dd></div><div><dt>Tel.</dt><dd><a href="tel:+390000000000">+39 000 000 0000</a></dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></dt><dd>Todos los días 19–24 h</dd></div></dl>
-    <nav class="foot-act" aria-label="Contacto"><a class="act" href="tel:+390000000000"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6.6 3.5 9 4l1.2 4-2 1.6a12 12 0 0 0 6.2 6.2l1.6-2 4 1.2.5 2.4c-.2 1.8-1.7 3.1-3.5 3A16 16 0 0 1 3.6 7c-.1-1.8 1.2-3.3 3-3.5z"/></svg><span>Llamar</span></a><a class="act" href="https://maps.google.com/?q=Via%20dei%20Tribunali%2059%2C%20Napoli" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6.5-6.1-6.5-11.2a6.5 6.5 0 0 1 13 0C18.5 14.9 12 21 12 21z"/><circle cx="12" cy="9.8" r="2.3"/></svg><span>Dónde estamos</span></a><a class="act" href="https://example.com" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.2 4.2 0 0 0 6 0l3-3a4.2 4.2 0 0 0-6-6l-1 1"/><path d="M14 10a4.2 4.2 0 0 0-6 0l-3 3a4.2 4.2 0 0 0 6 6l1-1"/></svg><span>Sitio web</span></a></nav>
+    <dl class="foot-info"><div><dt>Dónde estamos</dt><dd>Via Toledo 205, Napoli</dd></div><div><dt>Tel.</dt><dd><a href="tel:+390000000000">+39 000 000 0000</a></dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></dt><dd>Todos los días 12–24 h</dd></div></dl>
+    <nav class="foot-act" aria-label="Contacto"><a class="act" href="tel:+390000000000"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6.6 3.5 9 4l1.2 4-2 1.6a12 12 0 0 0 6.2 6.2l1.6-2 4 1.2.5 2.4c-.2 1.8-1.7 3.1-3.5 3A16 16 0 0 1 3.6 7c-.1-1.8 1.2-3.3 3-3.5z"/></svg><span>Llamar</span></a><a class="act" href="https://maps.google.com/?q=Via%20Toledo%20205%2C%20Napoli" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6.5-6.1-6.5-11.2a6.5 6.5 0 0 1 13 0C18.5 14.9 12 21 12 21z"/><circle cx="12" cy="9.8" r="2.3"/></svg><span>Dónde estamos</span></a><a class="act" href="https://example.com" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.2 4.2 0 0 0 6 0l3-3a4.2 4.2 0 0 0-6-6l-1 1"/><path d="M14 10a4.2 4.2 0 0 0-6 0l-3 3a4.2 4.2 0 0 0 6 6l1-1"/></svg><span>Sitio web</span></a></nav>
     <nav class="foot-soc" aria-label="Síguenos"><a href="https://instagram.com/example" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></svg></a></nav>
     <p class="foot-al" role="note">Alérgenos (Reg. UE 1169/2011): los alérgenos se indican en cada plato. Si tienes alergias o intolerancias alimentarias, pregunta siempre al personal antes de pedir: los platos pueden contener trazas de otros alérgenos por contaminación durante la preparación.</p>
     <p class="foot-by">Menú digital by <a href="https://dsmenu.it/es?utm_source=dsmenu&amp;utm_medium=menu&amp;utm_campaign=mdc-018" target="_blank" rel="noopener">DS Service</a> · <a href="https://dsmenu.it/es?utm_source=dsmenu&amp;utm_medium=menu&amp;utm_campaign=mdc-018" target="_blank" rel="noopener">¿Lo quieres para tu local?</a> · <a href="https://dsfabio.com/es/privacy#menu" target="_blank" rel="noopener">Privacidad</a></p>

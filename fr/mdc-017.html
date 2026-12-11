@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex, follow">
 <title>Il Focolare · Modèle de menu digital (exemple) | DS Service</title>
-<meta name="description" content="Trattoria rustique : enseigne en bois au nom peint, papier couleur paille et prix en gras. Essayez-le sur votre téléphone, 30 jours gratuits.">
-<meta name="theme-color" content="#f6ecd6">
+<meta name="description" content="Trattoria familiale : le cahier de recettes de mamie, ligné avec la marge rouge, plats écrits à la main et prix en rouge. Essayez-le sur votre téléphone, 30 jours gratuits.">
+<meta name="theme-color" content="#fdfaf0">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="DS Service">
 <meta property="og:title" content="Il Focolare · Modèle de menu digital (exemple) | DS Service">
-<meta property="og:description" content="Trattoria rustique : enseigne en bois au nom peint, papier couleur paille et prix en gras. Essayez-le sur votre téléphone, 30 jours gratuits.">
+<meta property="og:description" content="Trattoria familiale : le cahier de recettes de mamie, ligné avec la marge rouge, plats écrits à la main et prix en rouge. Essayez-le sur votre téléphone, 30 jours gratuits.">
 <meta property="og:url" content="https://dsfabio.com/fr/mdc-017">
 <meta property="og:image" content="https://dsfabio.com/og-image.png">
 <meta property="og:locale" content="fr_FR">
@@ -24,7 +24,7 @@
 <link rel="alternate" hreflang="fr" href="https://dsfabio.com/fr/mdc-017">
 <link rel="alternate" hreflang="x-default" href="https://dsfabio.com/mdc-017">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="preload" href="/assets/fonts/lora-6e1ec539.woff2" as="font" type="font/woff2" crossorigin>
+
 <style>
 :root{
 --bg:#fff;--bg-2:#f4f4f4;--ink:#111;--ink-2:#555;--line:rgba(0,0,0,.14);--accent:#b5381a;--on-accent:#fff;
@@ -134,6 +134,13 @@ abbr[title]{text-decoration:none}
 .foot-soc a{display:grid;place-items:center;width:44px;height:44px}.foot-soc svg{width:20px;height:20px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 @media print{.bar,.picks-bar,.lang-hint,.dish-add,dialog,.skip,.langs{display:none!important}.dish{break-inside:avoid}}
+.dish-add.dish-add.dish-add{background:none;border:0;box-shadow:none;border-radius:50%;color:var(--ink-2);transform:none}
+.dish-add.dish-add.dish-add::before,.dish-add.dish-add.dish-add::after{content:none;display:none}
+.dish-add.dish-add.dish-add svg{position:static;width:24px;height:24px;stroke-width:1.8}
+.dish-add.dish-add.dish-add:hover{color:#e0245e}
+.dish-add.dish-add.dish-add[aria-pressed=true]{color:#e0245e}
+@media (prefers-reduced-motion:no-preference){.dish-add[aria-pressed=true] svg+svg{animation:like .4s cubic-bezier(.2,1.6,.4,1)}}
+@keyframes like{0%{transform:scale(.4)}60%{transform:scale(1.25)}100%{transform:scale(1)}}
 @font-face {
 font-family: 'Caveat';
 font-style: normal;
@@ -214,147 +221,116 @@ font-display: swap;
 src: url(/assets/fonts/lora-8e7e0514.woff2) format('woff2');
 unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
-:root{
---bg:#f6ecd6;--bg-2:#efe1c3;--card:#fffaf0;--ink:#3a2617;--ink-2:#6c5440;--line:#d9c49c;--line-2:#bba179;
---accent:#a8322a;--on-accent:#fff;--acc2:#4f6b3a;--on-acc2:#fff;
---mast-bg:repeating-linear-gradient(91deg,rgba(0,0,0,.09) 0 2px,transparent 2px 19px),linear-gradient(180deg,#7a4c2c,#5a3720);--mast-ink:#f6ecd6;--foot-bg:#5a3720;--foot-ink:#f6ecd6;
---f-display:'Lora',Georgia,serif;--f-text:'Lora',Georgia,serif;--f-ui:'Lora',Georgia,serif;--f-num:'Lora',Georgia,serif;
---r-1:4px;--r-2:10px;--r-pill:999px;--card-r:12px;--bar-h:58px;
-color-scheme:light;
-}
-body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
+body{font:400 1rem/1.55 var(--f-text)}
 ::selection{background:var(--accent);color:var(--on-accent)}
-.mast{position:relative;overflow:clip;padding:var(--s-4) var(--gutter) clamp(36px,8vw,72px)}
-.mast>*{position:relative;max-width:calc(var(--wrap) - 2 * var(--gutter));margin-inline:auto}
+.mast{position:relative;max-width:var(--wrap);margin:0 auto;padding:var(--s-4) var(--gutter) var(--s-6)}
 .mast-top{display:flex;align-items:center;justify-content:space-between;gap:var(--s-3)}
-.mast-kicker{display:flex;align-items:center;gap:var(--s-3);min-width:0;font:700 .74rem/1.4 var(--f-ui);letter-spacing:.16em;text-transform:uppercase;color:#f0c98f}
-.mast-logo{height:48px;width:auto;max-width:130px;object-fit:contain;border-radius:10px;background:#f6ecd6}
-.langs{display:flex;align-items:center;gap:4px;font:600 .76rem/1 var(--f-ui);letter-spacing:.06em}
+.mast-kicker{display:flex;align-items:center;gap:var(--s-2);min-width:0;font:600 .74rem/1.3 var(--f-ui);letter-spacing:.14em;text-transform:uppercase}
+.mast-logo{width:40px;height:40px;border-radius:50%;object-fit:cover;flex:none;background:#fff}
+.langs{display:flex;align-items:center;gap:4px;font:600 .76rem/1 var(--f-ui)}
 .langs>svg{width:16px;height:16px;opacity:.7}
 .langs ul{display:flex;gap:2px;list-style:none}
-.langs a{display:grid;place-items:center;min-width:38px;min-height:38px;border-radius:var(--r-pill);text-decoration:none;opacity:.8}
-.langs a[aria-current]{opacity:1;background:var(--accent);color:var(--on-accent)}
-.mast-name{margin-top:clamp(20px,6vw,44px);font:700 clamp(3rem,13vw,6.4rem)/1 var(--f-display);letter-spacing:-.01em;text-transform:none;color:inherit;text-shadow:none;text-wrap:balance}
+.langs a{display:grid;place-items:center;min-width:36px;min-height:36px;border-radius:var(--r-pill);text-decoration:none;color:inherit}
+.langs a[aria-current]{background:var(--ink);color:var(--bg)}
+.mast-name{text-wrap:balance}
 .mast-name .w{display:inline-block}
-.mast-rule{display:none}
-.mast-tag{max-width:36ch;margin-top:var(--s-4);font:400 clamp(1.3rem,4.4vw,1.7rem)/1.3 'Caveat',cursive;color:inherit;text-wrap:balance}
-.mast-meta{margin-top:var(--s-3);font:600 .74rem/1.5 var(--f-ui);letter-spacing:.14em;text-transform:uppercase;opacity:.85}
-@media (prefers-reduced-motion:no-preference){.mast-name .w{animation:r-in .8s var(--ease) both;animation-delay:calc(var(--i) * 90ms + 60ms)}}
-@keyframes r-in{from{opacity:0;transform:translateY(.25em)}}
-.bar{background:color-mix(in srgb,var(--bg) 92%,transparent);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.mast-tag{max-width:36ch;margin-top:var(--s-3);text-wrap:balance}
+.mast-meta{margin-top:var(--s-3);font:600 .72rem/1.5 var(--f-ui);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2)}
+.bar{background:var(--bar-bg);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
 .idx ol{gap:6px;padding-block:8px}
-.idx a{min-height:40px;padding:0 var(--s-4);border-radius:var(--r-pill);font:600 .92rem/1 var(--f-ui);letter-spacing:0;text-transform:none;color:var(--ink-2);transition:background .25s,color .25s}
-.idx .n{font:700 .66rem/1 var(--f-ui);color:var(--accent);margin-right:4px}
-.idx a[aria-current]{background:var(--accent);color:var(--on-accent)}
-.idx a[aria-current] .n{color:inherit;opacity:.8}
-.idx a.is-now::after{content:"";width:7px;height:7px;margin-left:6px;border-radius:50%;background:#3cb371}
-.tool{color:var(--ink)}.tool:hover,.tool[aria-expanded=true]{background:var(--bg-2)}
-.tool-badge{background:var(--accent);color:var(--on-accent)}
-.q{border-top:1px solid var(--line)}
-.q input{font:500 1.05rem/1 var(--f-text)}
-.q input::placeholder{color:var(--ink-2)}
+.idx a{min-height:40px;padding:0 var(--s-3);font:600 .86rem/1 var(--f-ui);color:var(--ink-2);text-decoration:none}
+.idx .n{font:600 .7rem/1 var(--f-num);opacity:.7}
+.tool{color:var(--ink)}
 .note{max-width:var(--wrap);margin:var(--s-6) auto 0;padding:0 var(--gutter)}
-.note p{max-width:62ch;padding:var(--s-3) var(--s-4);border-radius:var(--r-2);background:var(--bg-2);border-left:4px solid var(--accent);font:400 .98rem/1.5 var(--f-text)}
-.sec{max-width:var(--wrap);margin:clamp(48px,9vw,96px) auto 0;padding:0 var(--gutter)}
-.sec-h{margin-bottom:var(--s-5)}
-.sec-no{font:700 1rem/1 var(--f-ui);color:var(--accent)}
-.sec-h h2{font:700 clamp(2.2rem,8.5vw,3.2rem)/1 var(--f-display);letter-spacing:0;text-transform:none;color:var(--ink)}
-.sec-sub{margin-top:var(--s-2);font:400 1rem/1.45 var(--f-text);color:var(--ink-2)}
-.sec-meta{display:flex;flex-wrap:wrap;gap:var(--s-2) var(--s-3);margin-top:var(--s-3);font:600 .7rem/1 var(--f-ui);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-2)}
+.note p{max-width:60ch;font:400 .98rem/1.5 var(--f-text)}
+.sec{max-width:var(--wrap);margin:clamp(48px,10vw,96px) auto 0;padding:0 var(--gutter)}
+.sec-h{margin-bottom:var(--s-4)}
+.sec-sub{margin-top:var(--s-1);color:var(--ink-2)}
+.sec-meta{display:flex;flex-wrap:wrap;gap:var(--s-2) var(--s-3);margin-top:var(--s-2);font:600 .7rem/1 var(--f-ui);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-2)}
 .sec-hours{display:inline-flex;align-items:center;gap:5px}.sec-hours svg{width:13px;height:13px}
 .sec-now{color:var(--accent)}
-.sec-now::before{content:"●";margin-right:5px}
-.dish-n{font:700 1.12rem/1.25 var(--f-display);letter-spacing:0;text-transform:none}
-.dish-p{font:700 1.05rem/1 var(--f-num);color:var(--accent);font-variant-numeric:tabular-nums;white-space:nowrap}
-.dish-d{margin-top:5px;max-width:52ch;font:400 .95rem/1.45 var(--f-text);color:var(--ink-2)}
-.dish-meta{margin-top:var(--s-3);gap:6px 8px}
-.al{color:var(--ink-2)}
-.flag,.tag{font:700 .64rem/1 var(--f-ui);letter-spacing:.08em;text-transform:uppercase;padding:5px 8px;border-radius:var(--r-1)}
-.flag{background:var(--bg-2);color:var(--ink)}
-.f-consigliato{background:var(--accent);color:var(--on-accent)}
-.f-novita{background:var(--acc2);color:var(--on-acc2)}
-.f-esaurito{background:var(--bg-2);color:var(--ink-2)}
-.tag{padding-inline:2px}.tag-veg{color:#2f7a3a}.tag-hot{color:#c0392b}.tag-lb{color:var(--ink-2)}
-.is-so .dish-in{opacity:1}.is-so .dish-n,.is-so .dish-p,.is-so .dish-d{color:var(--ink-2)}.is-so .dish-p{text-decoration:line-through}
+.dish-in{display:grid;grid-template-columns:1fr 44px;column-gap:var(--s-2)}
+.dish-head,.dish-d,.dish-meta{grid-column:1}
+.dish-add{grid-column:2;grid-row:1/span 3;align-self:start;margin:-8px -6px 0 0}
+.dish-head{grid-template-columns:minmax(0,1fr) auto;align-items:baseline}
+.dish-lead{display:none}
+.dish-p{font-variant-numeric:tabular-nums;white-space:nowrap}
+.dish-d{margin-top:4px;color:var(--ink-2)}
+.dish-meta{margin-top:var(--s-2)}
 .dish-open{text-decoration:none}
-.dish-add{color:var(--accent)}
-.dish-add::before{content:"";position:absolute;inset:7px;border-radius:50%;border:1.5px solid currentColor;transition:background .2s,transform .25s var(--ease)}
-.dish-add svg{position:relative;width:16px;height:16px;stroke-width:2.2}
-.dish-add:hover::before{background:var(--bg-2)}
-.dish-add[aria-pressed=true]{color:var(--on-accent)}
-.dish-add[aria-pressed=true]::before{background:var(--accent);border-color:var(--accent)}
+.al{color:var(--ink-2)}
+.flag,.tag{font:700 .64rem/1 var(--f-ui);letter-spacing:.07em;text-transform:uppercase;padding:5px 8px}
+.tag{padding-inline:2px}
+.f-consigliato{background:var(--accent);color:var(--on-accent)}
+.flag:not(.f-consigliato){background:var(--bg-2);color:var(--ink)}
+.tag-veg{color:var(--veg)}.tag-hot{color:var(--hot)}.tag-lb{color:var(--ink-2)}
+.is-so .dish-p{text-decoration:line-through}
 .is-picked .dish-n{color:var(--accent)}
-@supports (animation-timeline:view()){@media (prefers-reduced-motion:no-preference){.dish{animation:r-up linear both;animation-timeline:view();animation-range:entry 0% entry 45%}}}
-@keyframes r-up{from{opacity:0;transform:translateY(20px)}}
-.tasting{max-width:calc(var(--wrap) - 2 * var(--gutter));margin:clamp(48px,9vw,96px) var(--gutter) 0;padding:clamp(24px,6vw,48px);border-radius:var(--card-r);background:var(--accent);color:var(--on-accent)}
-@media (min-width:1260px){.tasting{margin-inline:auto}}
-.tasting-k{font:700 .7rem/1 var(--f-ui);letter-spacing:.16em;text-transform:uppercase;opacity:.85}
-.tasting h2{margin-top:var(--s-2);font:700 clamp(2.2rem,8.5vw,3.2rem)/1 var(--f-display);letter-spacing:0;text-transform:none}
-.tasting ol{margin-top:var(--s-4)}.tasting li{padding:var(--s-2) 0;border-top:1px solid color-mix(in srgb,currentColor 25%,transparent);font:500 1.05rem/1.35 var(--f-text)}
-.tasting-p{margin-top:var(--s-4);font:700 1.05rem/1 var(--f-num);font-size:1.6rem}.tasting-p span{font:400 .95rem var(--f-text);opacity:.85}
-.tasting-n{margin-top:var(--s-2);opacity:.9}
-.hidden-note{font:600 .8rem/1.4 var(--f-ui)}.hidden-note button{color:var(--accent)}
-.empty{font:500 1.1rem/1.5 var(--f-text)}
-.foot{margin-top:clamp(64px,12vw,128px);background:var(--foot-bg);color:var(--foot-ink);padding:clamp(40px,8vw,80px) 0 calc(96px + env(safe-area-inset-bottom))}
+.tasting{max-width:560px;margin:clamp(48px,10vw,96px) auto 0;padding:var(--s-6) var(--s-5);text-align:center;background:var(--card)}
+.tasting-k{font:700 .7rem/1 var(--f-ui);letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.tasting h2{margin-top:var(--s-2);font:400 2rem/1.1 var(--f-display)}
+.tasting li{padding:var(--s-2) 0}
+.tasting-p{margin-top:var(--s-3);font:700 1.3rem/1 var(--f-num)}
+.tasting-n{margin-top:var(--s-2);color:var(--ink-2)}
+.hidden-note{text-align:center}
+.empty{text-align:center}
+.foot{margin-top:clamp(64px,12vw,120px);background:var(--foot-bg);color:var(--foot-ink);padding:clamp(48px,9vw,88px) 0 calc(96px + env(safe-area-inset-bottom))}
 .foot-in{max-width:var(--wrap);margin:0 auto;padding:0 var(--gutter)}
-.foot-name{font:700 clamp(3rem,13vw,6.4rem)/1 var(--f-display);font-size:clamp(2.4rem,10vw,5rem);letter-spacing:-.01em;text-transform:none;line-height:1}
-.foot-info{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:var(--s-4) var(--s-6);margin-top:var(--s-5)}
-.foot-info dt{font:700 .68rem/1 var(--f-ui);letter-spacing:.14em;text-transform:uppercase;opacity:.8;margin-bottom:6px}
+.foot-info{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:var(--s-4);margin-top:var(--s-5)}
+.foot-info dt{display:flex;align-items:center;gap:6px;font:700 .68rem/1 var(--f-ui);letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px;opacity:.8}
 .foot-info dt svg{width:14px;height:14px}
-.foot-info dd{font:400 1rem/1.45 var(--f-text)}
+.foot-info dd{font:400 1rem/1.5 var(--f-text)}
 .foot-info a{color:inherit;text-underline-offset:3px}
 .foot-act{margin-top:var(--s-5)}
-.act{padding:0 var(--s-4);border-radius:var(--r-pill);border:1.5px solid currentColor;font:700 .8rem/1 var(--f-ui);letter-spacing:.04em;transition:background .2s,color .2s}
-.act:hover{background:var(--foot-ink);color:var(--foot-bg)}
-.foot-soc{margin-top:var(--s-3);margin-left:-10px}.foot-soc a{border-radius:50%;color:inherit}
-.foot-al{max-width:70ch;margin-top:var(--s-6);padding-top:var(--s-4);border-top:1px solid color-mix(in srgb,currentColor 22%,transparent);font:400 .88rem/1.55 var(--f-text)}
-.foot-by{margin-top:var(--s-4);font:500 .74rem/1.5 var(--f-ui)}.foot-by a{color:inherit}
+.act{padding:0 var(--s-4);border:1px solid currentColor;border-radius:var(--r-pill);color:inherit;font:600 .84rem/1 var(--f-ui)}
+.foot-soc{margin-top:var(--s-3)}.foot-soc a{color:inherit;border-radius:50%}
+.foot-al{max-width:64ch;margin-top:var(--s-6);font:400 .86rem/1.55 var(--f-text);opacity:.85}
+.foot-by{margin-top:var(--s-4);font:400 .76rem/1.5 var(--f-ui);opacity:.75}.foot-by a{color:inherit}
 .foot :focus-visible{outline-color:currentColor}
-.sheet{background:var(--card);color:var(--ink);border-radius:var(--card-r) var(--card-r) 0 0}
-@media (min-width:700px){.sheet{border-radius:var(--card-r)}}
-.sheet::backdrop{background:rgba(0,0,0,.55)}
-@media (prefers-reduced-motion:no-preference){.sheet[open]{animation:r-sheet .4s var(--ease)}}
-@keyframes r-sheet{from{transform:translateY(40px);opacity:0}}
-.sheet-h h2{font:700 clamp(2.2rem,8.5vw,3.2rem)/1 var(--f-display);font-size:1.9rem;letter-spacing:0;text-transform:none}
-.sheet-hint{font:400 .93rem/1.5 var(--f-text);color:var(--ink-2)}
+.sheet{background:var(--sheet-bg);border-radius:var(--r-sheet) var(--r-sheet) 0 0}
+@media (min-width:700px){.sheet{border-radius:var(--r-sheet)}}
+.sheet-h h2{font:400 1.9rem/1 var(--f-display)}
 .sheet legend{font:700 .7rem/1 var(--f-ui);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2)}
-.sheet label span{border-radius:var(--r-2);border:1.5px solid var(--line-2);font:500 .95rem/1.2 var(--f-text)}
-.sheet label input:checked+span{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
+.sheet label span{border-radius:var(--r-2);background:var(--bg-2);font:500 .95rem/1.2 var(--f-ui)}
+.sheet label input:checked+span{background:var(--ink);color:var(--bg)}
 .sheet label input:focus-visible+span{outline:2px solid var(--accent);outline-offset:2px}
-.sheet-f{background:var(--card);border-top:1px solid var(--line)}
-.btn,.btn-ghost{font:700 .88rem/1 var(--f-ui);border-radius:var(--r-pill)}
-.btn{background:var(--accent);color:var(--on-accent)}.btn:hover{filter:brightness(1.08)}
+.sheet-f{background:var(--sheet-bg);border-top:1px solid var(--line)}
+.btn,.btn-ghost{font:700 .9rem/1 var(--f-ui)}
+.btn{background:var(--accent);color:var(--on-accent)}
 .btn-ghost{border-color:var(--line-2);color:var(--ink)}
-.sd-k0{font:700 .7rem/1 var(--f-ui);letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
-.sd-n{font:700 1.12rem/1.25 var(--f-display);font-size:clamp(1.8rem,7vw,2.4rem);line-height:1.05;letter-spacing:0;text-transform:none}
-.sd-p{margin-top:var(--s-2);font:700 1.05rem/1 var(--f-num);font-size:1.3rem;color:var(--accent)}
-.sd-d{margin-top:var(--s-3);font:400 1.02rem/1.5 var(--f-text);color:var(--ink-2)}
-.sd-tags{display:flex;flex-wrap:wrap;gap:6px 10px;margin-top:var(--s-3)}
-.sd-k{margin-top:var(--s-5);padding-top:var(--s-3);border-top:1px solid var(--line);font:700 .7rem/1 var(--f-ui);letter-spacing:.14em;text-transform:uppercase}
-.sd-al{margin-top:var(--s-3)}.sd-al li{font:500 .98rem/1.3 var(--f-text)}.sd-none{margin-top:var(--s-3);color:var(--ink-2)}
-.pk-n{font:700 1.12rem/1.25 var(--f-display);font-size:1.05rem;text-transform:none}
-.pk-q button{border-color:var(--line-2);color:var(--ink)}
-.picks li{border-color:var(--line)}
-.picks-total{border-top:2px solid var(--ink);font:700 .76rem/1 var(--f-ui);letter-spacing:.1em;text-transform:uppercase}.picks-total strong{font:700 1.05rem/1 var(--f-num);font-size:1.3rem;color:var(--accent)}
-.picks-empty{color:var(--ink-2)}
-.picks-bar{background:var(--accent);color:var(--on-accent);font:700 .88rem/1 var(--f-ui);box-shadow:0 14px 34px rgba(0,0,0,.35)}
-.picks-bar-n{background:var(--on-accent);color:var(--accent)}
-.lang-hint{background:var(--card);color:var(--ink);border-color:var(--line-2);font:600 .82rem/1 var(--f-ui)}
-.mast{background:var(--mast-bg);color:var(--mast-ink);border-radius:0 0 var(--mast-r,0) var(--mast-r,0);overflow:hidden}
-.mast .langs a[aria-current]{background:var(--mast-ink);color:var(--mast-bg-solid,var(--accent))}
-.sec-h{display:grid;grid-template-columns:auto 1fr;column-gap:var(--s-3);align-items:baseline;padding-bottom:var(--s-3);border-bottom:2px solid var(--ink)}
-.sec-h>:not(.sec-no){grid-column:2}
-.sec-no{grid-row:1/span 3}
-.dishes{border-top:1px solid var(--line-2)}
-.dish{border-bottom:1px solid var(--line)}
-.dish-in{display:grid;grid-template-columns:1fr 44px;column-gap:var(--s-2);padding:var(--s-4) 0}
-.dish-head,.dish-d,.dish-meta{grid-column:1}
-.dish-add{grid-column:2;grid-row:1/span 3;align-self:start;margin-top:-8px}
-.dish-lead{align-self:end;margin-bottom:.35em;border-bottom:1px dotted var(--line-2)}
-@media (min-width:980px){.dishes{display:grid;grid-template-columns:1fr 1fr;column-gap:var(--s-7)}}
-.mast-name{display:inline-block;padding:.12em .45em .18em;border-radius:14px;background:#f6ecd6;color:#3a2617;box-shadow:0 6px 0 #3e2717,inset 0 0 0 3px #a8322a}
-.mast .mast-name{max-width:100%}
-.sec-meta{font-family:'Caveat',cursive;font-size:1rem;letter-spacing:0;text-transform:none}
+.sd-k0{font:700 .7rem/1 var(--f-ui);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2)}
+.picks-bar{background:var(--ink);color:var(--bg);font:700 .86rem/1 var(--f-ui)}
+:root{--bg:#fdfaf0;--bg-2:#f1ebd8;--card:#fffdf6;--ink:#1f2a44;--ink-2:#46506a;--line:rgba(31,42,68,.16);--line-2:rgba(31,42,68,.35);
+--accent:#b3261e;--on-accent:#fff;--veg:#2e6b3a;--hot:#b3261e;--rule:rgba(76,120,190,.22);
+--f-display:"Caveat",cursive;--f-text:"Lora",Georgia,serif;--f-ui:"Lora",Georgia,serif;--f-num:"Caveat",cursive;
+--bar-bg:rgba(253,250,240,.95);--foot-bg:#1f2a44;--foot-ink:#fdfaf0;--sheet-bg:#fdfaf0;--r-2:4px;--r-sheet:12px}
+body{background:linear-gradient(90deg,transparent 0 calc(var(--gutter) - 10px),rgba(179,38,30,.35) calc(var(--gutter) - 10px) calc(var(--gutter) - 8px),transparent calc(var(--gutter) - 8px)),repeating-linear-gradient(180deg,transparent 0 31px,var(--rule) 31px 32px),var(--bg)}
+.mast-kicker{font:italic 500 .95rem/1.3 var(--f-text);letter-spacing:0;text-transform:none;color:var(--ink-2)}
+.mast-name{position:relative;margin-top:clamp(40px,10vw,80px);font:700 clamp(3.6rem,17vw,8rem)/.9 var(--f-display);color:var(--ink);transform:rotate(-2deg)}
+.mast-name::before{content:"";position:absolute;left:-6px;top:-18px;width:120px;height:30px;background:rgba(240,200,90,.55);transform:rotate(-6deg);z-index:-1}
+.mast-rule{display:none}
+.mast-tag{font:italic 400 clamp(1.1rem,4vw,1.35rem)/1.5 var(--f-text)}
+.mast-meta{font:italic 500 .9rem/1.5 var(--f-text);letter-spacing:0;text-transform:none}
+.idx a{font:700 1.35rem/1 var(--f-display);color:var(--ink-2)}
+.idx .n{display:none}
+.idx a[aria-current]{color:var(--accent);text-decoration:underline wavy var(--accent) 1.5px;text-underline-offset:6px}
+.note p{padding:var(--s-3) var(--s-4);background:#fff6c4;box-shadow:0 8px 18px -14px rgba(0,0,0,.4);transform:rotate(-1deg);font:italic 400 1rem/1.5 var(--f-text)}
+.sec-h{margin-bottom:var(--s-3)}
+.sec-no{display:none}
+.sec-h h2{display:inline-block;font:700 clamp(2.6rem,11vw,3.8rem)/1 var(--f-display);color:var(--accent);text-decoration:underline wavy var(--accent) 2px;text-underline-offset:10px;text-decoration-skip-ink:none}
+.sec-sub{margin-top:var(--s-3);font:italic 400 1.02rem/1.4 var(--f-text)}
+.sec-meta{font:italic 500 .85rem/1 var(--f-text);letter-spacing:0;text-transform:none}
+.dish{padding:var(--s-3) 0}
+.dish-n{font:700 1.75rem/1.05 var(--f-display);color:var(--ink)}
+.dish-p{font:700 1.6rem/1 var(--f-num);color:var(--accent)}
+.dish-d{font:400 .96rem/1.6 var(--f-text);color:var(--ink-2)}
+.flag{border-radius:2px;font-family:var(--f-text)}
+.f-consigliato{transform:rotate(-2deg)}
+.tag,.flag{text-transform:none;letter-spacing:0;font:italic 600 .82rem/1 var(--f-text)}
+@media (min-width:900px){.dishes{display:grid;grid-template-columns:1fr 1fr;column-gap:var(--s-7)}}
+.tasting{background:#fff6c4;transform:rotate(1deg)}
+.foot-name{font:700 clamp(2.8rem,12vw,4.6rem)/1 var(--f-display)}
+.foot-info dd,.foot-al{font-style:italic}
 .demo{background:var(--ink);color:var(--bg);text-align:center;font:500 .7rem/1.4 var(--f-ui);letter-spacing:.06em;padding:8px 12px}
 </style>
 
@@ -365,16 +341,16 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
 
 <header class="mast">
   <div class="mast-top">
-    <p class="mast-kicker">Cuisine bolonaise du marché</p>
+    <p class="mast-kicker">Trattoria familiale</p>
     <nav class="langs" aria-label="Langue"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.4 2.4 3.4 5.2 3.4 8.5s-1 6.1-3.4 8.5c-2.4-2.4-3.4-5.2-3.4-8.5s1-6.1 3.4-8.5z"/></svg><ul><li><a href="/mdc-017" hreflang="it" lang="it" data-lang="it"><abbr title="Italiano">IT</abbr></a></li><li><a href="/fr/mdc-017" hreflang="fr" lang="fr" data-lang="fr" aria-current="true"><abbr title="Français">FR</abbr></a></li><li><a href="/en/mdc-017" hreflang="en" lang="en" data-lang="en"><abbr title="English">EN</abbr></a></li><li><a href="/es/mdc-017" hreflang="es" lang="es" data-lang="es"><abbr title="Español">ES</abbr></a></li></ul></nav>
   </div>
   <h1 class="mast-name" aria-label="Il Focolare"><span aria-hidden="true"><span class="w" style="--i:0">Il</span> <span class="w" style="--i:1">Focolare</span></span></h1>
   <div class="mast-rule" aria-hidden="true"></div>
-  <p class="mast-tag">Pâtes abaissées au rouleau, vin en carafe et une ardoise qui change chaque jour.</p>
-  <p class="mast-meta">Arezzo<span aria-hidden="true"> · </span>Mar–Dim 12h–15h · 19h–23h</p>
+  <p class="mast-tag">Les recettes de mamie Lina, écrites dans son cahier.</p>
+  <p class="mast-meta">Arezzo<span aria-hidden="true"> · </span>Jeu–mar 12h–14h30 · 19h–22h</p>
 </header>
 <div class="bar" data-bar>
-  <nav class="idx" aria-label="Sections du menu"><ol><li><a href="#s-antipasti"><span class="n" aria-hidden="true">01</span>Entrées</a></li><li><a href="#s-primi"><span class="n" aria-hidden="true">02</span>Pâtes</a></li><li><a href="#s-secondi"><span class="n" aria-hidden="true">03</span>Plats</a></li><li><a href="#s-dolci"><span class="n" aria-hidden="true">04</span>Desserts</a></li><li><a href="#s-vini"><span class="n" aria-hidden="true">05</span>Vins et boissons</a></li></ol></nav>
+  <nav class="idx" aria-label="Sections du menu"><ol><li><a href="#s-primi">Primi</a></li><li><a href="#s-secondi">Plats</a></li><li><a href="#s-dolci">Desserts</a></li></ol></nav>
   <div class="bar-tools">
     <button type="button" class="tool" data-search-toggle aria-expanded="false" aria-controls="q-box"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5.5 5.5"/></svg><span class="tool-l">Chercher</span></button>
     <button type="button" class="tool" data-filters-open aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M7 12h10M10 18h4"/></svg><span class="tool-l">Besoins</span><span class="tool-badge" data-filter-count hidden></span></button>
@@ -387,276 +363,117 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
 </div>
 <p class="hidden-note" data-hidden-note hidden><span data-hidden-text></span> <button type="button" data-show-all>Tout afficher</button></p>
 <main id="menu" tabindex="-1">
-<aside class="note" aria-label="À savoir"><p>Le pain et les pâtes sont faits maison chaque jour. <b>Demandez les suggestions du jour</b> à l&#39;ardoise.</p></aside>
-<section class="sec" id="s-antipasti" aria-labelledby="s-antipasti-t">
+<aside class="note" aria-label="À savoir"><p>Couvert 2 €. Le pain est <b>fait maison</b>, sans sel comme le veut la tradition toscane.</p></aside>
+<section class="sec" id="s-primi" aria-labelledby="s-primi-t">
   <header class="sec-h">
-    <p class="sec-no" aria-hidden="true">01</p>
-    <h2 id="s-antipasti-t">Entrées</h2>
-    <p class="sec-sub">Pour commencer, à partager</p>
+    
+    <h2 id="s-primi-t">Primi</h2>
+    <p class="sec-sub">Comme elle les faisait</p>
     <p class="sec-meta"><span>3 propositions</span></p>
   </header>
   <ul class="dishes" role="list">
-<li class="dish" id="d-s-antipasti-a1" data-al="glutine latte" data-p="18" data-q="planche du ponte mortadelle, jambon de parme 24 mois, squacquerone et crescentine frites tagliere del ponte mortadella, prosciutto di parma 24 mesi, squacquerone e crescentine fritte a partager gluten lait">
-  <article class="dish-in" aria-labelledby="d-s-antipasti-a1-n">
+<li class="dish" id="d-s-primi-p1" data-al="glutine" data-diet="vegan" data-p="11" data-q="pici all’aglione tomate, ail geant du valdichiana pici all’aglione pomodoro, aglione della valdichiana gluten">
+  <article class="dish-in" aria-labelledby="d-s-primi-p1-n">
     <div class="dish-head">
-      <h3 class="dish-n" id="d-s-antipasti-a1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Planche du Ponte</button></h3>
-      <span class="dish-lead" aria-hidden="true"></span>
-      <p class="dish-p"><data value="18">18,00 €</data></p>
-    </div>
-    <p class="dish-d">Mortadelle, jambon de Parme 24 mois, squacquerone et crescentine frites</p>
-    <div class="dish-meta"><span class="flag f-consigliato">Conseillé</span><span class="tag tag-lb">À partager</span><ul class="al" aria-label="Allergènes: Gluten, Lait"><li title="Gluten"><span class="al-t">Gluten</span></li><li title="Lait"><span class="al-t">Lait</span></li></ul></div>
-    <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Planche du Ponte"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
-  </article>
-</li>
-<li class="dish" id="d-s-antipasti-a2" data-al="latte" data-diet="veg" data-p="9" data-q="petits piments et ricotta piments doux sautes, ricotta de brebis, huile nouvelle friggitelli e ricotta peperoncini dolci saltati, ricotta di pecora, olio nuovo lait">
-  <article class="dish-in" aria-labelledby="d-s-antipasti-a2-n">
-    <div class="dish-head">
-      <h3 class="dish-n" id="d-s-antipasti-a2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Petits piments et ricotta</button></h3>
-      <span class="dish-lead" aria-hidden="true"></span>
-      <p class="dish-p"><data value="9">9,00 €</data></p>
-    </div>
-    <p class="dish-d">Piments doux sautés, ricotta de brebis, huile nouvelle</p>
-    <div class="dish-meta"><span class="tag tag-veg"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C5 10 10 5 20 4c-.5 9.5-5.5 15-15 15z"/><path d="M5 19c3-4 6-7 10-9.5"/></svg>Végétarien</span><ul class="al" aria-label="Allergènes: Lait"><li title="Lait"><span class="al-t">Lait</span></li></ul></div>
-    <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Petits piments et ricotta"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
-  </article>
-</li>
-<li class="dish" id="d-s-antipasti-a3" data-al="pesce glutine" data-p="11" data-q="anchois marines agrumes, fenouil sauvage et pain grille alici marinate agrumi, finocchietto e pane bruscato poisson gluten">
-  <article class="dish-in" aria-labelledby="d-s-antipasti-a3-n">
-    <div class="dish-head">
-      <h3 class="dish-n" id="d-s-antipasti-a3-n"><button type="button" class="dish-open" aria-haspopup="dialog">Anchois marinés</button></h3>
+      <h3 class="dish-n" id="d-s-primi-p1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Pici all’aglione</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
       <p class="dish-p"><data value="11">11,00 €</data></p>
     </div>
-    <p class="dish-d">Agrumes, fenouil sauvage et pain grillé</p>
-    <div class="dish-meta"><span class="flag f-stagione">De saison</span><ul class="al" aria-label="Allergènes: Poisson, Gluten"><li title="Poisson"><span class="al-t">Poisson</span></li><li title="Gluten"><span class="al-t">Gluten</span></li></ul></div>
-    <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Anchois marinés"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
+    <p class="dish-d">Tomate, ail géant du Valdichiana</p>
+    <div class="dish-meta"><span class="flag f-consigliato">Conseillé</span><span class="tag tag-veg"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C5 10 10 5 20 4c-.5 9.5-5.5 15-15 15z"/><path d="M5 19c3-4 6-7 10-9.5"/></svg>Végan</span><ul class="al" aria-label="Allergènes: Gluten"><li title="Gluten"><span class="al-t">Gluten</span></li></ul></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Pici all’aglione"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
+  </article>
+</li>
+<li class="dish" id="d-s-primi-p2" data-al="glutine sedano" data-diet="vegan" data-p="10" data-q="ribollita pain, chou noir, haricots ribollita pane, cavolo nero, fagioli gluten celeri">
+  <article class="dish-in" aria-labelledby="d-s-primi-p2-n">
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-primi-p2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Ribollita</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="10">10,00 €</data></p>
+    </div>
+    <p class="dish-d">Pain, chou noir, haricots</p>
+    <div class="dish-meta"><span class="flag f-stagione">De saison</span><span class="tag tag-veg"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C5 10 10 5 20 4c-.5 9.5-5.5 15-15 15z"/><path d="M5 19c3-4 6-7 10-9.5"/></svg>Végan</span><ul class="al" aria-label="Allergènes: Gluten, Céleri"><li title="Gluten"><span class="al-t">Gluten</span></li><li title="Céleri"><span class="al-t">Céleri</span></li></ul></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Ribollita"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
+  </article>
+</li>
+<li class="dish" id="d-s-primi-p3" data-al="glutine uova sedano solfiti" data-p="13" data-q="pappardelle au sanglier sauce mijotee quatre heures pappardelle al cinghiale sugo cotto quattro ore gluten œufs celeri sulfites">
+  <article class="dish-in" aria-labelledby="d-s-primi-p3-n">
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-primi-p3-n"><button type="button" class="dish-open" aria-haspopup="dialog">Pappardelle au sanglier</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="13">13,00 €</data></p>
+    </div>
+    <p class="dish-d">Sauce mijotée quatre heures</p>
+    <div class="dish-meta"><ul class="al" aria-label="Allergènes: Gluten, Œufs, Céleri, Sulfites"><li title="Gluten"><span class="al-t">Gluten</span></li><li title="Œufs"><span class="al-t">Œufs</span></li><li title="Céleri"><span class="al-t">Céleri</span></li><li title="Sulfites"><span class="al-t">Sulfites</span></li></ul></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Pappardelle au sanglier"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
   </ul>
 </section>
-<section class="sec" id="s-primi" aria-labelledby="s-primi-t">
+<section class="sec" id="s-secondi" aria-labelledby="s-secondi-t">
   <header class="sec-h">
-    <p class="sec-no" aria-hidden="true">02</p>
-    <h2 id="s-primi-t">Pâtes</h2>
-    <p class="sec-sub">Les pâtes sont abaissées chaque matin</p>
-    <p class="sec-meta"><span>4 propositions</span></p>
+    
+    <h2 id="s-secondi-t">Plats</h2>
+    <p class="sec-sub">De la cheminée</p>
+    <p class="sec-meta"><span>2 propositions</span></p>
   </header>
   <ul class="dishes" role="list">
-<li class="dish" id="d-s-primi-p1" data-al="glutine uova latte sedano" data-p="14" data-q="tagliatelle au ragu ragu mijote six heures, parmigiano reggiano 30 mois tagliatelle al ragu ragu bianco e rosso cotto sei ore, parmigiano reggiano 30 mesi gluten œufs lait celeri">
-  <article class="dish-in" aria-labelledby="d-s-primi-p1-n">
+<li class="dish" id="d-s-secondi-s1" data-al="solfiti" data-hot data-p="16" data-q="peposo bœuf au vin rouge et poivre noir peposo manzo al vino rosso e pepe nero sulfites">
+  <article class="dish-in" aria-labelledby="d-s-secondi-s1-n">
     <div class="dish-head">
-      <h3 class="dish-n" id="d-s-primi-p1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Tagliatelle au ragù</button></h3>
-      <span class="dish-lead" aria-hidden="true"></span>
-      <p class="dish-p"><data value="14">14,00 €</data></p>
-    </div>
-    <p class="dish-d">Ragù mijoté six heures, Parmigiano Reggiano 30 mois</p>
-    <div class="dish-meta"><span class="flag f-consigliato">Conseillé</span><ul class="al" aria-label="Allergènes: Gluten, Œufs, Lait, Céleri"><li title="Gluten"><span class="al-t">Gluten</span></li><li title="Œufs"><span class="al-t">Œufs</span></li><li title="Lait"><span class="al-t">Lait</span></li><li title="Céleri"><span class="al-t">Céleri</span></li></ul></div>
-    <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Tagliatelle au ragù"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
-  </article>
-</li>
-<li class="dish" id="d-s-primi-p2" data-al="glutine uova latte sedano" data-p="16" data-q="tortellini en bouillon de chapon farcis de longe de porc, mortadelle et parmigiano tortellini in brodo di cappone ripieno di lombo, mortadella e parmigiano gluten œufs lait celeri">
-  <article class="dish-in" aria-labelledby="d-s-primi-p2-n">
-    <div class="dish-head">
-      <h3 class="dish-n" id="d-s-primi-p2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Tortellini en bouillon de chapon</button></h3>
+      <h3 class="dish-n" id="d-s-secondi-s1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Peposo</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
       <p class="dish-p"><data value="16">16,00 €</data></p>
     </div>
-    <p class="dish-d">Farcis de longe de porc, mortadelle et Parmigiano</p>
-    <div class="dish-meta"><ul class="al" aria-label="Allergènes: Gluten, Œufs, Lait, Céleri"><li title="Gluten"><span class="al-t">Gluten</span></li><li title="Œufs"><span class="al-t">Œufs</span></li><li title="Lait"><span class="al-t">Lait</span></li><li title="Céleri"><span class="al-t">Céleri</span></li></ul></div>
-    <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Tortellini en bouillon de chapon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
+    <p class="dish-d">Bœuf au vin rouge et poivre noir</p>
+    <div class="dish-meta"><span class="tag tag-hot"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6.5c-1.6 0-2.6 1.2-3 3-1 4.6-3.6 8-8 9.5 6 1.6 12.6-1 14-7 .6-3-.8-5.5-3-5.5z"/><path d="M15 6.5c0-1.6.8-3 2.5-3.5"/></svg>Piquant</span><ul class="al" aria-label="Allergènes: Sulfites"><li title="Sulfites"><span class="al-t">Sulfites</span></li></ul></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Peposo"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-primi-p3" data-al="glutine uova" data-p="13" data-q="gramigna saucisse et petits pois pates courtes aux œufs, saucisse de porc mora romagnola gramigna salsiccia e piselli pasta corta all&#39;uovo, salsiccia di mora romagnola gluten œufs">
-  <article class="dish-in" aria-labelledby="d-s-primi-p3-n">
-    <div class="dish-head">
-      <h3 class="dish-n" id="d-s-primi-p3-n"><button type="button" class="dish-open" aria-haspopup="dialog">Gramigna saucisse et petits pois</button></h3>
-      <span class="dish-lead" aria-hidden="true"></span>
-      <p class="dish-p"><data value="13">13,00 €</data></p>
-    </div>
-    <p class="dish-d">Pâtes courtes aux œufs, saucisse de porc Mora Romagnola</p>
-    <div class="dish-meta"><span class="flag f-novita">Nouveauté</span><ul class="al" aria-label="Allergènes: Gluten, Œufs"><li title="Gluten"><span class="al-t">Gluten</span></li><li title="Œufs"><span class="al-t">Œufs</span></li></ul></div>
-    <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Gramigna saucisse et petits pois"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
-  </article>
-</li>
-<li class="dish is-so" id="d-s-primi-p4" data-al="glutine uova latte" data-p="14" data-q="balanzoni beurre et sauge pates vertes farcies a la ricotta et a la mortadelle balanzoni burro e salvia pasta verde ripiena di ricotta e mortadella gluten œufs lait">
-  <article class="dish-in" aria-labelledby="d-s-primi-p4-n">
-    <div class="dish-head">
-      <h3 class="dish-n" id="d-s-primi-p4-n"><button type="button" class="dish-open" aria-haspopup="dialog">Balanzoni beurre et sauge</button></h3>
-      <span class="dish-lead" aria-hidden="true"></span>
-      <p class="dish-p"><data value="14">14,00 €</data></p>
-    </div>
-    <p class="dish-d">Pâtes vertes farcies à la ricotta et à la mortadelle</p>
-    <div class="dish-meta"><span class="flag f-esaurito">Épuisé</span><ul class="al" aria-label="Allergènes: Gluten, Œufs, Lait"><li title="Gluten"><span class="al-t">Gluten</span></li><li title="Œufs"><span class="al-t">Œufs</span></li><li title="Lait"><span class="al-t">Lait</span></li></ul></div>
-    
-  </article>
-</li>
-  </ul>
-</section>
-<aside class="tasting" aria-labelledby="tasting-t">
-  <p class="tasting-k">Menu</p>
-  <h2 id="tasting-t">Le déjeuner du dimanche</h2>
-  <ol><li>Planche du Ponte</li><li>Tortellini en bouillon</li><li>Tagliatelle au ragù</li><li>Zuppa inglese</li></ol>
-  <p class="tasting-p"><data value="42">42,00 €</data> <span>par personne</span></p>
-  <p class="tasting-n">Pour toute la table, vins non compris.</p>
-</aside>
-<section class="sec" id="s-secondi" aria-labelledby="s-secondi-t" data-from="19" data-to="23">
-  <header class="sec-h">
-    <p class="sec-no" aria-hidden="true">03</p>
-    <h2 id="s-secondi-t">Plats</h2>
-    
-    <p class="sec-meta"><span>4 propositions</span><span class="sec-hours"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg><time>19:00</time>–<time>23:00</time></span><span class="sec-now" hidden>En service</span></p>
-  </header>
-  <ul class="dishes" role="list">
-<li class="dish" id="d-s-secondi-s1" data-al="glutine uova latte" data-p="22" data-q="escalope a la bolonaise jambon cru et parmigiano fondu, puree de pommes de terre cotoletta alla bolognese prosciutto crudo e parmigiano fuso, pure di patate gluten œufs lait">
-  <article class="dish-in" aria-labelledby="d-s-secondi-s1-n">
-    <div class="dish-head">
-      <h3 class="dish-n" id="d-s-secondi-s1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Escalope à la bolonaise</button></h3>
-      <span class="dish-lead" aria-hidden="true"></span>
-      <p class="dish-p"><data value="22">22,00 €</data></p>
-    </div>
-    <p class="dish-d">Jambon cru et Parmigiano fondu, purée de pommes de terre</p>
-    <div class="dish-meta"><ul class="al" aria-label="Allergènes: Gluten, Œufs, Lait"><li title="Gluten"><span class="al-t">Gluten</span></li><li title="Œufs"><span class="al-t">Œufs</span></li><li title="Lait"><span class="al-t">Lait</span></li></ul></div>
-    <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Escalope à la bolonaise"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
-  </article>
-</li>
-<li class="dish" id="d-s-secondi-s2" data-al="glutine uova latte sedano" data-p="15" data-q="boulettes a la sauce tomate comme les faisait grand-mere, avec du pain de campagne polpette al sugo di pomodoro come le faceva la nonna, con pane casereccio la plus demandee gluten œufs lait celeri">
+<li class="dish" id="d-s-secondi-s2" data-al="" data-p="15" data-q="lapin en porchetta fenouil sauvage et lard coniglio in porchetta finocchietto e lardo">
   <article class="dish-in" aria-labelledby="d-s-secondi-s2-n">
     <div class="dish-head">
-      <h3 class="dish-n" id="d-s-secondi-s2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Boulettes à la sauce tomate</button></h3>
+      <h3 class="dish-n" id="d-s-secondi-s2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Lapin en porchetta</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
       <p class="dish-p"><data value="15">15,00 €</data></p>
     </div>
-    <p class="dish-d">Comme les faisait grand-mère, avec du pain de campagne</p>
-    <div class="dish-meta"><span class="tag tag-lb">La plus demandée</span><ul class="al" aria-label="Allergènes: Gluten, Œufs, Lait, Céleri"><li title="Gluten"><span class="al-t">Gluten</span></li><li title="Œufs"><span class="al-t">Œufs</span></li><li title="Lait"><span class="al-t">Lait</span></li><li title="Céleri"><span class="al-t">Céleri</span></li></ul></div>
-    <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Boulettes à la sauce tomate"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
-  </article>
-</li>
-<li class="dish" id="d-s-secondi-s3" data-al="latte" data-diet="veg" data-p="13" data-q="aubergines a la parmesane au four, avec basilic et fior di latte melanzane alla parmigiana al forno, con basilico e fior di latte lait">
-  <article class="dish-in" aria-labelledby="d-s-secondi-s3-n">
-    <div class="dish-head">
-      <h3 class="dish-n" id="d-s-secondi-s3-n"><button type="button" class="dish-open" aria-haspopup="dialog">Aubergines à la parmesane</button></h3>
-      <span class="dish-lead" aria-hidden="true"></span>
-      <p class="dish-p"><data value="13">13,00 €</data></p>
-    </div>
-    <p class="dish-d">Au four, avec basilic et fior di latte</p>
-    <div class="dish-meta"><span class="tag tag-veg"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C5 10 10 5 20 4c-.5 9.5-5.5 15-15 15z"/><path d="M5 19c3-4 6-7 10-9.5"/></svg>Végétarien</span><ul class="al" aria-label="Allergènes: Lait"><li title="Lait"><span class="al-t">Lait</span></li></ul></div>
-    <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Aubergines à la parmesane"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
-  </article>
-</li>
-<li class="dish" id="d-s-secondi-s4" data-al="solfiti sedano" data-hot data-p="18" data-q="ragout de bœuf epice piment, vin rouge et polenta cremeuse spezzatino di manzo piccante peperoncino, vino rosso e polenta morbida sulfites celeri">
-  <article class="dish-in" aria-labelledby="d-s-secondi-s4-n">
-    <div class="dish-head">
-      <h3 class="dish-n" id="d-s-secondi-s4-n"><button type="button" class="dish-open" aria-haspopup="dialog">Ragoût de bœuf épicé</button></h3>
-      <span class="dish-lead" aria-hidden="true"></span>
-      <p class="dish-p"><data value="18">18,00 €</data></p>
-    </div>
-    <p class="dish-d">Piment, vin rouge et polenta crémeuse</p>
-    <div class="dish-meta"><span class="flag f-offerta">En promotion</span><span class="tag tag-hot"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6.5c-1.6 0-2.6 1.2-3 3-1 4.6-3.6 8-8 9.5 6 1.6 12.6-1 14-7 .6-3-.8-5.5-3-5.5z"/><path d="M15 6.5c0-1.6.8-3 2.5-3.5"/></svg>Piquant</span><ul class="al" aria-label="Allergènes: Sulfites, Céleri"><li title="Sulfites"><span class="al-t">Sulfites</span></li><li title="Céleri"><span class="al-t">Céleri</span></li></ul></div>
-    <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Ragoût de bœuf épicé"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
+    <p class="dish-d">Fenouil sauvage et lard</p>
+    
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Lapin en porchetta"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
   </ul>
 </section>
 <section class="sec" id="s-dolci" aria-labelledby="s-dolci-t">
   <header class="sec-h">
-    <p class="sec-no" aria-hidden="true">04</p>
+    
     <h2 id="s-dolci-t">Desserts</h2>
     
-    <p class="sec-meta"><span>3 propositions</span></p>
+    <p class="sec-meta"><span>2 propositions</span></p>
   </header>
   <ul class="dishes" role="list">
-<li class="dish" id="d-s-dolci-d1" data-al="glutine uova latte" data-p="7" data-q="zuppa inglese alchermes, creme patissiere et chocolat zuppa inglese alchermes, crema pasticcera e cioccolato gluten œufs lait">
+<li class="dish" id="d-s-dolci-d1" data-al="glutine uova frutta solfiti" data-p="7" data-q="cantucci et vin santo amandes, vin santo du chianti cantucci e vin santo mandorle, vin santo del chianti gluten œufs fruits a coque sulfites">
   <article class="dish-in" aria-labelledby="d-s-dolci-d1-n">
     <div class="dish-head">
-      <h3 class="dish-n" id="d-s-dolci-d1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Zuppa inglese</button></h3>
+      <h3 class="dish-n" id="d-s-dolci-d1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Cantucci et vin santo</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
       <p class="dish-p"><data value="7">7,00 €</data></p>
     </div>
-    <p class="dish-d">Alchermes, crème pâtissière et chocolat</p>
-    <div class="dish-meta"><ul class="al" aria-label="Allergènes: Gluten, Œufs, Lait"><li title="Gluten"><span class="al-t">Gluten</span></li><li title="Œufs"><span class="al-t">Œufs</span></li><li title="Lait"><span class="al-t">Lait</span></li></ul></div>
-    <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Zuppa inglese"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
+    <p class="dish-d">Amandes, vin santo du Chianti</p>
+    <div class="dish-meta"><ul class="al" aria-label="Allergènes: Gluten, Œufs, Fruits à coque, Sulfites"><li title="Gluten"><span class="al-t">Gluten</span></li><li title="Œufs"><span class="al-t">Œufs</span></li><li title="Fruits à coque"><span class="al-t">Fruits à coque</span></li><li title="Sulfites"><span class="al-t">Sulfites</span></li></ul></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Cantucci et vin santo"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-dolci-d2" data-al="uova latte frutta" data-p="6" data-q="gateau de riz aux amandes et zeste de citron torta di riso con mandorle e scorza di limone œufs lait fruits a coque">
+<li class="dish" id="d-s-dolci-d2" data-al="glutine uova latte" data-diet="veg" data-p="6" data-q="zuppa inglese alchermes, creme, chocolat zuppa inglese alchermes, crema, cioccolato gluten œufs lait">
   <article class="dish-in" aria-labelledby="d-s-dolci-d2-n">
     <div class="dish-head">
-      <h3 class="dish-n" id="d-s-dolci-d2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Gâteau de riz</button></h3>
+      <h3 class="dish-n" id="d-s-dolci-d2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Zuppa inglese</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
       <p class="dish-p"><data value="6">6,00 €</data></p>
     </div>
-    <p class="dish-d">Aux amandes et zeste de citron</p>
-    <div class="dish-meta"><ul class="al" aria-label="Allergènes: Œufs, Lait, Fruits à coque"><li title="Œufs"><span class="al-t">Œufs</span></li><li title="Lait"><span class="al-t">Lait</span></li><li title="Fruits à coque"><span class="al-t">Fruits à coque</span></li></ul></div>
-    <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Gâteau de riz"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
-  </article>
-</li>
-<li class="dish" id="d-s-dolci-d3" data-al="" data-diet="vegan" data-p="5" data-q="sorbet au citron fait maison sorbetto al limone fatto da noi">
-  <article class="dish-in" aria-labelledby="d-s-dolci-d3-n">
-    <div class="dish-head">
-      <h3 class="dish-n" id="d-s-dolci-d3-n"><button type="button" class="dish-open" aria-haspopup="dialog">Sorbet au citron</button></h3>
-      <span class="dish-lead" aria-hidden="true"></span>
-      <p class="dish-p"><data value="5">5,00 €</data></p>
-    </div>
-    <p class="dish-d">Fait maison</p>
-    <div class="dish-meta"><span class="tag tag-veg"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C5 10 10 5 20 4c-.5 9.5-5.5 15-15 15z"/><path d="M5 19c3-4 6-7 10-9.5"/></svg>Végan</span></div>
-    <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Sorbet au citron"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
-  </article>
-</li>
-  </ul>
-</section>
-<section class="sec" id="s-vini" aria-labelledby="s-vini-t">
-  <header class="sec-h">
-    <p class="sec-no" aria-hidden="true">05</p>
-    <h2 id="s-vini-t">Vins et boissons</h2>
-    
-    <p class="sec-meta"><span>4 propositions</span></p>
-  </header>
-  <ul class="dishes" role="list">
-<li class="dish" id="d-s-vini-v1" data-al="solfiti" data-p="5" data-q="lambrusco di sorbara verre lambrusco di sorbara calice sulfites">
-  <article class="dish-in" aria-labelledby="d-s-vini-v1-n">
-    <div class="dish-head">
-      <h3 class="dish-n" id="d-s-vini-v1-n"><button type="button" class="dish-open" aria-haspopup="dialog" lang="it">Lambrusco di Sorbara</button></h3>
-      <span class="dish-lead" aria-hidden="true"></span>
-      <p class="dish-p"><data value="5">5,00 €</data></p>
-    </div>
-    <p class="dish-d">Verre</p>
-    <div class="dish-meta"><ul class="al" aria-label="Allergènes: Sulfites"><li title="Sulfites"><span class="al-t">Sulfites</span></li></ul></div>
-    <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Lambrusco di Sorbara"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
-  </article>
-</li>
-<li class="dish" id="d-s-vini-v2" data-al="solfiti" data-p="5" data-q="pignoletto frizzante verre pignoletto frizzante calice sulfites">
-  <article class="dish-in" aria-labelledby="d-s-vini-v2-n">
-    <div class="dish-head">
-      <h3 class="dish-n" id="d-s-vini-v2-n"><button type="button" class="dish-open" aria-haspopup="dialog" lang="it">Pignoletto frizzante</button></h3>
-      <span class="dish-lead" aria-hidden="true"></span>
-      <p class="dish-p"><data value="5">5,00 €</data></p>
-    </div>
-    <p class="dish-d">Verre</p>
-    <div class="dish-meta"><ul class="al" aria-label="Allergènes: Sulfites"><li title="Sulfites"><span class="al-t">Sulfites</span></li></ul></div>
-    <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Pignoletto frizzante"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
-  </article>
-</li>
-<li class="dish" id="d-s-vini-v3" data-al="" data-p="3" data-q="eau minerale 75 cl acqua minerale 75 cl">
-  <article class="dish-in" aria-labelledby="d-s-vini-v3-n">
-    <div class="dish-head">
-      <h3 class="dish-n" id="d-s-vini-v3-n"><button type="button" class="dish-open" aria-haspopup="dialog">Eau minérale</button></h3>
-      <span class="dish-lead" aria-hidden="true"></span>
-      <p class="dish-p"><data value="3">3,00 €</data></p>
-    </div>
-    <p class="dish-d" lang="it">75 cl</p>
-    
-    <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Eau minérale"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
-  </article>
-</li>
-<li class="dish" id="d-s-vini-v4" data-al="" data-p="1.5" data-q="cafe caffe">
-  <article class="dish-in" aria-labelledby="d-s-vini-v4-n">
-    <div class="dish-head">
-      <h3 class="dish-n" id="d-s-vini-v4-n"><button type="button" class="dish-open" aria-haspopup="dialog">Café</button></h3>
-      <span class="dish-lead" aria-hidden="true"></span>
-      <p class="dish-p"><data value="1.5">1,50 €</data></p>
-    </div>
-    
-    
-    <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Café"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
+    <p class="dish-d">Alchermes, crème, chocolat</p>
+    <div class="dish-meta"><span class="tag tag-veg"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C5 10 10 5 20 4c-.5 9.5-5.5 15-15 15z"/><path d="M5 19c3-4 6-7 10-9.5"/></svg>Végétarien</span><ul class="al" aria-label="Allergènes: Gluten, Œufs, Lait"><li title="Gluten"><span class="al-t">Gluten</span></li><li title="Œufs"><span class="al-t">Œufs</span></li><li title="Lait"><span class="al-t">Lait</span></li></ul></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Zuppa inglese"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
   </ul>
@@ -666,8 +483,8 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
 <footer class="foot">
   <div class="foot-in">
     <p class="foot-name">Il Focolare</p>
-    <dl class="foot-info"><div><dt>Nous trouver</dt><dd>Via del Ponte 12, Arezzo</dd></div><div><dt>Tél.</dt><dd><a href="tel:+390510000000">+39 051 000 0000</a></dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></dt><dd>Mar–Dim 12h–15h · 19h–23h</dd></div><div><dt>TVA</dt><dd>00000000000</dd></div></dl>
-    <nav class="foot-act" aria-label="Contacts"><a class="act" href="tel:+390510000000"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6.6 3.5 9 4l1.2 4-2 1.6a12 12 0 0 0 6.2 6.2l1.6-2 4 1.2.5 2.4c-.2 1.8-1.7 3.1-3.5 3A16 16 0 0 1 3.6 7c-.1-1.8 1.2-3.3 3-3.5z"/></svg><span>Appeler</span></a><a class="act" href="https://maps.google.com/?q=Via%20del%20Ponte%2012%2C%20Arezzo" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6.5-6.1-6.5-11.2a6.5 6.5 0 0 1 13 0C18.5 14.9 12 21 12 21z"/><circle cx="12" cy="9.8" r="2.3"/></svg><span>Nous trouver</span></a><a class="act" href="https://example.com/recensioni" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3.8 2.5 5.1 5.6.8-4 3.9 1 5.6-5.1-2.7-5 2.7 1-5.6-4.1-3.9 5.6-.8z"/></svg><span>Laisser un avis</span></a><a class="act" href="https://example.com" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.2 4.2 0 0 0 6 0l3-3a4.2 4.2 0 0 0-6-6l-1 1"/><path d="M14 10a4.2 4.2 0 0 0-6 0l-3 3a4.2 4.2 0 0 0 6 6l1-1"/></svg><span>Site web</span></a></nav>
+    <dl class="foot-info"><div><dt>Nous trouver</dt><dd>Via della Fonte 7, Arezzo</dd></div><div><dt>Tél.</dt><dd><a href="tel:+390000000000">+39 000 000 0000</a></dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></dt><dd>Jeu–mar 12h–14h30 · 19h–22h</dd></div></dl>
+    <nav class="foot-act" aria-label="Contacts"><a class="act" href="tel:+390000000000"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6.6 3.5 9 4l1.2 4-2 1.6a12 12 0 0 0 6.2 6.2l1.6-2 4 1.2.5 2.4c-.2 1.8-1.7 3.1-3.5 3A16 16 0 0 1 3.6 7c-.1-1.8 1.2-3.3 3-3.5z"/></svg><span>Appeler</span></a><a class="act" href="https://maps.google.com/?q=Via%20della%20Fonte%207%2C%20Arezzo" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6.5-6.1-6.5-11.2a6.5 6.5 0 0 1 13 0C18.5 14.9 12 21 12 21z"/><circle cx="12" cy="9.8" r="2.3"/></svg><span>Nous trouver</span></a><a class="act" href="https://example.com" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.2 4.2 0 0 0 6 0l3-3a4.2 4.2 0 0 0-6-6l-1 1"/><path d="M14 10a4.2 4.2 0 0 0-6 0l-3 3a4.2 4.2 0 0 0 6 6l1-1"/></svg><span>Site web</span></a></nav>
     <nav class="foot-soc" aria-label="Suivez-nous"><a href="https://instagram.com/example" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></svg></a></nav>
     <p class="foot-al" role="note">Allergènes (Règl. UE 1169/2011) : les allergènes sont indiqués pour chaque plat. En cas d’allergies ou d’intolérances alimentaires, demandez toujours au personnel avant de commander : les plats peuvent contenir des traces d’autres allergènes par contamination lors de la préparation.</p>
     <p class="foot-by">Menu digital by <a href="https://dsmenu.it/fr?utm_source=dsmenu&amp;utm_medium=menu&amp;utm_campaign=mdc-017" target="_blank" rel="noopener">DS Service</a> · <a href="https://dsmenu.it/fr?utm_source=dsmenu&amp;utm_medium=menu&amp;utm_campaign=mdc-017" target="_blank" rel="noopener">Vous le voulez pour votre établissement ?</a> · <a href="https://dsfabio.com/fr/privacy#menu" target="_blank" rel="noopener">Confidentialité</a></p>

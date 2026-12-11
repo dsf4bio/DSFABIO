@@ -137,6 +137,9 @@ abbr[title]{text-decoration:none}
 .foot-soc a{display:grid;place-items:center;width:44px;height:44px}.foot-soc svg{width:20px;height:20px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 @media print{.bar,.picks-bar,.lang-hint,.dish-add,dialog,.skip,.langs{display:none!important}.dish{break-inside:avoid}}
+.dish-art{display:grid;place-items:center;background:none!important}
+.dish-art svg,.dish-art img{width:100%;height:100%;object-fit:contain}
+.sd-art{display:grid;place-items:center;padding:var(--s-4) 0}.sd-art svg{width:min(240px,60%);height:auto}
 @font-face{font-family:"Archivo V2";src:url(/assets/fonts/v2-archivo.woff2) format("woff2");font-weight:400 900;font-stretch:62% 100%;font-display:swap}
 :root{
 --bg:#fbf5ea;--bg-2:#f1e6d2;--ink:#1a1410;--ink-2:#594c42;--line:rgba(26,20,16,.16);--line-2:rgba(26,20,16,.5);
@@ -279,6 +282,7 @@ abbr[title]{text-decoration:none}
 .mast-name,.sec-h h2,.sec-no,.dish-n,.dish-p,.idx a,.foot-name,.sheet-h h2,.sd-n,.sd-p,.pk-n,.tasting h2,.tasting-p{font-stretch:62%}
 .demo{background:var(--ink);color:var(--bg);text-align:center;font:500 .7rem/1.4 var(--f-ui);letter-spacing:.06em;padding:8px 12px}
 </style>
+
 </head>
 <body>
 <div class="demo">DEMO-VORLAGE · Gerichte, Preise und Daten sind frei erfunden</div>
@@ -668,6 +672,15 @@ abbr[title]{text-decoration:none}
     $$('[data-close]', dl).forEach(function (b) { b.addEventListener('click', function () { closeDlg(dl); }); });
   });
 
+  /* ---------- piatti disegnati (modelli con i disegni: assets/piatti.js) ---------- */
+  $$('[data-art]').forEach(function (f) {
+    var P = window.Piatti, li = f.closest('.dish');
+    var n = f.getAttribute('data-n') || '', dd = f.getAttribute('data-d') || '', c = f.getAttribute('data-c') || '';
+    var ok = P && (P.guess(n) || P.guess(n + ' ' + dd) || P.guess(c));
+    if (!ok) { f.remove(); if (li) li.classList.remove('has-ph'); return; }
+    f.innerHTML = P.art({ n: n, d: dd }, { n: c });
+  });
+
   /* ---------- indice: sezione attiva ---------- */
   var idxLinks = $$('.idx a');
   var idxNav = $('.idx');
@@ -861,12 +874,13 @@ abbr[title]{text-decoration:none}
   function openDish(li) {
     if (!dDlg) return;
     var art = $('.dish-in', li);
-    var ph = $('.dish-ph img', art);
+    var ph = $('.dish-ph img', art), drawn = $('.dish-art', art);
     var name = $('.dish-open', art), price = $('.dish-p', art), desc = $('.dish-d', art);
     var tags = $$('.flag, .tag', art);
     var al = (li.getAttribute('data-al') || '').split(' ').filter(Boolean);
     var h = '';
     if (ph) h += '<figure class="sd-ph"><img src="' + ph.getAttribute('src') + '" alt=""></figure>';
+    else if (drawn && drawn.innerHTML) h += '<figure class="sd-ph sd-art" aria-hidden="true">' + drawn.innerHTML + '</figure>';
     h += '<h2 id="dish-t" class="sd-n"' + (name.getAttribute('lang') ? ' lang="' + name.getAttribute('lang') + '"' : '') + '></h2>';
     if (price) h += '<p class="sd-p">' + price.innerHTML + '</p>';
     if (desc) h += '<p class="sd-d"' + (desc.getAttribute('lang') ? ' lang="' + desc.getAttribute('lang') + '"' : '') + '>' + desc.innerHTML + '</p>';

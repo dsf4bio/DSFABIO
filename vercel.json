@@ -31,6 +31,26 @@
       "source": "/prova-gratis.html",
       "destination": "https://dsmenu.it/",
       "permanent": true
+    },
+    {
+      "source": "/demo-fuoco-brace",
+      "destination": "/mdc-014",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|es|pt|de|fr)/demo-fuoco-brace",
+      "destination": "/:lang/mdc-014",
+      "permanent": true
+    },
+    {
+      "source": "/demo-sakura-neon",
+      "destination": "/mdc-015",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|es|pt|de|fr)/demo-sakura-neon",
+      "destination": "/:lang/mdc-015",
+      "permanent": true
     }
   ],
   "rewrites": [

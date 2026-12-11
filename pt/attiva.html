@@ -865,32 +865,25 @@
               var THEMES = [
                 // modelli v2: inizio
                 ['mdc-101', 'Carta', 'osteria e trattoria, menu em 4 línguas', 'mdc-101'],
-                ['mdc-102', 'Fornace', 'pizzaria, estilo cartaz, menu em 4 línguas', 'mdc-102'],
+                ['mdc-102', 'Fornace', 'pizzaria, forno a lenha, menu em 4 línguas', 'mdc-102'],
                 ['mdc-103', 'Notturno', 'bar de cocktails, art déco, menu em 4 línguas', 'mdc-103'],
                 ['mdc-104', 'Washi', 'sushi, minimalismo japonês, menu em 4 línguas', 'mdc-104'],
                 ['mdc-105', 'Smash', 'hamburgueria, neobrutalista, menu em 4 línguas', 'mdc-105'],
                 ['mdc-106', 'Vetrina', 'pastelaria café, pastel, menu em 4 línguas', 'mdc-106'],
                 ['mdc-001', 'Gusto 360°', 'elegante, restaurante, menu em 4 línguas', 'mdc-001'],
-                ['mdc-002', 'Bella Napoli', 'pizzaria, azulejos, menu em 4 línguas', 'mdc-002'],
                 ['mdc-003', 'Verde & Arancio', 'bistrô fresco, menu em 4 línguas', 'mdc-003'],
-                ['mdc-005', 'Osteria del Borgo', 'trattoria, quadro, menu em 4 línguas', 'mdc-005'],
+                ['mdc-005', 'Osteria del Borgo', 'trattoria, telhado de telhas, menu em 4 línguas', 'mdc-005'],
                 ['mdc-007', 'Hop House', 'pub, cerveja à pressão, menu em 4 línguas', 'mdc-007'],
-                ['mdc-008', 'Forno Rosso', 'pizzaria, forno a lenha, menu em 4 línguas', 'mdc-008'],
-                ['mdc-009', 'Ice Lounge', 'bar de cocktails elegante, menu em 4 línguas', 'mdc-009'],
-                ['mdc-010', 'Smash Lab', 'hamburgueria street food, menu em 4 línguas', 'mdc-010'],
+                ['mdc-009', 'Laguna', 'restaurante de peixe elegante, menu em 4 línguas', 'mdc-009'],
+                ['mdc-010', 'Smash Lab', 'hamburgueria, laboratório, menu em 4 línguas', 'mdc-010'],
                 ['mdc-011', 'Smoke & Steel', 'churrasco e fumados, menu em 4 línguas', 'mdc-011'],
                 ['mdc-012', 'Al Testo', 'piadinaria, menu em 4 línguas', 'mdc-012'],
+                ['mdc-020', 'Zucchero Velo', 'café pastelaria, menu em 4 línguas', 'mdc-020'],
                 ['mdc-006', 'Onda Blu', 'cozinha de mar, carta náutica, menu em 4 línguas', 'mdc-006'],
                 ['mdc-013', 'Bosforo Kebab', 'kebab e street food, azulejos de Iznik, menu em 4 línguas', 'mdc-013'],
-                ['mdc-015', 'Sakura', 'sushi e izakaya, cartaz manga, menu em 4 línguas', 'mdc-015'],
+                ['mdc-015', 'Sakura', 'sushi elegante, menu em 4 línguas', 'mdc-015'],
                 ['mdc-004', 'Linea', 'café, sinalética do metro, menu em 4 línguas', 'mdc-004'],
-                ['mdc-014', 'Fuoco & Brace', 'carne grelhada, etiquetas de talho, menu em 4 línguas', 'mdc-014'],
-                ['mdc-016', 'Aura', 'cozinha contemporânea, blocos de cor, menu em 4 línguas', 'mdc-016'],
                 ['mdc-017', 'Il Focolare', 'trattoria familiar, caderno pautado, menu em 4 línguas', 'mdc-017'],
-                ['mdc-018', 'Vesuvio', 'pizza frita, postal de Nápoles, menu em 4 línguas', 'mdc-018'],
-                ['mdc-019', 'La Piadaia', 'quiosque de piadinas na praia, menu em 4 línguas', 'mdc-019'],
-                ['mdc-020', 'Zucchero Velo', 'café histórico Arte Nova, menu em 4 línguas', 'mdc-020'],
-                ['mdc-021', 'The Copper Fox', 'cervejaria, rótulos de cerveja, menu em 4 línguas', 'mdc-021'],
                 // modelli v2: fine
               ];
               var themesBox = $('dsf-themes'), chosen = $('dsf-theme-chosen');
@@ -901,7 +894,7 @@
                 input.type = 'radio'; input.name = 'theme'; input.value = t ? t[0] : ''; input.id = 'th-' + (t ? t[0] : 'any');
                 var label = document.createElement('label'); label.htmlFor = input.id;
                 var pic = el('span', 'dsf-theme-img' + (t ? '' : ' dsf-any'));
-                if (t) { var img = document.createElement('img'); img.src = '/assets/anteprime/' + t[3] + '.jpg?v=20261211d'; img.alt = ''; img.loading = 'lazy'; img.decoding = 'async'; img.width = 390; img.height = 520; pic.appendChild(img); }
+                if (t) { var img = document.createElement('img'); img.src = '/assets/anteprime/' + t[3] + '.jpg?v=20261211e'; img.alt = ''; img.loading = 'lazy'; img.decoding = 'async'; img.width = 390; img.height = 520; pic.appendChild(img); }
                 else pic.textContent = '✨';
                 label.appendChild(pic);
                 label.appendChild(el('b', '', t ? t[1] : 'Recomendem vocês'));
@@ -1306,14 +1299,14 @@
                 if (typeof refreshLive === 'function') refreshLive();
                 var mi = $('mini-img'), ma = $('mini-any');
                 if (mi) {
-                  if (t) { mi.src = '/assets/anteprime/' + t[3] + '.jpg?v=20261211d'; mi.hidden = false; ma.hidden = true; $('mini-theme').textContent = 'Modelo «' + t[1] + '»'; }
+                  if (t) { mi.src = '/assets/anteprime/' + t[3] + '.jpg?v=20261211e'; mi.hidden = false; ma.hidden = true; $('mini-theme').textContent = 'Modelo «' + t[1] + '»'; }
                   else { mi.hidden = true; ma.hidden = false; $('mini-theme').textContent = 'Nós escolhemos o estilo para si'; }
                   $('mini-open').hidden = !t;
                   $('mini-open').onclick = t ? function () { openPreview(t, $('mini-open')); } : null;
                   var mp = document.querySelector('.mini-phone'); if (mp) { mp.classList.remove('bump'); void mp.offsetWidth; mp.classList.add('bump'); }
                 }
                 var img = $('live-img'), any = $('live-any'); if (!img) return;
-                if (t) { img.src = '/assets/anteprime/' + t[3] + '.jpg?v=20261211d'; img.hidden = false; any.hidden = true; $('live-theme').textContent = 'Modelo «' + t[1] + '» · ' + t[2]; }
+                if (t) { img.src = '/assets/anteprime/' + t[3] + '.jpg?v=20261211e'; img.hidden = false; any.hidden = true; $('live-theme').textContent = 'Modelo «' + t[1] + '» · ' + t[2]; }
                 else { img.hidden = true; any.hidden = false; $('live-theme').textContent = 'Nós escolhemos o estilo para si'; }
                 bump();
               }

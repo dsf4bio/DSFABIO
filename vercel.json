@@ -34,12 +34,12 @@
     },
     {
       "source": "/demo-fuoco-brace",
-      "destination": "/mdc-014",
+      "destination": "/modelli",
       "permanent": true
     },
     {
       "source": "/:lang(en|es|pt|de|fr)/demo-fuoco-brace",
-      "destination": "/:lang/mdc-014",
+      "destination": "/:lang/modelli",
       "permanent": true
     },
     {
@@ -50,6 +50,76 @@
     {
       "source": "/:lang(en|es|pt|de|fr)/demo-sakura-neon",
       "destination": "/:lang/mdc-015",
+      "permanent": true
+    },
+    {
+      "source": "/mdc-002",
+      "destination": "/modelli",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|es|pt|de|fr)/mdc-002",
+      "destination": "/:lang/modelli",
+      "permanent": true
+    },
+    {
+      "source": "/mdc-008",
+      "destination": "/modelli",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|es|pt|de|fr)/mdc-008",
+      "destination": "/:lang/modelli",
+      "permanent": true
+    },
+    {
+      "source": "/mdc-014",
+      "destination": "/modelli",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|es|pt|de|fr)/mdc-014",
+      "destination": "/:lang/modelli",
+      "permanent": true
+    },
+    {
+      "source": "/mdc-016",
+      "destination": "/modelli",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|es|pt|de|fr)/mdc-016",
+      "destination": "/:lang/modelli",
+      "permanent": true
+    },
+    {
+      "source": "/mdc-018",
+      "destination": "/modelli",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|es|pt|de|fr)/mdc-018",
+      "destination": "/:lang/modelli",
+      "permanent": true
+    },
+    {
+      "source": "/mdc-019",
+      "destination": "/modelli",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|es|pt|de|fr)/mdc-019",
+      "destination": "/:lang/modelli",
+      "permanent": true
+    },
+    {
+      "source": "/mdc-021",
+      "destination": "/modelli",
+      "permanent": true
+    },
+    {
+      "source": "/:lang(en|es|pt|de|fr)/mdc-021",
+      "destination": "/:lang/modelli",
       "permanent": true
     }
   ],

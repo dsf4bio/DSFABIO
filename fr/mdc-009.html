@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex, follow">
-<title>Ice Lounge · Modèle de menu digital (exemple) | DS Service</title>
-<meta name="description" content="Bar à cocktails élégant : bleu nuit, or et lumière glacée, noms des cocktails en italique et prix fins. Essayez-le sur votre téléphone, 30 jours gratuits.">
+<title>Laguna · Modèle de menu digital (exemple) | DS Service</title>
+<meta name="description" content="Restaurant de poisson élégant : bleu nuit, or et reflets d’eau, noms des plats en italique et prix fins. Essayez-le sur votre téléphone, 30 jours gratuits.">
 <meta name="theme-color" content="#0b1020">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="DS Service">
-<meta property="og:title" content="Ice Lounge · Modèle de menu digital (exemple) | DS Service">
-<meta property="og:description" content="Bar à cocktails élégant : bleu nuit, or et lumière glacée, noms des cocktails en italique et prix fins. Essayez-le sur votre téléphone, 30 jours gratuits.">
+<meta property="og:title" content="Laguna · Modèle de menu digital (exemple) | DS Service">
+<meta property="og:description" content="Restaurant de poisson élégant : bleu nuit, or et reflets d’eau, noms des plats en italique et prix fins. Essayez-le sur votre téléphone, 30 jours gratuits.">
 <meta property="og:url" content="https://dsfabio.com/fr/mdc-009">
 <meta property="og:image" content="https://dsfabio.com/og-image.png">
 <meta property="og:locale" content="fr_FR">
@@ -377,7 +377,7 @@ body{background:radial-gradient(80% 40% at 50% 0,rgba(159,227,255,.16),transpare
 .dish-add{grid-column:2;grid-row:1/span 3;align-self:start;margin-top:-8px}
 .dish-lead{align-self:end;margin-bottom:.35em;border-bottom:1px dotted var(--line-2)}
 @media (min-width:980px){.dishes{display:grid;grid-template-columns:1fr 1fr;column-gap:var(--s-7)}}
-.mast-tag{letter-spacing:.24em;text-transform:uppercase}
+.mast-tag{font:italic 500 clamp(1.2rem,4.4vw,1.5rem)/1.4 var(--f-display);letter-spacing:0;text-transform:none;color:var(--ink-2)}
 .mast-rule{display:block;width:120px;height:1px;margin:var(--s-4) auto 0;background:linear-gradient(90deg,transparent,var(--accent),transparent)}
 .idx a[aria-current]{background:none;color:var(--accent);box-shadow:inset 0 -2px 0 var(--accent);border-radius:0}
 .demo{background:var(--ink);color:var(--bg);text-align:center;font:500 .7rem/1.4 var(--f-ui);letter-spacing:.06em;padding:8px 12px}
@@ -390,16 +390,16 @@ body{background:radial-gradient(80% 40% at 50% 0,rgba(159,227,255,.16),transpare
 
 <header class="mast">
   <div class="mast-top">
-    <p class="mast-kicker">Bar à cocktails</p>
+    <p class="mast-kicker">Restaurant de poisson</p>
     <nav class="langs" aria-label="Langue"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.4 2.4 3.4 5.2 3.4 8.5s-1 6.1-3.4 8.5c-2.4-2.4-3.4-5.2-3.4-8.5s1-6.1 3.4-8.5z"/></svg><ul><li><a href="/mdc-009" hreflang="it" lang="it" data-lang="it"><abbr title="Italiano">IT</abbr></a></li><li><a href="/fr/mdc-009" hreflang="fr" lang="fr" data-lang="fr" aria-current="true"><abbr title="Français">FR</abbr></a></li><li><a href="/en/mdc-009" hreflang="en" lang="en" data-lang="en"><abbr title="English">EN</abbr></a></li><li><a href="/es/mdc-009" hreflang="es" lang="es" data-lang="es"><abbr title="Español">ES</abbr></a></li></ul></nav>
   </div>
-  <h1 class="mast-name" aria-label="Ice Lounge"><span aria-hidden="true"><span class="w" style="--i:0">Ice</span> <span class="w" style="--i:1">Lounge</span></span></h1>
+  <h1 class="mast-name" aria-label="Laguna"><span aria-hidden="true"><span class="w" style="--i:0">Laguna</span></span></h1>
   <div class="mast-rule" aria-hidden="true"></div>
-  <p class="mast-tag">Cocktails d’auteur, musique douce, lumière chaude. Dès le coucher du soleil.</p>
-  <p class="mast-meta">Milano<span aria-hidden="true"> · </span>Mar–Dim 18h–2h</p>
+  <p class="mast-tag">Le poisson de la lagune, cru, à la vapeur ou grillé.</p>
+  <p class="mast-meta">Venezia<span aria-hidden="true"> · </span>Mer–dim 12h30–14h30 · 19h30–22h30</p>
 </header>
 <div class="bar" data-bar>
-  <nav class="idx" aria-label="Sections du menu"><ol><li><a href="#s-signature">Signature</a></li><li><a href="#s-classici">Classiques</a></li><li><a href="#s-zero">Sans alcool</a></li><li><a href="#s-cucina">À grignoter</a></li></ol></nav>
+  <nav class="idx" aria-label="Sections du menu"><ol><li><a href="#s-crudi">Crus</a></li><li><a href="#s-primi">Primi</a></li><li><a href="#s-secondi">Plats</a></li></ol></nav>
   <div class="bar-tools">
     <button type="button" class="tool" data-search-toggle aria-expanded="false" aria-controls="q-box"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5.5 5.5"/></svg><span class="tool-l">Chercher</span></button>
     <button type="button" class="tool" data-filters-open aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M7 12h10M10 18h4"/></svg><span class="tool-l">Besoins</span><span class="tool-badge" data-filter-count hidden></span></button>
@@ -412,187 +412,141 @@ body{background:radial-gradient(80% 40% at 50% 0,rgba(159,227,255,.16),transpare
 </div>
 <p class="hidden-note" data-hidden-note hidden><span data-hidden-text></span> <button type="button" data-show-all>Tout afficher</button></p>
 <main id="menu" tabindex="-1">
-<aside class="note" aria-label="À savoir"><p>Demandez au barman : chaque cocktail existe aussi <b>sans alcool</b>.</p></aside>
-<section class="sec" id="s-signature" aria-labelledby="s-signature-t">
+<aside class="note" aria-label="À savoir"><p>Le poisson cru est <b>surgelé</b> comme l’exige la loi. Demandez la pêche du jour.</p></aside>
+<section class="sec" id="s-crudi" aria-labelledby="s-crudi-t">
   <header class="sec-h">
     
-    <h2 id="s-signature-t">Signature</h2>
-    <p class="sec-sub">Nés à notre comptoir</p>
+    <h2 id="s-crudi-t">Crus</h2>
+    <p class="sec-sub">Du banc à poisson</p>
     <p class="sec-meta"><span>3 propositions</span></p>
   </header>
   <ul class="dishes" role="list">
-<li class="dish" id="d-s-signature-g1" data-al="solfiti" data-p="12" data-q="velours rouge gin, bitter, vermouth au cacao, zeste d’orange velluto rosso gin, bitter, vermouth al cacao, scorza d’arancia sulfites">
-  <article class="dish-in" aria-labelledby="d-s-signature-g1-n">
+<li class="dish" id="d-s-crudi-c1" data-al="molluschi" data-p="15" data-q="huitres fine de claire trois pieces, citron et echalote ostriche fine de claire tre pezzi, limone e scalogno mollusques">
+  <article class="dish-in" aria-labelledby="d-s-crudi-c1-n">
     <div class="dish-head">
-      <h3 class="dish-n" id="d-s-signature-g1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Velours Rouge</button></h3>
+      <h3 class="dish-n" id="d-s-crudi-c1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Huîtres Fine de Claire</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
-      <p class="dish-p"><data value="12">12,00 €</data></p>
+      <p class="dish-p"><data value="15">15,00 €</data></p>
     </div>
-    <p class="dish-d">Gin, bitter, vermouth au cacao, zeste d’orange</p>
-    <div class="dish-meta"><span class="flag f-consigliato">Conseillé</span><ul class="al" aria-label="Allergènes: Sulfites"><li title="Sulfites"><span class="al-t">Sulfites</span></li></ul></div>
-    <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Velours Rouge"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
+    <p class="dish-d">Trois pièces, citron et échalote</p>
+    <div class="dish-meta"><span class="flag f-consigliato">Conseillé</span><ul class="al" aria-label="Allergènes: Mollusques"><li title="Mollusques"><span class="al-t">Mollusques</span></li></ul></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Huîtres Fine de Claire"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-signature-g2" data-al="" data-p="12" data-q="brume vodka, sake, concombre, fleur de sureau nebbia vodka, sake, cetriolo, fiori di sambuco">
-  <article class="dish-in" aria-labelledby="d-s-signature-g2-n">
+<li class="dish" id="d-s-crudi-c2" data-al="crostacei" data-p="18" data-q="langoustines crues huile, sel de cervia, baies roses scampi crudi olio, sale di cervia, pepe rosa crustaces">
+  <article class="dish-in" aria-labelledby="d-s-crudi-c2-n">
     <div class="dish-head">
-      <h3 class="dish-n" id="d-s-signature-g2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Brume</button></h3>
+      <h3 class="dish-n" id="d-s-crudi-c2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Langoustines crues</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
-      <p class="dish-p"><data value="12">12,00 €</data></p>
+      <p class="dish-p"><data value="18">18,00 €</data></p>
     </div>
-    <p class="dish-d">Vodka, saké, concombre, fleur de sureau</p>
-    
-    <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Brume"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
+    <p class="dish-d">Huile, sel de Cervia, baies roses</p>
+    <div class="dish-meta"><ul class="al" aria-label="Allergènes: Crustacés"><li title="Crustacés"><span class="al-t">Crustacés</span></li></ul></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Langoustines crues"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-signature-g3" data-al="" data-p="13" data-q="derniere lueur rhum vieux, miel, citron vert, baies roses ultima luce rum invecchiato, miele, lime, pepe rosa">
-  <article class="dish-in" aria-labelledby="d-s-signature-g3-n">
+<li class="dish" id="d-s-crudi-c3" data-al="pesce" data-p="16" data-q="tartare de seriole agrumes, fenouil, ciboulette tartare di ricciola agrumi, finocchio, erba cipollina poisson">
+  <article class="dish-in" aria-labelledby="d-s-crudi-c3-n">
     <div class="dish-head">
-      <h3 class="dish-n" id="d-s-signature-g3-n"><button type="button" class="dish-open" aria-haspopup="dialog">Dernière Lueur</button></h3>
-      <span class="dish-lead" aria-hidden="true"></span>
-      <p class="dish-p"><data value="13">13,00 €</data></p>
-    </div>
-    <p class="dish-d">Rhum vieux, miel, citron vert, baies roses</p>
-    <div class="dish-meta"><span class="flag f-novita">Nouveauté</span></div>
-    <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Dernière Lueur"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
-  </article>
-</li>
-  </ul>
-</section>
-<section class="sec" id="s-classici" aria-labelledby="s-classici-t">
-  <header class="sec-h">
-    
-    <h2 id="s-classici-t">Classiques</h2>
-    <p class="sec-sub">Les recettes de toujours, bien faites</p>
-    <p class="sec-meta"><span>4 propositions</span></p>
-  </header>
-  <ul class="dishes" role="list">
-<li class="dish" id="d-s-classici-k1" data-al="solfiti" data-p="10" data-q="negroni gin, campari, vermouth rouge negroni gin, campari, vermouth rosso sulfites">
-  <article class="dish-in" aria-labelledby="d-s-classici-k1-n">
-    <div class="dish-head">
-      <h3 class="dish-n" id="d-s-classici-k1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Negroni</button></h3>
-      <span class="dish-lead" aria-hidden="true"></span>
-      <p class="dish-p"><data value="10">10,00 €</data></p>
-    </div>
-    <p class="dish-d">Gin, Campari, vermouth rouge</p>
-    <div class="dish-meta"><ul class="al" aria-label="Allergènes: Sulfites"><li title="Sulfites"><span class="al-t">Sulfites</span></li></ul></div>
-    <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Negroni"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
-  </article>
-</li>
-<li class="dish" id="d-s-classici-k2" data-al="" data-p="11" data-q="old fashioned bourbon, sucre, angostura old fashioned bourbon, zucchero, angostura">
-  <article class="dish-in" aria-labelledby="d-s-classici-k2-n">
-    <div class="dish-head">
-      <h3 class="dish-n" id="d-s-classici-k2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Old Fashioned</button></h3>
-      <span class="dish-lead" aria-hidden="true"></span>
-      <p class="dish-p"><data value="11">11,00 €</data></p>
-    </div>
-    <p class="dish-d">Bourbon, sucre, Angostura</p>
-    
-    <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Old Fashioned"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
-  </article>
-</li>
-<li class="dish" id="d-s-classici-k3" data-al="solfiti" data-p="11" data-q="martini gin ou vodka, vermouth sec, olive ou zeste martini gin o vodka, vermouth secco, oliva o scorza sulfites">
-  <article class="dish-in" aria-labelledby="d-s-classici-k3-n">
-    <div class="dish-head">
-      <h3 class="dish-n" id="d-s-classici-k3-n"><button type="button" class="dish-open" aria-haspopup="dialog">Martini</button></h3>
-      <span class="dish-lead" aria-hidden="true"></span>
-      <p class="dish-p"><data value="11">11,00 €</data></p>
-    </div>
-    <p class="dish-d">Gin ou vodka, vermouth sec, olive ou zeste</p>
-    <div class="dish-meta"><ul class="al" aria-label="Allergènes: Sulfites"><li title="Sulfites"><span class="al-t">Sulfites</span></li></ul></div>
-    <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Martini"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
-  </article>
-</li>
-<li class="dish" id="d-s-classici-k4" data-al="uova" data-p="10" data-q="whisky sour whisky, citron, sucre, blanc d’œuf whisky sour whisky, limone, zucchero, albume œufs">
-  <article class="dish-in" aria-labelledby="d-s-classici-k4-n">
-    <div class="dish-head">
-      <h3 class="dish-n" id="d-s-classici-k4-n"><button type="button" class="dish-open" aria-haspopup="dialog">Whisky Sour</button></h3>
-      <span class="dish-lead" aria-hidden="true"></span>
-      <p class="dish-p"><data value="10">10,00 €</data></p>
-    </div>
-    <p class="dish-d">Whisky, citron, sucre, blanc d’œuf</p>
-    <div class="dish-meta"><ul class="al" aria-label="Allergènes: Œufs"><li title="Œufs"><span class="al-t">Œufs</span></li></ul></div>
-    <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Whisky Sour"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
-  </article>
-</li>
-  </ul>
-</section>
-<section class="sec" id="s-zero" aria-labelledby="s-zero-t">
-  <header class="sec-h">
-    
-    <h2 id="s-zero-t">Sans alcool</h2>
-    <p class="sec-sub">Même soin, zéro alcool</p>
-    <p class="sec-meta"><span>2 propositions</span></p>
-  </header>
-  <ul class="dishes" role="list">
-<li class="dish" id="d-s-zero-z1" data-al="" data-diet="vegan" data-p="8" data-q="jardin basilic, pomme verte, citron vert, tonic giardino basilico, mela verde, lime, acqua tonica">
-  <article class="dish-in" aria-labelledby="d-s-zero-z1-n">
-    <div class="dish-head">
-      <h3 class="dish-n" id="d-s-zero-z1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Jardin</button></h3>
-      <span class="dish-lead" aria-hidden="true"></span>
-      <p class="dish-p"><data value="8">8,00 €</data></p>
-    </div>
-    <p class="dish-d">Basilic, pomme verte, citron vert, tonic</p>
-    <div class="dish-meta"><span class="tag tag-veg"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C5 10 10 5 20 4c-.5 9.5-5.5 15-15 15z"/><path d="M5 19c3-4 6-7 10-9.5"/></svg>Végan</span></div>
-    <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Jardin"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
-  </article>
-</li>
-<li class="dish" id="d-s-zero-z2" data-al="" data-diet="vegan" data-p="7" data-q="spritz zero aperitif sans alcool, soda, orange spritz zero aperitivo analcolico, soda, arancia">
-  <article class="dish-in" aria-labelledby="d-s-zero-z2-n">
-    <div class="dish-head">
-      <h3 class="dish-n" id="d-s-zero-z2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Spritz Zéro</button></h3>
-      <span class="dish-lead" aria-hidden="true"></span>
-      <p class="dish-p"><data value="7">7,00 €</data></p>
-    </div>
-    <p class="dish-d">Apéritif sans alcool, soda, orange</p>
-    <div class="dish-meta"><span class="tag tag-veg"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C5 10 10 5 20 4c-.5 9.5-5.5 15-15 15z"/><path d="M5 19c3-4 6-7 10-9.5"/></svg>Végan</span></div>
-    <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Spritz Zéro"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
-  </article>
-</li>
-  </ul>
-</section>
-<section class="sec" id="s-cucina" aria-labelledby="s-cucina-t">
-  <header class="sec-h">
-    
-    <h2 id="s-cucina-t">À grignoter</h2>
-    <p class="sec-sub">Petites assiettes à partager</p>
-    <p class="sec-meta"><span>3 propositions</span></p>
-  </header>
-  <ul class="dishes" role="list">
-<li class="dish" id="d-s-cucina-m1" data-al="frutta" data-diet="vegan" data-p="5" data-q="olives et amandes grillees olive e mandorle tostate fruits a coque">
-  <article class="dish-in" aria-labelledby="d-s-cucina-m1-n">
-    <div class="dish-head">
-      <h3 class="dish-n" id="d-s-cucina-m1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Olives et amandes grillées</button></h3>
-      <span class="dish-lead" aria-hidden="true"></span>
-      <p class="dish-p"><data value="5">5,00 €</data></p>
-    </div>
-    
-    <div class="dish-meta"><span class="tag tag-veg"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C5 10 10 5 20 4c-.5 9.5-5.5 15-15 15z"/><path d="M5 19c3-4 6-7 10-9.5"/></svg>Végan</span><ul class="al" aria-label="Allergènes: Fruits à coque"><li title="Fruits à coque"><span class="al-t">Fruits à coque</span></li></ul></div>
-    <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Olives et amandes grillées"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
-  </article>
-</li>
-<li class="dish" id="d-s-cucina-m2" data-al="latte solfiti" data-p="16" data-q="planche de charcuterie et fromages pour deux personnes tagliere di salumi e formaggi per due persone lait sulfites">
-  <article class="dish-in" aria-labelledby="d-s-cucina-m2-n">
-    <div class="dish-head">
-      <h3 class="dish-n" id="d-s-cucina-m2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Planche de charcuterie et fromages</button></h3>
+      <h3 class="dish-n" id="d-s-crudi-c3-n"><button type="button" class="dish-open" aria-haspopup="dialog">Tartare de sériole</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
       <p class="dish-p"><data value="16">16,00 €</data></p>
     </div>
-    <p class="dish-d">Pour deux personnes</p>
-    <div class="dish-meta"><ul class="al" aria-label="Allergènes: Lait, Sulfites"><li title="Lait"><span class="al-t">Lait</span></li><li title="Sulfites"><span class="al-t">Sulfites</span></li></ul></div>
-    <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Planche de charcuterie et fromages"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
+    <p class="dish-d">Agrumes, fenouil, ciboulette</p>
+    <div class="dish-meta"><ul class="al" aria-label="Allergènes: Poisson"><li title="Poisson"><span class="al-t">Poisson</span></li></ul></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Tartare de sériole"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-cucina-m3" data-al="pesce sesamo soia" data-p="14" data-q="tartare de thon avocat, sesame, citron vert tartare di tonno avocado, sesamo, lime poisson sesame soja">
-  <article class="dish-in" aria-labelledby="d-s-cucina-m3-n">
+  </ul>
+</section>
+<section class="sec" id="s-primi" aria-labelledby="s-primi-t">
+  <header class="sec-h">
+    
+    <h2 id="s-primi-t">Primi</h2>
+    <p class="sec-sub">Pâtes fraîches</p>
+    <p class="sec-meta"><span>3 propositions</span></p>
+  </header>
+  <ul class="dishes" role="list">
+<li class="dish" id="d-s-primi-p1" data-al="glutine pesce" data-p="15" data-q="bigoli in salsa oignon fondant et anchois bigoli in salsa cipolla stufata e acciughe gluten poisson">
+  <article class="dish-in" aria-labelledby="d-s-primi-p1-n">
     <div class="dish-head">
-      <h3 class="dish-n" id="d-s-cucina-m3-n"><button type="button" class="dish-open" aria-haspopup="dialog">Tartare de thon</button></h3>
+      <h3 class="dish-n" id="d-s-primi-p1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Bigoli in salsa</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
-      <p class="dish-p"><data value="14">14,00 €</data></p>
+      <p class="dish-p"><data value="15">15,00 €</data></p>
     </div>
-    <p class="dish-d">Avocat, sésame, citron vert</p>
-    <div class="dish-meta"><ul class="al" aria-label="Allergènes: Poisson, Sésame, Soja"><li title="Poisson"><span class="al-t">Poisson</span></li><li title="Sésame"><span class="al-t">Sésame</span></li><li title="Soja"><span class="al-t">Soja</span></li></ul></div>
-    <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Tartare de thon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
+    <p class="dish-d">Oignon fondant et anchois</p>
+    <div class="dish-meta"><ul class="al" aria-label="Allergènes: Gluten, Poisson"><li title="Gluten"><span class="al-t">Gluten</span></li><li title="Poisson"><span class="al-t">Poisson</span></li></ul></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Bigoli in salsa"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
+  </article>
+</li>
+<li class="dish" id="d-s-primi-p2" data-al="molluschi latte solfiti" data-p="20" data-q="risotto a l’encre de seiche seiches de la lagune risotto al nero di seppia seppie della laguna mollusques lait sulfites">
+  <article class="dish-in" aria-labelledby="d-s-primi-p2-n">
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-primi-p2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Risotto à l’encre de seiche</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="20">20,00 €</data></p>
+    </div>
+    <p class="dish-d">Seiches de la lagune</p>
+    <div class="dish-meta"><span class="flag f-consigliato">Conseillé</span><ul class="al" aria-label="Allergènes: Mollusques, Lait, Sulfites"><li title="Mollusques"><span class="al-t">Mollusques</span></li><li title="Lait"><span class="al-t">Lait</span></li><li title="Sulfites"><span class="al-t">Sulfites</span></li></ul></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Risotto à l’encre de seiche"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
+  </article>
+</li>
+<li class="dish" id="d-s-primi-p3" data-al="glutine uova crostacei" data-p="28" data-q="tagliolini au homard demi-homard, tomates cerises tagliolini all’astice mezzo astice, pomodorini gluten œufs crustaces">
+  <article class="dish-in" aria-labelledby="d-s-primi-p3-n">
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-primi-p3-n"><button type="button" class="dish-open" aria-haspopup="dialog">Tagliolini au homard</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="28">28,00 €</data></p>
+    </div>
+    <p class="dish-d">Demi-homard, tomates cerises</p>
+    <div class="dish-meta"><ul class="al" aria-label="Allergènes: Gluten, Œufs, Crustacés"><li title="Gluten"><span class="al-t">Gluten</span></li><li title="Œufs"><span class="al-t">Œufs</span></li><li title="Crustacés"><span class="al-t">Crustacés</span></li></ul></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Tagliolini au homard"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
+  </article>
+</li>
+  </ul>
+</section>
+<section class="sec" id="s-secondi" aria-labelledby="s-secondi-t">
+  <header class="sec-h">
+    
+    <h2 id="s-secondi-t">Plats</h2>
+    <p class="sec-sub">La pêche du jour</p>
+    <p class="sec-meta"><span>3 propositions</span></p>
+  </header>
+  <ul class="dishes" role="list">
+<li class="dish" id="d-s-secondi-s1" data-al="pesce" data-p="58" data-q="turbot au four pommes de terre et olives taggiasche, pour deux rombo al forno patate e olive taggiasche, per due poisson">
+  <article class="dish-in" aria-labelledby="d-s-secondi-s1-n">
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-secondi-s1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Turbot au four</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="58">58,00 €</data></p>
+    </div>
+    <p class="dish-d">Pommes de terre et olives taggiasche, pour deux</p>
+    <div class="dish-meta"><ul class="al" aria-label="Allergènes: Poisson"><li title="Poisson"><span class="al-t">Poisson</span></li></ul></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Turbot au four"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
+  </article>
+</li>
+<li class="dish" id="d-s-secondi-s2" data-al="pesce crostacei molluschi" data-p="32" data-q="grillade de l’adriatique poissons et crustaces grilles grigliata dell’adriatico pesce e crostacei alla griglia poisson crustaces mollusques">
+  <article class="dish-in" aria-labelledby="d-s-secondi-s2-n">
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-secondi-s2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Grillade de l’Adriatique</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="32">32,00 €</data></p>
+    </div>
+    <p class="dish-d">Poissons et crustacés grillés</p>
+    <div class="dish-meta"><ul class="al" aria-label="Allergènes: Poisson, Crustacés, Mollusques"><li title="Poisson"><span class="al-t">Poisson</span></li><li title="Crustacés"><span class="al-t">Crustacés</span></li><li title="Mollusques"><span class="al-t">Mollusques</span></li></ul></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Grillade de l’Adriatique"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
+  </article>
+</li>
+<li class="dish" id="d-s-secondi-s3" data-al="crostacei glutine uova" data-p="24" data-q="moeche frites crabes mous de la lagune, en saison moeche fritte granchi di laguna, in stagione crustaces gluten œufs">
+  <article class="dish-in" aria-labelledby="d-s-secondi-s3-n">
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-secondi-s3-n"><button type="button" class="dish-open" aria-haspopup="dialog">Moeche frites</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="24">24,00 €</data></p>
+    </div>
+    <p class="dish-d">Crabes mous de la lagune, en saison</p>
+    <div class="dish-meta"><span class="flag f-stagione">De saison</span><ul class="al" aria-label="Allergènes: Crustacés, Gluten, Œufs"><li title="Crustacés"><span class="al-t">Crustacés</span></li><li title="Gluten"><span class="al-t">Gluten</span></li><li title="Œufs"><span class="al-t">Œufs</span></li></ul></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Moeche frites"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
   </ul>
@@ -601,9 +555,9 @@ body{background:radial-gradient(80% 40% at 50% 0,rgba(159,227,255,.16),transpare
 </main>
 <footer class="foot">
   <div class="foot-in">
-    <p class="foot-name">Ice Lounge</p>
-    <dl class="foot-info"><div><dt>Nous trouver</dt><dd>Corso Garibaldi 7, Milano</dd></div><div><dt>Tél.</dt><dd><a href="tel:+390000000000">+39 000 000 0000</a></dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></dt><dd>Mar–Dim 18h–2h</dd></div></dl>
-    <nav class="foot-act" aria-label="Contacts"><a class="act" href="tel:+390000000000"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6.6 3.5 9 4l1.2 4-2 1.6a12 12 0 0 0 6.2 6.2l1.6-2 4 1.2.5 2.4c-.2 1.8-1.7 3.1-3.5 3A16 16 0 0 1 3.6 7c-.1-1.8 1.2-3.3 3-3.5z"/></svg><span>Appeler</span></a><a class="act" href="https://maps.google.com/?q=Corso%20Garibaldi%207%2C%20Milano" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6.5-6.1-6.5-11.2a6.5 6.5 0 0 1 13 0C18.5 14.9 12 21 12 21z"/><circle cx="12" cy="9.8" r="2.3"/></svg><span>Nous trouver</span></a><a class="act" href="https://example.com" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.2 4.2 0 0 0 6 0l3-3a4.2 4.2 0 0 0-6-6l-1 1"/><path d="M14 10a4.2 4.2 0 0 0-6 0l-3 3a4.2 4.2 0 0 0 6 6l1-1"/></svg><span>Site web</span></a></nav>
+    <p class="foot-name">Laguna</p>
+    <dl class="foot-info"><div><dt>Nous trouver</dt><dd>Fondamenta della Misericordia 12, Venezia</dd></div><div><dt>Tél.</dt><dd><a href="tel:+390000000000">+39 000 000 0000</a></dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></dt><dd>Mer–dim 12h30–14h30 · 19h30–22h30</dd></div></dl>
+    <nav class="foot-act" aria-label="Contacts"><a class="act" href="tel:+390000000000"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6.6 3.5 9 4l1.2 4-2 1.6a12 12 0 0 0 6.2 6.2l1.6-2 4 1.2.5 2.4c-.2 1.8-1.7 3.1-3.5 3A16 16 0 0 1 3.6 7c-.1-1.8 1.2-3.3 3-3.5z"/></svg><span>Appeler</span></a><a class="act" href="https://maps.google.com/?q=Fondamenta%20della%20Misericordia%2012%2C%20Venezia" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6.5-6.1-6.5-11.2a6.5 6.5 0 0 1 13 0C18.5 14.9 12 21 12 21z"/><circle cx="12" cy="9.8" r="2.3"/></svg><span>Nous trouver</span></a><a class="act" href="https://example.com" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.2 4.2 0 0 0 6 0l3-3a4.2 4.2 0 0 0-6-6l-1 1"/><path d="M14 10a4.2 4.2 0 0 0-6 0l-3 3a4.2 4.2 0 0 0 6 6l1-1"/></svg><span>Site web</span></a></nav>
     <nav class="foot-soc" aria-label="Suivez-nous"><a href="https://instagram.com/example" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></svg></a></nav>
     <p class="foot-al" role="note">Allergènes (Règl. UE 1169/2011) : les allergènes sont indiqués pour chaque plat. En cas d’allergies ou d’intolérances alimentaires, demandez toujours au personnel avant de commander : les plats peuvent contenir des traces d’autres allergènes par contamination lors de la préparation.</p>
     <p class="foot-by">Menu digital by <a href="https://dsmenu.it/fr?utm_source=dsmenu&amp;utm_medium=menu&amp;utm_campaign=mdc-009" target="_blank" rel="noopener">DS Service</a> · <a href="https://dsmenu.it/fr?utm_source=dsmenu&amp;utm_medium=menu&amp;utm_campaign=mdc-009" target="_blank" rel="noopener">Vous le voulez pour votre établissement ?</a> · <a href="https://dsfabio.com/fr/privacy#menu" target="_blank" rel="noopener">Confidentialité</a></p>
@@ -986,6 +940,6 @@ body{background:radial-gradient(80% 40% at 50% 0,rgba(159,227,255,.16),transpare
   if (needs.al.length || needs.diet.length) syncForm();
 })();
 </script>
-<script src="/assets/trial.js" data-model="Ice Lounge" defer></script>
+<script src="/assets/trial.js" data-model="Laguna" defer></script>
 </body>
 </html>

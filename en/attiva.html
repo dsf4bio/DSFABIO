@@ -1046,6 +1046,11 @@
                   if (logo) { if (!im) { im = doc.createElement('img'); im.className = 'mast-logo'; im.alt = ''; kick.insertBefore(im, kick.firstChild); } if (im.getAttribute('src') !== logo) im.src = logo; }
                   else if (im) im.remove();
                 }
+                // frase sopra il nome e città: quelle del locale di prova non c'entrano con chi compila
+                var ks = kick && [].filter.call(kick.childNodes, function (n) { return n.nodeType === 3 || n.tagName === 'SPAN'; });
+                if (ks) { ks.forEach(function (n) { n.remove(); }); var kt = doc.createElement('span'); kt.textContent = 'Menu'; kick.appendChild(kt); }
+                var meta = head.querySelector('.mast-meta'), city = ($('f-city') || { value: '' }).value.trim();
+                if (meta) { if (city) { meta.textContent = city; meta.hidden = false; } else meta.hidden = true; }
                 // copertina in fondo alla testata
                 var fig = head.querySelector('.mast-cover');
                 if (cover) {
@@ -1055,7 +1060,7 @@
                 } else if (fig) { fig.remove(); head.classList.remove('has-cover'); }
               }
               function personalize(doc, t) {
-                if (/^mdc-1\d\d$/.test(t[0])) { if (doc) personalizeV2(doc); return; }
+                if (/^mdc-1\d\d$/.test(t[0])) { if (doc) { personalizeV2(doc); fitTitle(doc); } return; }
                 // si può riapplicare a ogni modifica: rimette com'era quello che il ristoratore ha tolto
                 var cfg = BRAND_LOOK[t[0]];
                 if (!doc || !cfg) return;
@@ -1096,7 +1101,44 @@
                   else if (hd.dataset.tg === '\u0000') { if (pp) pp.remove(); }
                   else if (pp) pp.textContent = hd.dataset.tg;
                 }
+                fitTitle(doc);
               }
+              // nome del locale sempre dentro lo schermo dell'anteprima (stessa funzione di dsmenu/assets/v2/fit-title.js)
+              var fitTitle = (function () {
+              function fit(doc) {
+                doc = doc || document;
+                var win = doc.defaultView || window;
+                var h = doc.querySelector('h1.mast-name') || doc.querySelector('header h1') || doc.querySelector('h1');
+                if (!h) return;
+                // niente transizioni sul titolo: altrimenti la misura legge la grandezza vecchia
+                [h].concat([].slice.call(h.querySelectorAll('*'))).forEach(function (e) { e.style.transition = 'none'; });
+                h.style.fontSize = '';
+                var vw = doc.documentElement.clientWidth;
+                if (!vw || !h.getClientRects().length) return;
+                for (var k = 0; k < 4; k++) {
+                  var r = h.getBoundingClientRect();
+                  var avail = Math.min(h.clientWidth || vw, vw - 2 * Math.max(8, r.left));
+                  var max = 0, tw = doc.createTreeWalker(h, 4 /* testo */), n;
+                  while ((n = tw.nextNode())) {
+                    var re = /\S+/g, m;
+                    while ((m = re.exec(n.data))) {
+                      var rg = doc.createRange(); rg.setStart(n, m.index); rg.setEnd(n, m.index + m[0].length);
+                      // una parola spezzata su due righe conta per intero
+                      var rs = rg.getClientRects(), w = 0;
+                      for (var i = 0; i < rs.length; i++) w += rs[i].width;
+                      if (w > max) max = w;
+                    }
+                  }
+                  var fs = parseFloat(win.getComputedStyle(h).fontSize);
+                  var tall = r.height > win.innerHeight * 0.5;
+                  if ((max <= avail + 1 && !tall) || fs <= 26) break;
+                  var f = max > avail + 1 ? (avail / max) * 0.97 : 0.88;
+                  h.style.fontSize = Math.max(26, fs * f) + 'px';
+                }
+              }
+                return fit;
+              })();
+
 
               // telefoni d'esempio (accanto al modulo e sotto ai modelli): il modello vero, rimpicciolito,
               // con logo, copertina e nome aggiornati in tempo reale
@@ -1319,7 +1361,7 @@
               $('bt-see').addEventListener('click', function () {
                 // il modello scelto con il tuo logo e la tua copertina (se non l'hai ancora scelto: Aura, poi scegli tu)
                 var id = selectedTheme();
-                openPreview(THEMES.filter(function (x) { return x[0] === (BRAND_LOOK[id] ? id : 'mdc-016'); })[0], this);
+                openPreview(THEMES.filter(function (x) { return x[0] === (BRAND_LOOK[id] || /^mdc-1\d\d$/.test(id || '') ? id : 'mdc-016'); })[0], this);
               });
               $('bt-logo-x').addEventListener('click', function () { setBrand('logo', null); });
               $('bt-cover-x').addEventListener('click', function () { setBrand('cover', null); });
@@ -1351,7 +1393,7 @@
                 sl.hidden = !(s1 && slug); if (s1 && slug) sl.textContent = '🔗 Your menu will be at dsmenu.it/' + slug + ' (if available)';
                 if ($('live-url')) $('live-url').textContent = 'dsmenu.it/' + (slug || 'your-venue');
                 if ($('live-name')) $('live-name').textContent = name || 'Your venue';
-                var tgk = name + '|' + val('f-tagline'); var tc = $('tg-count'); if (tc) { tc.textContent = $('f-tagline').value.length + '/60'; tc.classList.toggle('full', $('f-tagline').value.length >= 60); }
+                var tgk = name + '|' + val('f-tagline') + '|' + val('f-city'); var tc = $('tg-count'); if (tc) { tc.textContent = $('f-tagline').value.length + '/60'; tc.classList.toggle('full', $('f-tagline').value.length >= 60); }
                 if (typeof refreshLive === 'function' && progress._n !== tgk) { progress._n = tgk; refreshLive(); }
                 if ($('mini-name')) $('mini-name').textContent = name || 'Your venue';
                 if ($('mini-url')) $('mini-url').textContent = 'dsmenu.it/' + (slug || 'your-venue');

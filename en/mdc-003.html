@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex, follow">
 <title>Verde &amp; Arancio · Digital menu template (example) | DS Service</title>
-<meta name="description" content="Fresh bistro: green and orange on cream, light cards and filters for vegetarians, vegans and allergies. Try it on your phone, 30 days free.">
+<meta name="description" content="Fresh bistro: striped green header with orange and lime slices, an orange border and light cards. Try it on your phone, 30 days free.">
 <meta name="theme-color" content="#fbf7ef">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="DS Service">
 <meta property="og:title" content="Verde &amp; Arancio · Digital menu template (example) | DS Service">
-<meta property="og:description" content="Fresh bistro: green and orange on cream, light cards and filters for vegetarians, vegans and allergies. Try it on your phone, 30 days free.">
+<meta property="og:description" content="Fresh bistro: striped green header with orange and lime slices, an orange border and light cards. Try it on your phone, 30 days free.">
 <meta property="og:url" content="https://dsfabio.com/en/mdc-003">
 <meta property="og:image" content="https://dsfabio.com/og-image.png">
 <meta property="og:locale" content="en_GB">
@@ -208,7 +208,7 @@ unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+
 :root{
 --bg:#fbf7ef;--bg-2:#f1eadb;--card:#fff;--ink:#1e2a22;--ink-2:#55635a;--line:#e7e0d1;--line-2:#c9bfaa;
 --accent:#1f6b45;--on-accent:#fff;--acc2:#f08a24;--on-acc2:#1e2a22;
---mast-bg:var(--accent);--mast-ink:#fff;--foot-bg:var(--ink);--foot-ink:var(--bg);
+--mast-bg:repeating-linear-gradient(135deg,rgba(255,255,255,.05) 0 14px,transparent 14px 28px),#1f6b45;--mast-ink:#fffaf0;--foot-bg:var(--ink);--foot-ink:var(--bg);
 --f-display:'DM Serif Display',Georgia,serif;--f-text:'DM Sans',system-ui,-apple-system,"Segoe UI",sans-serif;--f-ui:'DM Sans',system-ui,-apple-system,"Segoe UI",sans-serif;--f-num:'DM Sans',system-ui,-apple-system,"Segoe UI",sans-serif;
 --r-1:4px;--r-2:12px;--r-pill:999px;--card-r:20px;--bar-h:58px;
 color-scheme:light;
@@ -218,8 +218,8 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
 .mast{position:relative;overflow:clip;padding:var(--s-4) var(--gutter) clamp(36px,8vw,72px)}
 .mast>*{position:relative;max-width:calc(var(--wrap) - 2 * var(--gutter));margin-inline:auto}
 .mast-top{display:flex;align-items:center;justify-content:space-between;gap:var(--s-3)}
-.mast-kicker{display:flex;align-items:center;gap:var(--s-3);min-width:0;font:700 .74rem/1.4 var(--f-ui);letter-spacing:.16em;text-transform:uppercase;color:var(--accent)}
-.mast-logo{height:48px;width:auto;max-width:130px;object-fit:contain;border-radius:10px;background:transparent}
+.mast-kicker{display:flex;align-items:center;gap:var(--s-3);min-width:0;font:700 .74rem/1.4 var(--f-ui);letter-spacing:.16em;text-transform:uppercase;color:#ffd7a8}
+.mast-logo{height:48px;width:auto;max-width:130px;object-fit:contain;border-radius:10px;background:#fff}
 .langs{display:flex;align-items:center;gap:4px;font:600 .76rem/1 var(--f-ui);letter-spacing:.06em}
 .langs>svg{width:16px;height:16px;opacity:.7}
 .langs ul{display:flex;gap:2px;list-style:none}
@@ -331,7 +331,8 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
 .picks-bar{background:var(--accent);color:var(--on-accent);font:700 .88rem/1 var(--f-ui);box-shadow:0 14px 34px rgba(0,0,0,.35)}
 .picks-bar-n{background:var(--on-accent);color:var(--accent)}
 .lang-hint{background:var(--card);color:var(--ink);border-color:var(--line-2);font:600 .82rem/1 var(--f-ui)}
-.mast{color:var(--ink)}
+.mast{background:var(--mast-bg);color:var(--mast-ink);border-radius:0 0 var(--mast-r,0) var(--mast-r,0);overflow:hidden}
+.mast .langs a[aria-current]{background:var(--mast-ink);color:var(--mast-bg-solid,var(--accent))}
 .sec-h{display:grid;grid-template-columns:auto 1fr;column-gap:var(--s-3);align-items:center}
 .sec-h>:not(.sec-no){grid-column:2}
 .sec-no{grid-row:1/span 3;display:grid;place-items:center;width:48px;height:48px;border-radius:var(--r-2);background:var(--accent);color:var(--on-accent)!important;font-size:1.1rem!important}
@@ -345,9 +346,14 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
 .dish-add{grid-column:2;grid-row:1/span 3;align-self:start;margin:-6px -6px 0 0}
 .dish-head{grid-template-columns:1fr auto;align-items:baseline}
 .dish-lead{display:none}
-.mast-name .w:nth-child(2){color:#f08a24}
-.mast::after{content:"";position:absolute;right:-70px;top:56px;width:200px;height:200px;border-radius:50%;background:radial-gradient(circle,#f08a24 0 38%,#1f6b45 39% 62%,transparent 63%);opacity:.9}
-.mast>*{z-index:1}
+.mast{--mast-bg-solid:#1f6b45;padding-bottom:clamp(96px,26vw,150px);border-bottom:10px solid #f08a24}
+.mast-name{color:#fffaf0}
+.mast-name .w:nth-child(2){color:#ffb366;font-style:italic}
+.mast-tag{color:#e6f0e9}
+.mast-meta{color:#cfe3d6}
+.mast::after{content:"";position:absolute;right:-50px;bottom:-110px;width:240px;height:240px;border-radius:50%;border:12px solid #fff3df;background:repeating-conic-gradient(from 0deg,#f08a24 0 26deg,#fff3df 26deg 30deg);box-shadow:inset 0 0 0 26px #f6a55a}
+.mast::before{content:"";position:absolute;left:-30px;bottom:-70px;width:150px;height:150px;border-radius:50%;border:10px solid #e9f2e3;background:repeating-conic-gradient(from 10deg,#7fb85a 0 26deg,#e9f2e3 26deg 30deg);opacity:.95}
+.mast>*{position:relative;z-index:1}
 .dish{border:1px solid var(--line);box-shadow:none}
 .tag-veg{color:#1f6b45}
 .demo{background:var(--ink);color:var(--bg);text-align:center;font:500 .7rem/1.4 var(--f-ui);letter-spacing:.06em;padding:8px 12px}

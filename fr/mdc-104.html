@@ -1,0 +1,866 @@
+<!doctype html>
+<html lang="fr" data-site-lang="fr" data-theme="mdc-104">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex, follow">
+<title>Washi · Modèle de menu digital (exemple) | DS Service</title>
+<meta name="description" content="Sushi et cuisine japonaise : papier de riz, encre et un sceau rouge, beaucoup de blanc et des titres verticaux sur grand écran. Menu en quatre langues. Essayez-le sur votre téléphone, 30 jours gratuits.">
+<meta name="theme-color" content="#f6f3ec">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DS Service">
+<meta property="og:title" content="Washi · Modèle de menu digital (exemple) | DS Service">
+<meta property="og:description" content="Sushi et cuisine japonaise : papier de riz, encre et un sceau rouge, beaucoup de blanc et des titres verticaux sur grand écran. Menu en quatre langues. Essayez-le sur votre téléphone, 30 jours gratuits.">
+<meta property="og:url" content="https://dsfabio.com/fr/mdc-104">
+<meta property="og:image" content="https://dsfabio.com/og-image.png">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://dsfabio.com/fr/mdc-104">
+<link rel="alternate" hreflang="it" href="https://dsfabio.com/mdc-104">
+<link rel="alternate" hreflang="en" href="https://dsfabio.com/en/mdc-104">
+<link rel="alternate" hreflang="es" href="https://dsfabio.com/es/mdc-104">
+<link rel="alternate" hreflang="pt" href="https://dsfabio.com/pt/mdc-104">
+<link rel="alternate" hreflang="de" href="https://dsfabio.com/de/mdc-104">
+<link rel="alternate" hreflang="fr" href="https://dsfabio.com/fr/mdc-104">
+<link rel="alternate" hreflang="x-default" href="https://dsfabio.com/mdc-104">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/v2-zenmincho-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/v2-jost.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+:root{
+--bg:#fff;--bg-2:#f4f4f4;--ink:#111;--ink-2:#555;--line:rgba(0,0,0,.14);--accent:#b5381a;--on-accent:#fff;
+--ok:#3f5a26;--warn:#b5381a;
+--f-display:Georgia,serif;--f-text:Georgia,serif;--f-ui:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--f-num:var(--f-ui);
+--s-1:4px;--s-2:8px;--s-3:12px;--s-4:16px;--s-5:24px;--s-6:32px;--s-7:48px;--s-8:72px;
+--wrap:1180px;--gutter:clamp(18px,5vw,48px);--bar-h:56px;
+--r-1:2px;--r-2:6px;--r-pill:999px;
+--ease:cubic-bezier(.2,.7,.1,1);--dur:.45s;
+color-scheme:light;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-padding-top:calc(var(--bar-h) + 12px);hanging-punctuation:first}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.5 var(--f-text);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:clip}
+html.dlg-open body{overflow:hidden}
+img{display:block;max-width:100%;height:auto}
+svg{flex:none}
+h1,h2,h3,p,ul,ol,dl,dd,figure,fieldset{margin:0;padding:0}
+ul[role=list],ol{list-style:none}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;-webkit-tap-highlight-color:transparent}
+a{color:inherit}
+[hidden]{display:none!important}
+abbr[title]{text-decoration:none}
+.sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:var(--r-1)}
+.skip{position:absolute;left:var(--s-3);top:-60px;z-index:1000;background:var(--ink);color:var(--bg);padding:var(--s-3) var(--s-4);font:600 .9rem/1 var(--f-ui);text-decoration:none;border-radius:var(--r-2)}
+.skip:focus{top:var(--s-3)}
+.preview-band{position:sticky;top:0;z-index:60;background:#c2410c;color:#fff;text-align:center;font:600 13px/1.3 var(--f-ui);padding:8px 12px}
+.bar{position:sticky;top:0;z-index:40;display:grid;grid-template-columns:1fr auto;align-items:center;min-height:var(--bar-h)}
+.idx{overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 28px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 28px),transparent)}
+.idx::-webkit-scrollbar{display:none}
+.idx ol{display:flex;gap:var(--s-1);padding:0 28px 0 max(calc(var(--gutter) - var(--s-3)),calc((100vw - var(--wrap)) / 2 + var(--gutter) - var(--s-3)));white-space:nowrap}
+.idx a{display:flex;align-items:baseline;gap:6px;min-height:44px;align-items:center;padding:0 var(--s-3);text-decoration:none}
+.bar-tools{display:flex;gap:2px;padding-right:max(calc(var(--gutter) - 10px),calc((100vw - var(--wrap)) / 2 + var(--gutter) - 10px))}
+.tool{position:relative;display:grid;place-items:center;width:44px;height:44px;border:0;background:none;border-radius:var(--r-pill)}
+.tool svg{width:22px;height:22px}
+.tool-l{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.tool-badge{position:absolute;top:6px;right:4px;min-width:17px;height:17px;padding:0 4px;border-radius:9px;background:var(--accent);color:var(--on-accent);font:700 10px/17px var(--f-ui);text-align:center}
+.q{grid-column:1/-1;display:flex;align-items:center;gap:var(--s-2);padding:0 calc(var(--gutter) - 10px) var(--s-3) var(--gutter)}
+.q>svg{width:18px;height:18px;opacity:.6}
+.q input{flex:1;min-width:0;height:44px;border:0;background:none;font-size:1.05rem;outline:0}
+.q input::-webkit-search-cancel-button{display:none}
+.q-x{display:grid;place-items:center;width:44px;height:44px;border:0;background:none}.q-x svg{width:20px;height:20px}
+.hidden-note{max-width:var(--wrap);margin:var(--s-4) auto 0;padding:0 var(--gutter);font:500 .88rem/1.4 var(--f-ui);color:var(--ink-2)}
+.hidden-note button{border:0;background:none;padding:var(--s-2) 0;text-decoration:underline;text-underline-offset:3px;font-weight:600;color:var(--ink)}
+.empty{max-width:var(--wrap);margin:var(--s-7) auto;padding:0 var(--gutter);color:var(--ink-2)}
+.dish{position:relative}
+.dish-head{display:grid;grid-template-columns:minmax(0,auto) minmax(18px,1fr) auto;align-items:baseline;gap:var(--s-2)}
+.dish-n{min-width:0}
+.dish-open{display:inline;border:0;background:none;padding:0;text-align:left;font:inherit;letter-spacing:inherit;text-transform:inherit}
+.dish-open::after{content:"";position:absolute;inset:0;z-index:0}
+.dish-add{position:relative;z-index:1;display:grid;place-items:center;width:44px;height:44px;border:0;background:none;padding:0}
+.dish-add svg{width:20px;height:20px}
+.dish-add svg+svg,.dish-add[aria-pressed=true] svg:first-child{display:none}
+.dish-add[aria-pressed=true] svg+svg{display:block}
+.dish-meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}
+.al{display:flex;flex-wrap:wrap;gap:2px}
+.al li{display:grid;place-items:center;width:22px;height:22px}
+.al svg{width:18px;height:18px}
+.al-t{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.tag{display:inline-flex;align-items:center;gap:4px}
+.tag svg{width:14px;height:14px}
+.is-so .dish-in{opacity:.5}
+.dish-ph img{width:100%;height:100%;object-fit:cover}
+.sheet{border:0;padding:0;margin:auto auto 0;width:100%;max-width:560px;max-height:min(88vh,860px);background:var(--bg);color:var(--ink);overflow:auto;overscroll-behavior:contain}
+.sheet::backdrop{background:rgba(10,8,6,.5)}
+@media (min-width:700px){.sheet{margin:auto}}
+.sheet-in{padding:var(--s-4) var(--gutter) calc(var(--s-5) + env(safe-area-inset-bottom))}
+.sheet-h{display:flex;align-items:center;justify-content:space-between;gap:var(--s-3);margin-bottom:var(--s-3)}
+.sheet-x{display:grid;place-items:center;width:44px;height:44px;margin-right:-10px;border:0;background:none}.sheet-x svg{width:22px;height:22px}
+.sheet-hint{font:400 .88rem/1.45 var(--f-ui);color:var(--ink-2);margin:var(--s-4) 0}
+.sheet fieldset{border:0;margin:0 0 var(--s-5)}
+.sheet legend{padding:0;margin-bottom:var(--s-3)}
+.f-al,.f-diet{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:var(--s-2)}
+.f-al legend,.f-diet legend{grid-column:1/-1}
+.sheet label{position:relative;display:block}
+.sheet label input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.sheet label span{display:flex;align-items:center;gap:var(--s-2);min-height:48px;padding:var(--s-2) var(--s-3)}
+.sheet label svg{width:20px;height:20px}
+.sheet-f{position:sticky;bottom:calc(-1 * (var(--s-5) + env(safe-area-inset-bottom)));display:flex;gap:var(--s-3);justify-content:flex-end;padding:var(--s-3) 0 0}
+.btn,.btn-ghost{min-height:48px;padding:0 var(--s-5);border-radius:var(--r-pill)}
+.btn{border:0;background:var(--ink);color:var(--bg)}
+.btn-ghost{border:1px solid var(--line);background:none}
+.sd-ph{margin:0 calc(-1 * var(--gutter)) var(--s-4)}
+.sd-ph img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.sd-al{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:var(--s-2)}
+.sd-al li{display:flex;align-items:center;gap:var(--s-2)}
+.sd-al svg{width:22px;height:22px}
+.sd-act{margin-top:var(--s-5)}.sd-act .btn{width:100%}
+.picks li{display:grid;grid-template-columns:1fr auto auto;align-items:center;gap:var(--s-3);padding:var(--s-2) 0;border-bottom:1px solid var(--line)}
+.pk-q{display:flex;align-items:center}
+.pk-q button{width:40px;height:40px;border:1px solid var(--line);background:none;border-radius:var(--r-pill);font-size:1.1rem}
+.pk-q output{min-width:28px;text-align:center;font-variant-numeric:tabular-nums}
+.pk-p{min-width:72px;text-align:right;font-variant-numeric:tabular-nums}
+.picks-total{display:flex;justify-content:space-between;padding:var(--s-3) 0}
+.picks-bar{position:fixed;z-index:50;left:50%;bottom:calc(14px + env(safe-area-inset-bottom));transform:translateX(-50%);display:flex;align-items:center;gap:var(--s-2);min-height:52px;padding:0 var(--s-5);border:0;border-radius:var(--r-pill);background:var(--ink);color:var(--bg);white-space:nowrap}
+.picks-bar svg{width:20px;height:20px}
+.picks-bar-n{min-width:22px;height:22px;border-radius:11px;background:var(--accent);color:var(--on-accent);font-size:.75rem;line-height:22px;text-align:center}
+.picks-bar.bump{animation:bump .4s var(--ease)}
+@keyframes bump{40%{transform:translateX(-50%) scale(1.06)}}
+.lang-hint{position:fixed;z-index:55;left:50%;bottom:calc(14px + env(safe-area-inset-bottom));transform:translateX(-50%);display:flex;align-items:center;gap:var(--s-1);padding:4px 4px 4px var(--s-4);background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:var(--r-pill);box-shadow:0 10px 30px rgba(0,0,0,.16);font:500 .9rem/1 var(--f-ui);white-space:nowrap}
+.lang-hint a{padding:var(--s-3) 0;font-weight:600}
+.lang-hint button{width:40px;height:40px;border:0;background:none;font-size:1.3rem}
+.picks-bar:not([hidden])~.lang-hint{bottom:calc(78px + env(safe-area-inset-bottom))}
+.foot-act,.foot-soc{display:flex;flex-wrap:wrap;gap:var(--s-2)}
+.act{display:inline-flex;align-items:center;gap:var(--s-2);min-height:44px;text-decoration:none}
+.act svg{width:18px;height:18px}
+.foot-soc a{display:grid;place-items:center;width:44px;height:44px}.foot-soc svg{width:20px;height:20px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+@media print{.bar,.picks-bar,.lang-hint,.dish-add,dialog,.skip,.langs{display:none!important}.dish{break-inside:avoid}}
+@font-face{font-family:"Zen Mincho V2";src:url(/assets/fonts/v2-zenmincho-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Zen Mincho V2";src:url(/assets/fonts/v2-zenmincho-700.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Jost V2";src:url(/assets/fonts/v2-jost.woff2) format("woff2");font-weight:300 600;font-display:swap}
+:root{
+--bg:#f6f3ec;--bg-2:#ebe6da;--ink:#16130f;--ink-2:#5b544a;--line:rgba(22,19,15,.13);--line-2:rgba(22,19,15,.36);
+--accent:#c4342a;--on-accent:#fbf8f2;
+--f-display:"Zen Mincho V2","Hiragino Mincho ProN","Yu Mincho",Georgia,serif;--f-text:"Jost V2",system-ui,sans-serif;--f-ui:"Jost V2",system-ui,sans-serif;--f-num:"Jost V2",system-ui,sans-serif;
+--r-1:0;--r-2:0;--r-pill:999px;--bar-h:56px;--wrap:1120px;
+}
+body{font:300 1rem/1.6 var(--f-text);letter-spacing:.01em;
+background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.012 .5' numOctaves='2' seed='4'/%3E%3CfeColorMatrix values='0 0 0 0 .3 0 0 0 0 .26 0 0 0 0 .2 0 0 0 .06 0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23f)'/%3E%3C/svg%3E")}
+::selection{background:var(--accent);color:var(--on-accent)}
+.mast{max-width:var(--wrap);margin:0 auto;padding:var(--s-5) var(--gutter) clamp(48px,10vw,96px)}
+.mast-top{display:flex;align-items:center;justify-content:space-between;gap:var(--s-3)}
+.mast-kicker{display:flex;align-items:center;gap:var(--s-3);font:400 .74rem/1.4 var(--f-ui);letter-spacing:.26em;text-transform:uppercase;color:var(--ink-2)}
+.mast-logo{height:38px;width:auto;max-width:100px;object-fit:contain;mix-blend-mode:multiply}
+.langs{display:flex;align-items:center;font:400 .74rem/1 var(--f-ui);letter-spacing:.14em;color:var(--ink-2)}
+.langs>svg{width:15px;height:15px;margin-right:4px}
+.langs ul{display:flex;list-style:none}
+.langs a{display:grid;place-items:center;min-width:34px;min-height:44px;text-decoration:none}
+.langs a[aria-current]{color:var(--accent);font-weight:500}
+.mast-name{position:relative;margin-top:clamp(48px,14vw,120px);padding-left:clamp(0px,3vw,24px);font:400 clamp(2.8rem,12vw,8rem)/1.08 var(--f-display);letter-spacing:.05em}
+.mast-name .w{display:inline-block}
+.mast-name::after{content:"";display:inline-block;width:.42em;height:.42em;margin-left:.3em;vertical-align:.12em;background:var(--accent);box-shadow:inset 0 0 0 .05em var(--accent),inset 0 0 0 .08em var(--on-accent)}
+.mast-rule{height:1px;margin-top:var(--s-5);background:var(--line-2);width:min(240px,40%)}
+.mast-tag{max-width:30ch;margin-top:var(--s-4);font:300 clamp(1.05rem,3.4vw,1.3rem)/1.6 var(--f-text);color:var(--ink)}
+.mast-meta{margin-top:var(--s-3);font:400 .72rem/1.5 var(--f-ui);letter-spacing:.2em;text-transform:uppercase;color:var(--ink-2)}
+.mast-cover{margin-top:var(--s-6)}
+.mast-cover img{width:100%;aspect-ratio:21/9;object-fit:cover}
+@media (min-width:900px){.mast{display:grid;grid-template-columns:1fr 1fr;column-gap:var(--s-7);align-items:end}.mast-top,.mast-name,.mast-cover{grid-column:1/-1}.mast-meta{text-align:right}}
+@media (prefers-reduced-motion:no-preference){
+.mast-name .w{animation:ink 1.4s var(--ease) both;animation-delay:calc(var(--i) * 180ms)}
+.mast-name::after{animation:stamp .5s cubic-bezier(.3,1.6,.4,1) 1s both}
+}
+@keyframes ink{from{opacity:0;filter:blur(6px)}}
+@keyframes stamp{from{opacity:0;transform:scale(1.8) rotate(-12deg)}}
+.bar{background:rgba(246,243,236,.94);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-bottom:1px solid var(--line-2)}
+.idx a{position:relative;font:400 .82rem/1 var(--f-ui);letter-spacing:.16em;text-transform:uppercase;color:var(--ink-2)}
+.idx .n{display:none}
+.idx a[aria-current]{color:var(--ink)}
+.idx a[aria-current]::before{content:"";width:6px;height:6px;margin-right:8px;background:var(--accent)}
+.idx a.is-now::after{content:"";width:5px;height:5px;border-radius:50%;margin-left:6px;border:1px solid var(--accent)}
+.tool:hover,.tool[aria-expanded=true]{color:var(--accent)}
+.tool-badge{background:var(--accent)}
+.q input{font:300 1.1rem/1 var(--f-text)}
+.note{max-width:var(--wrap);margin:var(--s-6) auto 0;padding:0 var(--gutter)}
+.note p{max-width:56ch;padding:var(--s-3) 0;border-top:1px solid var(--line-2);border-bottom:1px solid var(--line-2);font:300 1rem/1.6 var(--f-text)}
+.note b{font-weight:500}
+.sec{max-width:var(--wrap);margin:clamp(64px,12vw,128px) auto 0;padding:0 var(--gutter)}
+.sec-h{display:grid;grid-template-columns:auto 1fr;column-gap:var(--s-4);align-items:center;margin-bottom:var(--s-5)}
+.sec-h>:not(.sec-no){grid-column:2}
+.sec-no{grid-row:1/span 3;align-self:start;display:grid;place-items:center;width:42px;height:42px;background:var(--accent);color:var(--on-accent);font:400 .95rem/1 var(--f-display);box-shadow:inset 0 0 0 3px var(--accent),inset 0 0 0 4px var(--on-accent)}
+.sec-h h2{font:400 clamp(1.9rem,7vw,2.6rem)/1.15 var(--f-display);letter-spacing:.08em}
+.sec-sub{margin-top:var(--s-1);font:300 .98rem/1.5 var(--f-text);color:var(--ink-2)}
+.sec-meta{display:flex;flex-wrap:wrap;gap:var(--s-2) var(--s-4);margin-top:var(--s-2);font:400 .68rem/1 var(--f-ui);letter-spacing:.22em;text-transform:uppercase;color:var(--ink-2)}
+.sec-hours{display:inline-flex;align-items:center;gap:5px}.sec-hours svg{width:13px;height:13px}
+.sec-now{color:var(--accent)}
+@media (min-width:820px){
+.sec{display:grid;grid-template-columns:88px 1fr;column-gap:clamp(32px,5vw,72px)}
+.sec-h{display:contents}
+.sec-no{grid-column:1;grid-row:1;justify-self:center}
+.sec .sec-h>h2{grid-column:1;grid-row:2/span 3;justify-self:center;align-self:start;margin-top:var(--s-4);writing-mode:vertical-rl;font-size:clamp(2.2rem,3.6vw,3rem);letter-spacing:.32em;position:sticky;top:calc(var(--bar-h) + 24px)}
+.sec-sub{grid-column:2;grid-row:1;align-self:center;margin:0}
+.sec-meta{grid-column:2;grid-row:2;margin:var(--s-2) 0 var(--s-4)}
+.sec>.dishes{grid-column:2;grid-row:3}
+.sec:not(:has(.sec-sub)) .sec-meta{grid-row:1;align-self:center;margin:0}
+.sec:not(:has(.sec-sub))>.dishes{grid-row:2/span 2;margin-top:var(--s-4)}
+}
+.dishes{display:grid;column-gap:clamp(32px,5vw,64px);border-top:1px solid var(--ink)}
+@media (min-width:1100px){.dishes{grid-template-columns:1fr 1fr}}
+.dish{border-bottom:1px solid var(--line)}
+.dish-in{display:grid;grid-template-columns:1fr 44px;column-gap:var(--s-2);padding:var(--s-5) 0}
+.dish-head,.dish-d,.dish-meta{grid-column:1}
+.dish-add{grid-column:2;grid-row:1/span 3;align-self:start;margin-top:-10px}
+.has-ph .dish-in{grid-template-columns:clamp(64px,18vw,96px) 1fr 44px;column-gap:var(--s-4)}
+.has-ph .dish-head,.has-ph .dish-d,.has-ph .dish-meta{grid-column:2}.has-ph .dish-add{grid-column:3}
+.dish-ph{grid-column:1;grid-row:1/span 3;align-self:start;aspect-ratio:1;overflow:hidden}
+.dish-n{font:400 1.18rem/1.3 var(--f-display);letter-spacing:.04em}
+.dish-lead{align-self:end;margin-bottom:.4em;border-bottom:1px dotted var(--line-2)}
+.dish-p{font:400 1rem/1 var(--f-num);letter-spacing:.06em;font-variant-numeric:tabular-nums}
+.dish-d{margin-top:4px;max-width:46ch;font:300 .95rem/1.55 var(--f-text);color:var(--ink-2)}
+.dish-meta{margin-top:var(--s-2);gap:6px 12px}
+.al{color:var(--ink-2)}
+.al li{width:auto;height:auto;display:inline}
+.al .al-t{position:static;width:auto;height:auto;overflow:visible;clip-path:none;font:400 .62rem/1.7 var(--f-ui);letter-spacing:.16em;text-transform:uppercase}
+.al li:not(:last-child)::after{content:"\00a0/\00a0";font:300 .62rem var(--f-ui);opacity:.6}
+.flag,.tag{font:400 .64rem/1 var(--f-ui);letter-spacing:.16em;text-transform:uppercase}
+.flag{padding:4px 7px;color:var(--accent);box-shadow:inset 0 0 0 1px currentColor}
+.f-consigliato{background:var(--accent);color:var(--on-accent);box-shadow:none}.f-esaurito{color:var(--ink-2)}.f-stagione{color:#3f5f3a}
+.tag-veg{color:#3f5f3a}.tag-hot{color:var(--accent)}.tag-lb{color:var(--ink-2)}
+.is-so .dish-in{opacity:.5}.is-so .dish-p{text-decoration:line-through}
+.dish-add::before{content:"";position:absolute;inset:9px;border:1px solid var(--line-2);border-radius:50%;transition:background .25s,border-color .25s}
+.dish-add svg{position:relative;width:14px;height:14px}
+.dish-add:hover::before{border-color:var(--ink)}
+.dish-add[aria-pressed=true]{color:var(--on-accent)}.dish-add[aria-pressed=true]::before{background:var(--accent);border-color:var(--accent);border-radius:0}
+.is-picked .dish-n{color:var(--accent)}
+.dish-open{text-decoration:none}
+.dish:hover .dish-open{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}
+@supports (animation-timeline:view()){@media (prefers-reduced-motion:no-preference){.dish-in{animation:fade linear both;animation-timeline:view();animation-range:entry 0% entry 60%}}}
+@keyframes fade{from{opacity:0}}
+.tasting{max-width:calc(var(--wrap) - 2 * var(--gutter));margin:clamp(64px,12vw,128px) var(--gutter) 0;padding:clamp(28px,6vw,56px);background:var(--ink);color:var(--bg)}
+@media (min-width:1200px){.tasting{margin-inline:auto}}
+.tasting-k{font:400 .68rem/1 var(--f-ui);letter-spacing:.26em;text-transform:uppercase;color:#e3887f}
+.tasting h2{margin-top:var(--s-3);font:400 clamp(1.8rem,6vw,2.6rem)/1.2 var(--f-display);letter-spacing:.06em}
+.tasting ol{margin-top:var(--s-4)}.tasting li{padding:var(--s-2) 0;border-top:1px solid rgba(246,243,236,.18);font:300 1.05rem/1.4 var(--f-text)}
+.tasting-p{margin-top:var(--s-4);font:400 1.4rem/1 var(--f-num);letter-spacing:.06em}.tasting-p span{font-size:.9rem;opacity:.7}
+.tasting-n{margin-top:var(--s-2);opacity:.75}
+.hidden-note{font:400 .76rem/1.4 var(--f-ui);letter-spacing:.06em}
+.empty{font:300 1.1rem/1.5 var(--f-text)}
+.foot{margin-top:clamp(80px,14vw,160px);background:var(--ink);color:var(--bg);padding:clamp(48px,9vw,96px) 0 calc(96px + env(safe-area-inset-bottom))}
+.foot-in{max-width:var(--wrap);margin:0 auto;padding:0 var(--gutter)}
+.foot-name{font:400 clamp(2.2rem,9vw,4.4rem)/1.15 var(--f-display);letter-spacing:.06em}
+.foot-name::after{content:"";display:inline-block;width:.4em;height:.4em;margin-left:.3em;vertical-align:.1em;background:var(--accent)}
+.foot-info{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:var(--s-4) var(--s-6);margin-top:var(--s-6)}
+.foot-info dt{font:400 .64rem/1 var(--f-ui);letter-spacing:.26em;text-transform:uppercase;color:#b2a998;margin-bottom:6px}
+.foot-info dt svg{width:14px;height:14px}
+.foot-info dd{font:300 1.05rem/1.5 var(--f-text)}
+.foot-info a{text-decoration-color:rgba(246,243,236,.35);text-underline-offset:4px}
+.foot-act{margin-top:var(--s-6)}
+.act{padding:0 var(--s-4);border:1px solid rgba(246,243,236,.4);font:400 .72rem/1 var(--f-ui);letter-spacing:.18em;text-transform:uppercase}
+.act:hover{background:var(--bg);color:var(--ink)}
+.foot-soc{margin-top:var(--s-3);margin-left:-10px}
+.foot-al{max-width:70ch;margin-top:var(--s-6);padding-top:var(--s-4);border-top:1px solid rgba(246,243,236,.18);font:300 .9rem/1.6 var(--f-text);color:#d6cfc2}
+.foot-by{margin-top:var(--s-4);font:300 .74rem/1.5 var(--f-ui);letter-spacing:.06em;color:#b2a998}
+.foot-by a{color:var(--bg)}
+.foot :focus-visible{outline-color:var(--bg)}
+.sheet{background:var(--bg);border-top:1px solid var(--ink)}
+@media (min-width:700px){.sheet{border:1px solid var(--ink)}}
+.sheet::backdrop{background:rgba(22,19,15,.45)}
+@media (prefers-reduced-motion:no-preference){.sheet[open]{animation:slide .45s var(--ease)}}
+@keyframes slide{from{opacity:0;transform:translateY(20px)}}
+.sheet-h h2{font:400 1.8rem/1.2 var(--f-display);letter-spacing:.06em}
+.sheet-hint{font:300 .95rem/1.55 var(--f-text)}
+.sheet legend{font:400 .66rem/1 var(--f-ui);letter-spacing:.24em;text-transform:uppercase;color:var(--ink-2)}
+.sheet label span{border:1px solid var(--line-2);font:300 1rem/1.2 var(--f-text)}
+.sheet label input:checked+span{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.f-al label input:checked+span{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.sheet label input:focus-visible+span{outline:2px solid var(--accent);outline-offset:2px}
+.sheet-f{background:var(--bg);border-top:1px solid var(--line)}
+.btn,.btn-ghost{font:400 .74rem/1 var(--f-ui);letter-spacing:.18em;text-transform:uppercase}
+.btn{background:var(--ink);color:var(--bg)}.btn:hover{background:var(--accent)}
+.btn-ghost{border-color:var(--line-2)}
+.sd-k0{font:400 .66rem/1 var(--f-ui);letter-spacing:.26em;text-transform:uppercase;color:var(--accent)}
+.sd-n{font:400 clamp(1.8rem,7vw,2.4rem)/1.2 var(--f-display);letter-spacing:.05em}
+.sd-p{margin-top:var(--s-2);font:400 1.15rem/1 var(--f-num);letter-spacing:.06em}
+.sd-d{margin-top:var(--s-3);font:300 1.05rem/1.55 var(--f-text);color:var(--ink-2)}
+.sd-tags{display:flex;flex-wrap:wrap;gap:8px 12px;margin-top:var(--s-3)}
+.sd-k{margin-top:var(--s-5);padding-top:var(--s-3);border-top:1px solid var(--ink);font:400 .66rem/1 var(--f-ui);letter-spacing:.24em;text-transform:uppercase}
+.sd-al{margin-top:var(--s-3)}.sd-al li{font:300 1rem/1.3 var(--f-text)}.sd-none{margin-top:var(--s-3);color:var(--ink-2)}
+.pk-n{font:400 1.05rem/1.3 var(--f-display);letter-spacing:.04em}
+.picks-total{border-top:1px solid var(--ink);font:400 .7rem/1 var(--f-ui);letter-spacing:.2em;text-transform:uppercase}.picks-total strong{font:400 1.2rem/1 var(--f-num)}
+.picks-bar{background:var(--ink);color:var(--bg);border-radius:0;font:400 .74rem/1 var(--f-ui);letter-spacing:.18em;text-transform:uppercase}
+.picks-bar-n{background:var(--accent);border-radius:0}
+.lang-hint{border-radius:0;border-color:var(--ink);font:400 .8rem/1 var(--f-ui)}
+.demo{background:var(--ink);color:var(--bg);text-align:center;font:500 .7rem/1.4 var(--f-ui);letter-spacing:.06em;padding:8px 12px}
+</style>
+</head>
+<body>
+<div class="demo">MODÈLE DE DÉMONSTRATION · plats, prix et informations sont fictifs</div>
+<a class="skip" href="#menu">Aller au menu</a>
+
+<header class="mast">
+  <div class="mast-top">
+    <p class="mast-kicker">Sushi et cuisine japonaise</p>
+    <nav class="langs" aria-label="Langue"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.4 2.4 3.4 5.2 3.4 8.5s-1 6.1-3.4 8.5c-2.4-2.4-3.4-5.2-3.4-8.5s1-6.1 3.4-8.5z"/></svg><ul><li><a href="/mdc-104" hreflang="it" lang="it" data-lang="it"><abbr title="Italiano">IT</abbr></a></li><li><a href="/fr/mdc-104" hreflang="fr" lang="fr" data-lang="fr" aria-current="true"><abbr title="Français">FR</abbr></a></li><li><a href="/en/mdc-104" hreflang="en" lang="en" data-lang="en"><abbr title="English">EN</abbr></a></li><li><a href="/es/mdc-104" hreflang="es" lang="es" data-lang="es"><abbr title="Español">ES</abbr></a></li></ul></nav>
+  </div>
+  <h1 class="mast-name" aria-label="Hanami"><span aria-hidden="true"><span class="w" style="--i:0">Hanami</span></span></h1>
+  <div class="mast-rule" aria-hidden="true"></div>
+  <p class="mast-tag">Poisson choisi chaque matin, riz assaisonné à la minute.</p>
+  <p class="mast-meta">Torino<span aria-hidden="true"> · </span>Mar–Dim 12h–14h30 · 19h–23h</p>
+  
+</header>
+<div class="bar" data-bar>
+  <nav class="idx" aria-label="Sections du menu"><ol><li><a href="#s-nigiri"><span class="n" aria-hidden="true">01</span>Nigiri</a></li><li><a href="#s-maki"><span class="n" aria-hidden="true">02</span>Uramaki</a></li><li><a href="#s-sashimi"><span class="n" aria-hidden="true">03</span>Sashimi</a></li><li><a href="#s-caldi"><span class="n" aria-hidden="true">04</span>Plats chauds</a></li></ol></nav>
+  <div class="bar-tools">
+    <button type="button" class="tool" data-search-toggle aria-expanded="false" aria-controls="q-box"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5.5 5.5"/></svg><span class="tool-l">Chercher</span></button>
+    <button type="button" class="tool" data-filters-open aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M7 12h10M10 18h4"/></svg><span class="tool-l">Besoins</span><span class="tool-badge" data-filter-count hidden></span></button>
+  </div>
+  <div class="q" id="q-box" hidden>
+    <label class="sr" for="q">Chercher dans le menu</label>
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5.5 5.5"/></svg><input id="q" type="search" placeholder="Un plat ou un ingrédient…" autocomplete="off" enterkeyhint="search" spellcheck="false">
+    <button type="button" class="q-x" data-search-close aria-label="Fermer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  </div>
+</div>
+<p class="hidden-note" data-hidden-note hidden><span data-hidden-text></span> <button type="button" data-show-all>Tout afficher</button></p>
+<main id="menu" tabindex="-1">
+
+<section class="sec" id="s-nigiri" aria-labelledby="s-nigiri-t">
+  <header class="sec-h">
+    <p class="sec-no" aria-hidden="true">01</p>
+    <h2 id="s-nigiri-t">Nigiri</h2>
+    <p class="sec-sub">Deux pièces par portion</p>
+    <p class="sec-meta"><span>4 propositions</span></p>
+  </header>
+  <ul class="dishes" role="list">
+<li class="dish" id="d-s-nigiri-n1" data-al="pesce" data-p="5" data-q="sake saumon sake salmone poisson">
+  <article class="dish-in" aria-labelledby="d-s-nigiri-n1-n">
+    
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-nigiri-n1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Sake</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="5">5,00 €</data></p>
+    </div>
+    <p class="dish-d">Saumon</p>
+    <div class="dish-meta"><ul class="al" aria-label="Allergènes: Poisson"><li title="Poisson"><span class="al-t">Poisson</span></li></ul></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Sake"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
+  </article>
+</li>
+<li class="dish" id="d-s-nigiri-n2" data-al="pesce" data-p="6" data-q="maguro thon maguro tonno poisson">
+  <article class="dish-in" aria-labelledby="d-s-nigiri-n2-n">
+    
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-nigiri-n2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Maguro</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="6">6,00 €</data></p>
+    </div>
+    <p class="dish-d">Thon</p>
+    <div class="dish-meta"><ul class="al" aria-label="Allergènes: Poisson"><li title="Poisson"><span class="al-t">Poisson</span></li></ul></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Maguro"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
+  </article>
+</li>
+<li class="dish" id="d-s-nigiri-n3" data-al="crostacei" data-p="5" data-q="ebi crevette cuite ebi gambero cotto crustaces">
+  <article class="dish-in" aria-labelledby="d-s-nigiri-n3-n">
+    
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-nigiri-n3-n"><button type="button" class="dish-open" aria-haspopup="dialog">Ebi</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="5">5,00 €</data></p>
+    </div>
+    <p class="dish-d">Crevette cuite</p>
+    <div class="dish-meta"><ul class="al" aria-label="Allergènes: Crustacés"><li title="Crustacés"><span class="al-t">Crustacés</span></li></ul></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Ebi"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
+  </article>
+</li>
+<li class="dish" id="d-s-nigiri-n4" data-al="pesce soia glutine" data-p="7" data-q="unagi anguille laquee, sauce kabayaki unagi anguilla laccata, salsa kabayaki poisson soja gluten">
+  <article class="dish-in" aria-labelledby="d-s-nigiri-n4-n">
+    
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-nigiri-n4-n"><button type="button" class="dish-open" aria-haspopup="dialog">Unagi</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="7">7,00 €</data></p>
+    </div>
+    <p class="dish-d">Anguille laquée, sauce kabayaki</p>
+    <div class="dish-meta"><span class="flag f-consigliato">Conseillé</span><ul class="al" aria-label="Allergènes: Poisson, Soja, Gluten"><li title="Poisson"><span class="al-t">Poisson</span></li><li title="Soja"><span class="al-t">Soja</span></li><li title="Gluten"><span class="al-t">Gluten</span></li></ul></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Unagi"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
+  </article>
+</li>
+  </ul>
+</section>
+<section class="sec" id="s-maki" aria-labelledby="s-maki-t">
+  <header class="sec-h">
+    <p class="sec-no" aria-hidden="true">02</p>
+    <h2 id="s-maki-t">Uramaki</h2>
+    <p class="sec-sub">Huit pièces</p>
+    <p class="sec-meta"><span>3 propositions</span></p>
+  </header>
+  <ul class="dishes" role="list">
+<li class="dish" id="d-s-maki-u1" data-al="crostacei sesamo uova" data-p="10" data-q="california crabe, avocat, concombre, sesame california granchio, avocado, cetriolo, sesamo crustaces sesame œufs">
+  <article class="dish-in" aria-labelledby="d-s-maki-u1-n">
+    
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-maki-u1-n"><button type="button" class="dish-open" aria-haspopup="dialog">California</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="10">10,00 €</data></p>
+    </div>
+    <p class="dish-d">Crabe, avocat, concombre, sésame</p>
+    <div class="dish-meta"><ul class="al" aria-label="Allergènes: Crustacés, Sésame, Œufs"><li title="Crustacés"><span class="al-t">Crustacés</span></li><li title="Sésame"><span class="al-t">Sésame</span></li><li title="Œufs"><span class="al-t">Œufs</span></li></ul></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: California"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
+  </article>
+</li>
+<li class="dish" id="d-s-maki-u2" data-al="crostacei glutine uova" data-hot data-p="12" data-q="ebiten crevette tempura, mayonnaise epicee ebiten gambero in tempura, maionese piccante crustaces gluten œufs">
+  <article class="dish-in" aria-labelledby="d-s-maki-u2-n">
+    
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-maki-u2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Ebiten</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="12">12,00 €</data></p>
+    </div>
+    <p class="dish-d">Crevette tempura, mayonnaise épicée</p>
+    <div class="dish-meta"><span class="tag tag-hot"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6.5c-1.6 0-2.6 1.2-3 3-1 4.6-3.6 8-8 9.5 6 1.6 12.6-1 14-7 .6-3-.8-5.5-3-5.5z"/><path d="M15 6.5c0-1.6.8-3 2.5-3.5"/></svg>Piquant</span><ul class="al" aria-label="Allergènes: Crustacés, Gluten, Œufs"><li title="Crustacés"><span class="al-t">Crustacés</span></li><li title="Gluten"><span class="al-t">Gluten</span></li><li title="Œufs"><span class="al-t">Œufs</span></li></ul></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Ebiten"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
+  </article>
+</li>
+<li class="dish" id="d-s-maki-u3" data-al="sesamo" data-diet="vegan" data-p="9" data-q="yasai avocat, concombre, mangue, sesame yasai avocado, cetriolo, mango, sesamo sesame">
+  <article class="dish-in" aria-labelledby="d-s-maki-u3-n">
+    
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-maki-u3-n"><button type="button" class="dish-open" aria-haspopup="dialog">Yasai</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="9">9,00 €</data></p>
+    </div>
+    <p class="dish-d">Avocat, concombre, mangue, sésame</p>
+    <div class="dish-meta"><span class="tag tag-veg"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C5 10 10 5 20 4c-.5 9.5-5.5 15-15 15z"/><path d="M5 19c3-4 6-7 10-9.5"/></svg>Végan</span><ul class="al" aria-label="Allergènes: Sésame"><li title="Sésame"><span class="al-t">Sésame</span></li></ul></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Yasai"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
+  </article>
+</li>
+  </ul>
+</section>
+<section class="sec" id="s-sashimi" aria-labelledby="s-sashimi-t">
+  <header class="sec-h">
+    <p class="sec-no" aria-hidden="true">03</p>
+    <h2 id="s-sashimi-t">Sashimi</h2>
+    <p class="sec-sub">Tranché à la minute</p>
+    <p class="sec-meta"><span>2 propositions</span></p>
+  </header>
+  <ul class="dishes" role="list">
+<li class="dish" id="d-s-sashimi-h1" data-al="pesce" data-p="18" data-q="sashimi mixte douze tranches : saumon, thon, seriole sashimi misto dodici fette: salmone, tonno, ricciola poisson">
+  <article class="dish-in" aria-labelledby="d-s-sashimi-h1-n">
+    
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-sashimi-h1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Sashimi mixte</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="18">18,00 €</data></p>
+    </div>
+    <p class="dish-d">Douze tranches : saumon, thon, sériole</p>
+    <div class="dish-meta"><ul class="al" aria-label="Allergènes: Poisson"><li title="Poisson"><span class="al-t">Poisson</span></li></ul></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Sashimi mixte"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
+  </article>
+</li>
+<li class="dish" id="d-s-sashimi-h2" data-al="pesce soia glutine" data-p="14" data-q="seriole et yuzu six tranches, ponzu, piment frais ricciola e yuzu sei fette, ponzu, peperoncino fresco poisson soja gluten">
+  <article class="dish-in" aria-labelledby="d-s-sashimi-h2-n">
+    
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-sashimi-h2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Sériole et yuzu</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="14">14,00 €</data></p>
+    </div>
+    <p class="dish-d">Six tranches, ponzu, piment frais</p>
+    <div class="dish-meta"><span class="flag f-stagione">De saison</span><ul class="al" aria-label="Allergènes: Poisson, Soja, Gluten"><li title="Poisson"><span class="al-t">Poisson</span></li><li title="Soja"><span class="al-t">Soja</span></li><li title="Gluten"><span class="al-t">Gluten</span></li></ul></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Sériole et yuzu"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
+  </article>
+</li>
+  </ul>
+</section>
+<section class="sec" id="s-caldi" aria-labelledby="s-caldi-t">
+  <header class="sec-h">
+    <p class="sec-no" aria-hidden="true">04</p>
+    <h2 id="s-caldi-t">Plats chauds</h2>
+    
+    <p class="sec-meta"><span>3 propositions</span></p>
+  </header>
+  <ul class="dishes" role="list">
+<li class="dish" id="d-s-caldi-w1" data-al="glutine uova soia sesamo" data-p="15" data-q="ramen tonkotsu bouillon de porc, chashu, œuf marine ramen tonkotsu brodo di maiale, chashu, uovo marinato gluten œufs soja sesame">
+  <article class="dish-in" aria-labelledby="d-s-caldi-w1-n">
+    
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-caldi-w1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Ramen tonkotsu</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="15">15,00 €</data></p>
+    </div>
+    <p class="dish-d">Bouillon de porc, chashu, œuf mariné</p>
+    <div class="dish-meta"><span class="flag f-consigliato">Conseillé</span><ul class="al" aria-label="Allergènes: Gluten, Œufs, Soja, Sésame"><li title="Gluten"><span class="al-t">Gluten</span></li><li title="Œufs"><span class="al-t">Œufs</span></li><li title="Soja"><span class="al-t">Soja</span></li><li title="Sésame"><span class="al-t">Sésame</span></li></ul></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Ramen tonkotsu"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
+  </article>
+</li>
+<li class="dish" id="d-s-caldi-w2" data-al="glutine soia" data-p="8" data-q="gyoza six raviolis grilles, porc et chou gyoza sei ravioli alla piastra, maiale e verza gluten soja">
+  <article class="dish-in" aria-labelledby="d-s-caldi-w2-n">
+    
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-caldi-w2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Gyoza</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="8">8,00 €</data></p>
+    </div>
+    <p class="dish-d">Six raviolis grillés, porc et chou</p>
+    <div class="dish-meta"><ul class="al" aria-label="Allergènes: Gluten, Soja"><li title="Gluten"><span class="al-t">Gluten</span></li><li title="Soja"><span class="al-t">Soja</span></li></ul></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Gyoza"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
+  </article>
+</li>
+<li class="dish" id="d-s-caldi-w3" data-al="soia" data-diet="vegan" data-p="5" data-q="edamame sel marin edamame sale marino soja">
+  <article class="dish-in" aria-labelledby="d-s-caldi-w3-n">
+    
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-caldi-w3-n"><button type="button" class="dish-open" aria-haspopup="dialog">Edamame</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="5">5,00 €</data></p>
+    </div>
+    <p class="dish-d">Sel marin</p>
+    <div class="dish-meta"><span class="tag tag-veg"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C5 10 10 5 20 4c-.5 9.5-5.5 15-15 15z"/><path d="M5 19c3-4 6-7 10-9.5"/></svg>Végan</span><ul class="al" aria-label="Allergènes: Soja"><li title="Soja"><span class="al-t">Soja</span></li></ul></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Edamame"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
+  </article>
+</li>
+  </ul>
+</section>
+<p class="empty" data-empty hidden>Aucun plat ne correspond. Retirez un filtre ou demandez au personnel.</p>
+</main>
+<footer class="foot">
+  <div class="foot-in">
+    <p class="foot-name">Hanami</p>
+    <dl class="foot-info"><div><dt>Nous trouver</dt><dd>Via Po 21, Torino</dd></div><div><dt>Tél.</dt><dd><a href="tel:+390000000000">+39 000 000 0000</a></dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></dt><dd>Mar–Dim 12h–14h30 · 19h–23h</dd></div></dl>
+    <nav class="foot-act" aria-label="Contacts"><a class="act" href="tel:+390000000000"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6.6 3.5 9 4l1.2 4-2 1.6a12 12 0 0 0 6.2 6.2l1.6-2 4 1.2.5 2.4c-.2 1.8-1.7 3.1-3.5 3A16 16 0 0 1 3.6 7c-.1-1.8 1.2-3.3 3-3.5z"/></svg><span>Appeler</span></a><a class="act" href="https://maps.google.com/?q=Via%20Po%2021%2C%20Torino" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6.5-6.1-6.5-11.2a6.5 6.5 0 0 1 13 0C18.5 14.9 12 21 12 21z"/><circle cx="12" cy="9.8" r="2.3"/></svg><span>Nous trouver</span></a><a class="act" href="https://example.com" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.2 4.2 0 0 0 6 0l3-3a4.2 4.2 0 0 0-6-6l-1 1"/><path d="M14 10a4.2 4.2 0 0 0-6 0l-3 3a4.2 4.2 0 0 0 6 6l1-1"/></svg><span>Site web</span></a></nav>
+    <nav class="foot-soc" aria-label="Suivez-nous"><a href="https://instagram.com/example" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></svg></a></nav>
+    <p class="foot-al" role="note">Allergènes (Règl. UE 1169/2011) : les allergènes sont indiqués pour chaque plat. En cas d’allergies ou d’intolérances alimentaires, demandez toujours au personnel avant de commander : les plats peuvent contenir des traces d’autres allergènes par contamination lors de la préparation.</p>
+    <p class="foot-by">Menu digital by <a href="https://dsmenu.it/fr?utm_source=dsmenu&amp;utm_medium=menu&amp;utm_campaign=mdc-104" target="_blank" rel="noopener">DS Service</a> · <a href="https://dsmenu.it/fr?utm_source=dsmenu&amp;utm_medium=menu&amp;utm_campaign=mdc-104" target="_blank" rel="noopener">Vous le voulez pour votre établissement ?</a> · <a href="https://dsfabio.com/fr/privacy#menu" target="_blank" rel="noopener">Confidentialité</a></p>
+  </div>
+</footer>
+<dialog class="sheet" id="filters" aria-labelledby="filters-t">
+  <form method="dialog" class="sheet-in">
+    <header class="sheet-h"><h2 id="filters-t">Vos besoins</h2><button type="submit" value="close" class="sheet-x" aria-label="Fermer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button></header>
+    <p class="sheet-hint">Choisissez ce qu’il faut éviter : seuls les plats adaptés resteront visibles. En cas d’allergie grave, demandez toujours confirmation au personnel.</p>
+    <fieldset class="f-diet"><legend>Régime</legend>
+      <label><input type="checkbox" name="diet" value="veg"><span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C5 10 10 5 20 4c-.5 9.5-5.5 15-15 15z"/><path d="M5 19c3-4 6-7 10-9.5"/></svg>Végétarien</span></label>
+      <label><input type="checkbox" name="diet" value="vegan"><span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C5 10 10 5 20 4c-.5 9.5-5.5 15-15 15z"/><path d="M5 19c3-4 6-7 10-9.5"/></svg>Végan</span></label>
+    </fieldset>
+    <fieldset class="f-al"><legend>Sans…</legend>
+      <label><input type="checkbox" name="al" value="glutine"><span data-al-icon="glutine"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V8"/><path d="M12 8c-2.4-.4-3.6-2-3.6-4.4C10.8 4 12 5.6 12 8z"/><path d="M12 8c2.4-.4 3.6-2 3.6-4.4C13.2 4 12 5.6 12 8z"/><path d="M12 12.5c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 12.5c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2zM12 17c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 17c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2z"/></svg>Gluten</span></label>
+      <label><input type="checkbox" name="al" value="crostacei"><span data-al-icon="crostacei"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M18.5 6.5C14 4 7 5.5 5.5 11c-1 3.7 1.5 7 5 7.5"/><path d="M18.5 6.5c.6 3.8-2 7-5.8 7.4-2 .2-3.4 1.3-3.7 3.1"/><path d="M10.5 18.5 8 21M10.5 18.5 12.6 21"/><path d="M18.5 6.5 21 3M17 5.6 18 2.5"/><path d="M9 9.3l2 1.5M8 12.6l2.3.6"/></svg>Crustacés</span></label>
+      <label><input type="checkbox" name="al" value="uova"><span data-al-icon="uova"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c-3.6 0-6.2 5.4-6.2 9.6A6.2 6.2 0 0 0 12 19a6.2 6.2 0 0 0 6.2-6.4C18.2 8.4 15.6 3 12 3z" transform="translate(0 1)"/></svg>Œufs</span></label>
+      <label><input type="checkbox" name="al" value="pesce"><span data-al-icon="pesce"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12c3-4.2 6.6-6 10.2-6 3.8 0 6.8 2.3 8.3 6-1.5 3.7-4.5 6-8.3 6-3.6 0-7.2-1.8-10.2-6z"/><path d="M2.5 12 1 7.8M2.5 12 1 16.2"/><path d="M13.6 8.2c1 2.4 1 5.2 0 7.6"/><circle cx="17.2" cy="11" r="1" fill="currentColor" stroke="none"/></svg>Poisson</span></label>
+      <label><input type="checkbox" name="al" value="arachidi"><span data-al-icon="arachidi"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9.2 3.5c2.6 0 4.2 2 3.9 4.3-.2 1.3.4 2.2 1.6 2.6 2.5.8 3.8 3 3.2 5.6-.6 2.7-3.3 4.4-6 3.7-2.2-.6-3.4-2.4-3.3-4.6.1-1.3-.5-2.1-1.7-2.6C4.6 11.6 3.6 9.5 4.3 7.2c.6-2.2 2.6-3.7 4.9-3.7z"/><path d="M8 7.2h.01M10.4 6.2h.01M15 15.4h.01M13.2 17.2h.01" stroke-width="2.2"/></svg>Arachides</span></label>
+      <label><input type="checkbox" name="al" value="soia"><span data-al-icon="soia"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19c-1.6-3.2.4-7.6 4.4-10.4C13.4 5.8 17.6 4.4 20 5c.6 2.4-.8 6.6-3.6 10.6C13.6 19.6 8.2 20.6 5 19z"/><circle cx="9" cy="15" r="1.6"/><circle cx="12.4" cy="11.6" r="1.6"/><circle cx="15.8" cy="8.2" r="1.6"/></svg>Soja</span></label>
+      <label><input type="checkbox" name="al" value="latte"><span data-al-icon="latte"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 3h5M10 3v3L7.5 9.5V20a1 1 0 0 0 1 1h7a1 1 0 0 0 1-1V9.5L14 6V3"/><path d="M7.5 13h9"/></svg>Lait</span></label>
+      <label><input type="checkbox" name="al" value="frutta"><span data-al-icon="frutta"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4c4.4 0 7.5 3.4 7.5 8s-3.1 8-7.5 8-7.5-3.4-7.5-8 3.1-8 7.5-8z"/><path d="M12 4v16"/><path d="M8 8.5c1.4.6 1.4 2 0 2.6s-1.4 2 0 2.6M16 10.5c-1.4.6-1.4 2 0 2.6s1.4 2 0 2.6"/></svg>Fruits à coque</span></label>
+      <label><input type="checkbox" name="al" value="sedano"><span data-al-icon="sedano"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21c-.6-4.8-.6-8.6 0-12M12 21c-.3-5-.3-9 0-12M16 21c.6-4.8.6-8.6 0-12"/><path d="M8 9c-2.2-.6-3.3-2.4-3-5 2 .3 3.2 1.6 3 5zM12 9c-1.4-1.4-1.6-3.4-.2-6 1.6 2 1.6 4 .2 6zM16 9c-.2-3.4 1-4.7 3-5 .3 2.6-.8 4.4-3 5z"/></svg>Céleri</span></label>
+      <label><input type="checkbox" name="al" value="senape"><span data-al-icon="senape"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 8h8l1 12a1 1 0 0 1-1 1H8a1 1 0 0 1-1-1z"/><path d="M9 8V5.5h6V8M12 5.5V3"/><path d="M9.6 14.2c1.6-1.4 3.2 1.4 4.8 0"/></svg>Moutarde</span></label>
+      <label><input type="checkbox" name="al" value="sesamo"><span data-al-icon="sesamo"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5.5c1.8 1.2 1.8 4.8 0 6-1.8-1.2-1.8-4.8 0-6zM16 6c1.8 1.2 1.8 4.8 0 6-1.8-1.2-1.8-4.8 0-6zM12 12.5c1.8 1.2 1.8 4.8 0 6-1.8-1.2-1.8-4.8 0-6z"/></svg>Sésame</span></label>
+      <label><input type="checkbox" name="al" value="solfiti"><span data-al-icon="solfiti"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 3h9l.3 3.6a4.8 4.8 0 0 1-9.6 0z"/><path d="M12 11.4V20M8.5 20h7"/><path d="M7.7 6.5h8.6"/></svg>Sulfites</span></label>
+      <label><input type="checkbox" name="al" value="lupini"><span data-al-icon="lupini"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V10"/><path d="M12 4.5c1.2.5 1.2 2 0 2.5-1.2-.5-1.2-2 0-2.5zM9.6 8c1.3 0 1.9 1.4 1 2.3-1.3 0-1.9-1.4-1-2.3zM14.4 8c.9.9.3 2.3-1 2.3-.9-.9-.3-2.3 1-2.3zM9.2 12c1.3.1 1.8 1.5.9 2.4-1.3-.1-1.8-1.5-.9-2.4zM14.8 12c.9.9.4 2.3-.9 2.4-.9-.9-.4-2.3.9-2.4z"/><path d="M12 18c-1.8-.2-3.2-1.2-3.6-3M12 18c1.8-.2 3.2-1.2 3.6-3"/></svg>Lupin</span></label>
+      <label><input type="checkbox" name="al" value="molluschi"><span data-al-icon="molluschi"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20 4.6 11.4C4 7 7.4 4 12 4s8 3 7.4 7.4z"/><path d="M12 20V4.5M12 20 8.2 5M12 20l3.8-15M12 20 5.4 8M12 20l6.6-12"/><path d="M10 20h4"/></svg>Mollusques</span></label>
+    </fieldset>
+    <footer class="sheet-f"><button type="button" class="btn-ghost" data-filters-reset>Réinitialiser</button><button type="submit" value="apply" class="btn" data-filters-apply>Voir les plats</button></footer>
+  </form>
+</dialog>
+<dialog class="sheet sheet-dish" id="dish" aria-labelledby="dish-t">
+  <div class="sheet-in">
+    <header class="sheet-h"><p class="sd-k0" data-dish-sec></p><button type="button" class="sheet-x" data-close aria-label="Fermer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button></header>
+    <div data-dish-body></div>
+  </div>
+</dialog>
+<dialog class="sheet" id="picks" aria-labelledby="picks-t">
+  <div class="sheet-in">
+    <header class="sheet-h"><h2 id="picks-t">Mon choix</h2><button type="button" class="sheet-x" data-close aria-label="Fermer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button></header>
+    <p class="picks-empty" data-picks-empty>Vous n’avez encore rien choisi. Touchez + à côté des plats.</p>
+    <ul class="picks" data-picks-list role="list"></ul>
+    <p class="picks-total" data-picks-total hidden><span>Total indicatif</span><strong></strong></p>
+    <p class="sheet-hint">Montrez cet écran au personnel pour commander. Le menu n’envoie pas de commandes.</p>
+    <footer class="sheet-f"><button type="button" class="btn-ghost" data-picks-clear>Vider</button><button type="button" class="btn" data-close>Fermer</button></footer>
+  </div>
+</dialog>
+<button type="button" class="picks-bar" data-picks-open hidden aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6h11M9 12h11M9 18h11"/><path d="M4.5 6h.01M4.5 12h.01M4.5 18h.01" stroke-width="2.6"/></svg><span>Mon choix</span><span class="picks-bar-n" data-picks-n></span><span class="picks-bar-t" data-picks-sum></span></button>
+<aside class="lang-hint" data-lang-hint aria-label="Langue" hidden></aside>
+<script>window.__DSM={"slug":"mdc-104","lang":"fr","base":"it","t":{"hidden1":"1 plat masqué","hiddenN":"{n} plats masqués","allergens":"Allergènes","noAllergens":"Aucun allergène déclaré","add":"Ajouter à mon choix","added":"Dans votre choix","remove":"Retirer","noResults":"Aucun plat ne correspond. Retirez un filtre ou demandez au personnel.","readIn":{"it":"Leggi il menu in italiano","fr":"Lire le menu en français","en":"Read the menu in English","es":"Leer el menú en español"},"close":"Fermer"},"al":{"glutine":"Gluten","crostacei":"Crustacés","uova":"Œufs","pesce":"Poisson","arachidi":"Arachides","soia":"Soja","latte":"Lait","frutta":"Fruits à coque","sedano":"Céleri","senape":"Moutarde","sesamo":"Sésame","solfiti":"Sulfites","lupini":"Lupin","molluschi":"Mollusques"},"locale":"fr","langUrls":{"it":"/mdc-104","fr":"/fr/mdc-104","en":"/en/mdc-104","es":"/es/mdc-104"}};</script>
+<script>/* Menu v2 · comportamento nel telefono (nessuna libreria).
+   Il menu si legge anche senza questo script: qui ci sono solo gli aiuti
+   (indice attivo, ricerca, esigenze, scheda del piatto, la mia scelta). */
+(function () {
+  'use strict';
+  var C = window.__DSM || {};
+  var T = C.t || {};
+  var d = document;
+  var $ = function (s, r) { return (r || d).querySelector(s); };
+  var $$ = function (s, r) { return Array.prototype.slice.call((r || d).querySelectorAll(s)); };
+  var dishes = $$('.dish');
+  var secs = $$('.sec');
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var nf;
+  try { nf = new Intl.NumberFormat({ it: 'it-IT', fr: 'fr-FR', en: 'en-GB', es: 'es-ES' }[C.lang] || 'it-IT', { style: 'currency', currency: 'EUR' }); } catch (e) { nf = { format: function (v) { return v.toFixed(2) + ' €'; } }; }
+  var money = function (v) { return nf.format(v).replace(/ /g, ' '); };
+  var store = {
+    get: function (k) { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } },
+    set: function (k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* navigazione privata */ } }
+  };
+  var fold = function (s) { return String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').trim(); };
+  d.documentElement.classList.add('js');
+
+  /* ---------- dialoghi (con ripiego per i browser vecchi) ---------- */
+  function openDlg(dl) {
+    if (!dl) return;
+    if (typeof dl.showModal === 'function') { if (!dl.open) dl.showModal(); } else dl.setAttribute('open', '');
+    d.documentElement.classList.add('dlg-open');
+  }
+  function closeDlg(dl) {
+    if (!dl) return;
+    if (typeof dl.close === 'function') dl.close(); else dl.removeAttribute('open');
+  }
+  $$('dialog').forEach(function (dl) {
+    dl.addEventListener('close', function () { if (!$('dialog[open]')) d.documentElement.classList.remove('dlg-open'); });
+    // tocco fuori dal foglio = chiudi
+    dl.addEventListener('click', function (e) { if (e.target === dl) closeDlg(dl); });
+    $$('[data-close]', dl).forEach(function (b) { b.addEventListener('click', function () { closeDlg(dl); }); });
+  });
+
+  /* ---------- indice: sezione attiva ---------- */
+  var idxLinks = $$('.idx a');
+  var idxNav = $('.idx');
+  function setActive(id) {
+    idxLinks.forEach(function (a) {
+      var on = a.getAttribute('href') === '#' + id;
+      if (on) {
+        a.setAttribute('aria-current', 'true');
+        if (idxNav) {
+          var l = a.offsetLeft - (idxNav.clientWidth - a.offsetWidth) / 2;
+          idxNav.scrollTo({ left: Math.max(0, l), behavior: reduce ? 'auto' : 'smooth' });
+        }
+      } else a.removeAttribute('aria-current');
+    });
+  }
+  if ('IntersectionObserver' in window && secs.length) {
+    var visible = {};
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { visible[e.target.id] = e.isIntersecting; });
+      for (var i = 0; i < secs.length; i++) if (visible[secs[i].id]) { setActive(secs[i].id); break; }
+    }, { rootMargin: '-35% 0px -60% 0px' });
+    secs.forEach(function (s) { io.observe(s); });
+  }
+
+  /* ---------- sezioni "ora in servizio" ---------- */
+  var now = new Date(), h = now.getHours() + now.getMinutes() / 60;
+  secs.forEach(function (s) {
+    var f = parseFloat(s.getAttribute('data-from')), t = parseFloat(s.getAttribute('data-to'));
+    if (!isNaN(f) && !isNaN(t) && h >= f && h < t) {
+      s.classList.add('is-now');
+      var b = $('.sec-now', s); if (b) b.hidden = false;
+      var a = $('.idx a[href="#' + s.id + '"]'); if (a) a.classList.add('is-now');
+    }
+  });
+
+  /* ---------- ricerca ed esigenze ---------- */
+  var qBox = $('#q-box'), q = $('#q'), qToggle = $('[data-search-toggle]');
+  var fDlg = $('#filters'), fCount = $('[data-filter-count]');
+  var note = $('[data-hidden-note]'), noteText = $('[data-hidden-text]'), empty = $('[data-empty]');
+  var FKEY = 'dsm2-needs';
+  var needs = store.get(FKEY) || { al: [], diet: [] };
+  var query = '';
+
+  function fits(li) {
+    var al = (li.getAttribute('data-al') || '').split(' ');
+    for (var i = 0; i < needs.al.length; i++) if (al.indexOf(needs.al[i]) !== -1) return false;
+    var diet = li.getAttribute('data-diet');
+    if (needs.diet.indexOf('vegan') !== -1 && diet !== 'vegan') return false;
+    if (needs.diet.indexOf('veg') !== -1 && !diet) return false;
+    if (query && (li.getAttribute('data-q') || '').indexOf(query) === -1) return false;
+    return true;
+  }
+  function apply() {
+    var hidden = 0;
+    dishes.forEach(function (li) { var ok = fits(li); li.hidden = !ok; if (!ok) hidden++; });
+    secs.forEach(function (s) { s.hidden = !$$('.dish', s).some(function (li) { return !li.hidden; }); });
+    var tast = $('.tasting'); if (tast) tast.hidden = !!(query || needs.al.length || needs.diet.length);
+    var n = needs.al.length + needs.diet.length;
+    if (fCount) { fCount.hidden = !n; fCount.textContent = n; }
+    if (note) {
+      note.hidden = !hidden || hidden === dishes.length;
+      if (noteText) noteText.textContent = hidden === 1 ? T.hidden1 : String(T.hiddenN || '').replace('{n}', hidden);
+    }
+    if (empty) empty.hidden = !(dishes.length && hidden === dishes.length);
+    idxLinks.forEach(function (a) {
+      var s = d.getElementById(a.getAttribute('href').slice(1));
+      a.parentNode.hidden = !!(s && s.hidden);
+    });
+  }
+  function syncForm() {
+    if (!fDlg) return;
+    $$('input[name=al]', fDlg).forEach(function (i) { i.checked = needs.al.indexOf(i.value) !== -1; });
+    $$('input[name=diet]', fDlg).forEach(function (i) { i.checked = needs.diet.indexOf(i.value) !== -1; });
+  }
+  function readForm() {
+    needs = {
+      al: $$('input[name=al]:checked', fDlg).map(function (i) { return i.value; }),
+      diet: $$('input[name=diet]:checked', fDlg).map(function (i) { return i.value; })
+    };
+    store.set(FKEY, needs);
+  }
+  var fOpen = $('[data-filters-open]');
+  if (fOpen && fDlg) {
+    fOpen.addEventListener('click', function () { syncForm(); openDlg(fDlg); });
+    fDlg.addEventListener('close', function () { if (fDlg.returnValue === 'apply') { readForm(); apply(); } syncForm(); });
+    $('[data-filters-reset]', fDlg).addEventListener('click', function () {
+      $$('input', fDlg).forEach(function (i) { i.checked = false; });
+    });
+    // vegano comprende vegetariano
+    $$('input[name=diet]', fDlg).forEach(function (i) {
+      i.addEventListener('change', function () {
+        var veg = $('input[value=veg]', fDlg), vegan = $('input[value=vegan]', fDlg);
+        if (i === vegan && vegan.checked) veg.checked = false;
+        if (i === veg && veg.checked) vegan.checked = false;
+      });
+    });
+  }
+  var showAll = $('[data-show-all]');
+  if (showAll) showAll.addEventListener('click', function () {
+    needs = { al: [], diet: [] }; store.set(FKEY, needs); query = '';
+    if (q) q.value = '';
+    closeSearch(); apply();
+  });
+
+  function closeSearch() {
+    if (!qBox) return;
+    qBox.hidden = true; qToggle.setAttribute('aria-expanded', 'false');
+    d.documentElement.classList.remove('q-open');
+  }
+  if (qToggle && qBox && q) {
+    qToggle.addEventListener('click', function () {
+      var open = qBox.hidden;
+      if (open) {
+        qBox.hidden = false; qToggle.setAttribute('aria-expanded', 'true');
+        d.documentElement.classList.add('q-open'); q.focus();
+      } else { query = ''; q.value = ''; closeSearch(); apply(); }
+    });
+    var timer;
+    q.addEventListener('input', function () {
+      clearTimeout(timer);
+      timer = setTimeout(function () {
+        query = fold(q.value); apply();
+        if (query) { var m = $('#menu'); var top = m.getBoundingClientRect().top + scrollY - ($('[data-bar]').offsetHeight || 0) - 8; if (scrollY > top) scrollTo({ top: top }); }
+      }, 120);
+    });
+    q.addEventListener('keydown', function (e) { if (e.key === 'Escape') { query = ''; q.value = ''; closeSearch(); apply(); qToggle.focus(); } });
+    $('[data-search-close]').addEventListener('click', function () { query = ''; q.value = ''; closeSearch(); apply(); qToggle.focus(); });
+  }
+
+  /* ---------- la mia scelta ---------- */
+  var PKEY = 'dsm2-picks-' + (C.slug || '');
+  var picks = store.get(PKEY) || {};
+  var pDlg = $('#picks'), pBar = $('[data-picks-open]');
+  function dishName(li) { var b = $('.dish-open', li); return b ? b.textContent.trim() : ''; }
+  function renderPicks() {
+    var ids = Object.keys(picks).filter(function (id) { return d.getElementById(id); });
+    var count = 0, sum = 0;
+    ids.forEach(function (id) { count += picks[id]; sum += picks[id] * (parseFloat(d.getElementById(id).getAttribute('data-p')) || 0); });
+    dishes.forEach(function (li) {
+      var b = $('.dish-add', li); if (!b) return;
+      var on = !!picks[li.id];
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+      li.classList.toggle('is-picked', on);
+    });
+    if (pBar) {
+      pBar.hidden = !count;
+      $('[data-picks-n]', pBar).textContent = count;
+      $('[data-picks-sum]', pBar).textContent = sum ? money(sum) : '';
+    }
+    if (!pDlg) return;
+    var list = $('[data-picks-list]', pDlg);
+    list.innerHTML = '';
+    ids.forEach(function (id) {
+      var li = d.getElementById(id), n = picks[id];
+      var p = parseFloat(li.getAttribute('data-p')) || 0;
+      var row = d.createElement('li');
+      var name = d.createElement('span'); name.className = 'pk-n'; name.textContent = dishName(li);
+      var qty = d.createElement('span'); qty.className = 'pk-q';
+      var minus = d.createElement('button'); minus.type = 'button'; minus.textContent = '−'; minus.setAttribute('aria-label', T.remove + ': ' + dishName(li));
+      var val = d.createElement('output'); val.textContent = n;
+      var plus = d.createElement('button'); plus.type = 'button'; plus.textContent = '+'; plus.setAttribute('aria-label', T.add + ': ' + dishName(li));
+      minus.addEventListener('click', function () { if (--picks[id] <= 0) delete picks[id]; save(); });
+      plus.addEventListener('click', function () { picks[id]++; save(); });
+      qty.appendChild(minus); qty.appendChild(val); qty.appendChild(plus);
+      var pr = d.createElement('span'); pr.className = 'pk-p'; pr.textContent = p ? money(p * n) : '';
+      row.appendChild(name); row.appendChild(qty); row.appendChild(pr);
+      list.appendChild(row);
+    });
+    $('[data-picks-empty]', pDlg).hidden = !!ids.length;
+    var tot = $('[data-picks-total]', pDlg);
+    tot.hidden = !sum; $('strong', tot).textContent = money(sum);
+  }
+  function save() { store.set(PKEY, picks); renderPicks(); }
+  function toggle(li) {
+    if (picks[li.id]) delete picks[li.id]; else picks[li.id] = 1;
+    save();
+    if (pBar && !reduce) { pBar.classList.remove('bump'); void pBar.offsetWidth; pBar.classList.add('bump'); }
+  }
+  dishes.forEach(function (li) {
+    var b = $('.dish-add', li);
+    if (b) b.addEventListener('click', function () { toggle(li); });
+  });
+  if (pBar && pDlg) pBar.addEventListener('click', function () { renderPicks(); openDlg(pDlg); });
+  var pClear = $('[data-picks-clear]');
+  if (pClear) pClear.addEventListener('click', function () { picks = {}; save(); });
+  renderPicks();
+
+  /* ---------- scheda del piatto ---------- */
+  var dDlg = $('#dish'), dBody = dDlg && $('[data-dish-body]', dDlg);
+  var iconOf = function (a) { var s = fDlg && $('[data-al-icon="' + a + '"] svg', fDlg); return s ? s.outerHTML : ''; };
+  function openDish(li) {
+    if (!dDlg) return;
+    var art = $('.dish-in', li);
+    var ph = $('.dish-ph img', art);
+    var name = $('.dish-open', art), price = $('.dish-p', art), desc = $('.dish-d', art);
+    var tags = $$('.flag, .tag', art);
+    var al = (li.getAttribute('data-al') || '').split(' ').filter(Boolean);
+    var h = '';
+    if (ph) h += '<figure class="sd-ph"><img src="' + ph.getAttribute('src') + '" alt=""></figure>';
+    h += '<h2 id="dish-t" class="sd-n"' + (name.getAttribute('lang') ? ' lang="' + name.getAttribute('lang') + '"' : '') + '></h2>';
+    if (price) h += '<p class="sd-p">' + price.innerHTML + '</p>';
+    if (desc) h += '<p class="sd-d"' + (desc.getAttribute('lang') ? ' lang="' + desc.getAttribute('lang') + '"' : '') + '>' + desc.innerHTML + '</p>';
+    if (tags.length) h += '<p class="sd-tags">' + tags.map(function (t) { return t.outerHTML; }).join('') + '</p>';
+    h += '<h3 class="sd-k">' + T.allergens + '</h3>';
+    h += al.length ? '<ul class="sd-al" role="list">' + al.map(function (a) { return '<li>' + iconOf(a) + '<span>' + (C.al[a] || a) + '</span></li>'; }).join('') + '</ul>'
+      : '<p class="sd-none">' + T.noAllergens + '</p>';
+    if (!li.classList.contains('is-so')) h += '<p class="sd-act"><button type="button" class="btn" data-sd-add></button></p>';
+    dBody.innerHTML = h;
+    var sec = li.closest('.sec'), sh = sec && $('h2', sec), k0 = $('[data-dish-sec]', dDlg);
+    if (k0) k0.textContent = sh ? sh.textContent : '';
+    $('.sd-n', dBody).textContent = name.textContent;
+    var add = $('[data-sd-add]', dBody);
+    var label = function () { add.textContent = picks[li.id] ? '✓ ' + T.added : '+ ' + T.add; add.setAttribute('aria-pressed', picks[li.id] ? 'true' : 'false'); };
+    if (add) { label(); add.addEventListener('click', function () { toggle(li); label(); }); }
+    openDlg(dDlg);
+  }
+  dishes.forEach(function (li) {
+    var b = $('.dish-open', li);
+    if (b) b.addEventListener('click', function () { openDish(li); });
+  });
+
+  /* ---------- suggerimento di lingua (mai un cambio automatico) ---------- */
+  var hint = $('[data-lang-hint]');
+  var url = new URL(location.href);
+  // mai dentro un'anteprima (iframe del sito o ?anteprima): coprirebbe i pulsanti intorno
+  var framed = false; try { framed = window.self !== window.top; } catch (e) { framed = true; }
+  if (hint && !framed && !url.searchParams.has('anteprima') && !url.searchParams.has('lang') && !store.get('dsm2-lang-no')) {
+    var prefs = (navigator.languages || [navigator.language || '']).map(function (l) { return String(l).slice(0, 2).toLowerCase(); });
+    var want = null;
+    for (var i = 0; i < prefs.length; i++) { if (C.langUrls && C.langUrls[prefs[i]]) { want = prefs[i]; break; } }
+    if (want && want !== C.lang) {
+      var a = d.createElement('a'); a.href = C.langUrls[want]; a.lang = want; a.hreflang = want; a.textContent = T.readIn[want];
+      var x = d.createElement('button'); x.type = 'button'; x.setAttribute('aria-label', T.close); x.textContent = '×';
+      x.addEventListener('click', function () { hint.hidden = true; store.set('dsm2-lang-no', 1); });
+      hint.appendChild(a); hint.appendChild(x); hint.hidden = false;
+    }
+  }
+
+  apply();
+  if (needs.al.length || needs.diet.length) syncForm();
+})();
+</script>
+<script src="/assets/trial.js" data-model="Washi" defer></script>
+</body>
+</html>

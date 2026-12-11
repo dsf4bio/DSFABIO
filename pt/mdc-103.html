@@ -1,0 +1,863 @@
+<!doctype html>
+<html lang="en" data-site-lang="pt" data-theme="mdc-103">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex, follow">
+<title>Notturno · Modelo de menu digital (exemplo) | DS Service</title>
+<meta name="description" content="Bar de cocktails e de vinhos: azul-noite e latão, composição centrada em estilo art déco, bebidas umas por baixo das outras como numa carta impressa, menu em quatro línguas. Experimente no telemóvel, 30 dias grátis.">
+<meta name="theme-color" content="#0e1118">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DS Service">
+<meta property="og:title" content="Notturno · Modelo de menu digital (exemplo) | DS Service">
+<meta property="og:description" content="Bar de cocktails e de vinhos: azul-noite e latão, composição centrada em estilo art déco, bebidas umas por baixo das outras como numa carta impressa, menu em quatro línguas. Experimente no telemóvel, 30 dias grátis.">
+<meta property="og:url" content="https://dsfabio.com/pt/mdc-103">
+<meta property="og:image" content="https://dsfabio.com/og-image.png">
+<meta property="og:locale" content="pt_PT">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://dsfabio.com/pt/mdc-103">
+<link rel="alternate" hreflang="it" href="https://dsfabio.com/mdc-103">
+<link rel="alternate" hreflang="en" href="https://dsfabio.com/en/mdc-103">
+<link rel="alternate" hreflang="es" href="https://dsfabio.com/es/mdc-103">
+<link rel="alternate" hreflang="pt" href="https://dsfabio.com/pt/mdc-103">
+<link rel="alternate" hreflang="de" href="https://dsfabio.com/de/mdc-103">
+<link rel="alternate" hreflang="fr" href="https://dsfabio.com/fr/mdc-103">
+<link rel="alternate" hreflang="x-default" href="https://dsfabio.com/mdc-103">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/v2-cormorant-roman.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/v2-jost.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+:root{
+--bg:#fff;--bg-2:#f4f4f4;--ink:#111;--ink-2:#555;--line:rgba(0,0,0,.14);--accent:#b5381a;--on-accent:#fff;
+--ok:#3f5a26;--warn:#b5381a;
+--f-display:Georgia,serif;--f-text:Georgia,serif;--f-ui:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--f-num:var(--f-ui);
+--s-1:4px;--s-2:8px;--s-3:12px;--s-4:16px;--s-5:24px;--s-6:32px;--s-7:48px;--s-8:72px;
+--wrap:1180px;--gutter:clamp(18px,5vw,48px);--bar-h:56px;
+--r-1:2px;--r-2:6px;--r-pill:999px;
+--ease:cubic-bezier(.2,.7,.1,1);--dur:.45s;
+color-scheme:light;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-padding-top:calc(var(--bar-h) + 12px);hanging-punctuation:first}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.5 var(--f-text);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:clip}
+html.dlg-open body{overflow:hidden}
+img{display:block;max-width:100%;height:auto}
+svg{flex:none}
+h1,h2,h3,p,ul,ol,dl,dd,figure,fieldset{margin:0;padding:0}
+ul[role=list],ol{list-style:none}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;-webkit-tap-highlight-color:transparent}
+a{color:inherit}
+[hidden]{display:none!important}
+abbr[title]{text-decoration:none}
+.sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:var(--r-1)}
+.skip{position:absolute;left:var(--s-3);top:-60px;z-index:1000;background:var(--ink);color:var(--bg);padding:var(--s-3) var(--s-4);font:600 .9rem/1 var(--f-ui);text-decoration:none;border-radius:var(--r-2)}
+.skip:focus{top:var(--s-3)}
+.preview-band{position:sticky;top:0;z-index:60;background:#c2410c;color:#fff;text-align:center;font:600 13px/1.3 var(--f-ui);padding:8px 12px}
+.bar{position:sticky;top:0;z-index:40;display:grid;grid-template-columns:1fr auto;align-items:center;min-height:var(--bar-h)}
+.idx{overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 28px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 28px),transparent)}
+.idx::-webkit-scrollbar{display:none}
+.idx ol{display:flex;gap:var(--s-1);padding:0 28px 0 max(calc(var(--gutter) - var(--s-3)),calc((100vw - var(--wrap)) / 2 + var(--gutter) - var(--s-3)));white-space:nowrap}
+.idx a{display:flex;align-items:baseline;gap:6px;min-height:44px;align-items:center;padding:0 var(--s-3);text-decoration:none}
+.bar-tools{display:flex;gap:2px;padding-right:max(calc(var(--gutter) - 10px),calc((100vw - var(--wrap)) / 2 + var(--gutter) - 10px))}
+.tool{position:relative;display:grid;place-items:center;width:44px;height:44px;border:0;background:none;border-radius:var(--r-pill)}
+.tool svg{width:22px;height:22px}
+.tool-l{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.tool-badge{position:absolute;top:6px;right:4px;min-width:17px;height:17px;padding:0 4px;border-radius:9px;background:var(--accent);color:var(--on-accent);font:700 10px/17px var(--f-ui);text-align:center}
+.q{grid-column:1/-1;display:flex;align-items:center;gap:var(--s-2);padding:0 calc(var(--gutter) - 10px) var(--s-3) var(--gutter)}
+.q>svg{width:18px;height:18px;opacity:.6}
+.q input{flex:1;min-width:0;height:44px;border:0;background:none;font-size:1.05rem;outline:0}
+.q input::-webkit-search-cancel-button{display:none}
+.q-x{display:grid;place-items:center;width:44px;height:44px;border:0;background:none}.q-x svg{width:20px;height:20px}
+.hidden-note{max-width:var(--wrap);margin:var(--s-4) auto 0;padding:0 var(--gutter);font:500 .88rem/1.4 var(--f-ui);color:var(--ink-2)}
+.hidden-note button{border:0;background:none;padding:var(--s-2) 0;text-decoration:underline;text-underline-offset:3px;font-weight:600;color:var(--ink)}
+.empty{max-width:var(--wrap);margin:var(--s-7) auto;padding:0 var(--gutter);color:var(--ink-2)}
+.dish{position:relative}
+.dish-head{display:grid;grid-template-columns:minmax(0,auto) minmax(18px,1fr) auto;align-items:baseline;gap:var(--s-2)}
+.dish-n{min-width:0}
+.dish-open{display:inline;border:0;background:none;padding:0;text-align:left;font:inherit;letter-spacing:inherit;text-transform:inherit}
+.dish-open::after{content:"";position:absolute;inset:0;z-index:0}
+.dish-add{position:relative;z-index:1;display:grid;place-items:center;width:44px;height:44px;border:0;background:none;padding:0}
+.dish-add svg{width:20px;height:20px}
+.dish-add svg+svg,.dish-add[aria-pressed=true] svg:first-child{display:none}
+.dish-add[aria-pressed=true] svg+svg{display:block}
+.dish-meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}
+.al{display:flex;flex-wrap:wrap;gap:2px}
+.al li{display:grid;place-items:center;width:22px;height:22px}
+.al svg{width:18px;height:18px}
+.al-t{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.tag{display:inline-flex;align-items:center;gap:4px}
+.tag svg{width:14px;height:14px}
+.is-so .dish-in{opacity:.5}
+.dish-ph img{width:100%;height:100%;object-fit:cover}
+.sheet{border:0;padding:0;margin:auto auto 0;width:100%;max-width:560px;max-height:min(88vh,860px);background:var(--bg);color:var(--ink);overflow:auto;overscroll-behavior:contain}
+.sheet::backdrop{background:rgba(10,8,6,.5)}
+@media (min-width:700px){.sheet{margin:auto}}
+.sheet-in{padding:var(--s-4) var(--gutter) calc(var(--s-5) + env(safe-area-inset-bottom))}
+.sheet-h{display:flex;align-items:center;justify-content:space-between;gap:var(--s-3);margin-bottom:var(--s-3)}
+.sheet-x{display:grid;place-items:center;width:44px;height:44px;margin-right:-10px;border:0;background:none}.sheet-x svg{width:22px;height:22px}
+.sheet-hint{font:400 .88rem/1.45 var(--f-ui);color:var(--ink-2);margin:var(--s-4) 0}
+.sheet fieldset{border:0;margin:0 0 var(--s-5)}
+.sheet legend{padding:0;margin-bottom:var(--s-3)}
+.f-al,.f-diet{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:var(--s-2)}
+.f-al legend,.f-diet legend{grid-column:1/-1}
+.sheet label{position:relative;display:block}
+.sheet label input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.sheet label span{display:flex;align-items:center;gap:var(--s-2);min-height:48px;padding:var(--s-2) var(--s-3)}
+.sheet label svg{width:20px;height:20px}
+.sheet-f{position:sticky;bottom:calc(-1 * (var(--s-5) + env(safe-area-inset-bottom)));display:flex;gap:var(--s-3);justify-content:flex-end;padding:var(--s-3) 0 0}
+.btn,.btn-ghost{min-height:48px;padding:0 var(--s-5);border-radius:var(--r-pill)}
+.btn{border:0;background:var(--ink);color:var(--bg)}
+.btn-ghost{border:1px solid var(--line);background:none}
+.sd-ph{margin:0 calc(-1 * var(--gutter)) var(--s-4)}
+.sd-ph img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.sd-al{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:var(--s-2)}
+.sd-al li{display:flex;align-items:center;gap:var(--s-2)}
+.sd-al svg{width:22px;height:22px}
+.sd-act{margin-top:var(--s-5)}.sd-act .btn{width:100%}
+.picks li{display:grid;grid-template-columns:1fr auto auto;align-items:center;gap:var(--s-3);padding:var(--s-2) 0;border-bottom:1px solid var(--line)}
+.pk-q{display:flex;align-items:center}
+.pk-q button{width:40px;height:40px;border:1px solid var(--line);background:none;border-radius:var(--r-pill);font-size:1.1rem}
+.pk-q output{min-width:28px;text-align:center;font-variant-numeric:tabular-nums}
+.pk-p{min-width:72px;text-align:right;font-variant-numeric:tabular-nums}
+.picks-total{display:flex;justify-content:space-between;padding:var(--s-3) 0}
+.picks-bar{position:fixed;z-index:50;left:50%;bottom:calc(14px + env(safe-area-inset-bottom));transform:translateX(-50%);display:flex;align-items:center;gap:var(--s-2);min-height:52px;padding:0 var(--s-5);border:0;border-radius:var(--r-pill);background:var(--ink);color:var(--bg);white-space:nowrap}
+.picks-bar svg{width:20px;height:20px}
+.picks-bar-n{min-width:22px;height:22px;border-radius:11px;background:var(--accent);color:var(--on-accent);font-size:.75rem;line-height:22px;text-align:center}
+.picks-bar.bump{animation:bump .4s var(--ease)}
+@keyframes bump{40%{transform:translateX(-50%) scale(1.06)}}
+.lang-hint{position:fixed;z-index:55;left:50%;bottom:calc(14px + env(safe-area-inset-bottom));transform:translateX(-50%);display:flex;align-items:center;gap:var(--s-1);padding:4px 4px 4px var(--s-4);background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:var(--r-pill);box-shadow:0 10px 30px rgba(0,0,0,.16);font:500 .9rem/1 var(--f-ui);white-space:nowrap}
+.lang-hint a{padding:var(--s-3) 0;font-weight:600}
+.lang-hint button{width:40px;height:40px;border:0;background:none;font-size:1.3rem}
+.picks-bar:not([hidden])~.lang-hint{bottom:calc(78px + env(safe-area-inset-bottom))}
+.foot-act,.foot-soc{display:flex;flex-wrap:wrap;gap:var(--s-2)}
+.act{display:inline-flex;align-items:center;gap:var(--s-2);min-height:44px;text-decoration:none}
+.act svg{width:18px;height:18px}
+.foot-soc a{display:grid;place-items:center;width:44px;height:44px}.foot-soc svg{width:20px;height:20px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+@media print{.bar,.picks-bar,.lang-hint,.dish-add,dialog,.skip,.langs{display:none!important}.dish{break-inside:avoid}}
+@font-face{font-family:"Cormorant V2";src:url(/assets/fonts/v2-cormorant-roman.woff2) format("woff2");font-weight:300 700;font-style:normal;font-display:swap}
+@font-face{font-family:"Cormorant V2";src:url(/assets/fonts/v2-cormorant-italic.woff2) format("woff2");font-weight:300 600;font-style:italic;font-display:swap}
+@font-face{font-family:"Jost V2";src:url(/assets/fonts/v2-jost.woff2) format("woff2");font-weight:300 600;font-display:swap}
+:root{
+--bg:#0e1118;--bg-2:#161b26;--ink:#ede6d6;--ink-2:#aca594;--line:rgba(201,164,92,.24);--line-2:rgba(201,164,92,.5);
+--accent:#d1ad63;--on-accent:#0e1118;
+--f-display:"Cormorant V2",Georgia,serif;--f-text:"Cormorant V2",Georgia,serif;--f-ui:"Jost V2",system-ui,sans-serif;--f-num:"Jost V2",system-ui,sans-serif;
+--r-1:0;--r-2:0;--r-pill:999px;--bar-h:56px;
+color-scheme:dark;
+}
+body{background:var(--bg) radial-gradient(120% 60% at 50% -10%,rgba(209,173,99,.16),transparent 60%) no-repeat;font-size:1.08rem}
+::selection{background:var(--accent);color:var(--on-accent)}
+.deco,.mast-rule,.dish+.dish::before,.foot-in::before{--w:min(240px,60%)}
+.mast{position:relative;max-width:var(--wrap);margin:0 auto;padding:var(--s-5) var(--gutter) var(--s-7);text-align:center}
+.mast::before{content:"";position:absolute;inset:12px max(12px,calc(var(--gutter) - 14px)) 0;border:1px solid var(--line);border-bottom:0;pointer-events:none}
+.mast::after{content:"";position:absolute;left:50%;top:6px;width:13px;height:13px;transform:translateX(-50%) rotate(45deg);background:var(--bg);border:1px solid var(--accent)}
+.mast-top{display:flex;flex-direction:column;align-items:center;gap:var(--s-2)}
+.mast-kicker{display:flex;flex-direction:column;align-items:center;gap:var(--s-3);margin-top:var(--s-4);font:400 .72rem/1.4 var(--f-ui);letter-spacing:.42em;text-transform:uppercase;color:var(--accent)}
+.mast-logo{height:56px;width:auto;max-width:140px;object-fit:contain}
+.langs{display:flex;align-items:center;font:400 .72rem/1 var(--f-ui);letter-spacing:.2em;color:var(--ink-2)}
+.langs>svg{display:none}
+.langs ul{display:flex;list-style:none}
+.langs li+li::before{content:"·";opacity:.5}
+.langs a{display:inline-grid;place-items:center;min-width:40px;min-height:44px;text-decoration:none}
+.langs a[aria-current]{color:var(--accent)}
+.mast-name{margin-top:var(--s-3);font:300 clamp(3.4rem,15vw,8.4rem)/.92 var(--f-display);letter-spacing:.01em;text-wrap:balance}
+.mast-name .w{display:inline-block}
+.mast-rule{position:relative;width:var(--w);height:1px;margin:var(--s-5) auto 0;background:linear-gradient(90deg,transparent,var(--accent) 30%,var(--accent) 70%,transparent)}
+.mast-rule::after{content:"";position:absolute;left:50%;top:50%;width:9px;height:9px;transform:translate(-50%,-50%) rotate(45deg);background:var(--accent)}
+.mast-tag{max-width:34ch;margin:var(--s-4) auto 0;font:italic 400 clamp(1.2rem,4vw,1.6rem)/1.35 var(--f-text);color:var(--ink);text-wrap:balance}
+.mast-meta{margin-top:var(--s-3);font:400 .72rem/1.6 var(--f-ui);letter-spacing:.24em;text-transform:uppercase;color:var(--ink-2)}
+.mast-cover{margin:var(--s-6) auto 0;max-width:720px}
+.mast-cover img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:999px 999px 0 0;filter:saturate(.85) brightness(.85)}
+@media (prefers-reduced-motion:no-preference){
+.mast-name .w{animation:glow 1.6s ease both;animation-delay:calc(var(--i) * 160ms + 100ms)}
+.mast-rule{animation:spread 1.2s var(--ease) .6s both}
+}
+@keyframes glow{from{opacity:0;filter:blur(8px);letter-spacing:.12em}}
+@keyframes spread{from{transform:scaleX(0)}}
+.bar{background:rgba(14,17,24,.92);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.idx ol{justify-content:safe center}
+.idx a{position:relative;font:400 .74rem/1 var(--f-ui);letter-spacing:.24em;text-transform:uppercase;color:var(--ink-2)}
+.idx a[aria-current]{color:var(--accent)}
+.idx a[aria-current]::after{content:"";position:absolute;left:50%;bottom:8px;width:5px;height:5px;transform:translateX(-50%) rotate(45deg);background:var(--accent)}
+.idx a.is-now::before{content:"";width:5px;height:5px;border-radius:50%;background:#7fd1a6;margin-right:6px}
+.tool{color:var(--ink)}.tool:hover,.tool[aria-expanded=true]{color:var(--accent)}
+.tool-badge{background:var(--accent);color:var(--on-accent)}
+.q{border-top:1px solid var(--line)}
+.q input{font:italic 400 1.25rem/1 var(--f-text);text-align:center}.q input::placeholder{color:var(--ink-2)}
+.note{max-width:560px;margin:var(--s-6) auto 0;padding:0 var(--gutter);text-align:center}
+.note p{font:italic 400 1.15rem/1.5 var(--f-text);color:var(--ink-2)}
+.note b{color:var(--ink);font-weight:600}
+.sec{max-width:640px;margin:clamp(56px,11vw,112px) auto 0;padding:0 var(--gutter);text-align:center}
+.sec-h{margin-bottom:var(--s-5)}
+.sec-h h2{font:italic 400 clamp(2.4rem,10vw,3.6rem)/1 var(--f-display);color:var(--accent)}
+.sec-sub{margin-top:var(--s-2);font:italic 400 1.1rem/1.4 var(--f-text);color:var(--ink-2)}
+.sec-meta{display:flex;justify-content:center;flex-wrap:wrap;gap:var(--s-2) var(--s-4);margin-top:var(--s-3);font:400 .68rem/1 var(--f-ui);letter-spacing:.24em;text-transform:uppercase;color:var(--ink-2)}
+.sec-hours{display:inline-flex;align-items:center;gap:5px}.sec-hours svg{width:13px;height:13px}
+.sec-now{color:#7fd1a6}
+.dish{position:relative}
+.dish+.dish::before{content:"";display:block;width:60px;height:1px;margin:0 auto;background:var(--line-2)}
+.dish-in{display:flex;flex-direction:column;align-items:center;padding:var(--s-5) 0;text-align:center}
+.dish-ph{order:-1;width:110px;aspect-ratio:1;margin-bottom:var(--s-3);border-radius:50%;overflow:hidden;border:1px solid var(--line-2)}
+.dish-head{display:flex;flex-direction:column;align-items:center;gap:var(--s-2)}
+.dish-lead{display:none}
+.dish-n{font:500 clamp(1.35rem,5vw,1.6rem)/1.1 var(--f-display);letter-spacing:.06em;text-transform:uppercase}
+.dish-p{font:400 .95rem/1 var(--f-num);letter-spacing:.14em;color:var(--accent);font-variant-numeric:lining-nums}
+.dish-d{margin-top:var(--s-2);max-width:40ch;font:italic 400 1.1rem/1.4 var(--f-text);color:var(--ink-2)}
+.dish-meta{justify-content:center;margin-top:var(--s-3)}
+.al{justify-content:center;color:var(--ink-2)}
+.al li{width:auto;height:auto;display:inline}
+.al .al-t{position:static;width:auto;height:auto;overflow:visible;clip-path:none;font:400 .62rem/1.8 var(--f-ui);letter-spacing:.18em;text-transform:uppercase}
+.al li:not(:last-child)::after{content:"\00a0·\00a0";font:400 .62rem var(--f-ui)}
+.dish-meta .al{flex-basis:100%}
+.flag,.tag{font:500 .62rem/1 var(--f-ui);letter-spacing:.2em;text-transform:uppercase}
+.flag{padding:5px 9px;border:1px solid currentColor;color:var(--accent)}
+.f-consigliato{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}.f-esaurito{color:var(--ink-2)}
+.tag-veg{color:#7fd1a6}.tag-hot{color:#ef8a6a}.tag-lb{color:var(--ink-2)}
+.is-so .dish-in{opacity:.5}.is-so .dish-p{text-decoration:line-through}
+.dish-add{margin-top:var(--s-2);color:var(--accent)}
+.dish-add::before{content:"";position:absolute;inset:8px;border:1px solid var(--line-2);border-radius:50%;transition:background .25s,border-color .25s}
+.dish-add svg{position:relative;width:15px;height:15px}
+.dish-add:hover::before{border-color:var(--accent)}
+.dish-add[aria-pressed=true]{color:var(--on-accent)}.dish-add[aria-pressed=true]::before{background:var(--accent);border-color:var(--accent)}
+.is-picked .dish-n{color:var(--accent)}
+.dish-open{text-decoration:none}
+@supports (animation-timeline:view()){@media (prefers-reduced-motion:no-preference){.dish-in{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 50%}}}
+@keyframes rise{from{opacity:0;filter:blur(4px)}}
+.tasting{max-width:560px;margin:clamp(56px,10vw,104px) auto 0;padding:var(--s-6) var(--gutter);text-align:center;border:1px solid var(--line-2);outline:1px solid var(--line);outline-offset:6px}
+.tasting-k{font:400 .68rem/1 var(--f-ui);letter-spacing:.3em;text-transform:uppercase;color:var(--accent)}
+.tasting h2{margin-top:var(--s-3);font:italic 400 2.4rem/1 var(--f-display)}
+.tasting ol{margin-top:var(--s-4)}.tasting li{padding:var(--s-2) 0;font:400 1.2rem/1.35 var(--f-text)}
+.tasting-p{margin-top:var(--s-4);font:400 1.1rem/1 var(--f-num);letter-spacing:.14em;color:var(--accent)}.tasting-p span{font:italic 400 1rem var(--f-text);color:var(--ink-2);letter-spacing:0}
+.tasting-n{margin-top:var(--s-2);font-style:italic;color:var(--ink-2)}
+.hidden-note,.empty{text-align:center}
+.hidden-note{font:400 .74rem/1.4 var(--f-ui);letter-spacing:.08em}
+.hidden-note button{color:var(--accent)}
+.empty{font:italic 400 1.3rem/1.4 var(--f-text);color:var(--ink-2)}
+.foot{margin-top:clamp(72px,14vw,140px);padding:var(--s-6) 0 calc(96px + env(safe-area-inset-bottom));text-align:center;background:linear-gradient(transparent,rgba(209,173,99,.06))}
+.foot-in{max-width:640px;margin:0 auto;padding:0 var(--gutter)}
+.foot-in::before{content:"";display:block;width:var(--w);height:1px;margin:0 auto var(--s-6);background:linear-gradient(90deg,transparent,var(--accent),transparent)}
+.foot-name{font:300 clamp(2.4rem,11vw,4.4rem)/1 var(--f-display)}
+.foot-info{display:grid;gap:var(--s-4);margin-top:var(--s-5)}
+.foot-info dt{font:400 .64rem/1 var(--f-ui);letter-spacing:.3em;text-transform:uppercase;color:var(--accent);margin-bottom:4px}
+.foot-info dt svg{width:14px;height:14px}
+.foot-info dd{font:400 1.15rem/1.4 var(--f-text)}
+.foot-info a{text-decoration-color:var(--line-2);text-underline-offset:3px}
+.foot-act{justify-content:center;margin-top:var(--s-5)}
+.act{padding:0 var(--s-4);border:1px solid var(--line-2);border-radius:999px;font:400 .7rem/1 var(--f-ui);letter-spacing:.2em;text-transform:uppercase;transition:border-color .2s,color .2s}
+.act:hover{border-color:var(--accent);color:var(--accent)}
+.foot-soc{justify-content:center;margin-top:var(--s-3)}
+.foot-al{max-width:60ch;margin:var(--s-6) auto 0;font:italic 400 .98rem/1.5 var(--f-text);color:var(--ink-2)}
+.foot-by{margin-top:var(--s-4);font:400 .68rem/1.6 var(--f-ui);letter-spacing:.1em;color:var(--ink-2)}
+.foot-by a{color:var(--ink)}
+.sheet{background:var(--bg-2);color:var(--ink);border-top:1px solid var(--accent)}
+@media (min-width:700px){.sheet{border:1px solid var(--line-2)}}
+.sheet::backdrop{background:rgba(4,6,10,.72);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px)}
+@media (prefers-reduced-motion:no-preference){.sheet[open]{animation:fadeup .5s var(--ease)}}
+@keyframes fadeup{from{opacity:0;transform:translateY(24px)}}
+.sheet-h h2{font:italic 400 2rem/1 var(--f-display);color:var(--accent)}
+.sheet-hint{font:italic 400 1.05rem/1.45 var(--f-text)}
+.sheet legend{font:400 .66rem/1 var(--f-ui);letter-spacing:.28em;text-transform:uppercase;color:var(--accent)}
+.sheet label span{border:1px solid var(--line-2);border-radius:999px;font:400 1.08rem/1.2 var(--f-text)}
+.sheet label input:checked+span{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
+.sheet label input:focus-visible+span{outline:2px solid var(--accent);outline-offset:3px}
+.sheet-f{background:var(--bg-2);border-top:1px solid var(--line)}
+.btn,.btn-ghost{font:400 .72rem/1 var(--f-ui);letter-spacing:.2em;text-transform:uppercase}
+.btn{background:var(--accent);color:var(--on-accent)}.btn:hover{background:var(--ink)}
+.btn-ghost{border-color:var(--line-2)}
+.sd-k0{font:400 .66rem/1 var(--f-ui);letter-spacing:.3em;text-transform:uppercase;color:var(--accent)}
+.sd-n{font:400 2.4rem/1 var(--f-display);letter-spacing:.02em}
+.sd-p{margin-top:var(--s-2);font:400 1.1rem/1 var(--f-num);letter-spacing:.14em;color:var(--accent)}
+.sd-d{margin-top:var(--s-3);font:italic 400 1.2rem/1.45 var(--f-text);color:var(--ink-2)}
+.sd-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:var(--s-3)}
+.sd-k{margin-top:var(--s-5);padding-top:var(--s-3);border-top:1px solid var(--line);font:400 .66rem/1 var(--f-ui);letter-spacing:.28em;text-transform:uppercase;color:var(--accent)}
+.sd-al{margin-top:var(--s-3)}.sd-al li{font:400 1.1rem/1.2 var(--f-text)}.sd-none{margin-top:var(--s-3);font-style:italic;color:var(--ink-2)}
+.pk-n{font:500 1.15rem/1.2 var(--f-display);letter-spacing:.04em;text-transform:uppercase}
+.pk-q button{border-color:var(--line-2)}
+.picks li{border-color:var(--line)}
+.picks-total{font:400 .7rem/1 var(--f-ui);letter-spacing:.2em;text-transform:uppercase;border-top:1px solid var(--accent)}.picks-total strong{font-size:1.2rem;color:var(--accent);letter-spacing:.1em}
+.picks-empty{font:italic 400 1.1rem/1.45 var(--f-text);color:var(--ink-2)}
+.picks-bar{background:var(--accent);color:var(--on-accent);font:500 .72rem/1 var(--f-ui);letter-spacing:.2em;text-transform:uppercase;box-shadow:0 12px 40px rgba(0,0,0,.5)}
+.picks-bar-n{background:var(--on-accent);color:var(--accent)}
+.lang-hint{background:var(--bg-2);color:var(--ink);border-color:var(--line-2);font:400 .78rem/1 var(--f-ui);letter-spacing:.06em}
+.lang-hint a{color:var(--accent)}
+@media (min-width:1000px){
+.sec{max-width:980px}
+.dishes{display:grid;grid-template-columns:1fr 1fr;column-gap:0;background:linear-gradient(var(--line),var(--line)) 50% 0/1px 100% no-repeat}
+.dish+.dish::before{display:none}
+.dish-in{padding-inline:var(--s-5)}
+}
+.demo{background:var(--ink);color:var(--bg);text-align:center;font:500 .7rem/1.4 var(--f-ui);letter-spacing:.06em;padding:8px 12px}
+</style>
+</head>
+<body>
+<div class="demo">MODELO DE DEMONSTRAÇÃO · pratos, preços e dados são fictícios</div>
+<a class="skip" href="#menu">Skip to menu</a>
+
+<header class="mast">
+  <div class="mast-top">
+    <p class="mast-kicker">Cocktail bar</p>
+    <nav class="langs" aria-label="Language"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.4 2.4 3.4 5.2 3.4 8.5s-1 6.1-3.4 8.5c-2.4-2.4-3.4-5.2-3.4-8.5s1-6.1 3.4-8.5z"/></svg><ul><li><a href="/mdc-103" hreflang="it" lang="it" data-lang="it"><abbr title="Italiano">IT</abbr></a></li><li><a href="/fr/mdc-103" hreflang="fr" lang="fr" data-lang="fr"><abbr title="Français">FR</abbr></a></li><li><a href="/en/mdc-103" hreflang="en" lang="en" data-lang="en" aria-current="true"><abbr title="English">EN</abbr></a></li><li><a href="/es/mdc-103" hreflang="es" lang="es" data-lang="es"><abbr title="Español">ES</abbr></a></li></ul></nav>
+  </div>
+  <h1 class="mast-name" aria-label="Velluto"><span aria-hidden="true"><span class="w" style="--i:0">Velluto</span></span></h1>
+  <div class="mast-rule" aria-hidden="true"></div>
+  <p class="mast-tag">Signature drinks, low music, warm light. From sunset onwards.</p>
+  <p class="mast-meta">Milano<span aria-hidden="true"> · </span>Tue–Sun 6 pm–2 am</p>
+  
+</header>
+<div class="bar" data-bar>
+  <nav class="idx" aria-label="Menu sections"><ol><li><a href="#s-signature">Signature</a></li><li><a href="#s-classici">Classics</a></li><li><a href="#s-zero">Alcohol-free</a></li><li><a href="#s-cucina">To eat</a></li></ol></nav>
+  <div class="bar-tools">
+    <button type="button" class="tool" data-search-toggle aria-expanded="false" aria-controls="q-box"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5.5 5.5"/></svg><span class="tool-l">Search</span></button>
+    <button type="button" class="tool" data-filters-open aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M7 12h10M10 18h4"/></svg><span class="tool-l">Dietary needs</span><span class="tool-badge" data-filter-count hidden></span></button>
+  </div>
+  <div class="q" id="q-box" hidden>
+    <label class="sr" for="q">Search the menu</label>
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5.5 5.5"/></svg><input id="q" type="search" placeholder="A dish or an ingredient…" autocomplete="off" enterkeyhint="search" spellcheck="false">
+    <button type="button" class="q-x" data-search-close aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  </div>
+</div>
+<p class="hidden-note" data-hidden-note hidden><span data-hidden-text></span> <button type="button" data-show-all>Show all</button></p>
+<main id="menu" tabindex="-1">
+<aside class="note" aria-label="Good to know"><p>Ask the bartender: every drink can also be made <b>alcohol-free</b>.</p></aside>
+<section class="sec" id="s-signature" aria-labelledby="s-signature-t">
+  <header class="sec-h">
+    
+    <h2 id="s-signature-t">Signature</h2>
+    <p class="sec-sub">Born at our bar</p>
+    <p class="sec-meta"><span>3 items</span></p>
+  </header>
+  <ul class="dishes" role="list">
+<li class="dish" id="d-s-signature-g1" data-al="solfiti" data-p="12" data-q="red velvet gin, bitter, cocoa vermouth, orange peel velluto rosso gin, bitter, vermouth al cacao, scorza d’arancia sulphites">
+  <article class="dish-in" aria-labelledby="d-s-signature-g1-n">
+    
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-signature-g1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Red Velvet</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="12">€12.00</data></p>
+    </div>
+    <p class="dish-d">Gin, bitter, cocoa vermouth, orange peel</p>
+    <div class="dish-meta"><span class="flag f-consigliato">Recommended</span><ul class="al" aria-label="Allergens: Sulphites"><li title="Sulphites"><span class="al-t">Sulphites</span></li></ul></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Add to my picks: Red Velvet"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
+  </article>
+</li>
+<li class="dish" id="d-s-signature-g2" data-al="" data-p="12" data-q="fog vodka, sake, cucumber, elderflower nebbia vodka, sake, cetriolo, fiori di sambuco">
+  <article class="dish-in" aria-labelledby="d-s-signature-g2-n">
+    
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-signature-g2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Fog</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="12">€12.00</data></p>
+    </div>
+    <p class="dish-d">Vodka, sake, cucumber, elderflower</p>
+    
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Add to my picks: Fog"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
+  </article>
+</li>
+<li class="dish" id="d-s-signature-g3" data-al="" data-p="13" data-q="last light aged rum, honey, lime, pink pepper ultima luce rum invecchiato, miele, lime, pepe rosa">
+  <article class="dish-in" aria-labelledby="d-s-signature-g3-n">
+    
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-signature-g3-n"><button type="button" class="dish-open" aria-haspopup="dialog">Last Light</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="13">€13.00</data></p>
+    </div>
+    <p class="dish-d">Aged rum, honey, lime, pink pepper</p>
+    <div class="dish-meta"><span class="flag f-novita">New</span></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Add to my picks: Last Light"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
+  </article>
+</li>
+  </ul>
+</section>
+<section class="sec" id="s-classici" aria-labelledby="s-classici-t">
+  <header class="sec-h">
+    
+    <h2 id="s-classici-t">Classics</h2>
+    <p class="sec-sub">The timeless recipes, done right</p>
+    <p class="sec-meta"><span>4 items</span></p>
+  </header>
+  <ul class="dishes" role="list">
+<li class="dish" id="d-s-classici-k1" data-al="solfiti" data-p="10" data-q="negroni gin, campari, red vermouth negroni gin, campari, vermouth rosso sulphites">
+  <article class="dish-in" aria-labelledby="d-s-classici-k1-n">
+    
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-classici-k1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Negroni</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="10">€10.00</data></p>
+    </div>
+    <p class="dish-d">Gin, Campari, red vermouth</p>
+    <div class="dish-meta"><ul class="al" aria-label="Allergens: Sulphites"><li title="Sulphites"><span class="al-t">Sulphites</span></li></ul></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Add to my picks: Negroni"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
+  </article>
+</li>
+<li class="dish" id="d-s-classici-k2" data-al="" data-p="11" data-q="old fashioned bourbon, sugar, angostura old fashioned bourbon, zucchero, angostura">
+  <article class="dish-in" aria-labelledby="d-s-classici-k2-n">
+    
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-classici-k2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Old Fashioned</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="11">€11.00</data></p>
+    </div>
+    <p class="dish-d">Bourbon, sugar, Angostura</p>
+    
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Add to my picks: Old Fashioned"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
+  </article>
+</li>
+<li class="dish" id="d-s-classici-k3" data-al="solfiti" data-p="11" data-q="martini gin or vodka, dry vermouth, olive or twist martini gin o vodka, vermouth secco, oliva o scorza sulphites">
+  <article class="dish-in" aria-labelledby="d-s-classici-k3-n">
+    
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-classici-k3-n"><button type="button" class="dish-open" aria-haspopup="dialog">Martini</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="11">€11.00</data></p>
+    </div>
+    <p class="dish-d">Gin or vodka, dry vermouth, olive or twist</p>
+    <div class="dish-meta"><ul class="al" aria-label="Allergens: Sulphites"><li title="Sulphites"><span class="al-t">Sulphites</span></li></ul></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Add to my picks: Martini"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
+  </article>
+</li>
+<li class="dish" id="d-s-classici-k4" data-al="uova" data-p="10" data-q="whisky sour whisky, lemon, sugar, egg white whisky sour whisky, limone, zucchero, albume eggs">
+  <article class="dish-in" aria-labelledby="d-s-classici-k4-n">
+    
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-classici-k4-n"><button type="button" class="dish-open" aria-haspopup="dialog">Whisky Sour</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="10">€10.00</data></p>
+    </div>
+    <p class="dish-d">Whisky, lemon, sugar, egg white</p>
+    <div class="dish-meta"><ul class="al" aria-label="Allergens: Eggs"><li title="Eggs"><span class="al-t">Eggs</span></li></ul></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Add to my picks: Whisky Sour"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
+  </article>
+</li>
+  </ul>
+</section>
+<section class="sec" id="s-zero" aria-labelledby="s-zero-t">
+  <header class="sec-h">
+    
+    <h2 id="s-zero-t">Alcohol-free</h2>
+    <p class="sec-sub">Same care, zero alcohol</p>
+    <p class="sec-meta"><span>2 items</span></p>
+  </header>
+  <ul class="dishes" role="list">
+<li class="dish" id="d-s-zero-z1" data-al="" data-diet="vegan" data-p="8" data-q="garden basil, green apple, lime, tonic water giardino basilico, mela verde, lime, acqua tonica">
+  <article class="dish-in" aria-labelledby="d-s-zero-z1-n">
+    
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-zero-z1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Garden</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="8">€8.00</data></p>
+    </div>
+    <p class="dish-d">Basil, green apple, lime, tonic water</p>
+    <div class="dish-meta"><span class="tag tag-veg"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C5 10 10 5 20 4c-.5 9.5-5.5 15-15 15z"/><path d="M5 19c3-4 6-7 10-9.5"/></svg>Vegan</span></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Add to my picks: Garden"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
+  </article>
+</li>
+<li class="dish" id="d-s-zero-z2" data-al="" data-diet="vegan" data-p="7" data-q="spritz zero alcohol-free aperitif, soda, orange spritz zero aperitivo analcolico, soda, arancia">
+  <article class="dish-in" aria-labelledby="d-s-zero-z2-n">
+    
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-zero-z2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Spritz Zero</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="7">€7.00</data></p>
+    </div>
+    <p class="dish-d">Alcohol-free aperitif, soda, orange</p>
+    <div class="dish-meta"><span class="tag tag-veg"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C5 10 10 5 20 4c-.5 9.5-5.5 15-15 15z"/><path d="M5 19c3-4 6-7 10-9.5"/></svg>Vegan</span></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Add to my picks: Spritz Zero"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
+  </article>
+</li>
+  </ul>
+</section>
+<section class="sec" id="s-cucina" aria-labelledby="s-cucina-t">
+  <header class="sec-h">
+    
+    <h2 id="s-cucina-t">To eat</h2>
+    <p class="sec-sub">Small plates to share</p>
+    <p class="sec-meta"><span>3 items</span></p>
+  </header>
+  <ul class="dishes" role="list">
+<li class="dish" id="d-s-cucina-m1" data-al="frutta" data-diet="vegan" data-p="5" data-q="olives and toasted almonds olive e mandorle tostate tree nuts">
+  <article class="dish-in" aria-labelledby="d-s-cucina-m1-n">
+    
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-cucina-m1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Olives and toasted almonds</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="5">€5.00</data></p>
+    </div>
+    
+    <div class="dish-meta"><span class="tag tag-veg"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C5 10 10 5 20 4c-.5 9.5-5.5 15-15 15z"/><path d="M5 19c3-4 6-7 10-9.5"/></svg>Vegan</span><ul class="al" aria-label="Allergens: Tree nuts"><li title="Tree nuts"><span class="al-t">Tree nuts</span></li></ul></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Add to my picks: Olives and toasted almonds"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
+  </article>
+</li>
+<li class="dish" id="d-s-cucina-m2" data-al="latte solfiti" data-p="16" data-q="cured meats and cheese board for two tagliere di salumi e formaggi per due persone milk sulphites">
+  <article class="dish-in" aria-labelledby="d-s-cucina-m2-n">
+    
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-cucina-m2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Cured meats and cheese board</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="16">€16.00</data></p>
+    </div>
+    <p class="dish-d">For two</p>
+    <div class="dish-meta"><ul class="al" aria-label="Allergens: Milk, Sulphites"><li title="Milk"><span class="al-t">Milk</span></li><li title="Sulphites"><span class="al-t">Sulphites</span></li></ul></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Add to my picks: Cured meats and cheese board"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
+  </article>
+</li>
+<li class="dish" id="d-s-cucina-m3" data-al="pesce sesamo soia" data-p="14" data-q="tuna tartare avocado, sesame, lime tartare di tonno avocado, sesamo, lime fish sesame soy">
+  <article class="dish-in" aria-labelledby="d-s-cucina-m3-n">
+    
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-cucina-m3-n"><button type="button" class="dish-open" aria-haspopup="dialog">Tuna tartare</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="14">€14.00</data></p>
+    </div>
+    <p class="dish-d">Avocado, sesame, lime</p>
+    <div class="dish-meta"><ul class="al" aria-label="Allergens: Fish, Sesame, Soy"><li title="Fish"><span class="al-t">Fish</span></li><li title="Sesame"><span class="al-t">Sesame</span></li><li title="Soy"><span class="al-t">Soy</span></li></ul></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Add to my picks: Tuna tartare"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
+  </article>
+</li>
+  </ul>
+</section>
+<p class="empty" data-empty hidden>No dishes match. Try removing a filter or ask our staff.</p>
+</main>
+<footer class="foot">
+  <div class="foot-in">
+    <p class="foot-name">Velluto</p>
+    <dl class="foot-info"><div><dt>Find us</dt><dd>Corso Garibaldi 7, Milano</dd></div><div><dt>Tel.</dt><dd><a href="tel:+390000000000">+39 000 000 0000</a></dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></dt><dd>Tue–Sun 6 pm–2 am</dd></div></dl>
+    <nav class="foot-act" aria-label="Contacts"><a class="act" href="tel:+390000000000"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6.6 3.5 9 4l1.2 4-2 1.6a12 12 0 0 0 6.2 6.2l1.6-2 4 1.2.5 2.4c-.2 1.8-1.7 3.1-3.5 3A16 16 0 0 1 3.6 7c-.1-1.8 1.2-3.3 3-3.5z"/></svg><span>Call</span></a><a class="act" href="https://maps.google.com/?q=Corso%20Garibaldi%207%2C%20Milano" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6.5-6.1-6.5-11.2a6.5 6.5 0 0 1 13 0C18.5 14.9 12 21 12 21z"/><circle cx="12" cy="9.8" r="2.3"/></svg><span>Find us</span></a><a class="act" href="https://example.com" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.2 4.2 0 0 0 6 0l3-3a4.2 4.2 0 0 0-6-6l-1 1"/><path d="M14 10a4.2 4.2 0 0 0-6 0l-3 3a4.2 4.2 0 0 0 6 6l1-1"/></svg><span>Website</span></a></nav>
+    <nav class="foot-soc" aria-label="Follow us"><a href="https://instagram.com/example" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></svg></a></nav>
+    <p class="foot-al" role="note">Allergens (EU Reg. 1169/2011): allergens are shown for every dish. If you have food allergies or intolerances, always ask the staff before ordering: dishes may contain traces of other allergens due to cross-contamination during preparation.</p>
+    <p class="foot-by">Digital menu by <a href="https://dsmenu.it/en?utm_source=dsmenu&amp;utm_medium=menu&amp;utm_campaign=mdc-103" target="_blank" rel="noopener">DS Service</a> · <a href="https://dsmenu.it/en?utm_source=dsmenu&amp;utm_medium=menu&amp;utm_campaign=mdc-103" target="_blank" rel="noopener">Want one for your venue?</a> · <a href="https://dsfabio.com/en/privacy#menu" target="_blank" rel="noopener">Privacy</a></p>
+  </div>
+</footer>
+<dialog class="sheet" id="filters" aria-labelledby="filters-t">
+  <form method="dialog" class="sheet-in">
+    <header class="sheet-h"><h2 id="filters-t">Your dietary needs</h2><button type="submit" value="close" class="sheet-x" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button></header>
+    <p class="sheet-hint">Choose what to avoid and you will only see suitable dishes. For serious allergies, always check with our staff.</p>
+    <fieldset class="f-diet"><legend>Diet</legend>
+      <label><input type="checkbox" name="diet" value="veg"><span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C5 10 10 5 20 4c-.5 9.5-5.5 15-15 15z"/><path d="M5 19c3-4 6-7 10-9.5"/></svg>Vegetarian</span></label>
+      <label><input type="checkbox" name="diet" value="vegan"><span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C5 10 10 5 20 4c-.5 9.5-5.5 15-15 15z"/><path d="M5 19c3-4 6-7 10-9.5"/></svg>Vegan</span></label>
+    </fieldset>
+    <fieldset class="f-al"><legend>No…</legend>
+      <label><input type="checkbox" name="al" value="glutine"><span data-al-icon="glutine"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V8"/><path d="M12 8c-2.4-.4-3.6-2-3.6-4.4C10.8 4 12 5.6 12 8z"/><path d="M12 8c2.4-.4 3.6-2 3.6-4.4C13.2 4 12 5.6 12 8z"/><path d="M12 12.5c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 12.5c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2zM12 17c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 17c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2z"/></svg>Gluten</span></label>
+      <label><input type="checkbox" name="al" value="crostacei"><span data-al-icon="crostacei"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M18.5 6.5C14 4 7 5.5 5.5 11c-1 3.7 1.5 7 5 7.5"/><path d="M18.5 6.5c.6 3.8-2 7-5.8 7.4-2 .2-3.4 1.3-3.7 3.1"/><path d="M10.5 18.5 8 21M10.5 18.5 12.6 21"/><path d="M18.5 6.5 21 3M17 5.6 18 2.5"/><path d="M9 9.3l2 1.5M8 12.6l2.3.6"/></svg>Crustaceans</span></label>
+      <label><input type="checkbox" name="al" value="uova"><span data-al-icon="uova"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c-3.6 0-6.2 5.4-6.2 9.6A6.2 6.2 0 0 0 12 19a6.2 6.2 0 0 0 6.2-6.4C18.2 8.4 15.6 3 12 3z" transform="translate(0 1)"/></svg>Eggs</span></label>
+      <label><input type="checkbox" name="al" value="pesce"><span data-al-icon="pesce"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12c3-4.2 6.6-6 10.2-6 3.8 0 6.8 2.3 8.3 6-1.5 3.7-4.5 6-8.3 6-3.6 0-7.2-1.8-10.2-6z"/><path d="M2.5 12 1 7.8M2.5 12 1 16.2"/><path d="M13.6 8.2c1 2.4 1 5.2 0 7.6"/><circle cx="17.2" cy="11" r="1" fill="currentColor" stroke="none"/></svg>Fish</span></label>
+      <label><input type="checkbox" name="al" value="arachidi"><span data-al-icon="arachidi"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9.2 3.5c2.6 0 4.2 2 3.9 4.3-.2 1.3.4 2.2 1.6 2.6 2.5.8 3.8 3 3.2 5.6-.6 2.7-3.3 4.4-6 3.7-2.2-.6-3.4-2.4-3.3-4.6.1-1.3-.5-2.1-1.7-2.6C4.6 11.6 3.6 9.5 4.3 7.2c.6-2.2 2.6-3.7 4.9-3.7z"/><path d="M8 7.2h.01M10.4 6.2h.01M15 15.4h.01M13.2 17.2h.01" stroke-width="2.2"/></svg>Peanuts</span></label>
+      <label><input type="checkbox" name="al" value="soia"><span data-al-icon="soia"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19c-1.6-3.2.4-7.6 4.4-10.4C13.4 5.8 17.6 4.4 20 5c.6 2.4-.8 6.6-3.6 10.6C13.6 19.6 8.2 20.6 5 19z"/><circle cx="9" cy="15" r="1.6"/><circle cx="12.4" cy="11.6" r="1.6"/><circle cx="15.8" cy="8.2" r="1.6"/></svg>Soy</span></label>
+      <label><input type="checkbox" name="al" value="latte"><span data-al-icon="latte"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 3h5M10 3v3L7.5 9.5V20a1 1 0 0 0 1 1h7a1 1 0 0 0 1-1V9.5L14 6V3"/><path d="M7.5 13h9"/></svg>Milk</span></label>
+      <label><input type="checkbox" name="al" value="frutta"><span data-al-icon="frutta"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4c4.4 0 7.5 3.4 7.5 8s-3.1 8-7.5 8-7.5-3.4-7.5-8 3.1-8 7.5-8z"/><path d="M12 4v16"/><path d="M8 8.5c1.4.6 1.4 2 0 2.6s-1.4 2 0 2.6M16 10.5c-1.4.6-1.4 2 0 2.6s1.4 2 0 2.6"/></svg>Tree nuts</span></label>
+      <label><input type="checkbox" name="al" value="sedano"><span data-al-icon="sedano"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21c-.6-4.8-.6-8.6 0-12M12 21c-.3-5-.3-9 0-12M16 21c.6-4.8.6-8.6 0-12"/><path d="M8 9c-2.2-.6-3.3-2.4-3-5 2 .3 3.2 1.6 3 5zM12 9c-1.4-1.4-1.6-3.4-.2-6 1.6 2 1.6 4 .2 6zM16 9c-.2-3.4 1-4.7 3-5 .3 2.6-.8 4.4-3 5z"/></svg>Celery</span></label>
+      <label><input type="checkbox" name="al" value="senape"><span data-al-icon="senape"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 8h8l1 12a1 1 0 0 1-1 1H8a1 1 0 0 1-1-1z"/><path d="M9 8V5.5h6V8M12 5.5V3"/><path d="M9.6 14.2c1.6-1.4 3.2 1.4 4.8 0"/></svg>Mustard</span></label>
+      <label><input type="checkbox" name="al" value="sesamo"><span data-al-icon="sesamo"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5.5c1.8 1.2 1.8 4.8 0 6-1.8-1.2-1.8-4.8 0-6zM16 6c1.8 1.2 1.8 4.8 0 6-1.8-1.2-1.8-4.8 0-6zM12 12.5c1.8 1.2 1.8 4.8 0 6-1.8-1.2-1.8-4.8 0-6z"/></svg>Sesame</span></label>
+      <label><input type="checkbox" name="al" value="solfiti"><span data-al-icon="solfiti"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 3h9l.3 3.6a4.8 4.8 0 0 1-9.6 0z"/><path d="M12 11.4V20M8.5 20h7"/><path d="M7.7 6.5h8.6"/></svg>Sulphites</span></label>
+      <label><input type="checkbox" name="al" value="lupini"><span data-al-icon="lupini"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V10"/><path d="M12 4.5c1.2.5 1.2 2 0 2.5-1.2-.5-1.2-2 0-2.5zM9.6 8c1.3 0 1.9 1.4 1 2.3-1.3 0-1.9-1.4-1-2.3zM14.4 8c.9.9.3 2.3-1 2.3-.9-.9-.3-2.3 1-2.3zM9.2 12c1.3.1 1.8 1.5.9 2.4-1.3-.1-1.8-1.5-.9-2.4zM14.8 12c.9.9.4 2.3-.9 2.4-.9-.9-.4-2.3.9-2.4z"/><path d="M12 18c-1.8-.2-3.2-1.2-3.6-3M12 18c1.8-.2 3.2-1.2 3.6-3"/></svg>Lupin</span></label>
+      <label><input type="checkbox" name="al" value="molluschi"><span data-al-icon="molluschi"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20 4.6 11.4C4 7 7.4 4 12 4s8 3 7.4 7.4z"/><path d="M12 20V4.5M12 20 8.2 5M12 20l3.8-15M12 20 5.4 8M12 20l6.6-12"/><path d="M10 20h4"/></svg>Molluscs</span></label>
+    </fieldset>
+    <footer class="sheet-f"><button type="button" class="btn-ghost" data-filters-reset>Reset</button><button type="submit" value="apply" class="btn" data-filters-apply>See dishes</button></footer>
+  </form>
+</dialog>
+<dialog class="sheet sheet-dish" id="dish" aria-labelledby="dish-t">
+  <div class="sheet-in">
+    <header class="sheet-h"><p class="sd-k0" data-dish-sec></p><button type="button" class="sheet-x" data-close aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button></header>
+    <div data-dish-body></div>
+  </div>
+</dialog>
+<dialog class="sheet" id="picks" aria-labelledby="picks-t">
+  <div class="sheet-in">
+    <header class="sheet-h"><h2 id="picks-t">My picks</h2><button type="button" class="sheet-x" data-close aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button></header>
+    <p class="picks-empty" data-picks-empty>You haven’t picked anything yet. Tap + next to a dish.</p>
+    <ul class="picks" data-picks-list role="list"></ul>
+    <p class="picks-total" data-picks-total hidden><span>Estimated total</span><strong></strong></p>
+    <p class="sheet-hint">Show this screen to our staff to order. This menu does not send orders.</p>
+    <footer class="sheet-f"><button type="button" class="btn-ghost" data-picks-clear>Clear</button><button type="button" class="btn" data-close>Close</button></footer>
+  </div>
+</dialog>
+<button type="button" class="picks-bar" data-picks-open hidden aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6h11M9 12h11M9 18h11"/><path d="M4.5 6h.01M4.5 12h.01M4.5 18h.01" stroke-width="2.6"/></svg><span>My picks</span><span class="picks-bar-n" data-picks-n></span><span class="picks-bar-t" data-picks-sum></span></button>
+<aside class="lang-hint" data-lang-hint aria-label="Language" hidden></aside>
+<script>window.__DSM={"slug":"mdc-103","lang":"en","base":"it","t":{"hidden1":"1 dish hidden","hiddenN":"{n} dishes hidden","allergens":"Allergens","noAllergens":"No allergens declared","add":"Add to my picks","added":"In your picks","remove":"Remove","noResults":"No dishes match. Try removing a filter or ask our staff.","readIn":{"it":"Leggi il menu in italiano","fr":"Lire le menu en français","en":"Read the menu in English","es":"Leer el menú en español"},"close":"Close"},"al":{"glutine":"Gluten","crostacei":"Crustaceans","uova":"Eggs","pesce":"Fish","arachidi":"Peanuts","soia":"Soy","latte":"Milk","frutta":"Tree nuts","sedano":"Celery","senape":"Mustard","sesamo":"Sesame","solfiti":"Sulphites","lupini":"Lupin","molluschi":"Molluscs"},"locale":"en","langUrls":{"it":"/mdc-103","fr":"/fr/mdc-103","en":"/en/mdc-103","es":"/es/mdc-103"}};</script>
+<script>/* Menu v2 · comportamento nel telefono (nessuna libreria).
+   Il menu si legge anche senza questo script: qui ci sono solo gli aiuti
+   (indice attivo, ricerca, esigenze, scheda del piatto, la mia scelta). */
+(function () {
+  'use strict';
+  var C = window.__DSM || {};
+  var T = C.t || {};
+  var d = document;
+  var $ = function (s, r) { return (r || d).querySelector(s); };
+  var $$ = function (s, r) { return Array.prototype.slice.call((r || d).querySelectorAll(s)); };
+  var dishes = $$('.dish');
+  var secs = $$('.sec');
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var nf;
+  try { nf = new Intl.NumberFormat({ it: 'it-IT', fr: 'fr-FR', en: 'en-GB', es: 'es-ES' }[C.lang] || 'it-IT', { style: 'currency', currency: 'EUR' }); } catch (e) { nf = { format: function (v) { return v.toFixed(2) + ' €'; } }; }
+  var money = function (v) { return nf.format(v).replace(/ /g, ' '); };
+  var store = {
+    get: function (k) { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } },
+    set: function (k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* navigazione privata */ } }
+  };
+  var fold = function (s) { return String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').trim(); };
+  d.documentElement.classList.add('js');
+
+  /* ---------- dialoghi (con ripiego per i browser vecchi) ---------- */
+  function openDlg(dl) {
+    if (!dl) return;
+    if (typeof dl.showModal === 'function') { if (!dl.open) dl.showModal(); } else dl.setAttribute('open', '');
+    d.documentElement.classList.add('dlg-open');
+  }
+  function closeDlg(dl) {
+    if (!dl) return;
+    if (typeof dl.close === 'function') dl.close(); else dl.removeAttribute('open');
+  }
+  $$('dialog').forEach(function (dl) {
+    dl.addEventListener('close', function () { if (!$('dialog[open]')) d.documentElement.classList.remove('dlg-open'); });
+    // tocco fuori dal foglio = chiudi
+    dl.addEventListener('click', function (e) { if (e.target === dl) closeDlg(dl); });
+    $$('[data-close]', dl).forEach(function (b) { b.addEventListener('click', function () { closeDlg(dl); }); });
+  });
+
+  /* ---------- indice: sezione attiva ---------- */
+  var idxLinks = $$('.idx a');
+  var idxNav = $('.idx');
+  function setActive(id) {
+    idxLinks.forEach(function (a) {
+      var on = a.getAttribute('href') === '#' + id;
+      if (on) {
+        a.setAttribute('aria-current', 'true');
+        if (idxNav) {
+          var l = a.offsetLeft - (idxNav.clientWidth - a.offsetWidth) / 2;
+          idxNav.scrollTo({ left: Math.max(0, l), behavior: reduce ? 'auto' : 'smooth' });
+        }
+      } else a.removeAttribute('aria-current');
+    });
+  }
+  if ('IntersectionObserver' in window && secs.length) {
+    var visible = {};
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { visible[e.target.id] = e.isIntersecting; });
+      for (var i = 0; i < secs.length; i++) if (visible[secs[i].id]) { setActive(secs[i].id); break; }
+    }, { rootMargin: '-35% 0px -60% 0px' });
+    secs.forEach(function (s) { io.observe(s); });
+  }
+
+  /* ---------- sezioni "ora in servizio" ---------- */
+  var now = new Date(), h = now.getHours() + now.getMinutes() / 60;
+  secs.forEach(function (s) {
+    var f = parseFloat(s.getAttribute('data-from')), t = parseFloat(s.getAttribute('data-to'));
+    if (!isNaN(f) && !isNaN(t) && h >= f && h < t) {
+      s.classList.add('is-now');
+      var b = $('.sec-now', s); if (b) b.hidden = false;
+      var a = $('.idx a[href="#' + s.id + '"]'); if (a) a.classList.add('is-now');
+    }
+  });
+
+  /* ---------- ricerca ed esigenze ---------- */
+  var qBox = $('#q-box'), q = $('#q'), qToggle = $('[data-search-toggle]');
+  var fDlg = $('#filters'), fCount = $('[data-filter-count]');
+  var note = $('[data-hidden-note]'), noteText = $('[data-hidden-text]'), empty = $('[data-empty]');
+  var FKEY = 'dsm2-needs';
+  var needs = store.get(FKEY) || { al: [], diet: [] };
+  var query = '';
+
+  function fits(li) {
+    var al = (li.getAttribute('data-al') || '').split(' ');
+    for (var i = 0; i < needs.al.length; i++) if (al.indexOf(needs.al[i]) !== -1) return false;
+    var diet = li.getAttribute('data-diet');
+    if (needs.diet.indexOf('vegan') !== -1 && diet !== 'vegan') return false;
+    if (needs.diet.indexOf('veg') !== -1 && !diet) return false;
+    if (query && (li.getAttribute('data-q') || '').indexOf(query) === -1) return false;
+    return true;
+  }
+  function apply() {
+    var hidden = 0;
+    dishes.forEach(function (li) { var ok = fits(li); li.hidden = !ok; if (!ok) hidden++; });
+    secs.forEach(function (s) { s.hidden = !$$('.dish', s).some(function (li) { return !li.hidden; }); });
+    var tast = $('.tasting'); if (tast) tast.hidden = !!(query || needs.al.length || needs.diet.length);
+    var n = needs.al.length + needs.diet.length;
+    if (fCount) { fCount.hidden = !n; fCount.textContent = n; }
+    if (note) {
+      note.hidden = !hidden || hidden === dishes.length;
+      if (noteText) noteText.textContent = hidden === 1 ? T.hidden1 : String(T.hiddenN || '').replace('{n}', hidden);
+    }
+    if (empty) empty.hidden = !(dishes.length && hidden === dishes.length);
+    idxLinks.forEach(function (a) {
+      var s = d.getElementById(a.getAttribute('href').slice(1));
+      a.parentNode.hidden = !!(s && s.hidden);
+    });
+  }
+  function syncForm() {
+    if (!fDlg) return;
+    $$('input[name=al]', fDlg).forEach(function (i) { i.checked = needs.al.indexOf(i.value) !== -1; });
+    $$('input[name=diet]', fDlg).forEach(function (i) { i.checked = needs.diet.indexOf(i.value) !== -1; });
+  }
+  function readForm() {
+    needs = {
+      al: $$('input[name=al]:checked', fDlg).map(function (i) { return i.value; }),
+      diet: $$('input[name=diet]:checked', fDlg).map(function (i) { return i.value; })
+    };
+    store.set(FKEY, needs);
+  }
+  var fOpen = $('[data-filters-open]');
+  if (fOpen && fDlg) {
+    fOpen.addEventListener('click', function () { syncForm(); openDlg(fDlg); });
+    fDlg.addEventListener('close', function () { if (fDlg.returnValue === 'apply') { readForm(); apply(); } syncForm(); });
+    $('[data-filters-reset]', fDlg).addEventListener('click', function () {
+      $$('input', fDlg).forEach(function (i) { i.checked = false; });
+    });
+    // vegano comprende vegetariano
+    $$('input[name=diet]', fDlg).forEach(function (i) {
+      i.addEventListener('change', function () {
+        var veg = $('input[value=veg]', fDlg), vegan = $('input[value=vegan]', fDlg);
+        if (i === vegan && vegan.checked) veg.checked = false;
+        if (i === veg && veg.checked) vegan.checked = false;
+      });
+    });
+  }
+  var showAll = $('[data-show-all]');
+  if (showAll) showAll.addEventListener('click', function () {
+    needs = { al: [], diet: [] }; store.set(FKEY, needs); query = '';
+    if (q) q.value = '';
+    closeSearch(); apply();
+  });
+
+  function closeSearch() {
+    if (!qBox) return;
+    qBox.hidden = true; qToggle.setAttribute('aria-expanded', 'false');
+    d.documentElement.classList.remove('q-open');
+  }
+  if (qToggle && qBox && q) {
+    qToggle.addEventListener('click', function () {
+      var open = qBox.hidden;
+      if (open) {
+        qBox.hidden = false; qToggle.setAttribute('aria-expanded', 'true');
+        d.documentElement.classList.add('q-open'); q.focus();
+      } else { query = ''; q.value = ''; closeSearch(); apply(); }
+    });
+    var timer;
+    q.addEventListener('input', function () {
+      clearTimeout(timer);
+      timer = setTimeout(function () {
+        query = fold(q.value); apply();
+        if (query) { var m = $('#menu'); var top = m.getBoundingClientRect().top + scrollY - ($('[data-bar]').offsetHeight || 0) - 8; if (scrollY > top) scrollTo({ top: top }); }
+      }, 120);
+    });
+    q.addEventListener('keydown', function (e) { if (e.key === 'Escape') { query = ''; q.value = ''; closeSearch(); apply(); qToggle.focus(); } });
+    $('[data-search-close]').addEventListener('click', function () { query = ''; q.value = ''; closeSearch(); apply(); qToggle.focus(); });
+  }
+
+  /* ---------- la mia scelta ---------- */
+  var PKEY = 'dsm2-picks-' + (C.slug || '');
+  var picks = store.get(PKEY) || {};
+  var pDlg = $('#picks'), pBar = $('[data-picks-open]');
+  function dishName(li) { var b = $('.dish-open', li); return b ? b.textContent.trim() : ''; }
+  function renderPicks() {
+    var ids = Object.keys(picks).filter(function (id) { return d.getElementById(id); });
+    var count = 0, sum = 0;
+    ids.forEach(function (id) { count += picks[id]; sum += picks[id] * (parseFloat(d.getElementById(id).getAttribute('data-p')) || 0); });
+    dishes.forEach(function (li) {
+      var b = $('.dish-add', li); if (!b) return;
+      var on = !!picks[li.id];
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+      li.classList.toggle('is-picked', on);
+    });
+    if (pBar) {
+      pBar.hidden = !count;
+      $('[data-picks-n]', pBar).textContent = count;
+      $('[data-picks-sum]', pBar).textContent = sum ? money(sum) : '';
+    }
+    if (!pDlg) return;
+    var list = $('[data-picks-list]', pDlg);
+    list.innerHTML = '';
+    ids.forEach(function (id) {
+      var li = d.getElementById(id), n = picks[id];
+      var p = parseFloat(li.getAttribute('data-p')) || 0;
+      var row = d.createElement('li');
+      var name = d.createElement('span'); name.className = 'pk-n'; name.textContent = dishName(li);
+      var qty = d.createElement('span'); qty.className = 'pk-q';
+      var minus = d.createElement('button'); minus.type = 'button'; minus.textContent = '−'; minus.setAttribute('aria-label', T.remove + ': ' + dishName(li));
+      var val = d.createElement('output'); val.textContent = n;
+      var plus = d.createElement('button'); plus.type = 'button'; plus.textContent = '+'; plus.setAttribute('aria-label', T.add + ': ' + dishName(li));
+      minus.addEventListener('click', function () { if (--picks[id] <= 0) delete picks[id]; save(); });
+      plus.addEventListener('click', function () { picks[id]++; save(); });
+      qty.appendChild(minus); qty.appendChild(val); qty.appendChild(plus);
+      var pr = d.createElement('span'); pr.className = 'pk-p'; pr.textContent = p ? money(p * n) : '';
+      row.appendChild(name); row.appendChild(qty); row.appendChild(pr);
+      list.appendChild(row);
+    });
+    $('[data-picks-empty]', pDlg).hidden = !!ids.length;
+    var tot = $('[data-picks-total]', pDlg);
+    tot.hidden = !sum; $('strong', tot).textContent = money(sum);
+  }
+  function save() { store.set(PKEY, picks); renderPicks(); }
+  function toggle(li) {
+    if (picks[li.id]) delete picks[li.id]; else picks[li.id] = 1;
+    save();
+    if (pBar && !reduce) { pBar.classList.remove('bump'); void pBar.offsetWidth; pBar.classList.add('bump'); }
+  }
+  dishes.forEach(function (li) {
+    var b = $('.dish-add', li);
+    if (b) b.addEventListener('click', function () { toggle(li); });
+  });
+  if (pBar && pDlg) pBar.addEventListener('click', function () { renderPicks(); openDlg(pDlg); });
+  var pClear = $('[data-picks-clear]');
+  if (pClear) pClear.addEventListener('click', function () { picks = {}; save(); });
+  renderPicks();
+
+  /* ---------- scheda del piatto ---------- */
+  var dDlg = $('#dish'), dBody = dDlg && $('[data-dish-body]', dDlg);
+  var iconOf = function (a) { var s = fDlg && $('[data-al-icon="' + a + '"] svg', fDlg); return s ? s.outerHTML : ''; };
+  function openDish(li) {
+    if (!dDlg) return;
+    var art = $('.dish-in', li);
+    var ph = $('.dish-ph img', art);
+    var name = $('.dish-open', art), price = $('.dish-p', art), desc = $('.dish-d', art);
+    var tags = $$('.flag, .tag', art);
+    var al = (li.getAttribute('data-al') || '').split(' ').filter(Boolean);
+    var h = '';
+    if (ph) h += '<figure class="sd-ph"><img src="' + ph.getAttribute('src') + '" alt=""></figure>';
+    h += '<h2 id="dish-t" class="sd-n"' + (name.getAttribute('lang') ? ' lang="' + name.getAttribute('lang') + '"' : '') + '></h2>';
+    if (price) h += '<p class="sd-p">' + price.innerHTML + '</p>';
+    if (desc) h += '<p class="sd-d"' + (desc.getAttribute('lang') ? ' lang="' + desc.getAttribute('lang') + '"' : '') + '>' + desc.innerHTML + '</p>';
+    if (tags.length) h += '<p class="sd-tags">' + tags.map(function (t) { return t.outerHTML; }).join('') + '</p>';
+    h += '<h3 class="sd-k">' + T.allergens + '</h3>';
+    h += al.length ? '<ul class="sd-al" role="list">' + al.map(function (a) { return '<li>' + iconOf(a) + '<span>' + (C.al[a] || a) + '</span></li>'; }).join('') + '</ul>'
+      : '<p class="sd-none">' + T.noAllergens + '</p>';
+    if (!li.classList.contains('is-so')) h += '<p class="sd-act"><button type="button" class="btn" data-sd-add></button></p>';
+    dBody.innerHTML = h;
+    var sec = li.closest('.sec'), sh = sec && $('h2', sec), k0 = $('[data-dish-sec]', dDlg);
+    if (k0) k0.textContent = sh ? sh.textContent : '';
+    $('.sd-n', dBody).textContent = name.textContent;
+    var add = $('[data-sd-add]', dBody);
+    var label = function () { add.textContent = picks[li.id] ? '✓ ' + T.added : '+ ' + T.add; add.setAttribute('aria-pressed', picks[li.id] ? 'true' : 'false'); };
+    if (add) { label(); add.addEventListener('click', function () { toggle(li); label(); }); }
+    openDlg(dDlg);
+  }
+  dishes.forEach(function (li) {
+    var b = $('.dish-open', li);
+    if (b) b.addEventListener('click', function () { openDish(li); });
+  });
+
+  /* ---------- suggerimento di lingua (mai un cambio automatico) ---------- */
+  var hint = $('[data-lang-hint]');
+  var url = new URL(location.href);
+  // mai dentro un'anteprima (iframe del sito o ?anteprima): coprirebbe i pulsanti intorno
+  var framed = false; try { framed = window.self !== window.top; } catch (e) { framed = true; }
+  if (hint && !framed && !url.searchParams.has('anteprima') && !url.searchParams.has('lang') && !store.get('dsm2-lang-no')) {
+    var prefs = (navigator.languages || [navigator.language || '']).map(function (l) { return String(l).slice(0, 2).toLowerCase(); });
+    var want = null;
+    for (var i = 0; i < prefs.length; i++) { if (C.langUrls && C.langUrls[prefs[i]]) { want = prefs[i]; break; } }
+    if (want && want !== C.lang) {
+      var a = d.createElement('a'); a.href = C.langUrls[want]; a.lang = want; a.hreflang = want; a.textContent = T.readIn[want];
+      var x = d.createElement('button'); x.type = 'button'; x.setAttribute('aria-label', T.close); x.textContent = '×';
+      x.addEventListener('click', function () { hint.hidden = true; store.set('dsm2-lang-no', 1); });
+      hint.appendChild(a); hint.appendChild(x); hint.hidden = false;
+    }
+  }
+
+  apply();
+  if (needs.al.length || needs.diet.length) syncForm();
+})();
+</script>
+<script src="/assets/trial.js" data-model="Notturno" defer></script>
+</body>
+</html>

@@ -453,9 +453,9 @@
  "<1>15 modelli pronti</1>, uno per ogni tipo di locale. Aprili dal telefono come un tuo cliente al tavolo.<2/>Scegli quello che ti piace: <3>lo personalizziamo</3> con logo, colori, piatti e allergeni.<4/><5>Pronto in 24 ore · Gratis per 30 giorni</5>": "<1>15 modelos listos</1>, uno para cada tipo de local. Ábrelos desde el móvil como un cliente en la mesa.<2/>Elige el que te guste: <3>lo personalizamos</3> con tu logo, colores, platos y alérgenos.<4/><5>Listo en 24 horas · Gratis durante 30 días</5>",
  "Dicci quale modello ti piace e mandaci il menu: in circa 24 ore è online.": "Dinos qué modelo te gusta y envíanos el menú: en unas 24 horas estará online.",
  "Sono Fabio e creo menu digitali con QR code per ristoranti, pizzerie e bar. Un unico referente, menu pronto in 24 ore e 30 giorni di prova gratuita.": "Soy Fabio y creo menús digitales con código QR para restaurantes, pizzerías y bares. Un único interlocutor, menú listo en 24 horas y 30 días de prueba gratuita.",
- "Ventuno stili diversi, con menu completi e piatti di fantasia: il tuo sarà creato su misura.": "Veintiún estilos diferentes, con menús completos y platos inventados: el tuyo se hará a medida.",
- "<1>Vedi tutti i 21 modelli →</1>": "<1>Ver los 21 modelos →</1>",
- "<1>21 modelli pronti</1>, uno per ogni tipo di locale. Aprili dal telefono come un tuo cliente al tavolo.<2/>Scegli quello che ti piace: <3>lo personalizziamo</3> con logo, colori, piatti e allergeni.<4/><5>Pronto in 24 ore · Gratis per 30 giorni</5>": "<1>21 modelos listos</1>, uno para cada tipo de local. Ábrelos desde el móvil como un cliente en la mesa.<2/>Elige el que te guste: <3>lo personalizamos</3> con tu logo, colores, platos y alérgenos.<4/><5>Listo en 24 horas · Gratis durante 30 días</5>",
+ "Ventidue stili diversi, con menu completi e piatti di fantasia: il tuo sarà creato su misura.": "Veintidós estilos diferentes, con menús completos y platos inventados: el tuyo se hará a medida.",
+ "<1>Vedi tutti i 22 modelli →</1>": "<1>Ver los 22 modelos →</1>",
+ "<1>22 modelli pronti</1>, uno per ogni tipo di locale. Aprili dal telefono come un tuo cliente al tavolo.<2/>Scegli quello che ti piace: <3>lo personalizziamo</3> con logo, colori, piatti e allergeni.<4/><5>Pronto in 24 ore · Gratis per 30 giorni</5>": "<1>22 modelos listos</1>, uno para cada tipo de local. Ábrelos desde el móvil como un cliente en la mesa.<2/>Elige el que te guste: <3>lo personalizamos</3> con tu logo, colores, platos y alérgenos.<4/><5>Listo en 24 horas · Gratis durante 30 días</5>",
  "Aura": "Aura",
  "Anteprima animata del menu Aura": "Vista previa animada del menú Aura",
  "Apri l'anteprima del modello Aura": "Abrir la vista previa del modelo Aura",
@@ -2542,5 +2542,11 @@
  "menu digitale personalizzato e QR code in diverse dimensioni, pronti da stampare per tavoli, bancone e vetrina;": "carta digital personalizada y códigos QR en varios tamaños, listos para imprimir para mesas, barra y escaparate;",
  "Sì. Chiedi di cambiare piatti e prezzi dalla tua area riservata: il nostro staff verifica la modifica e la pubblica in pochi minuti. Sono incluse fino a 10 modifiche al mese e il QR sui tavoli resta sempre lo stesso.": "Sí. Pides cambiar platos y precios desde tu área privada: nuestro equipo revisa el cambio y lo publica en pocos minutos. Se incluyen hasta 10 cambios al mes y el QR de las mesas siempre es el mismo.",
  "Aumenta la mozzarella? Chiedi la modifica dalla tua area riservata: dopo la verifica è online in pochi minuti, senza ristampare nulla.": "¿Sube la mozzarella? Pide el cambio desde tu área privada: tras la verificación está online en pocos minutos, sin reimprimir nada.",
- "Sì: chiedi la modifica dalla tua area riservata, il nostro staff la verifica e la pubblica in pochi minuti, con notifica immediata. Sono incluse fino a 10 modifiche al mese.": "Sí: pides el cambio desde tu área privada, nuestro equipo lo revisa y lo publica en pocos minutos, con notificación inmediata. Se incluyen hasta 10 cambios al mes."
+ "Sì: chiedi la modifica dalla tua area riservata, il nostro staff la verifica e la pubblica in pochi minuti, con notifica immediata. Sono incluse fino a 10 modifiche al mese.": "Sí: pides el cambio desde tu área privada, nuestro equipo lo revisa y lo publica en pocos minutos, con notificación inmediata. Se incluyen hasta 10 cambios al mes.",
+ "Carta": "Carta",
+ "Anteprima animata del menu Carta": "Vista previa animada del menú Carta",
+ "Apri l'anteprima del modello Carta": "Abrir la vista previa de la plantilla Carta",
+ "Osteria e trattoria: il menu composto come una carta stampata, con filtri per allergeni, ricerca e il menu in quattro lingue (italiano, francese, inglese, spagnolo).": "Osteria y trattoria: el menú compuesto como una carta impresa, con filtros de alérgenos, búsqueda y el menú en cuatro idiomas (italiano, francés, inglés, español).",
+ "<1>Osteria</1><2>Trattoria</2><3>4 lingue</3>": "<1>Osteria</1><2>Trattoria</2><3>4 idiomas</3>",
+ "osteria e trattoria, menu in 4 lingue": "osteria y trattoria, menú en 4 idiomas"
 }

@@ -307,8 +307,8 @@
               #dsf-assistenza .dsf-sw input:checked + span { box-shadow: 0 0 0 3px #fff, 0 0 0 5px var(--acc, #6d4aff); transform: scale(1.04); }
               #dsf-assistenza .dsf-sw input:focus-visible + span { outline: 3px solid #1a1a1a; outline-offset: 5px; }
               #dsf-assistenza #f-color { margin-top: 10px; width: 64px; height: 40px; border: 0; padding: 0; background: none; cursor: pointer; }
-              /* logo e copertina */
-              #dsf-assistenza .dsf-brand { display: grid; grid-template-columns: 130px minmax(0, 1fr); gap: 12px; }
+              /* logo */
+              #dsf-assistenza .dsf-brand { display: grid; grid-template-columns: 130px; gap: 12px; }
               #dsf-assistenza .dsf-bt { position: relative; }
               #dsf-assistenza .dsf-bt-pick { display: flex; flex-direction: column; align-items: center; gap: 4px; height: 100%; padding: 12px 10px; border: 2px dashed #d9cdf3; border-radius: 16px; background: #fff; cursor: pointer; text-align: center; transition: border-color .15s, transform .12s; }
               #dsf-assistenza .dsf-bt-pick:hover { border-color: var(--acc); }
@@ -321,7 +321,6 @@
               #dsf-assistenza .dsf-bt-round { width: 72px; height: 72px; border-radius: 50%; padding: 0; background: #f1ecff; box-shadow: inset 0 0 0 1px #e4dcf7; }
               #dsf-assistenza .dsf-bt-round i, #dsf-assistenza .dsf-bt-round img { width: 100%; height: 100%; border-radius: 50%; border: 0; background: #fff; display: grid; place-items: center; box-sizing: border-box; }
               #dsf-assistenza .dsf-bt-round img { border: 0; object-fit: cover; }
-              #dsf-assistenza .dsf-bt-land { width: 100%; max-width: 220px; height: 72px; border-radius: 12px; }
               #dsf-assistenza .dsf-bt.has .dsf-bt-pick { border-style: solid; border-color: #9be3b6; }
               #dsf-assistenza .dsf-bt-see { display: block; width: 100%; margin-top: 12px; padding: 12px 14px; border-radius: 999px; border: 1.5px solid #c9b8ff; background: #f6f2ff; color: #4b2fd6; font: inherit; font-weight: 700; cursor: pointer; }
               #dsf-assistenza .dsf-bt-see:hover { background: #ede6ff; }
@@ -461,16 +460,12 @@
                 </div>
 
                 <div class="dsf-block">
-                  <div class="dsf-q"><span class="dsf-ico">🖼️</span> Logo, portada y color <em class="dsf-opt">opcionales</em></div>
-                  <p class="dsf-sub">El nombre del local lo compone la plantilla, siempre legible; el logo va al lado, pequeño. La portada cierra la cabecera. El color sustituye al de la plantilla: lo ajustamos lo necesario para que se lea bien.</p>
+                  <div class="dsf-q"><span class="dsf-ico">🖼️</span> Logo y color <em class="dsf-opt">opcionales</em></div>
+                  <p class="dsf-sub">El nombre del local lo compone la plantilla, siempre legible; el logo va al lado, pequeño. Los platos son solo texto: nombre, descripción, precio y alérgenos. El color sustituye al de la plantilla: lo ajustamos lo necesario para que se lea bien.</p>
                   <div class="dsf-brand">
                     <div class="dsf-bt">
                       <label class="dsf-bt-pick" for="dsf-logo"><span class="dsf-bt-img dsf-bt-round" id="bt-logo"><i>＋</i></span><b>Logo</b><small>mejor cuadrado</small></label>
                       <button type="button" class="dsf-bt-x" id="bt-logo-x" aria-label="Quitar el logo" hidden>×</button>
-                    </div>
-                    <div class="dsf-bt dsf-bt-wide">
-                      <label class="dsf-bt-pick" for="dsf-cover"><span class="dsf-bt-img dsf-bt-land" id="bt-cover"><i>＋</i></span><b>Portada</b><small>una foto horizontal del local o de un plato</small></label>
-                      <button type="button" class="dsf-bt-x" id="bt-cover-x" aria-label="Quitar la portada" hidden>×</button>
                     </div>
                   </div>
                   <fieldset class="dsf-col" id="dsf-col">
@@ -490,9 +485,8 @@
                     </div>
                     <input type="color" id="f-color" value="#a9351a" aria-label="Elegir otro color" hidden>
                   </fieldset>
-                  <button type="button" class="dsf-bt-see" id="bt-see" hidden>👁 Mira tu menú con logo, portada y color</button>
+                  <button type="button" class="dsf-bt-see" id="bt-see" hidden>👁 Mira tu menú con logo y color</button>
                   <input class="dsf-hidden-input" id="dsf-logo" type="file" accept="image/jpeg,image/png,image/webp">
-                  <input class="dsf-hidden-input" id="dsf-cover" type="file" accept="image/jpeg,image/png,image/webp">
                 </div>
 
                 <div class="dsf-block">
@@ -518,7 +512,7 @@
 
                 <div class="dsf-block">
                   <label class="dsf-q" for="f-notes"><span class="dsf-ico">✏️</span> ¿Algo más sobre el menú? <em class="dsf-opt">opcional</em></label>
-                  <textarea class="dsf-textarea" id="f-notes" name="notes" maxlength="1000" placeholder="Ej. platos que añadir o quitar, precios cambiados, «usad el logo y la foto de la sala como portada» (adjúntalos arriba), horarios en los que prefieres que te contactemos…"></textarea>
+                  <textarea class="dsf-textarea" id="f-notes" name="notes" maxlength="1000" placeholder="Ej. platos que añadir o quitar, precios cambiados, horas en las que prefieres que te contactemos…"></textarea>
                 </div>
 
                 <div class="dsf-actions">
@@ -892,19 +886,19 @@
                 ['mdc-006', 'Onda Blu', 'pescado, olas, menú en 4 idiomas', 'mdc-006'],
                 ['mdc-007', 'Hop House', 'pub, cerveza de barril, menú en 4 idiomas', 'mdc-007'],
                 ['mdc-008', 'Forno Rosso', 'pizzería, horno de leña, menú en 4 idiomas', 'mdc-008'],
-                ['mdc-009', 'Ice Lounge', 'coctelería elegante, menú en 4 idiomas', 'mdc-009'],
-                ['mdc-010', 'Smash Lab', 'hamburguesería, street food, menú en 4 idiomas', 'mdc-010'],
+                ['mdc-009', 'Ice Lounge', 'cóctel bar elegante, menú en 4 idiomas', 'mdc-009'],
+                ['mdc-010', 'Smash Lab', 'hamburguesería street food, menú en 4 idiomas', 'mdc-010'],
                 ['mdc-011', 'Smoke & Steel', 'barbacoa y ahumados, menú en 4 idiomas', 'mdc-011'],
                 ['mdc-012', 'Al Testo', 'piadinería, menú en 4 idiomas', 'mdc-012'],
                 ['mdc-013', 'Bosforo Kebab', 'kebab y street food, menú en 4 idiomas', 'mdc-013'],
                 ['mdc-014', 'Fuoco & Brace', 'pizzería y parrilla, menú en 4 idiomas', 'mdc-014'],
                 ['mdc-015', 'Sakura Neon', 'sushi, neón, menú en 4 idiomas', 'mdc-015'],
-                ['mdc-016', 'Aura', 'restaurante moderno, platos dibujados, menú en 4 idiomas', 'mdc-016'],
-                ['mdc-017', 'Il Focolare', 'trattoria rústica, platos dibujados, menú en 4 idiomas', 'mdc-017'],
+                ['mdc-016', 'Aura', 'restaurante moderno, menú en 4 idiomas', 'mdc-016'],
+                ['mdc-017', 'Il Focolare', 'trattoria rústica, menú en 4 idiomas', 'mdc-017'],
                 ['mdc-018', 'Vesuvio', 'pizzería, mantel de cuadros, menú en 4 idiomas', 'mdc-018'],
-                ['mdc-019', 'La Piadaia', 'piadinería, platos dibujados, menú en 4 idiomas', 'mdc-019'],
-                ['mdc-020', 'Zucchero Velo', 'cafetería pastelería, dulces dibujados, menú en 4 idiomas', 'mdc-020'],
-                ['mdc-021', 'The Copper Fox', 'pub, rótulo de neón, menú en 4 idiomas', 'mdc-021'],
+                ['mdc-019', 'La Piadaia', 'piadinería, menú en 4 idiomas', 'mdc-019'],
+                ['mdc-020', 'Zucchero Velo', 'cafetería pastelería, menú en 4 idiomas', 'mdc-020'],
+                ['mdc-021', 'The Copper Fox', 'pub, letrero de neón, menú en 4 idiomas', 'mdc-021'],
                 // modelli v2: fine
               ];
               var themesBox = $('dsf-themes'), chosen = $('dsf-theme-chosen');
@@ -915,7 +909,7 @@
                 input.type = 'radio'; input.name = 'theme'; input.value = t ? t[0] : ''; input.id = 'th-' + (t ? t[0] : 'any');
                 var label = document.createElement('label'); label.htmlFor = input.id;
                 var pic = el('span', 'dsf-theme-img' + (t ? '' : ' dsf-any'));
-                if (t) { var img = document.createElement('img'); img.src = '/assets/anteprime/' + t[3] + '.jpg?v=20261211'; img.alt = ''; img.loading = 'lazy'; img.decoding = 'async'; img.width = 390; img.height = 520; pic.appendChild(img); }
+                if (t) { var img = document.createElement('img'); img.src = '/assets/anteprime/' + t[3] + '.jpg?v=20261211b'; img.alt = ''; img.loading = 'lazy'; img.decoding = 'async'; img.width = 390; img.height = 520; pic.appendChild(img); }
                 else pic.textContent = '✨';
                 label.appendChild(pic);
                 label.appendChild(el('b', '', t ? t[1] : 'Recomendádmelo vosotros'));
@@ -970,10 +964,10 @@
 
               // anteprima del modello in una finestra a misura di telefono
               var lastFocus = null;
-              // anteprima con logo, copertina, colore e nome del ristoratore: tutti i modelli hanno la stessa testata (motore di dsmenu/engine)
+              // anteprima con logo, colore e nome del ristoratore: tutti i modelli hanno la stessa testata (motore di dsmenu/engine)
               function personalizeV2(doc) {
                 var head = doc.querySelector('header.mast'); if (!head) return;
-                var logo = brand.logo && brand.logo.url, cover = brand.cover && brand.cover.url, name = $('f-business').value.trim();
+                var logo = brand.logo && brand.logo.url, name = $('f-business').value.trim();
                 var keep = function (n, k) { if (n && n.dataset[k] == null) n.dataset[k] = n.innerHTML; return n; };
                 // nome: parola per parola, come lo scrive il motore
                 var h1 = keep(head.querySelector('.mast-name'), 'orig');
@@ -1008,13 +1002,6 @@
                 if (ks) { ks.forEach(function (n) { n.remove(); }); var kt = doc.createElement('span'); kt.textContent = 'Menú'; kick.appendChild(kt); }
                 var meta = head.querySelector('.mast-meta'), city = ($('f-city') || { value: '' }).value.trim();
                 if (meta) { if (city) { meta.textContent = city; meta.hidden = false; } else meta.hidden = true; }
-                // copertina in fondo alla testata
-                var fig = head.querySelector('.mast-cover');
-                if (cover) {
-                  if (!fig) { fig = doc.createElement('figure'); fig.className = 'mast-cover'; fig.appendChild(doc.createElement('img')); head.appendChild(fig); }
-                  var ci = fig.querySelector('img'); if (ci.getAttribute('src') !== cover) { ci.src = cover; ci.alt = ''; }
-                  head.classList.add('has-cover');
-                } else if (fig) { fig.remove(); head.classList.remove('has-cover'); }
               }
               // ---- colore del locale (facoltativo): stessa regola di dsmenu/engine/color.js ----
               var HEXC = /^#[0-9a-f]{6}$/i;
@@ -1139,7 +1126,7 @@
 
 
               // telefoni d'esempio (accanto al modulo e sotto ai modelli): il modello vero, rimpicciolito,
-              // con logo, copertina e nome aggiornati in tempo reale
+              // con logo, colore e nome aggiornati in tempo reale
               function liveFrame(screen, t, top) {
                 if (!screen) return;
                 var f = screen.querySelector('iframe.dsf-lf');
@@ -1277,7 +1264,7 @@
               function checkStep1() {
                 if (val('f-business').length < 2) throw ['Escribe el nombre del local.', 'f-business'];
                 if (!files.length) throw ['Adjunta tu menú: un PDF o las fotos de las páginas, bien legibles. Lo necesitamos para prepararlo.', 'dsf-drop'];
-                if (files.some(function (f) { return f.working; }) || (brand.logo && brand.logo.working) || (brand.cover && brand.cover.working)) throw ['Un momento: estamos preparando las fotos.'];
+                if (files.some(function (f) { return f.working; }) || (brand.logo && brand.logo.working)) throw ['Un momento: estamos preparando las fotos.'];
               }
               // richiesta compilata in un'altra lingua: lo staff lo vede nelle note (in italiano, è per noi)
               function withLang(notes) {
@@ -1329,8 +1316,8 @@
               })();
 
               // ---- guida dal vivo: telefono di anteprima, elenco che si spunta, avanzamento ----
-              // ---- logo e copertina (facoltativi) ----
-              var brand = { logo: null, cover: null };
+              // ---- logo (facoltativo) ----
+              var brand = { logo: null };
               function setBrand(kind, file) {
                 var old = brand[kind]; if (old && old.url) URL.revokeObjectURL(old.url);
                 brand[kind] = null; drawBrand();
@@ -1338,32 +1325,30 @@
                 var item = { file: file, working: true }; brand[kind] = item; drawBrand();
                 prepare(file).then(function (f) {
                   if (brand[kind] !== item) return;
-                  item.file = new File([f], (kind === 'logo' ? 'logo-' : 'copertina-') + f.name, { type: f.type });
+                  item.file = new File([f], 'logo-' + f.name, { type: f.type });
                   item.url = URL.createObjectURL(item.file); item.working = false; drawBrand();
                   if (kind === 'logo') suggestFromLogo();
                 }, function (err) { if (brand[kind] === item) { brand[kind] = null; drawBrand(); } showError(err.message); });
               }
               function drawBrand() {
-                ['logo', 'cover'].forEach(function (kind) {
+                ['logo'].forEach(function (kind) {
                   var box = $('bt-' + kind), it = brand[kind];
                   box.textContent = '';
-                  if (it && it.url) { var im = document.createElement('img'); im.src = it.url; im.alt = kind === 'logo' ? 'Tu logo' : 'Tu portada'; box.appendChild(im); }
+                  if (it && it.url) { var im = document.createElement('img'); im.src = it.url; im.alt = 'Tu logo'; box.appendChild(im); }
                   else box.appendChild(el('i', '', it && it.working ? '…' : '＋'));
                   box.closest('.dsf-bt').classList.toggle('has', !!(it && it.url));
                   $('bt-' + kind + '-x').hidden = !it;
                 });
-                $('bt-see').hidden = !((brand.logo && brand.logo.url) || (brand.cover && brand.cover.url));
+                $('bt-see').hidden = !(brand.logo && brand.logo.url);
                 livePhone(THEMES.filter(function (x) { return x[0] === selectedTheme(); })[0]);
               }
               $('dsf-logo').addEventListener('change', function (e) { setBrand('logo', e.target.files[0]); e.target.value = ''; });
-              $('dsf-cover').addEventListener('change', function (e) { setBrand('cover', e.target.files[0]); e.target.value = ''; });
               $('bt-see').addEventListener('click', function () {
-                // il modello scelto con il tuo logo e la tua copertina (se non l'hai ancora scelto: Aura, poi scegli tu)
+                // il modello scelto con il tuo logo e il tuo colore (se non l'hai ancora scelto: Aura, poi scegli tu)
                 var id = selectedTheme();
                 openPreview(THEMES.filter(function (x) { return x[0] === (id || 'mdc-101'); })[0], this);
               });
               $('bt-logo-x').addEventListener('click', function () { setBrand('logo', null); });
-              $('bt-cover-x').addEventListener('click', function () { setBrand('cover', null); });
 
               function slugOf(x) { return String(x || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/&/g, ' e ').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 50); }
               var bumpT;
@@ -1372,14 +1357,14 @@
                 if (typeof refreshLive === 'function') refreshLive();
                 var mi = $('mini-img'), ma = $('mini-any');
                 if (mi) {
-                  if (t) { mi.src = '/assets/anteprime/' + t[3] + '.jpg?v=20261211'; mi.hidden = false; ma.hidden = true; $('mini-theme').textContent = 'Modelo «' + t[1] + '»'; }
+                  if (t) { mi.src = '/assets/anteprime/' + t[3] + '.jpg?v=20261211b'; mi.hidden = false; ma.hidden = true; $('mini-theme').textContent = 'Modelo «' + t[1] + '»'; }
                   else { mi.hidden = true; ma.hidden = false; $('mini-theme').textContent = 'El estilo lo elegimos nosotros por ti'; }
                   $('mini-open').hidden = !t;
                   $('mini-open').onclick = t ? function () { openPreview(t, $('mini-open')); } : null;
                   var mp = document.querySelector('.mini-phone'); if (mp) { mp.classList.remove('bump'); void mp.offsetWidth; mp.classList.add('bump'); }
                 }
                 var img = $('live-img'), any = $('live-any'); if (!img) return;
-                if (t) { img.src = '/assets/anteprime/' + t[3] + '.jpg?v=20261211'; img.hidden = false; any.hidden = true; $('live-theme').textContent = 'Modelo «' + t[1] + '» · ' + t[2]; }
+                if (t) { img.src = '/assets/anteprime/' + t[3] + '.jpg?v=20261211b'; img.hidden = false; any.hidden = true; $('live-theme').textContent = 'Modelo «' + t[1] + '» · ' + t[2]; }
                 else { img.hidden = true; any.hidden = false; $('live-theme').textContent = 'El estilo lo elegimos nosotros por ti'; }
                 bump();
               }
@@ -1493,7 +1478,7 @@
                 var result, uploadedCount = 0;
                 rpc('signup_submit', { p: data }).then(function (r) {
                   result = r || {};
-                  var all = files.concat([brand.logo, brand.cover].filter(function (b) { return b && b.url; }));
+                  var all = files.concat([brand.logo].filter(function (b) { return b && b.url; }));
                   if (!result.ok || !result.request_id || !all.length) return;
                   var uploaded = [];
                   return all.reduce(function (pr, item, i) {

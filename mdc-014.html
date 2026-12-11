@@ -90,7 +90,6 @@ abbr[title]{text-decoration:none}
 .tag{display:inline-flex;align-items:center;gap:4px}
 .tag svg{width:14px;height:14px}
 .is-so .dish-in{opacity:.5}
-.dish-ph img{width:100%;height:100%;object-fit:cover}
 .sheet{border:0;padding:0;margin:auto auto 0;width:100%;max-width:560px;max-height:min(88vh,860px);background:var(--bg);color:var(--ink);overflow:auto;overscroll-behavior:contain}
 .sheet::backdrop{background:rgba(10,8,6,.5)}
 @media (min-width:700px){.sheet{margin:auto}}
@@ -110,8 +109,6 @@ abbr[title]{text-decoration:none}
 .btn,.btn-ghost{min-height:48px;padding:0 var(--s-5);border-radius:var(--r-pill)}
 .btn{border:0;background:var(--ink);color:var(--bg)}
 .btn-ghost{border:1px solid var(--line);background:none}
-.sd-ph{margin:0 calc(-1 * var(--gutter)) var(--s-4)}
-.sd-ph img{width:100%;aspect-ratio:4/3;object-fit:cover}
 .sd-al{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:var(--s-2)}
 .sd-al li{display:flex;align-items:center;gap:var(--s-2)}
 .sd-al svg{width:22px;height:22px}
@@ -137,9 +134,6 @@ abbr[title]{text-decoration:none}
 .foot-soc a{display:grid;place-items:center;width:44px;height:44px}.foot-soc svg{width:20px;height:20px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 @media print{.bar,.picks-bar,.lang-hint,.dish-add,dialog,.skip,.langs{display:none!important}.dish{break-inside:avoid}}
-.dish-art{display:grid;place-items:center;background:none!important}
-.dish-art svg,.dish-art img{width:100%;height:100%;object-fit:contain}
-.sd-art{display:grid;place-items:center;padding:var(--s-4) 0}.sd-art svg{width:min(240px,60%);height:auto}
 @font-face {
 font-family: 'Fraunces';
 font-style: normal;
@@ -245,8 +239,6 @@ body{background:radial-gradient(60% 45% at 15% 0,rgba(255,106,43,.25),transparen
 .mast-rule{display:none}
 .mast-tag{max-width:36ch;margin-top:var(--s-4);font:400 clamp(1.05rem,3.4vw,1.3rem)/1.45 var(--f-text);color:inherit;text-wrap:balance}
 .mast-meta{margin-top:var(--s-3);font:600 .74rem/1.5 var(--f-ui);letter-spacing:.14em;text-transform:uppercase;opacity:.85}
-.mast-cover{margin-top:var(--s-5)}
-.mast-cover img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:var(--card-r)}
 @media (prefers-reduced-motion:no-preference){.mast-name .w{animation:r-in .8s var(--ease) both;animation-delay:calc(var(--i) * 90ms + 60ms)}}
 @keyframes r-in{from{opacity:0;transform:translateY(.25em)}}
 .bar{background:rgba(18,13,10,.92);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
@@ -283,7 +275,7 @@ body{background:radial-gradient(60% 45% at 15% 0,rgba(255,106,43,.25),transparen
 .f-novita{background:var(--acc2);color:var(--on-acc2)}
 .f-esaurito{background:var(--bg-2);color:var(--ink-2)}
 .tag{padding-inline:2px}.tag-veg{color:#9bd38a}.tag-hot{color:#ffb347}.tag-lb{color:var(--ink-2)}
-.is-so .dish-in{opacity:1}.is-so .dish-n,.is-so .dish-p,.is-so .dish-d{color:var(--ink-2)}.is-so .dish-p{text-decoration:line-through}.is-so .dish-art,.is-so .dish-ph{opacity:.5;filter:grayscale(1)}
+.is-so .dish-in{opacity:1}.is-so .dish-n,.is-so .dish-p,.is-so .dish-d{color:var(--ink-2)}.is-so .dish-p{text-decoration:line-through}
 .dish-open{text-decoration:none}
 .dish-add{color:var(--accent)}
 .dish-add::before{content:"";position:absolute;inset:7px;border-radius:50%;border:1.5px solid currentColor;transition:background .2s,transform .25s var(--ease)}
@@ -340,7 +332,6 @@ body{background:radial-gradient(60% 45% at 15% 0,rgba(255,106,43,.25),transparen
 .sd-tags{display:flex;flex-wrap:wrap;gap:6px 10px;margin-top:var(--s-3)}
 .sd-k{margin-top:var(--s-5);padding-top:var(--s-3);border-top:1px solid var(--line);font:700 .7rem/1 var(--f-ui);letter-spacing:.14em;text-transform:uppercase}
 .sd-al{margin-top:var(--s-3)}.sd-al li{font:500 .98rem/1.3 var(--f-text)}.sd-none{margin-top:var(--s-3);color:var(--ink-2)}
-.sd-ph img{border-radius:0}
 .pk-n{font:600 1.15rem/1.2 var(--f-display);font-size:1.05rem;text-transform:none}
 .pk-q button{border-color:var(--line-2);color:var(--ink)}
 .picks li{border-color:var(--line)}
@@ -359,10 +350,6 @@ body{background:radial-gradient(60% 45% at 15% 0,rgba(255,106,43,.25),transparen
 .dish-in{display:grid;grid-template-columns:1fr 44px;column-gap:var(--s-3);padding:var(--s-4)}
 .dish-head,.dish-d,.dish-meta{grid-column:1}
 .dish-add{grid-column:2;grid-row:1/span 3;align-self:start;margin:-6px -6px 0 0}
-.has-ph .dish-in{grid-template-columns:clamp(64px,19vw,92px) 1fr 44px}
-.has-ph .dish-head,.has-ph .dish-d,.has-ph .dish-meta{grid-column:2}.has-ph .dish-add{grid-column:3}
-.dish-ph{grid-column:1;grid-row:1/span 3;align-self:start;aspect-ratio:1;border-radius:calc(var(--card-r) - 4px);overflow:hidden;background:var(--bg-2)}
-.dish-art{background:var(--bg-2)!important}
 .dish-head{grid-template-columns:1fr auto;align-items:baseline}
 .dish-lead{display:none}
 .mast-name .w:nth-child(2){color:var(--accent);font-style:italic}
@@ -384,7 +371,6 @@ body{background:radial-gradient(60% 45% at 15% 0,rgba(255,106,43,.25),transparen
   <div class="mast-rule" aria-hidden="true"></div>
   <p class="mast-tag">Impasto a lunga lievitazione, forno a legna a 450 gradi.</p>
   <p class="mast-meta">Firenze<span aria-hidden="true"> · </span>Tutti i giorni 19–24</p>
-  
 </header>
 <div class="bar" data-bar>
   <nav class="idx" aria-label="Sezioni del menu"><ol><li><a href="#s-classiche"><span class="n" aria-hidden="true">01</span>Le classiche</a></li><li><a href="#s-speciali"><span class="n" aria-hidden="true">02</span>Le speciali</a></li><li><a href="#s-fritti"><span class="n" aria-hidden="true">03</span>Fritti</a></li><li><a href="#s-bere"><span class="n" aria-hidden="true">04</span>Da bere e dolci</a></li></ol></nav>
@@ -411,7 +397,6 @@ body{background:radial-gradient(60% 45% at 15% 0,rgba(255,106,43,.25),transparen
   <ul class="dishes" role="list">
 <li class="dish" id="d-s-classiche-c1" data-al="glutine" data-diet="vegan" data-p="6" data-q="marinara pomodoro san marzano, aglio, origano, olio extravergine marinara pomodoro san marzano, aglio, origano, olio extravergine glutine">
   <article class="dish-in" aria-labelledby="d-s-classiche-c1-n">
-    
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-classiche-c1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Marinara</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -424,7 +409,6 @@ body{background:radial-gradient(60% 45% at 15% 0,rgba(255,106,43,.25),transparen
 </li>
 <li class="dish" id="d-s-classiche-c2" data-al="glutine latte" data-diet="veg" data-p="7" data-q="margherita pomodoro san marzano, fior di latte, basilico margherita pomodoro san marzano, fior di latte, basilico glutine latte">
   <article class="dish-in" aria-labelledby="d-s-classiche-c2-n">
-    
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-classiche-c2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Margherita</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -437,7 +421,6 @@ body{background:radial-gradient(60% 45% at 15% 0,rgba(255,106,43,.25),transparen
 </li>
 <li class="dish" id="d-s-classiche-c3" data-al="glutine latte" data-hot data-p="9" data-q="diavola pomodoro, fior di latte, salame piccante, olio al peperoncino diavola pomodoro, fior di latte, salame piccante, olio al peperoncino glutine latte">
   <article class="dish-in" aria-labelledby="d-s-classiche-c3-n">
-    
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-classiche-c3-n"><button type="button" class="dish-open" aria-haspopup="dialog">Diavola</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -450,7 +433,6 @@ body{background:radial-gradient(60% 45% at 15% 0,rgba(255,106,43,.25),transparen
 </li>
 <li class="dish" id="d-s-classiche-c4" data-al="glutine latte" data-p="10" data-q="capricciosa pomodoro, fior di latte, prosciutto cotto, funghi, carciofi, olive capricciosa pomodoro, fior di latte, prosciutto cotto, funghi, carciofi, olive glutine latte">
   <article class="dish-in" aria-labelledby="d-s-classiche-c4-n">
-    
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-classiche-c4-n"><button type="button" class="dish-open" aria-haspopup="dialog">Capricciosa</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -473,7 +455,6 @@ body{background:radial-gradient(60% 45% at 15% 0,rgba(255,106,43,.25),transparen
   <ul class="dishes" role="list">
 <li class="dish" id="d-s-speciali-s1" data-al="glutine latte" data-hot data-p="12" data-q="fornace provola affumicata, salsiccia, friarielli, peperoncino fornace provola affumicata, salsiccia, friarielli, peperoncino glutine latte">
   <article class="dish-in" aria-labelledby="d-s-speciali-s1-n">
-    
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-speciali-s1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Fornace</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -486,7 +467,6 @@ body{background:radial-gradient(60% 45% at 15% 0,rgba(255,106,43,.25),transparen
 </li>
 <li class="dish" id="d-s-speciali-s2" data-al="glutine latte" data-p="12" data-q="zucca e guanciale crema di zucca, fior di latte, guanciale croccante, pecorino zucca e guanciale crema di zucca, fior di latte, guanciale croccante, pecorino glutine latte">
   <article class="dish-in" aria-labelledby="d-s-speciali-s2-n">
-    
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-speciali-s2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Zucca e guanciale</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -499,7 +479,6 @@ body{background:radial-gradient(60% 45% at 15% 0,rgba(255,106,43,.25),transparen
 </li>
 <li class="dish" id="d-s-speciali-s3" data-al="glutine latte" data-diet="veg" data-p="13" data-q="bufala e pomodorini pomodorini del piennolo, mozzarella di bufala a crudo, basilico bufala e pomodorini pomodorini del piennolo, mozzarella di bufala a crudo, basilico glutine latte">
   <article class="dish-in" aria-labelledby="d-s-speciali-s3-n">
-    
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-speciali-s3-n"><button type="button" class="dish-open" aria-haspopup="dialog">Bufala e pomodorini</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -522,7 +501,6 @@ body{background:radial-gradient(60% 45% at 15% 0,rgba(255,106,43,.25),transparen
   <ul class="dishes" role="list">
 <li class="dish" id="d-s-fritti-f1" data-al="glutine latte uova" data-p="4" data-q="frittatina di pasta bucatini, besciamella, piselli e carne frittatina di pasta bucatini, besciamella, piselli e carne glutine latte uova">
   <article class="dish-in" aria-labelledby="d-s-fritti-f1-n">
-    
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-fritti-f1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Frittatina di pasta</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -535,7 +513,6 @@ body{background:radial-gradient(60% 45% at 15% 0,rgba(255,106,43,.25),transparen
 </li>
 <li class="dish" id="d-s-fritti-f2" data-al="glutine latte" data-diet="veg" data-p="4" data-q="montanara pizzetta fritta con pomodoro e parmigiano montanara pizzetta fritta con pomodoro e parmigiano glutine latte">
   <article class="dish-in" aria-labelledby="d-s-fritti-f2-n">
-    
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-fritti-f2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Montanara</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -548,7 +525,6 @@ body{background:radial-gradient(60% 45% at 15% 0,rgba(255,106,43,.25),transparen
 </li>
 <li class="dish" id="d-s-fritti-f3" data-al="glutine latte uova" data-diet="veg" data-p="3" data-q="crocche di patate patate, fior di latte, pepe crocche di patate patate, fior di latte, pepe glutine latte uova">
   <article class="dish-in" aria-labelledby="d-s-fritti-f3-n">
-    
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-fritti-f3-n"><button type="button" class="dish-open" aria-haspopup="dialog">Crocchè di patate</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -571,7 +547,6 @@ body{background:radial-gradient(60% 45% at 15% 0,rgba(255,106,43,.25),transparen
   <ul class="dishes" role="list">
 <li class="dish" id="d-s-bere-b1" data-al="glutine" data-p="6" data-q="birra artigianale bionda, 0,4 l birra artigianale bionda, 0,4 l glutine">
   <article class="dish-in" aria-labelledby="d-s-bere-b1-n">
-    
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-bere-b1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Birra artigianale</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -584,7 +559,6 @@ body{background:radial-gradient(60% 45% at 15% 0,rgba(255,106,43,.25),transparen
 </li>
 <li class="dish" id="d-s-bere-b2" data-al="glutine uova latte" data-p="6" data-q="baba al rum con crema e amarene baba al rum con crema e amarene glutine uova latte">
   <article class="dish-in" aria-labelledby="d-s-bere-b2-n">
-    
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-bere-b2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Babà al rum</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -597,7 +571,6 @@ body{background:radial-gradient(60% 45% at 15% 0,rgba(255,106,43,.25),transparen
 </li>
 <li class="dish" id="d-s-bere-b3" data-al="" data-p="2.5" data-q="acqua 0,75 l acqua 0,75 l">
   <article class="dish-in" aria-labelledby="d-s-bere-b3-n">
-    
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-bere-b3-n"><button type="button" class="dish-open" aria-haspopup="dialog">Acqua</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -757,15 +730,6 @@ body{background:radial-gradient(60% 45% at 15% 0,rgba(255,106,43,.25),transparen
     // tocco fuori dal foglio = chiudi
     dl.addEventListener('click', function (e) { if (e.target === dl) closeDlg(dl); });
     $$('[data-close]', dl).forEach(function (b) { b.addEventListener('click', function () { closeDlg(dl); }); });
-  });
-
-  /* ---------- piatti disegnati (modelli con i disegni: assets/piatti.js) ---------- */
-  $$('[data-art]').forEach(function (f) {
-    var P = window.Piatti, li = f.closest('.dish');
-    var n = f.getAttribute('data-n') || '', dd = f.getAttribute('data-d') || '', c = f.getAttribute('data-c') || '';
-    var ok = P && (P.guess(n) || P.guess(n + ' ' + dd) || P.guess(c));
-    if (!ok) { f.remove(); if (li) li.classList.remove('has-ph'); return; }
-    f.innerHTML = P.art({ n: n, d: dd }, { n: c });
   });
 
   /* ---------- indice: sezione attiva ---------- */
@@ -961,13 +925,10 @@ body{background:radial-gradient(60% 45% at 15% 0,rgba(255,106,43,.25),transparen
   function openDish(li) {
     if (!dDlg) return;
     var art = $('.dish-in', li);
-    var ph = $('.dish-ph img', art), drawn = $('.dish-art', art);
     var name = $('.dish-open', art), price = $('.dish-p', art), desc = $('.dish-d', art);
     var tags = $$('.flag, .tag', art);
     var al = (li.getAttribute('data-al') || '').split(' ').filter(Boolean);
     var h = '';
-    if (ph) h += '<figure class="sd-ph"><img src="' + ph.getAttribute('src') + '" alt=""></figure>';
-    else if (drawn && drawn.innerHTML) h += '<figure class="sd-ph sd-art" aria-hidden="true">' + drawn.innerHTML + '</figure>';
     h += '<h2 id="dish-t" class="sd-n"' + (name.getAttribute('lang') ? ' lang="' + name.getAttribute('lang') + '"' : '') + '></h2>';
     if (price) h += '<p class="sd-p">' + price.innerHTML + '</p>';
     if (desc) h += '<p class="sd-d"' + (desc.getAttribute('lang') ? ' lang="' + desc.getAttribute('lang') + '"' : '') + '>' + desc.innerHTML + '</p>';

@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex, follow">
 <title>Ice Lounge · Digital menu template (example) | DS Service</title>
-<meta name="description" content="Elegant cocktail bar: midnight blue, gold and icy light, names in italics and illustrated cocktails. Try it on your phone, 30 days free.">
+<meta name="description" content="Elegant cocktail bar: midnight blue, gold and icy light, drink names in italics and slim prices. Try it on your phone, 30 days free.">
 <meta name="theme-color" content="#0b1020">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="DS Service">
 <meta property="og:title" content="Ice Lounge · Digital menu template (example) | DS Service">
-<meta property="og:description" content="Elegant cocktail bar: midnight blue, gold and icy light, names in italics and illustrated cocktails. Try it on your phone, 30 days free.">
+<meta property="og:description" content="Elegant cocktail bar: midnight blue, gold and icy light, drink names in italics and slim prices. Try it on your phone, 30 days free.">
 <meta property="og:url" content="https://dsfabio.com/en/mdc-009">
 <meta property="og:image" content="https://dsfabio.com/og-image.png">
 <meta property="og:locale" content="en_GB">
@@ -90,7 +90,6 @@ abbr[title]{text-decoration:none}
 .tag{display:inline-flex;align-items:center;gap:4px}
 .tag svg{width:14px;height:14px}
 .is-so .dish-in{opacity:.5}
-.dish-ph img{width:100%;height:100%;object-fit:cover}
 .sheet{border:0;padding:0;margin:auto auto 0;width:100%;max-width:560px;max-height:min(88vh,860px);background:var(--bg);color:var(--ink);overflow:auto;overscroll-behavior:contain}
 .sheet::backdrop{background:rgba(10,8,6,.5)}
 @media (min-width:700px){.sheet{margin:auto}}
@@ -110,8 +109,6 @@ abbr[title]{text-decoration:none}
 .btn,.btn-ghost{min-height:48px;padding:0 var(--s-5);border-radius:var(--r-pill)}
 .btn{border:0;background:var(--ink);color:var(--bg)}
 .btn-ghost{border:1px solid var(--line);background:none}
-.sd-ph{margin:0 calc(-1 * var(--gutter)) var(--s-4)}
-.sd-ph img{width:100%;aspect-ratio:4/3;object-fit:cover}
 .sd-al{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:var(--s-2)}
 .sd-al li{display:flex;align-items:center;gap:var(--s-2)}
 .sd-al svg{width:22px;height:22px}
@@ -137,9 +134,6 @@ abbr[title]{text-decoration:none}
 .foot-soc a{display:grid;place-items:center;width:44px;height:44px}.foot-soc svg{width:20px;height:20px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 @media print{.bar,.picks-bar,.lang-hint,.dish-add,dialog,.skip,.langs{display:none!important}.dish{break-inside:avoid}}
-.dish-art{display:grid;place-items:center;background:none!important}
-.dish-art svg,.dish-art img{width:100%;height:100%;object-fit:contain}
-.sd-art{display:grid;place-items:center;padding:var(--s-4) 0}.sd-art svg{width:min(240px,60%);height:auto}
 @font-face {
 font-family: 'Cormorant Garamond';
 font-style: italic;
@@ -261,8 +255,6 @@ body{background:radial-gradient(80% 40% at 50% 0,rgba(159,227,255,.16),transpare
 .mast-rule{display:none}
 .mast-tag{max-width:36ch;margin-top:var(--s-4);font:400 .82rem/1.8 var(--f-ui);color:inherit;text-wrap:balance}
 .mast-meta{margin-top:var(--s-3);font:600 .74rem/1.5 var(--f-ui);letter-spacing:.14em;text-transform:uppercase;opacity:.85}
-.mast-cover{margin-top:var(--s-5)}
-.mast-cover img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:var(--card-r)}
 @media (prefers-reduced-motion:no-preference){.mast-name .w{animation:r-in .8s var(--ease) both;animation-delay:calc(var(--i) * 90ms + 60ms)}}
 @keyframes r-in{from{opacity:0;transform:translateY(.25em)}}
 .bar{background:rgba(11,16,32,.9);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
@@ -299,7 +291,7 @@ body{background:radial-gradient(80% 40% at 50% 0,rgba(159,227,255,.16),transpare
 .f-novita{background:var(--acc2);color:var(--on-acc2)}
 .f-esaurito{background:var(--bg-2);color:var(--ink-2)}
 .tag{padding-inline:2px}.tag-veg{color:#2f7a3a}.tag-hot{color:#c0392b}.tag-lb{color:var(--ink-2)}
-.is-so .dish-in{opacity:1}.is-so .dish-n,.is-so .dish-p,.is-so .dish-d{color:var(--ink-2)}.is-so .dish-p{text-decoration:line-through}.is-so .dish-art,.is-so .dish-ph{opacity:.5;filter:grayscale(1)}
+.is-so .dish-in{opacity:1}.is-so .dish-n,.is-so .dish-p,.is-so .dish-d{color:var(--ink-2)}.is-so .dish-p{text-decoration:line-through}
 .dish-open{text-decoration:none}
 .dish-add{color:var(--accent)}
 .dish-add::before{content:"";position:absolute;inset:7px;border-radius:50%;border:1.5px solid currentColor;transition:background .2s,transform .25s var(--ease)}
@@ -356,7 +348,6 @@ body{background:radial-gradient(80% 40% at 50% 0,rgba(159,227,255,.16),transpare
 .sd-tags{display:flex;flex-wrap:wrap;gap:6px 10px;margin-top:var(--s-3)}
 .sd-k{margin-top:var(--s-5);padding-top:var(--s-3);border-top:1px solid var(--line);font:700 .7rem/1 var(--f-ui);letter-spacing:.14em;text-transform:uppercase}
 .sd-al{margin-top:var(--s-3)}.sd-al li{font:500 .98rem/1.3 var(--f-text)}.sd-none{margin-top:var(--s-3);color:var(--ink-2)}
-.sd-ph img{border-radius:0}
 .pk-n{font:italic 600 1.35rem/1.15 var(--f-display);font-size:1.05rem;text-transform:none}
 .pk-q button{border-color:var(--line-2);color:var(--ink)}
 .picks li{border-color:var(--line)}
@@ -377,15 +368,11 @@ body{background:radial-gradient(80% 40% at 50% 0,rgba(159,227,255,.16),transpare
 .dish-in{display:grid;grid-template-columns:1fr 44px;column-gap:var(--s-2);padding:var(--s-4) 0}
 .dish-head,.dish-d,.dish-meta{grid-column:1}
 .dish-add{grid-column:2;grid-row:1/span 3;align-self:start;margin-top:-8px}
-.has-ph .dish-in{grid-template-columns:clamp(68px,20vw,104px) 1fr 44px;column-gap:var(--s-3)}
-.has-ph .dish-head,.has-ph .dish-d,.has-ph .dish-meta{grid-column:2}.has-ph .dish-add{grid-column:3}
-.dish-ph{grid-column:1;grid-row:1/span 3;align-self:start;aspect-ratio:1;border-radius:var(--r-2);overflow:hidden}
 .dish-lead{align-self:end;margin-bottom:.35em;border-bottom:1px dotted var(--line-2)}
 @media (min-width:980px){.dishes{display:grid;grid-template-columns:1fr 1fr;column-gap:var(--s-7)}}
 .mast-tag{letter-spacing:.24em;text-transform:uppercase}
 .mast-rule{display:block;width:120px;height:1px;margin:var(--s-4) auto 0;background:linear-gradient(90deg,transparent,var(--accent),transparent)}
 .idx a[aria-current]{background:none;color:var(--accent);box-shadow:inset 0 -2px 0 var(--accent);border-radius:0}
-.dish-art{background:radial-gradient(circle,rgba(159,227,255,.12),transparent 70%)!important}
 .demo{background:var(--ink);color:var(--bg);text-align:center;font:500 .7rem/1.4 var(--f-ui);letter-spacing:.06em;padding:8px 12px}
 </style>
 
@@ -403,7 +390,6 @@ body{background:radial-gradient(80% 40% at 50% 0,rgba(159,227,255,.16),transpare
   <div class="mast-rule" aria-hidden="true"></div>
   <p class="mast-tag">Signature drinks, low music, warm light. From sunset onwards.</p>
   <p class="mast-meta">Milano<span aria-hidden="true"> · </span>Tue–Sun 6 pm–2 am</p>
-  
 </header>
 <div class="bar" data-bar>
   <nav class="idx" aria-label="Menu sections"><ol><li><a href="#s-signature">Signature</a></li><li><a href="#s-classici">Classics</a></li><li><a href="#s-zero">Alcohol-free</a></li><li><a href="#s-cucina">To eat</a></li></ol></nav>
@@ -428,9 +414,8 @@ body{background:radial-gradient(80% 40% at 50% 0,rgba(159,227,255,.16),transpare
     <p class="sec-meta"><span>3 items</span></p>
   </header>
   <ul class="dishes" role="list">
-<li class="dish has-ph" id="d-s-signature-g1" data-al="solfiti" data-p="12" data-q="red velvet gin, bitter, cocoa vermouth, orange peel velluto rosso gin, bitter, vermouth al cacao, scorza d’arancia sulphites">
+<li class="dish" id="d-s-signature-g1" data-al="solfiti" data-p="12" data-q="red velvet gin, bitter, cocoa vermouth, orange peel velluto rosso gin, bitter, vermouth al cacao, scorza d’arancia sulphites">
   <article class="dish-in" aria-labelledby="d-s-signature-g1-n">
-    <figure class="dish-ph dish-art" aria-hidden="true" data-art data-n="Velluto Rosso" data-d="Gin, bitter, vermouth al cacao, scorza d’arancia" data-c="Signature"></figure>
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-signature-g1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Red Velvet</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -441,9 +426,8 @@ body{background:radial-gradient(80% 40% at 50% 0,rgba(159,227,255,.16),transpare
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Add to my picks: Red Velvet"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
   </article>
 </li>
-<li class="dish has-ph" id="d-s-signature-g2" data-al="" data-p="12" data-q="fog vodka, sake, cucumber, elderflower nebbia vodka, sake, cetriolo, fiori di sambuco">
+<li class="dish" id="d-s-signature-g2" data-al="" data-p="12" data-q="fog vodka, sake, cucumber, elderflower nebbia vodka, sake, cetriolo, fiori di sambuco">
   <article class="dish-in" aria-labelledby="d-s-signature-g2-n">
-    <figure class="dish-ph dish-art" aria-hidden="true" data-art data-n="Nebbia" data-d="Vodka, sakè, cetriolo, fiori di sambuco" data-c="Signature"></figure>
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-signature-g2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Fog</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -454,9 +438,8 @@ body{background:radial-gradient(80% 40% at 50% 0,rgba(159,227,255,.16),transpare
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Add to my picks: Fog"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
   </article>
 </li>
-<li class="dish has-ph" id="d-s-signature-g3" data-al="" data-p="13" data-q="last light aged rum, honey, lime, pink pepper ultima luce rum invecchiato, miele, lime, pepe rosa">
+<li class="dish" id="d-s-signature-g3" data-al="" data-p="13" data-q="last light aged rum, honey, lime, pink pepper ultima luce rum invecchiato, miele, lime, pepe rosa">
   <article class="dish-in" aria-labelledby="d-s-signature-g3-n">
-    <figure class="dish-ph dish-art" aria-hidden="true" data-art data-n="Ultima Luce" data-d="Rum invecchiato, miele, lime, pepe rosa" data-c="Signature"></figure>
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-signature-g3-n"><button type="button" class="dish-open" aria-haspopup="dialog">Last Light</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -477,9 +460,8 @@ body{background:radial-gradient(80% 40% at 50% 0,rgba(159,227,255,.16),transpare
     <p class="sec-meta"><span>4 items</span></p>
   </header>
   <ul class="dishes" role="list">
-<li class="dish has-ph" id="d-s-classici-k1" data-al="solfiti" data-p="10" data-q="negroni gin, campari, red vermouth negroni gin, campari, vermouth rosso sulphites">
+<li class="dish" id="d-s-classici-k1" data-al="solfiti" data-p="10" data-q="negroni gin, campari, red vermouth negroni gin, campari, vermouth rosso sulphites">
   <article class="dish-in" aria-labelledby="d-s-classici-k1-n">
-    <figure class="dish-ph dish-art" aria-hidden="true" data-art data-n="Negroni" data-d="Gin, Campari, vermouth rosso" data-c="Classici"></figure>
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-classici-k1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Negroni</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -490,9 +472,8 @@ body{background:radial-gradient(80% 40% at 50% 0,rgba(159,227,255,.16),transpare
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Add to my picks: Negroni"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
   </article>
 </li>
-<li class="dish has-ph" id="d-s-classici-k2" data-al="" data-p="11" data-q="old fashioned bourbon, sugar, angostura old fashioned bourbon, zucchero, angostura">
+<li class="dish" id="d-s-classici-k2" data-al="" data-p="11" data-q="old fashioned bourbon, sugar, angostura old fashioned bourbon, zucchero, angostura">
   <article class="dish-in" aria-labelledby="d-s-classici-k2-n">
-    <figure class="dish-ph dish-art" aria-hidden="true" data-art data-n="Old Fashioned" data-d="Bourbon, zucchero, angostura" data-c="Classici"></figure>
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-classici-k2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Old Fashioned</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -503,9 +484,8 @@ body{background:radial-gradient(80% 40% at 50% 0,rgba(159,227,255,.16),transpare
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Add to my picks: Old Fashioned"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
   </article>
 </li>
-<li class="dish has-ph" id="d-s-classici-k3" data-al="solfiti" data-p="11" data-q="martini gin or vodka, dry vermouth, olive or twist martini gin o vodka, vermouth secco, oliva o scorza sulphites">
+<li class="dish" id="d-s-classici-k3" data-al="solfiti" data-p="11" data-q="martini gin or vodka, dry vermouth, olive or twist martini gin o vodka, vermouth secco, oliva o scorza sulphites">
   <article class="dish-in" aria-labelledby="d-s-classici-k3-n">
-    <figure class="dish-ph dish-art" aria-hidden="true" data-art data-n="Martini" data-d="Gin o vodka, vermouth secco, oliva o scorza" data-c="Classici"></figure>
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-classici-k3-n"><button type="button" class="dish-open" aria-haspopup="dialog">Martini</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -516,9 +496,8 @@ body{background:radial-gradient(80% 40% at 50% 0,rgba(159,227,255,.16),transpare
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Add to my picks: Martini"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
   </article>
 </li>
-<li class="dish has-ph" id="d-s-classici-k4" data-al="uova" data-p="10" data-q="whisky sour whisky, lemon, sugar, egg white whisky sour whisky, limone, zucchero, albume eggs">
+<li class="dish" id="d-s-classici-k4" data-al="uova" data-p="10" data-q="whisky sour whisky, lemon, sugar, egg white whisky sour whisky, limone, zucchero, albume eggs">
   <article class="dish-in" aria-labelledby="d-s-classici-k4-n">
-    <figure class="dish-ph dish-art" aria-hidden="true" data-art data-n="Whisky Sour" data-d="Whisky, limone, zucchero, albume" data-c="Classici"></figure>
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-classici-k4-n"><button type="button" class="dish-open" aria-haspopup="dialog">Whisky Sour</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -539,9 +518,8 @@ body{background:radial-gradient(80% 40% at 50% 0,rgba(159,227,255,.16),transpare
     <p class="sec-meta"><span>2 items</span></p>
   </header>
   <ul class="dishes" role="list">
-<li class="dish has-ph" id="d-s-zero-z1" data-al="" data-diet="vegan" data-p="8" data-q="garden basil, green apple, lime, tonic water giardino basilico, mela verde, lime, acqua tonica">
+<li class="dish" id="d-s-zero-z1" data-al="" data-diet="vegan" data-p="8" data-q="garden basil, green apple, lime, tonic water giardino basilico, mela verde, lime, acqua tonica">
   <article class="dish-in" aria-labelledby="d-s-zero-z1-n">
-    <figure class="dish-ph dish-art" aria-hidden="true" data-art data-n="Giardino" data-d="Basilico, mela verde, lime, acqua tonica" data-c="Analcolici"></figure>
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-zero-z1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Garden</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -552,9 +530,8 @@ body{background:radial-gradient(80% 40% at 50% 0,rgba(159,227,255,.16),transpare
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Add to my picks: Garden"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
   </article>
 </li>
-<li class="dish has-ph" id="d-s-zero-z2" data-al="" data-diet="vegan" data-p="7" data-q="spritz zero alcohol-free aperitif, soda, orange spritz zero aperitivo analcolico, soda, arancia">
+<li class="dish" id="d-s-zero-z2" data-al="" data-diet="vegan" data-p="7" data-q="spritz zero alcohol-free aperitif, soda, orange spritz zero aperitivo analcolico, soda, arancia">
   <article class="dish-in" aria-labelledby="d-s-zero-z2-n">
-    <figure class="dish-ph dish-art" aria-hidden="true" data-art data-n="Spritz Zero" data-d="Aperitivo analcolico, soda, arancia" data-c="Analcolici"></figure>
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-zero-z2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Spritz Zero</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -575,9 +552,8 @@ body{background:radial-gradient(80% 40% at 50% 0,rgba(159,227,255,.16),transpare
     <p class="sec-meta"><span>3 items</span></p>
   </header>
   <ul class="dishes" role="list">
-<li class="dish has-ph" id="d-s-cucina-m1" data-al="frutta" data-diet="vegan" data-p="5" data-q="olives and toasted almonds olive e mandorle tostate tree nuts">
+<li class="dish" id="d-s-cucina-m1" data-al="frutta" data-diet="vegan" data-p="5" data-q="olives and toasted almonds olive e mandorle tostate tree nuts">
   <article class="dish-in" aria-labelledby="d-s-cucina-m1-n">
-    <figure class="dish-ph dish-art" aria-hidden="true" data-art data-n="Olive e mandorle tostate" data-d="" data-c="Da mangiare"></figure>
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-cucina-m1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Olives and toasted almonds</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -588,9 +564,8 @@ body{background:radial-gradient(80% 40% at 50% 0,rgba(159,227,255,.16),transpare
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Add to my picks: Olives and toasted almonds"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
   </article>
 </li>
-<li class="dish has-ph" id="d-s-cucina-m2" data-al="latte solfiti" data-p="16" data-q="cured meats and cheese board for two tagliere di salumi e formaggi per due persone milk sulphites">
+<li class="dish" id="d-s-cucina-m2" data-al="latte solfiti" data-p="16" data-q="cured meats and cheese board for two tagliere di salumi e formaggi per due persone milk sulphites">
   <article class="dish-in" aria-labelledby="d-s-cucina-m2-n">
-    <figure class="dish-ph dish-art" aria-hidden="true" data-art data-n="Tagliere di salumi e formaggi" data-d="Per due persone" data-c="Da mangiare"></figure>
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-cucina-m2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Cured meats and cheese board</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -601,9 +576,8 @@ body{background:radial-gradient(80% 40% at 50% 0,rgba(159,227,255,.16),transpare
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Add to my picks: Cured meats and cheese board"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
   </article>
 </li>
-<li class="dish has-ph" id="d-s-cucina-m3" data-al="pesce sesamo soia" data-p="14" data-q="tuna tartare avocado, sesame, lime tartare di tonno avocado, sesamo, lime fish sesame soy">
+<li class="dish" id="d-s-cucina-m3" data-al="pesce sesamo soia" data-p="14" data-q="tuna tartare avocado, sesame, lime tartare di tonno avocado, sesamo, lime fish sesame soy">
   <article class="dish-in" aria-labelledby="d-s-cucina-m3-n">
-    <figure class="dish-ph dish-art" aria-hidden="true" data-art data-n="Tartare di tonno" data-d="Avocado, sesamo, lime" data-c="Da mangiare"></figure>
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-cucina-m3-n"><button type="button" class="dish-open" aria-haspopup="dialog">Tuna tartare</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -674,7 +648,6 @@ body{background:radial-gradient(80% 40% at 50% 0,rgba(159,227,255,.16),transpare
 <button type="button" class="picks-bar" data-picks-open hidden aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6h11M9 12h11M9 18h11"/><path d="M4.5 6h.01M4.5 12h.01M4.5 18h.01" stroke-width="2.6"/></svg><span>My picks</span><span class="picks-bar-n" data-picks-n></span><span class="picks-bar-t" data-picks-sum></span></button>
 <aside class="lang-hint" data-lang-hint aria-label="Language" hidden></aside>
 <script>window.__DSM={"slug":"mdc-009","lang":"en","base":"it","t":{"hidden1":"1 dish hidden","hiddenN":"{n} dishes hidden","allergens":"Allergens","noAllergens":"No allergens declared","add":"Add to my picks","added":"In your picks","remove":"Remove","noResults":"No dishes match. Try removing a filter or ask our staff.","readIn":{"it":"Leggi il menu in italiano","fr":"Lire le menu en français","en":"Read the menu in English","es":"Leer el menú en español"},"close":"Close"},"al":{"glutine":"Gluten","crostacei":"Crustaceans","uova":"Eggs","pesce":"Fish","arachidi":"Peanuts","soia":"Soy","latte":"Milk","frutta":"Tree nuts","sedano":"Celery","senape":"Mustard","sesamo":"Sesame","solfiti":"Sulphites","lupini":"Lupin","molluschi":"Molluscs"},"locale":"en","langUrls":{"it":"/mdc-009","fr":"/fr/mdc-009","en":"/en/mdc-009","es":"/es/mdc-009"}};</script>
-<script src="/assets/piatti.js"></script>
 <script>/* Nome del locale sempre dentro lo schermo, in tutti i modelli (vecchi e v2).
    Se la parola più lunga del titolo è più larga dello spazio, o il titolo occupa
    più di metà dello schermo, il carattere si riduce quanto basta (mai sotto 26 px).
@@ -764,15 +737,6 @@ body{background:radial-gradient(80% 40% at 50% 0,rgba(159,227,255,.16),transpare
     // tocco fuori dal foglio = chiudi
     dl.addEventListener('click', function (e) { if (e.target === dl) closeDlg(dl); });
     $$('[data-close]', dl).forEach(function (b) { b.addEventListener('click', function () { closeDlg(dl); }); });
-  });
-
-  /* ---------- piatti disegnati (modelli con i disegni: assets/piatti.js) ---------- */
-  $$('[data-art]').forEach(function (f) {
-    var P = window.Piatti, li = f.closest('.dish');
-    var n = f.getAttribute('data-n') || '', dd = f.getAttribute('data-d') || '', c = f.getAttribute('data-c') || '';
-    var ok = P && (P.guess(n) || P.guess(n + ' ' + dd) || P.guess(c));
-    if (!ok) { f.remove(); if (li) li.classList.remove('has-ph'); return; }
-    f.innerHTML = P.art({ n: n, d: dd }, { n: c });
   });
 
   /* ---------- indice: sezione attiva ---------- */
@@ -968,13 +932,10 @@ body{background:radial-gradient(80% 40% at 50% 0,rgba(159,227,255,.16),transpare
   function openDish(li) {
     if (!dDlg) return;
     var art = $('.dish-in', li);
-    var ph = $('.dish-ph img', art), drawn = $('.dish-art', art);
     var name = $('.dish-open', art), price = $('.dish-p', art), desc = $('.dish-d', art);
     var tags = $$('.flag, .tag', art);
     var al = (li.getAttribute('data-al') || '').split(' ').filter(Boolean);
     var h = '';
-    if (ph) h += '<figure class="sd-ph"><img src="' + ph.getAttribute('src') + '" alt=""></figure>';
-    else if (drawn && drawn.innerHTML) h += '<figure class="sd-ph sd-art" aria-hidden="true">' + drawn.innerHTML + '</figure>';
     h += '<h2 id="dish-t" class="sd-n"' + (name.getAttribute('lang') ? ' lang="' + name.getAttribute('lang') + '"' : '') + '></h2>';
     if (price) h += '<p class="sd-p">' + price.innerHTML + '</p>';
     if (desc) h += '<p class="sd-d"' + (desc.getAttribute('lang') ? ' lang="' + desc.getAttribute('lang') + '"' : '') + '>' + desc.innerHTML + '</p>';

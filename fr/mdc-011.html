@@ -90,7 +90,6 @@ abbr[title]{text-decoration:none}
 .tag{display:inline-flex;align-items:center;gap:4px}
 .tag svg{width:14px;height:14px}
 .is-so .dish-in{opacity:.5}
-.dish-ph img{width:100%;height:100%;object-fit:cover}
 .sheet{border:0;padding:0;margin:auto auto 0;width:100%;max-width:560px;max-height:min(88vh,860px);background:var(--bg);color:var(--ink);overflow:auto;overscroll-behavior:contain}
 .sheet::backdrop{background:rgba(10,8,6,.5)}
 @media (min-width:700px){.sheet{margin:auto}}
@@ -110,8 +109,6 @@ abbr[title]{text-decoration:none}
 .btn,.btn-ghost{min-height:48px;padding:0 var(--s-5);border-radius:var(--r-pill)}
 .btn{border:0;background:var(--ink);color:var(--bg)}
 .btn-ghost{border:1px solid var(--line);background:none}
-.sd-ph{margin:0 calc(-1 * var(--gutter)) var(--s-4)}
-.sd-ph img{width:100%;aspect-ratio:4/3;object-fit:cover}
 .sd-al{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:var(--s-2)}
 .sd-al li{display:flex;align-items:center;gap:var(--s-2)}
 .sd-al svg{width:22px;height:22px}
@@ -137,9 +134,6 @@ abbr[title]{text-decoration:none}
 .foot-soc a{display:grid;place-items:center;width:44px;height:44px}.foot-soc svg{width:20px;height:20px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 @media print{.bar,.picks-bar,.lang-hint,.dish-add,dialog,.skip,.langs{display:none!important}.dish{break-inside:avoid}}
-.dish-art{display:grid;place-items:center;background:none!important}
-.dish-art svg,.dish-art img{width:100%;height:100%;object-fit:contain}
-.sd-art{display:grid;place-items:center;padding:var(--s-4) 0}.sd-art svg{width:min(240px,60%);height:auto}
 @font-face {
 font-family: 'Big Shoulders Display';
 font-style: normal;
@@ -245,8 +239,6 @@ body{background:radial-gradient(70% 40% at 80% 0,rgba(224,122,60,.18),transparen
 .mast-rule{display:none}
 .mast-tag{max-width:36ch;margin-top:var(--s-4);font:400 clamp(1.05rem,3.4vw,1.3rem)/1.45 var(--f-text);color:inherit;text-wrap:balance}
 .mast-meta{margin-top:var(--s-3);font:600 .74rem/1.5 var(--f-ui);letter-spacing:.14em;text-transform:uppercase;opacity:.85}
-.mast-cover{margin-top:var(--s-5)}
-.mast-cover img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:var(--card-r)}
 @media (prefers-reduced-motion:no-preference){.mast-name .w{animation:r-in .8s var(--ease) both;animation-delay:calc(var(--i) * 90ms + 60ms)}}
 @keyframes r-in{from{opacity:0;transform:translateY(.25em)}}
 .bar{background:rgba(14,14,16,.92);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
@@ -283,7 +275,7 @@ body{background:radial-gradient(70% 40% at 80% 0,rgba(224,122,60,.18),transparen
 .f-novita{background:var(--acc2);color:var(--on-acc2)}
 .f-esaurito{background:var(--bg-2);color:var(--ink-2)}
 .tag{padding-inline:2px}.tag-veg{color:#9bd38a}.tag-hot{color:#ff7a6a}.tag-lb{color:var(--ink-2)}
-.is-so .dish-in{opacity:1}.is-so .dish-n,.is-so .dish-p,.is-so .dish-d{color:var(--ink-2)}.is-so .dish-p{text-decoration:line-through}.is-so .dish-art,.is-so .dish-ph{opacity:.5;filter:grayscale(1)}
+.is-so .dish-in{opacity:1}.is-so .dish-n,.is-so .dish-p,.is-so .dish-d{color:var(--ink-2)}.is-so .dish-p{text-decoration:line-through}
 .dish-open{text-decoration:none}
 .dish-add{color:var(--accent)}
 .dish-add::before{content:"";position:absolute;inset:7px;border-radius:50%;border:1.5px solid currentColor;transition:background .2s,transform .25s var(--ease)}
@@ -340,7 +332,6 @@ body{background:radial-gradient(70% 40% at 80% 0,rgba(224,122,60,.18),transparen
 .sd-tags{display:flex;flex-wrap:wrap;gap:6px 10px;margin-top:var(--s-3)}
 .sd-k{margin-top:var(--s-5);padding-top:var(--s-3);border-top:1px solid var(--line);font:700 .7rem/1 var(--f-ui);letter-spacing:.14em;text-transform:uppercase}
 .sd-al{margin-top:var(--s-3)}.sd-al li{font:500 .98rem/1.3 var(--f-text)}.sd-none{margin-top:var(--s-3);color:var(--ink-2)}
-.sd-ph img{border-radius:0}
 .pk-n{font:800 1.5rem/1 var(--f-display);font-size:1.05rem;text-transform:uppercase}
 .pk-q button{border-color:var(--line-2);color:var(--ink)}
 .picks li{border-color:var(--line)}
@@ -359,10 +350,6 @@ body{background:radial-gradient(70% 40% at 80% 0,rgba(224,122,60,.18),transparen
 .dish-in{display:grid;grid-template-columns:1fr 44px;column-gap:var(--s-3);padding:var(--s-4)}
 .dish-head,.dish-d,.dish-meta{grid-column:1}
 .dish-add{grid-column:2;grid-row:1/span 3;align-self:start;margin:-6px -6px 0 0}
-.has-ph .dish-in{grid-template-columns:clamp(64px,19vw,92px) 1fr 44px}
-.has-ph .dish-head,.has-ph .dish-d,.has-ph .dish-meta{grid-column:2}.has-ph .dish-add{grid-column:3}
-.dish-ph{grid-column:1;grid-row:1/span 3;align-self:start;aspect-ratio:1;border-radius:calc(var(--card-r) - 4px);overflow:hidden;background:var(--bg-2)}
-.dish-art{background:var(--bg-2)!important}
 .dish-head{grid-template-columns:1fr auto;align-items:baseline}
 .dish-lead{display:none}
 .dish{background:linear-gradient(160deg,#26272c,#1b1c20 60%)}
@@ -385,7 +372,6 @@ body{background:radial-gradient(70% 40% at 80% 0,rgba(224,122,60,.18),transparen
   <div class="mast-rule" aria-hidden="true"></div>
   <p class="mast-tag">Viande écrasée sur la plaque brûlante, pain brioché maison.</p>
   <p class="mast-meta">Verona<span aria-hidden="true"> · </span>Tous les jours 12h–15h · 18h30–24h</p>
-  
 </header>
 <div class="bar" data-bar>
   <nav class="idx" aria-label="Sections du menu"><ol><li><a href="#s-burger"><span class="n" aria-hidden="true">01</span>Burgers</a></li><li><a href="#s-fritti"><span class="n" aria-hidden="true">02</span>Fritures</a></li><li><a href="#s-bibite"><span class="n" aria-hidden="true">03</span>Boissons</a></li></ol></nav>
@@ -412,7 +398,6 @@ body{background:radial-gradient(70% 40% at 80% 0,rgba(224,122,60,.18),transparen
   <ul class="dishes" role="list">
 <li class="dish" id="d-s-burger-b1" data-al="glutine latte uova senape sesamo" data-p="11" data-q="classic smash double bœuf, cheddar, oignon, pickles, sauce maison classic smash doppio manzo, cheddar, cipolla, pickles, salsa della casa gluten lait œufs moutarde sesame">
   <article class="dish-in" aria-labelledby="d-s-burger-b1-n">
-    
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-burger-b1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Classic Smash</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -425,7 +410,6 @@ body{background:radial-gradient(70% 40% at 80% 0,rgba(224,122,60,.18),transparen
 </li>
 <li class="dish" id="d-s-burger-b2" data-al="glutine latte sesamo" data-p="13" data-q="bacon bomb double bœuf, bacon croustillant, cheddar, sauce bbq bacon bomb doppio manzo, bacon croccante, cheddar, salsa bbq gluten lait sesame">
   <article class="dish-in" aria-labelledby="d-s-burger-b2-n">
-    
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-burger-b2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Bacon Bomb</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -438,7 +422,6 @@ body{background:radial-gradient(70% 40% at 80% 0,rgba(224,122,60,.18),transparen
 </li>
 <li class="dish" id="d-s-burger-b3" data-al="glutine latte uova sesamo" data-hot data-p="13" data-q="hot hot hot double bœuf, jalapeno, pepper jack, mayonnaise au chipotle hot hot hot doppio manzo, jalapeno, pepper jack, maionese al chipotle gluten lait œufs sesame">
   <article class="dish-in" aria-labelledby="d-s-burger-b3-n">
-    
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-burger-b3-n"><button type="button" class="dish-open" aria-haspopup="dialog">Hot Hot Hot</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -451,7 +434,6 @@ body{background:radial-gradient(70% 40% at 80% 0,rgba(224,122,60,.18),transparen
 </li>
 <li class="dish" id="d-s-burger-b4" data-al="glutine sesamo" data-diet="vegan" data-p="12" data-q="green smash galette de pois chiches et betterave, avocat, salade green smash burger di ceci e barbabietola, avocado, insalata gluten sesame">
   <article class="dish-in" aria-labelledby="d-s-burger-b4-n">
-    
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-burger-b4-n"><button type="button" class="dish-open" aria-haspopup="dialog">Green Smash</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -474,7 +456,6 @@ body{background:radial-gradient(70% 40% at 80% 0,rgba(224,122,60,.18),transparen
   <ul class="dishes" role="list">
 <li class="dish" id="d-s-fritti-f1" data-al="" data-diet="vegan" data-p="4" data-q="frites au sel fume patatine stick con sale affumicato">
   <article class="dish-in" aria-labelledby="d-s-fritti-f1-n">
-    
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-fritti-f1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Frites</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -487,7 +468,6 @@ body{background:radial-gradient(70% 40% at 80% 0,rgba(224,122,60,.18),transparen
 </li>
 <li class="dish" id="d-s-fritti-f2" data-al="latte" data-p="7" data-q="cheese fries frites, cheddar fondu, bacon cheese fries patatine, cheddar fuso, bacon lait">
   <article class="dish-in" aria-labelledby="d-s-fritti-f2-n">
-    
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-fritti-f2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Cheese fries</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -500,7 +480,6 @@ body{background:radial-gradient(70% 40% at 80% 0,rgba(224,122,60,.18),transparen
 </li>
 <li class="dish" id="d-s-fritti-f3" data-al="latte sedano" data-hot data-p="8" data-q="ailes epicees six pieces, sauce buffalo alette piccanti sei pezzi, salsa buffalo lait celeri">
   <article class="dish-in" aria-labelledby="d-s-fritti-f3-n">
-    
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-fritti-f3-n"><button type="button" class="dish-open" aria-haspopup="dialog">Ailes épicées</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -523,7 +502,6 @@ body{background:radial-gradient(70% 40% at 80% 0,rgba(224,122,60,.18),transparen
   <ul class="dishes" role="list">
 <li class="dish" id="d-s-bibite-d1" data-al="latte" data-diet="veg" data-p="6" data-q="milkshake vanille, chocolat ou fraise milkshake vaniglia, cioccolato o fragola lait">
   <article class="dish-in" aria-labelledby="d-s-bibite-d1-n">
-    
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-bibite-d1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Milkshake</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -536,7 +514,6 @@ body{background:radial-gradient(70% 40% at 80% 0,rgba(224,122,60,.18),transparen
 </li>
 <li class="dish" id="d-s-bibite-d2" data-al="glutine" data-p="5" data-q="biere pression lager, 0,4 l birra alla spina lager, 0,4 l gluten">
   <article class="dish-in" aria-labelledby="d-s-bibite-d2-n">
-    
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-bibite-d2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Bière pression</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -549,7 +526,6 @@ body{background:radial-gradient(70% 40% at 80% 0,rgba(224,122,60,.18),transparen
 </li>
 <li class="dish" id="d-s-bibite-d3" data-al="" data-diet="vegan" data-p="4" data-q="limonade maison citron, gingembre, menthe lemonade della casa limone, zenzero, menta">
   <article class="dish-in" aria-labelledby="d-s-bibite-d3-n">
-    
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-bibite-d3-n"><button type="button" class="dish-open" aria-haspopup="dialog">Limonade maison</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -709,15 +685,6 @@ body{background:radial-gradient(70% 40% at 80% 0,rgba(224,122,60,.18),transparen
     // tocco fuori dal foglio = chiudi
     dl.addEventListener('click', function (e) { if (e.target === dl) closeDlg(dl); });
     $$('[data-close]', dl).forEach(function (b) { b.addEventListener('click', function () { closeDlg(dl); }); });
-  });
-
-  /* ---------- piatti disegnati (modelli con i disegni: assets/piatti.js) ---------- */
-  $$('[data-art]').forEach(function (f) {
-    var P = window.Piatti, li = f.closest('.dish');
-    var n = f.getAttribute('data-n') || '', dd = f.getAttribute('data-d') || '', c = f.getAttribute('data-c') || '';
-    var ok = P && (P.guess(n) || P.guess(n + ' ' + dd) || P.guess(c));
-    if (!ok) { f.remove(); if (li) li.classList.remove('has-ph'); return; }
-    f.innerHTML = P.art({ n: n, d: dd }, { n: c });
   });
 
   /* ---------- indice: sezione attiva ---------- */
@@ -913,13 +880,10 @@ body{background:radial-gradient(70% 40% at 80% 0,rgba(224,122,60,.18),transparen
   function openDish(li) {
     if (!dDlg) return;
     var art = $('.dish-in', li);
-    var ph = $('.dish-ph img', art), drawn = $('.dish-art', art);
     var name = $('.dish-open', art), price = $('.dish-p', art), desc = $('.dish-d', art);
     var tags = $$('.flag, .tag', art);
     var al = (li.getAttribute('data-al') || '').split(' ').filter(Boolean);
     var h = '';
-    if (ph) h += '<figure class="sd-ph"><img src="' + ph.getAttribute('src') + '" alt=""></figure>';
-    else if (drawn && drawn.innerHTML) h += '<figure class="sd-ph sd-art" aria-hidden="true">' + drawn.innerHTML + '</figure>';
     h += '<h2 id="dish-t" class="sd-n"' + (name.getAttribute('lang') ? ' lang="' + name.getAttribute('lang') + '"' : '') + '></h2>';
     if (price) h += '<p class="sd-p">' + price.innerHTML + '</p>';
     if (desc) h += '<p class="sd-d"' + (desc.getAttribute('lang') ? ' lang="' + desc.getAttribute('lang') + '"' : '') + '>' + desc.innerHTML + '</p>';

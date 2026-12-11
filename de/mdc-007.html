@@ -90,7 +90,6 @@ abbr[title]{text-decoration:none}
 .tag{display:inline-flex;align-items:center;gap:4px}
 .tag svg{width:14px;height:14px}
 .is-so .dish-in{opacity:.5}
-.dish-ph img{width:100%;height:100%;object-fit:cover}
 .sheet{border:0;padding:0;margin:auto auto 0;width:100%;max-width:560px;max-height:min(88vh,860px);background:var(--bg);color:var(--ink);overflow:auto;overscroll-behavior:contain}
 .sheet::backdrop{background:rgba(10,8,6,.5)}
 @media (min-width:700px){.sheet{margin:auto}}
@@ -110,8 +109,6 @@ abbr[title]{text-decoration:none}
 .btn,.btn-ghost{min-height:48px;padding:0 var(--s-5);border-radius:var(--r-pill)}
 .btn{border:0;background:var(--ink);color:var(--bg)}
 .btn-ghost{border:1px solid var(--line);background:none}
-.sd-ph{margin:0 calc(-1 * var(--gutter)) var(--s-4)}
-.sd-ph img{width:100%;aspect-ratio:4/3;object-fit:cover}
 .sd-al{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:var(--s-2)}
 .sd-al li{display:flex;align-items:center;gap:var(--s-2)}
 .sd-al svg{width:22px;height:22px}
@@ -137,9 +134,6 @@ abbr[title]{text-decoration:none}
 .foot-soc a{display:grid;place-items:center;width:44px;height:44px}.foot-soc svg{width:20px;height:20px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 @media print{.bar,.picks-bar,.lang-hint,.dish-add,dialog,.skip,.langs{display:none!important}.dish{break-inside:avoid}}
-.dish-art{display:grid;place-items:center;background:none!important}
-.dish-art svg,.dish-art img{width:100%;height:100%;object-fit:contain}
-.sd-art{display:grid;place-items:center;padding:var(--s-4) 0}.sd-art svg{width:min(240px,60%);height:auto}
 @font-face {
 font-family: 'Bebas Neue';
 font-style: normal;
@@ -229,8 +223,6 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
 .mast-rule{display:none}
 .mast-tag{max-width:36ch;margin-top:var(--s-4);font:400 clamp(1.05rem,3.4vw,1.3rem)/1.45 var(--f-text);color:inherit;text-wrap:balance}
 .mast-meta{margin-top:var(--s-3);font:600 .74rem/1.5 var(--f-ui);letter-spacing:.14em;text-transform:uppercase;opacity:.85}
-.mast-cover{margin-top:var(--s-5)}
-.mast-cover img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:var(--card-r)}
 @media (prefers-reduced-motion:no-preference){.mast-name .w{animation:r-in .8s var(--ease) both;animation-delay:calc(var(--i) * 90ms + 60ms)}}
 @keyframes r-in{from{opacity:0;transform:translateY(.25em)}}
 .bar{background:rgba(20,13,8,.92);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
@@ -267,7 +259,7 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
 .f-novita{background:var(--acc2);color:var(--on-acc2)}
 .f-esaurito{background:var(--bg-2);color:var(--ink-2)}
 .tag{padding-inline:2px}.tag-veg{color:#9bd38a}.tag-hot{color:#ff8a5c}.tag-lb{color:var(--ink-2)}
-.is-so .dish-in{opacity:1}.is-so .dish-n,.is-so .dish-p,.is-so .dish-d{color:var(--ink-2)}.is-so .dish-p{text-decoration:line-through}.is-so .dish-art,.is-so .dish-ph{opacity:.5;filter:grayscale(1)}
+.is-so .dish-in{opacity:1}.is-so .dish-n,.is-so .dish-p,.is-so .dish-d{color:var(--ink-2)}.is-so .dish-p{text-decoration:line-through}
 .dish-open{text-decoration:none}
 .dish-add{color:var(--accent)}
 .dish-add::before{content:"";position:absolute;inset:7px;border-radius:50%;border:1.5px solid currentColor;transition:background .2s,transform .25s var(--ease)}
@@ -324,7 +316,6 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
 .sd-tags{display:flex;flex-wrap:wrap;gap:6px 10px;margin-top:var(--s-3)}
 .sd-k{margin-top:var(--s-5);padding-top:var(--s-3);border-top:1px solid var(--line);font:700 .7rem/1 var(--f-ui);letter-spacing:.14em;text-transform:uppercase}
 .sd-al{margin-top:var(--s-3)}.sd-al li{font:500 .98rem/1.3 var(--f-text)}.sd-none{margin-top:var(--s-3);color:var(--ink-2)}
-.sd-ph img{border-radius:0}
 .pk-n{font:400 1.6rem/1 var(--f-display);font-size:1.05rem;text-transform:none}
 .pk-q button{border-color:var(--line-2);color:var(--ink)}
 .picks li{border-color:var(--line)}
@@ -343,10 +334,6 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
 .dish-in{display:grid;grid-template-columns:1fr 44px;column-gap:var(--s-3);padding:var(--s-4)}
 .dish-head,.dish-d,.dish-meta{grid-column:1}
 .dish-add{grid-column:2;grid-row:1/span 3;align-self:start;margin:-6px -6px 0 0}
-.has-ph .dish-in{grid-template-columns:clamp(64px,19vw,92px) 1fr 44px}
-.has-ph .dish-head,.has-ph .dish-d,.has-ph .dish-meta{grid-column:2}.has-ph .dish-add{grid-column:3}
-.dish-ph{grid-column:1;grid-row:1/span 3;align-self:start;aspect-ratio:1;border-radius:calc(var(--card-r) - 4px);overflow:hidden;background:var(--bg-2)}
-.dish-art{background:var(--bg-2)!important}
 .dish-head{grid-template-columns:1fr auto;align-items:baseline}
 .dish-lead{display:none}
 .mast::before{content:"";position:absolute;inset:auto -10% -40% auto;width:70vw;max-width:520px;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(245,166,35,.35),transparent 65%)}
@@ -369,7 +356,6 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
   <div class="mast-rule" aria-hidden="true"></div>
   <p class="mast-tag">12 taps that change every week, kitchen open late.</p>
   <p class="mast-meta">Bergamo<span aria-hidden="true"> · </span>Every day 6 pm–2 am</p>
-  
 </header>
 <div class="bar" data-bar>
   <nav class="idx" aria-label="Menu sections"><ol><li><a href="#s-spina"><span class="n" aria-hidden="true">01</span>On tap</a></li><li><a href="#s-cucina"><span class="n" aria-hidden="true">02</span>Kitchen</a></li><li><a href="#s-altro"><span class="n" aria-hidden="true">03</span>Other drinks</a></li></ol></nav>
@@ -396,7 +382,6 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
   <ul class="dishes" role="list">
 <li class="dish" id="d-s-spina-t1" data-al="glutine" data-p="6" data-q="golden hop blonde ale, 4.8% golden hop blonde ale, 4,8% gluten">
   <article class="dish-in" aria-labelledby="d-s-spina-t1-n">
-    
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-spina-t1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Golden Hop</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -409,7 +394,6 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
 </li>
 <li class="dish" id="d-s-spina-t2" data-al="glutine" data-p="7" data-q="hazy days new england ipa, 6.5% hazy days new england ipa, 6,5% gluten">
   <article class="dish-in" aria-labelledby="d-s-spina-t2-n">
-    
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-spina-t2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Hazy Days</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -422,7 +406,6 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
 </li>
 <li class="dish" id="d-s-spina-t3" data-al="glutine" data-p="6" data-q="red fox irish red ale, 5.2% red fox irish red ale, 5,2% gluten">
   <article class="dish-in" aria-labelledby="d-s-spina-t3-n">
-    
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-spina-t3-n"><button type="button" class="dish-open" aria-haspopup="dialog">Red Fox</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -435,7 +418,6 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
 </li>
 <li class="dish" id="d-s-spina-t4" data-al="glutine" data-p="6.5" data-q="black velvet stout, 6% black velvet stout, 6% gluten">
   <article class="dish-in" aria-labelledby="d-s-spina-t4-n">
-    
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-spina-t4-n"><button type="button" class="dish-open" aria-haspopup="dialog">Black Velvet</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -458,7 +440,6 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
   <ul class="dishes" role="list">
 <li class="dish" id="d-s-cucina-c1" data-al="glutine latte senape sesamo" data-p="13" data-q="hop burger beef, cheddar, beer onions, bacon hop burger manzo, cheddar, cipolla alla birra, bacon gluten milk mustard sesame">
   <article class="dish-in" aria-labelledby="d-s-cucina-c1-n">
-    
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-cucina-c1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Hop Burger</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -471,7 +452,6 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
 </li>
 <li class="dish" id="d-s-cucina-c2" data-al="pesce glutine uova" data-p="14" data-q="fish &amp; chips beer-battered cod, tartare sauce fish &amp; chips merluzzo in pastella alla birra, salsa tartara fish gluten eggs">
   <article class="dish-in" aria-labelledby="d-s-cucina-c2-n">
-    
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-cucina-c2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Fish &amp; chips</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -484,7 +464,6 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
 </li>
 <li class="dish" id="d-s-cucina-c3" data-al="latte sedano" data-hot data-p="9" data-q="hot wings eight pieces, blue cheese dip alette piccanti otto pezzi, salsa blue cheese milk celery">
   <article class="dish-in" aria-labelledby="d-s-cucina-c3-n">
-    
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-cucina-c3-n"><button type="button" class="dish-open" aria-haspopup="dialog">Hot wings</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -497,7 +476,6 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
 </li>
 <li class="dish" id="d-s-cucina-c4" data-al="latte" data-diet="veg" data-hot data-p="8" data-q="nachos melted cheese, jalapeno, guacamole nachos formaggio fuso, jalapeno, guacamole milk">
   <article class="dish-in" aria-labelledby="d-s-cucina-c4-n">
-    
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-cucina-c4-n"><button type="button" class="dish-open" aria-haspopup="dialog">Nachos</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -520,7 +498,6 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
   <ul class="dishes" role="list">
 <li class="dish" id="d-s-altro-d1" data-al="" data-p="8" data-q="peated whisky 4 cl whisky torbato 4 cl">
   <article class="dish-in" aria-labelledby="d-s-altro-d1-n">
-    
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-altro-d1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Peated whisky</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -533,7 +510,6 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
 </li>
 <li class="dish" id="d-s-altro-d2" data-al="solfiti" data-p="5" data-q="cider bottle 0.33 l sidro bottiglia 0,33 l sulphites">
   <article class="dish-in" aria-labelledby="d-s-altro-d2-n">
-    
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-altro-d2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Cider</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -693,15 +669,6 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
     // tocco fuori dal foglio = chiudi
     dl.addEventListener('click', function (e) { if (e.target === dl) closeDlg(dl); });
     $$('[data-close]', dl).forEach(function (b) { b.addEventListener('click', function () { closeDlg(dl); }); });
-  });
-
-  /* ---------- piatti disegnati (modelli con i disegni: assets/piatti.js) ---------- */
-  $$('[data-art]').forEach(function (f) {
-    var P = window.Piatti, li = f.closest('.dish');
-    var n = f.getAttribute('data-n') || '', dd = f.getAttribute('data-d') || '', c = f.getAttribute('data-c') || '';
-    var ok = P && (P.guess(n) || P.guess(n + ' ' + dd) || P.guess(c));
-    if (!ok) { f.remove(); if (li) li.classList.remove('has-ph'); return; }
-    f.innerHTML = P.art({ n: n, d: dd }, { n: c });
   });
 
   /* ---------- indice: sezione attiva ---------- */
@@ -897,13 +864,10 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
   function openDish(li) {
     if (!dDlg) return;
     var art = $('.dish-in', li);
-    var ph = $('.dish-ph img', art), drawn = $('.dish-art', art);
     var name = $('.dish-open', art), price = $('.dish-p', art), desc = $('.dish-d', art);
     var tags = $$('.flag, .tag', art);
     var al = (li.getAttribute('data-al') || '').split(' ').filter(Boolean);
     var h = '';
-    if (ph) h += '<figure class="sd-ph"><img src="' + ph.getAttribute('src') + '" alt=""></figure>';
-    else if (drawn && drawn.innerHTML) h += '<figure class="sd-ph sd-art" aria-hidden="true">' + drawn.innerHTML + '</figure>';
     h += '<h2 id="dish-t" class="sd-n"' + (name.getAttribute('lang') ? ' lang="' + name.getAttribute('lang') + '"' : '') + '></h2>';
     if (price) h += '<p class="sd-p">' + price.innerHTML + '</p>';
     if (desc) h += '<p class="sd-d"' + (desc.getAttribute('lang') ? ' lang="' + desc.getAttribute('lang') + '"' : '') + '>' + desc.innerHTML + '</p>';

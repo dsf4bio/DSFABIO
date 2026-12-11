@@ -1,0 +1,842 @@
+<!doctype html>
+<html lang="es" data-site-lang="es" data-theme="mdc-106">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex, follow">
+<title>Vetrina · Plantilla de menú digital (ejemplo) | DS Service</title>
+<meta name="description" content="Bar, pastelería y cafetería: rosa empolvado, pistacho y cacao, fichas en arco como escaparates, secciones con horarios (desayuno, aperitivo). Menú en cuatro idiomas. Pruébala en el móvil, 30 días gratis.">
+<meta name="theme-color" content="#f9ece8">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DS Service">
+<meta property="og:title" content="Vetrina · Plantilla de menú digital (ejemplo) | DS Service">
+<meta property="og:description" content="Bar, pastelería y cafetería: rosa empolvado, pistacho y cacao, fichas en arco como escaparates, secciones con horarios (desayuno, aperitivo). Menú en cuatro idiomas. Pruébala en el móvil, 30 días gratis.">
+<meta property="og:url" content="https://dsfabio.com/es/mdc-106">
+<meta property="og:image" content="https://dsfabio.com/og-image.png">
+<meta property="og:locale" content="es_ES">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://dsfabio.com/es/mdc-106">
+<link rel="alternate" hreflang="it" href="https://dsfabio.com/mdc-106">
+<link rel="alternate" hreflang="en" href="https://dsfabio.com/en/mdc-106">
+<link rel="alternate" hreflang="es" href="https://dsfabio.com/es/mdc-106">
+<link rel="alternate" hreflang="pt" href="https://dsfabio.com/pt/mdc-106">
+<link rel="alternate" hreflang="de" href="https://dsfabio.com/de/mdc-106">
+<link rel="alternate" hreflang="fr" href="https://dsfabio.com/fr/mdc-106">
+<link rel="alternate" hreflang="x-default" href="https://dsfabio.com/mdc-106">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/v2-dmserif-roman.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/v2-outfit.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+:root{
+--bg:#fff;--bg-2:#f4f4f4;--ink:#111;--ink-2:#555;--line:rgba(0,0,0,.14);--accent:#b5381a;--on-accent:#fff;
+--ok:#3f5a26;--warn:#b5381a;
+--f-display:Georgia,serif;--f-text:Georgia,serif;--f-ui:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--f-num:var(--f-ui);
+--s-1:4px;--s-2:8px;--s-3:12px;--s-4:16px;--s-5:24px;--s-6:32px;--s-7:48px;--s-8:72px;
+--wrap:1180px;--gutter:clamp(18px,5vw,48px);--bar-h:56px;
+--r-1:2px;--r-2:6px;--r-pill:999px;
+--ease:cubic-bezier(.2,.7,.1,1);--dur:.45s;
+color-scheme:light;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-padding-top:calc(var(--bar-h) + 12px);hanging-punctuation:first}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.5 var(--f-text);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;overflow-x:clip}
+html.dlg-open body{overflow:hidden}
+img{display:block;max-width:100%;height:auto}
+svg{flex:none}
+h1,h2,h3,p,ul,ol,dl,dd,figure,fieldset{margin:0;padding:0}
+ul[role=list],ol{list-style:none}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;-webkit-tap-highlight-color:transparent}
+a{color:inherit}
+[hidden]{display:none!important}
+abbr[title]{text-decoration:none}
+.sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:var(--r-1)}
+.skip{position:absolute;left:var(--s-3);top:-60px;z-index:1000;background:var(--ink);color:var(--bg);padding:var(--s-3) var(--s-4);font:600 .9rem/1 var(--f-ui);text-decoration:none;border-radius:var(--r-2)}
+.skip:focus{top:var(--s-3)}
+.preview-band{position:sticky;top:0;z-index:60;background:#c2410c;color:#fff;text-align:center;font:600 13px/1.3 var(--f-ui);padding:8px 12px}
+.bar{position:sticky;top:0;z-index:40;display:grid;grid-template-columns:1fr auto;align-items:center;min-height:var(--bar-h)}
+.idx{overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 28px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 28px),transparent)}
+.idx::-webkit-scrollbar{display:none}
+.idx ol{display:flex;gap:var(--s-1);padding:0 28px 0 max(calc(var(--gutter) - var(--s-3)),calc((100vw - var(--wrap)) / 2 + var(--gutter) - var(--s-3)));white-space:nowrap}
+.idx a{display:flex;align-items:baseline;gap:6px;min-height:44px;align-items:center;padding:0 var(--s-3);text-decoration:none}
+.bar-tools{display:flex;gap:2px;padding-right:max(calc(var(--gutter) - 10px),calc((100vw - var(--wrap)) / 2 + var(--gutter) - 10px))}
+.tool{position:relative;display:grid;place-items:center;width:44px;height:44px;border:0;background:none;border-radius:var(--r-pill)}
+.tool svg{width:22px;height:22px}
+.tool-l{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.tool-badge{position:absolute;top:6px;right:4px;min-width:17px;height:17px;padding:0 4px;border-radius:9px;background:var(--accent);color:var(--on-accent);font:700 10px/17px var(--f-ui);text-align:center}
+.q{grid-column:1/-1;display:flex;align-items:center;gap:var(--s-2);padding:0 calc(var(--gutter) - 10px) var(--s-3) var(--gutter)}
+.q>svg{width:18px;height:18px;opacity:.6}
+.q input{flex:1;min-width:0;height:44px;border:0;background:none;font-size:1.05rem;outline:0}
+.q input::-webkit-search-cancel-button{display:none}
+.q-x{display:grid;place-items:center;width:44px;height:44px;border:0;background:none}.q-x svg{width:20px;height:20px}
+.hidden-note{max-width:var(--wrap);margin:var(--s-4) auto 0;padding:0 var(--gutter);font:500 .88rem/1.4 var(--f-ui);color:var(--ink-2)}
+.hidden-note button{border:0;background:none;padding:var(--s-2) 0;text-decoration:underline;text-underline-offset:3px;font-weight:600;color:var(--ink)}
+.empty{max-width:var(--wrap);margin:var(--s-7) auto;padding:0 var(--gutter);color:var(--ink-2)}
+.dish{position:relative}
+.dish-head{display:grid;grid-template-columns:minmax(0,auto) minmax(18px,1fr) auto;align-items:baseline;gap:var(--s-2)}
+.dish-n{min-width:0}
+.dish-open{display:inline;border:0;background:none;padding:0;text-align:left;font:inherit;letter-spacing:inherit;text-transform:inherit}
+.dish-open::after{content:"";position:absolute;inset:0;z-index:0}
+.dish-add{position:relative;z-index:1;display:grid;place-items:center;width:44px;height:44px;border:0;background:none;padding:0}
+.dish-add svg{width:20px;height:20px}
+.dish-add svg+svg,.dish-add[aria-pressed=true] svg:first-child{display:none}
+.dish-add[aria-pressed=true] svg+svg{display:block}
+.dish-meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}
+.al{display:flex;flex-wrap:wrap;gap:2px}
+.al li{display:grid;place-items:center;width:22px;height:22px}
+.al svg{width:18px;height:18px}
+.al-t{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.tag{display:inline-flex;align-items:center;gap:4px}
+.tag svg{width:14px;height:14px}
+.is-so .dish-in{opacity:.5}
+.dish-ph img{width:100%;height:100%;object-fit:cover}
+.sheet{border:0;padding:0;margin:auto auto 0;width:100%;max-width:560px;max-height:min(88vh,860px);background:var(--bg);color:var(--ink);overflow:auto;overscroll-behavior:contain}
+.sheet::backdrop{background:rgba(10,8,6,.5)}
+@media (min-width:700px){.sheet{margin:auto}}
+.sheet-in{padding:var(--s-4) var(--gutter) calc(var(--s-5) + env(safe-area-inset-bottom))}
+.sheet-h{display:flex;align-items:center;justify-content:space-between;gap:var(--s-3);margin-bottom:var(--s-3)}
+.sheet-x{display:grid;place-items:center;width:44px;height:44px;margin-right:-10px;border:0;background:none}.sheet-x svg{width:22px;height:22px}
+.sheet-hint{font:400 .88rem/1.45 var(--f-ui);color:var(--ink-2);margin:var(--s-4) 0}
+.sheet fieldset{border:0;margin:0 0 var(--s-5)}
+.sheet legend{padding:0;margin-bottom:var(--s-3)}
+.f-al,.f-diet{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:var(--s-2)}
+.f-al legend,.f-diet legend{grid-column:1/-1}
+.sheet label{position:relative;display:block}
+.sheet label input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.sheet label span{display:flex;align-items:center;gap:var(--s-2);min-height:48px;padding:var(--s-2) var(--s-3)}
+.sheet label svg{width:20px;height:20px}
+.sheet-f{position:sticky;bottom:calc(-1 * (var(--s-5) + env(safe-area-inset-bottom)));display:flex;gap:var(--s-3);justify-content:flex-end;padding:var(--s-3) 0 0}
+.btn,.btn-ghost{min-height:48px;padding:0 var(--s-5);border-radius:var(--r-pill)}
+.btn{border:0;background:var(--ink);color:var(--bg)}
+.btn-ghost{border:1px solid var(--line);background:none}
+.sd-ph{margin:0 calc(-1 * var(--gutter)) var(--s-4)}
+.sd-ph img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.sd-al{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:var(--s-2)}
+.sd-al li{display:flex;align-items:center;gap:var(--s-2)}
+.sd-al svg{width:22px;height:22px}
+.sd-act{margin-top:var(--s-5)}.sd-act .btn{width:100%}
+.picks li{display:grid;grid-template-columns:1fr auto auto;align-items:center;gap:var(--s-3);padding:var(--s-2) 0;border-bottom:1px solid var(--line)}
+.pk-q{display:flex;align-items:center}
+.pk-q button{width:40px;height:40px;border:1px solid var(--line);background:none;border-radius:var(--r-pill);font-size:1.1rem}
+.pk-q output{min-width:28px;text-align:center;font-variant-numeric:tabular-nums}
+.pk-p{min-width:72px;text-align:right;font-variant-numeric:tabular-nums}
+.picks-total{display:flex;justify-content:space-between;padding:var(--s-3) 0}
+.picks-bar{position:fixed;z-index:50;left:50%;bottom:calc(14px + env(safe-area-inset-bottom));transform:translateX(-50%);display:flex;align-items:center;gap:var(--s-2);min-height:52px;padding:0 var(--s-5);border:0;border-radius:var(--r-pill);background:var(--ink);color:var(--bg);white-space:nowrap}
+.picks-bar svg{width:20px;height:20px}
+.picks-bar-n{min-width:22px;height:22px;border-radius:11px;background:var(--accent);color:var(--on-accent);font-size:.75rem;line-height:22px;text-align:center}
+.picks-bar.bump{animation:bump .4s var(--ease)}
+@keyframes bump{40%{transform:translateX(-50%) scale(1.06)}}
+.lang-hint{position:fixed;z-index:55;left:50%;bottom:calc(14px + env(safe-area-inset-bottom));transform:translateX(-50%);display:flex;align-items:center;gap:var(--s-1);padding:4px 4px 4px var(--s-4);background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:var(--r-pill);box-shadow:0 10px 30px rgba(0,0,0,.16);font:500 .9rem/1 var(--f-ui);white-space:nowrap}
+.lang-hint a{padding:var(--s-3) 0;font-weight:600}
+.lang-hint button{width:40px;height:40px;border:0;background:none;font-size:1.3rem}
+.picks-bar:not([hidden])~.lang-hint{bottom:calc(78px + env(safe-area-inset-bottom))}
+.foot-act,.foot-soc{display:flex;flex-wrap:wrap;gap:var(--s-2)}
+.act{display:inline-flex;align-items:center;gap:var(--s-2);min-height:44px;text-decoration:none}
+.act svg{width:18px;height:18px}
+.foot-soc a{display:grid;place-items:center;width:44px;height:44px}.foot-soc svg{width:20px;height:20px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+@media print{.bar,.picks-bar,.lang-hint,.dish-add,dialog,.skip,.langs{display:none!important}.dish{break-inside:avoid}}
+@font-face{font-family:"DM Serif V2";src:url(/assets/fonts/v2-dmserif-roman.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"DM Serif V2";src:url(/assets/fonts/v2-dmserif-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"Outfit V2";src:url(/assets/fonts/v2-outfit.woff2) format("woff2");font-weight:300 700;font-display:swap}
+:root{
+--bg:#f9ece8;--bg-2:#f1dcd6;--cream:#fffaf5;--ink:#3a2924;--ink-2:#6e5650;--line:rgba(58,41,36,.14);--line-2:rgba(58,41,36,.32);
+--accent:#b23f5a;--on-accent:#fffaf5;--pist:#9cbf92;--pist-l:#dcead4;
+--f-display:"DM Serif V2",Georgia,serif;--f-text:"Outfit V2",system-ui,sans-serif;--f-ui:"Outfit V2",system-ui,sans-serif;--f-num:"Outfit V2",system-ui,sans-serif;
+--r-1:10px;--r-2:18px;--r-pill:999px;--bar-h:60px;
+}
+body{font:400 1rem/1.55 var(--f-text)}
+::selection{background:var(--accent);color:var(--on-accent)}
+.mast{position:relative;max-width:var(--wrap);margin:0 auto;padding:var(--s-4) var(--gutter) var(--s-6);text-align:center}
+.mast-top{display:flex;align-items:center;justify-content:space-between;gap:var(--s-3);text-align:left}
+.mast-kicker{display:flex;align-items:center;gap:var(--s-2);font:500 .76rem/1.4 var(--f-ui);letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
+.mast-logo{height:40px;width:40px;border-radius:50%;object-fit:cover;background:var(--cream)}
+.langs{display:flex;align-items:center;gap:4px;font:500 .78rem/1 var(--f-ui)}
+.langs>svg{width:16px;height:16px;color:var(--ink-2)}
+.langs ul{display:flex;gap:2px;list-style:none}
+.langs a{display:grid;place-items:center;min-width:36px;min-height:36px;border-radius:999px;text-decoration:none;color:var(--ink-2)}
+.langs a[aria-current]{background:var(--ink);color:var(--cream)}
+.mast-name,.mast-tag,.mast-meta,.mast-rule{position:relative;z-index:1}
+.mast-top+.mast-name::before{content:"";position:absolute;z-index:-1;left:50%;top:-.75em;bottom:-.3em;width:min(520px,92%);transform:translateX(-50%);border-radius:999px 999px 0 0;background:var(--pist-l);box-shadow:inset 0 0 0 10px var(--bg),inset 0 0 0 11px var(--pist)}
+.mast-name{margin-top:clamp(72px,20vw,150px);font:400 clamp(3rem,14vw,7rem)/.98 var(--f-display);letter-spacing:-.01em;color:var(--ink);text-wrap:balance}
+.mast-name .w{display:inline-block}
+.mast-name .w:last-child{font-style:italic;color:var(--accent)}
+.mast-name .w:only-child{font-style:normal;color:var(--ink)}
+.mast-rule{width:64px;height:8px;margin:var(--s-5) auto 0;background:radial-gradient(circle,var(--accent) 3px,transparent 3.5px) 0 50%/16px 8px repeat-x}
+.mast-tag{max-width:32ch;margin:var(--s-4) auto 0;font:italic 400 clamp(1.15rem,3.8vw,1.45rem)/1.35 var(--f-display);color:var(--ink-2);text-wrap:balance}
+.mast-meta{margin-top:var(--s-3);font:500 .74rem/1.5 var(--f-ui);letter-spacing:.16em;text-transform:uppercase;color:var(--ink-2)}
+.mast-cover{margin:var(--s-6) auto 0;max-width:560px}
+.mast-cover img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:999px 999px var(--r-2) var(--r-2)}
+@media (prefers-reduced-motion:no-preference){
+.mast-name .w{animation:float-in .9s var(--ease) both;animation-delay:calc(var(--i) * 140ms + 120ms)}
+.mast-top+.mast-name::before{animation:arch 1s var(--ease) both}
+}
+@keyframes float-in{from{opacity:0;transform:translateY(18px)}}
+@keyframes arch{from{transform:translateX(-50%) scaleY(.4);transform-origin:bottom;opacity:0}}
+.bar{background:rgba(249,236,232,.92);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);box-shadow:0 1px 0 var(--line)}
+.idx ol{gap:6px;padding-block:8px}
+.idx a{min-height:40px;padding:0 var(--s-4);border-radius:999px;background:var(--cream);box-shadow:inset 0 0 0 1px var(--line);font:500 .9rem/1 var(--f-ui);color:var(--ink-2);transition:background .25s,color .25s}
+.idx .n{display:none}
+.idx a[aria-current]{background:var(--ink);color:var(--cream);box-shadow:none}
+.idx a.is-now::after{content:"";width:7px;height:7px;margin-left:6px;border-radius:50%;background:var(--pist)}
+.tool{color:var(--ink)}.tool:hover,.tool[aria-expanded=true]{background:var(--cream)}
+.tool-badge{background:var(--accent)}
+.q input{font:400 1.05rem/1 var(--f-text)}
+.note{max-width:var(--wrap);margin:var(--s-6) auto 0;padding:0 var(--gutter);text-align:center}
+.note p{display:inline-block;max-width:56ch;padding:var(--s-3) var(--s-5);border-radius:999px;background:var(--pist-l);font:400 .98rem/1.5 var(--f-text)}
+.sec{max-width:var(--wrap);margin:clamp(56px,10vw,104px) auto 0;padding:0 var(--gutter)}
+.sec-h{display:flex;flex-direction:column;align-items:center;text-align:center;margin-bottom:var(--s-5)}
+.sec-no{display:grid;place-items:end center;width:46px;height:54px;padding-bottom:8px;border-radius:999px 999px 6px 6px;background:var(--accent);color:var(--on-accent);font:italic 400 1.15rem/1 var(--f-display);margin-bottom:var(--s-3)}
+.sec-h h2{font:400 clamp(2.2rem,9vw,3.4rem)/1 var(--f-display)}
+.sec-sub{margin-top:var(--s-2);font:italic 400 1.1rem/1.4 var(--f-display);color:var(--ink-2)}
+.sec-meta{display:flex;justify-content:center;flex-wrap:wrap;gap:var(--s-2) var(--s-3);margin-top:var(--s-3);font:500 .72rem/1 var(--f-ui);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2)}
+.sec-hours{display:inline-flex;align-items:center;gap:5px;padding:5px 10px;border-radius:999px;background:var(--cream)}.sec-hours svg{width:13px;height:13px}
+.sec-now{padding:5px 10px;border-radius:999px;background:var(--pist);color:var(--ink)}
+.dishes{display:grid;gap:var(--s-4)}
+@media (min-width:680px){.dishes{grid-template-columns:1fr 1fr;gap:var(--s-5)}}
+@media (min-width:1080px){.dishes{grid-template-columns:repeat(3,1fr)}}
+.dish{background:var(--cream);border-radius:var(--r-2);box-shadow:0 1px 0 var(--line),0 10px 24px -14px rgba(58,41,36,.35);transition:transform .3s var(--ease),box-shadow .3s}
+@media (min-width:680px){.dish{border-radius:200px 200px var(--r-2) var(--r-2)}.dish-in{padding-top:var(--s-7)!important;text-align:center}.dish-head{justify-items:center}.dish-meta{justify-content:center}}
+@media (hover:hover){.dish:hover{transform:translateY(-4px);box-shadow:0 1px 0 var(--line),0 18px 30px -16px rgba(58,41,36,.45)}}
+.dish-in{display:grid;grid-template-columns:1fr 44px;column-gap:var(--s-2);padding:var(--s-4) var(--s-4) var(--s-5)}
+.dish-head,.dish-d,.dish-meta{grid-column:1}
+.dish-add{grid-column:2;grid-row:1/span 3;align-self:start;margin:-6px -6px 0 0}
+@media (min-width:680px){.dish-in{grid-template-columns:1fr}.dish-add{grid-column:1;grid-row:auto;justify-self:center;margin:var(--s-3) 0 0}}
+.has-ph .dish-in{padding-top:var(--s-4)!important}
+.dish-ph{grid-column:1/-1;width:min(180px,60%);aspect-ratio:1;margin:0 auto var(--s-3);border-radius:50%;overflow:hidden;box-shadow:0 0 0 6px var(--bg-2)}
+.dish-head{grid-template-columns:1fr;row-gap:4px}
+.dish-lead{display:none}
+.dish-n{font:400 1.32rem/1.15 var(--f-display)}
+.dish-p{font:600 1.02rem/1 var(--f-num);color:var(--accent);font-variant-numeric:tabular-nums}
+.dish-d{margin-top:var(--s-2);font:300 .95rem/1.5 var(--f-text);color:var(--ink-2)}
+.dish-meta{margin-top:var(--s-3);gap:6px}
+.al{gap:2px;color:var(--ink-2)}
+.al li{width:26px;height:26px;border-radius:50%;background:var(--bg)}
+.al svg{width:16px;height:16px}
+.flag,.tag{font:600 .66rem/1 var(--f-ui);letter-spacing:.06em;text-transform:uppercase;padding:5px 9px;border-radius:999px}
+.flag{background:var(--bg-2);color:var(--ink)}
+.f-consigliato{background:var(--accent);color:var(--on-accent)}.f-novita{background:var(--ink);color:var(--cream)}.f-stagione,.f-offerta{background:var(--pist-l);color:#2f4a2a}.f-esaurito{background:#e5dcd8;color:var(--ink-2)}
+.tag{padding-inline:4px}.tag-veg{color:#3c6a35}.tag-hot{color:var(--accent)}.tag-lb{color:var(--ink-2)}
+.is-so{opacity:.6}.is-so .dish-p{text-decoration:line-through}
+.dish-add::before{content:"";position:absolute;inset:6px;border-radius:50%;border:1.5px solid var(--accent);transition:background .25s,transform .3s var(--ease)}
+.dish-add{color:var(--accent)}.dish-add svg{position:relative;width:16px;height:16px;stroke-width:2}
+.dish-add:hover::before{background:var(--bg)}
+.dish-add[aria-pressed=true]{color:var(--on-accent)}.dish-add[aria-pressed=true]::before{background:var(--accent);transform:scale(1.08)}
+.is-picked{box-shadow:0 0 0 2px var(--accent),0 10px 24px -14px rgba(58,41,36,.35)}
+.dish-open{text-decoration:none}
+@supports (animation-timeline:view()){@media (prefers-reduced-motion:no-preference){.dish{animation:up linear both;animation-timeline:view();animation-range:entry 0% entry 45%}}}
+@keyframes up{from{opacity:0;transform:translateY(26px) scale(.98)}}
+.tasting{max-width:560px;margin:clamp(56px,10vw,104px) auto 0;padding:var(--s-7) var(--s-5) var(--s-5);text-align:center;background:var(--pist-l);border-radius:999px 999px var(--r-2) var(--r-2)}
+.tasting-k{font:600 .7rem/1 var(--f-ui);letter-spacing:.16em;text-transform:uppercase;color:var(--accent)}
+.tasting h2{margin-top:var(--s-2);font:italic 400 2.2rem/1.05 var(--f-display)}
+.tasting li{padding:var(--s-2) 0;font:400 1.05rem/1.4 var(--f-text)}
+.tasting-p{margin-top:var(--s-3);font:600 1.4rem/1 var(--f-num);color:var(--accent)}.tasting-p span{font:italic 400 1rem var(--f-display);color:var(--ink-2)}
+.tasting-n{margin-top:var(--s-2);color:var(--ink-2)}
+.hidden-note{text-align:center;font:500 .85rem/1.4 var(--f-ui)}
+.empty{text-align:center;font:italic 400 1.25rem/1.4 var(--f-display)}
+.foot{margin-top:clamp(72px,12vw,128px);background:var(--ink);color:var(--bg);padding:clamp(56px,10vw,96px) 0 calc(96px + env(safe-area-inset-bottom));border-radius:min(50vw,420px) min(50vw,420px) 0 0;text-align:center}
+.foot-in{max-width:760px;margin:0 auto;padding:0 var(--gutter)}
+.foot-name{font:400 clamp(2.4rem,11vw,4.6rem)/1 var(--f-display)}
+.foot-info{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:var(--s-4);margin-top:var(--s-5)}
+.foot-info dt{font:500 .68rem/1 var(--f-ui);letter-spacing:.16em;text-transform:uppercase;color:#e3a9b6;margin-bottom:6px}
+.foot-info dt svg{width:14px;height:14px}
+.foot-info dd{font:300 1rem/1.5 var(--f-text)}
+.foot-info a{text-decoration-color:rgba(249,236,232,.4);text-underline-offset:3px}
+.foot-act{justify-content:center;margin-top:var(--s-5)}
+.act{padding:0 var(--s-4);border-radius:999px;background:var(--bg);color:var(--ink);font:500 .86rem/1 var(--f-ui)}
+.act:hover{background:var(--pist-l)}
+.foot-soc{justify-content:center;margin-top:var(--s-3)}.foot-soc a{border-radius:50%}
+.foot-al{max-width:64ch;margin:var(--s-6) auto 0;font:300 .88rem/1.55 var(--f-text);color:#e9d9d4}
+.foot-by{margin-top:var(--s-4);font:400 .76rem/1.5 var(--f-ui);color:#cbb7b1}.foot-by a{color:var(--bg)}
+.foot :focus-visible{outline-color:var(--bg)}
+.sheet{background:var(--cream);border-radius:28px 28px 0 0}
+@media (min-width:700px){.sheet{border-radius:28px}}
+.sheet::backdrop{background:rgba(58,41,36,.45);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
+@media (prefers-reduced-motion:no-preference){.sheet[open]{animation:sheet .45s var(--ease)}}
+@keyframes sheet{from{transform:translateY(40px);opacity:0}}
+.sheet-h h2{font:400 2rem/1 var(--f-display)}
+.sheet-hint{font:300 .95rem/1.5 var(--f-text)}
+.sheet legend{font:600 .7rem/1 var(--f-ui);letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.sheet label span{border-radius:999px;background:var(--bg);font:500 .95rem/1.2 var(--f-text)}
+.sheet label input:checked+span{background:var(--ink);color:var(--cream)}
+.sheet label input:focus-visible+span{outline:2px solid var(--accent);outline-offset:2px}
+.sheet-f{background:var(--cream);border-top:1px solid var(--line)}
+.btn,.btn-ghost{font:600 .9rem/1 var(--f-ui);border-radius:999px}
+.btn{background:var(--accent);color:var(--on-accent)}.btn:hover{background:var(--ink)}
+.btn-ghost{border-color:var(--line-2)}
+.sd-k0{font:600 .7rem/1 var(--f-ui);letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.sd-ph img{border-radius:0 0 50% 50% / 0 0 18% 18%}
+.sd-n{font:400 clamp(2rem,8vw,2.6rem)/1.05 var(--f-display)}
+.sd-p{margin-top:var(--s-2);font:600 1.2rem/1 var(--f-num);color:var(--accent)}
+.sd-d{margin-top:var(--s-3);font:300 1.05rem/1.5 var(--f-text);color:var(--ink-2)}
+.sd-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:var(--s-3)}
+.sd-k{margin-top:var(--s-5);padding-top:var(--s-3);border-top:1px solid var(--line);font:600 .7rem/1 var(--f-ui);letter-spacing:.14em;text-transform:uppercase}
+.sd-al{margin-top:var(--s-3)}.sd-al li{font:400 1rem/1.3 var(--f-text)}.sd-none{margin-top:var(--s-3);color:var(--ink-2)}
+.pk-n{font:400 1.12rem/1.2 var(--f-display)}
+.pk-q button{border-color:var(--line-2)}
+.picks-total{border-top:2px solid var(--ink);font:600 .76rem/1 var(--f-ui);letter-spacing:.1em;text-transform:uppercase}.picks-total strong{font-size:1.25rem;color:var(--accent)}
+.picks-empty{font:italic 400 1.1rem/1.45 var(--f-display);color:var(--ink-2)}
+.picks-bar{background:var(--ink);color:var(--cream);font:600 .9rem/1 var(--f-ui);box-shadow:0 14px 30px -10px rgba(58,41,36,.6)}
+.picks-bar-n{background:var(--accent)}
+.lang-hint{background:var(--cream);font:500 .86rem/1 var(--f-ui)}
+.demo{background:var(--ink);color:var(--bg);text-align:center;font:500 .7rem/1.4 var(--f-ui);letter-spacing:.06em;padding:8px 12px}
+</style>
+</head>
+<body>
+<div class="demo">PLANTILLA DE DEMOSTRACIÓN · platos, precios y datos son ficticios</div>
+<a class="skip" href="#menu">Ir al menú</a>
+
+<header class="mast">
+  <div class="mast-top">
+    <p class="mast-kicker">Cafetería y pastelería</p>
+    <nav class="langs" aria-label="Idioma"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.4 2.4 3.4 5.2 3.4 8.5s-1 6.1-3.4 8.5c-2.4-2.4-3.4-5.2-3.4-8.5s1-6.1 3.4-8.5z"/></svg><ul><li><a href="/mdc-106" hreflang="it" lang="it" data-lang="it"><abbr title="Italiano">IT</abbr></a></li><li><a href="/fr/mdc-106" hreflang="fr" lang="fr" data-lang="fr"><abbr title="Français">FR</abbr></a></li><li><a href="/en/mdc-106" hreflang="en" lang="en" data-lang="en"><abbr title="English">EN</abbr></a></li><li><a href="/es/mdc-106" hreflang="es" lang="es" data-lang="es" aria-current="true"><abbr title="Español">ES</abbr></a></li></ul></nav>
+  </div>
+  <h1 class="mast-name" aria-label="Caffè Vetrina"><span aria-hidden="true"><span class="w" style="--i:0">Caffè</span> <span class="w" style="--i:1">Vetrina</span></span></h1>
+  <div class="mast-rule" aria-hidden="true"></div>
+  <p class="mast-tag">Bollería recién horneada cada mañana, café tostado en pequeños lotes.</p>
+  <p class="mast-meta">Firenze<span aria-hidden="true"> · </span>Todos los días 7–20 h</p>
+  
+</header>
+<div class="bar" data-bar>
+  <nav class="idx" aria-label="Secciones del menú"><ol><li><a href="#s-colazione"><span class="n" aria-hidden="true">01</span>Desayuno</a></li><li><a href="#s-pasticceria"><span class="n" aria-hidden="true">02</span>Pastelería</a></li><li><a href="#s-caffe"><span class="n" aria-hidden="true">03</span>Cafetería</a></li><li><a href="#s-aperitivo"><span class="n" aria-hidden="true">04</span>Aperitivo</a></li></ol></nav>
+  <div class="bar-tools">
+    <button type="button" class="tool" data-search-toggle aria-expanded="false" aria-controls="q-box"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5.5 5.5"/></svg><span class="tool-l">Buscar</span></button>
+    <button type="button" class="tool" data-filters-open aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M7 12h10M10 18h4"/></svg><span class="tool-l">Necesidades</span><span class="tool-badge" data-filter-count hidden></span></button>
+  </div>
+  <div class="q" id="q-box" hidden>
+    <label class="sr" for="q">Buscar en el menú</label>
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5.5 5.5"/></svg><input id="q" type="search" placeholder="Un plato o un ingrediente…" autocomplete="off" enterkeyhint="search" spellcheck="false">
+    <button type="button" class="q-x" data-search-close aria-label="Cerrar"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  </div>
+</div>
+<p class="hidden-note" data-hidden-note hidden><span data-hidden-text></span> <button type="button" data-show-all>Mostrar todo</button></p>
+<main id="menu" tabindex="-1">
+
+<section class="sec" id="s-colazione" aria-labelledby="s-colazione-t" data-from="7" data-to="11">
+  <header class="sec-h">
+    <p class="sec-no" aria-hidden="true">01</p>
+    <h2 id="s-colazione-t">Desayuno</h2>
+    <p class="sec-sub">Desde las 7, hasta agotar existencias</p>
+    <p class="sec-meta"><span>3 propuestas</span><span class="sec-hours"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg><time>07:00</time>–<time>11:00</time></span><span class="sec-now" hidden>Ahora en servicio</span></p>
+  </header>
+  <ul class="dishes" role="list">
+<li class="dish" id="d-s-colazione-c1" data-al="glutine uova latte" data-diet="veg" data-p="1.6" data-q="cornetto solo, de crema o de albaricoque cornetto vuoto, alla crema o all’albicocca gluten huevos leche">
+  <article class="dish-in" aria-labelledby="d-s-colazione-c1-n">
+    
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-colazione-c1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Cornetto</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="1.6">1,60 €</data></p>
+    </div>
+    <p class="dish-d">Solo, de crema o de albaricoque</p>
+    <div class="dish-meta"><span class="tag tag-veg"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C5 10 10 5 20 4c-.5 9.5-5.5 15-15 15z"/><path d="M5 19c3-4 6-7 10-9.5"/></svg>Vegetariano</span><ul class="al" aria-label="Alérgenos: Gluten, Huevos, Leche"><li title="Gluten"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V8"/><path d="M12 8c-2.4-.4-3.6-2-3.6-4.4C10.8 4 12 5.6 12 8z"/><path d="M12 8c2.4-.4 3.6-2 3.6-4.4C13.2 4 12 5.6 12 8z"/><path d="M12 12.5c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 12.5c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2zM12 17c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 17c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2z"/></svg><span class="al-t">Gluten</span></li><li title="Huevos"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c-3.6 0-6.2 5.4-6.2 9.6A6.2 6.2 0 0 0 12 19a6.2 6.2 0 0 0 6.2-6.4C18.2 8.4 15.6 3 12 3z" transform="translate(0 1)"/></svg><span class="al-t">Huevos</span></li><li title="Leche"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 3h5M10 3v3L7.5 9.5V20a1 1 0 0 0 1 1h7a1 1 0 0 0 1-1V9.5L14 6V3"/><path d="M7.5 13h9"/></svg><span class="al-t">Leche</span></li></ul></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Cornetto"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
+  </article>
+</li>
+<li class="dish" id="d-s-colazione-c2" data-al="glutine uova latte" data-diet="veg" data-p="2.2" data-q="bomba de crema frita y azucarada bomba alla crema fritta e zuccherata gluten huevos leche">
+  <article class="dish-in" aria-labelledby="d-s-colazione-c2-n">
+    
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-colazione-c2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Bomba de crema</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="2.2">2,20 €</data></p>
+    </div>
+    <p class="dish-d">Frita y azucarada</p>
+    <div class="dish-meta"><span class="flag f-consigliato">Recomendado</span><span class="tag tag-veg"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C5 10 10 5 20 4c-.5 9.5-5.5 15-15 15z"/><path d="M5 19c3-4 6-7 10-9.5"/></svg>Vegetariano</span><ul class="al" aria-label="Alérgenos: Gluten, Huevos, Leche"><li title="Gluten"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V8"/><path d="M12 8c-2.4-.4-3.6-2-3.6-4.4C10.8 4 12 5.6 12 8z"/><path d="M12 8c2.4-.4 3.6-2 3.6-4.4C13.2 4 12 5.6 12 8z"/><path d="M12 12.5c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 12.5c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2zM12 17c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 17c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2z"/></svg><span class="al-t">Gluten</span></li><li title="Huevos"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c-3.6 0-6.2 5.4-6.2 9.6A6.2 6.2 0 0 0 12 19a6.2 6.2 0 0 0 6.2-6.4C18.2 8.4 15.6 3 12 3z" transform="translate(0 1)"/></svg><span class="al-t">Huevos</span></li><li title="Leche"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 3h5M10 3v3L7.5 9.5V20a1 1 0 0 0 1 1h7a1 1 0 0 0 1-1V9.5L14 6V3"/><path d="M7.5 13h9"/></svg><span class="al-t">Leche</span></li></ul></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Bomba de crema"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
+  </article>
+</li>
+<li class="dish" id="d-s-colazione-c3" data-al="glutine latte" data-p="4" data-q="tostada jamon cocido y queso toast prosciutto cotto e formaggio gluten leche">
+  <article class="dish-in" aria-labelledby="d-s-colazione-c3-n">
+    
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-colazione-c3-n"><button type="button" class="dish-open" aria-haspopup="dialog">Tostada</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="4">4,00 €</data></p>
+    </div>
+    <p class="dish-d">Jamón cocido y queso</p>
+    <div class="dish-meta"><ul class="al" aria-label="Alérgenos: Gluten, Leche"><li title="Gluten"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V8"/><path d="M12 8c-2.4-.4-3.6-2-3.6-4.4C10.8 4 12 5.6 12 8z"/><path d="M12 8c2.4-.4 3.6-2 3.6-4.4C13.2 4 12 5.6 12 8z"/><path d="M12 12.5c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 12.5c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2zM12 17c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 17c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2z"/></svg><span class="al-t">Gluten</span></li><li title="Leche"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 3h5M10 3v3L7.5 9.5V20a1 1 0 0 0 1 1h7a1 1 0 0 0 1-1V9.5L14 6V3"/><path d="M7.5 13h9"/></svg><span class="al-t">Leche</span></li></ul></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Tostada"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
+  </article>
+</li>
+  </ul>
+</section>
+<section class="sec" id="s-pasticceria" aria-labelledby="s-pasticceria-t">
+  <header class="sec-h">
+    <p class="sec-no" aria-hidden="true">02</p>
+    <h2 id="s-pasticceria-t">Pastelería</h2>
+    <p class="sec-sub">Hecha aquí mismo, cada día</p>
+    <p class="sec-meta"><span>3 propuestas</span></p>
+  </header>
+  <ul class="dishes" role="list">
+<li class="dish" id="d-s-pasticceria-p1" data-al="glutine uova latte frutta" data-diet="veg" data-p="4.5" data-q="tarta de la abuela masa quebrada, crema, pinones torta della nonna frolla, crema, pinoli gluten huevos leche frutos de cascara">
+  <article class="dish-in" aria-labelledby="d-s-pasticceria-p1-n">
+    
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-pasticceria-p1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Tarta de la abuela</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="4.5">4,50 €</data></p>
+    </div>
+    <p class="dish-d">Masa quebrada, crema, piñones</p>
+    <div class="dish-meta"><span class="tag tag-veg"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C5 10 10 5 20 4c-.5 9.5-5.5 15-15 15z"/><path d="M5 19c3-4 6-7 10-9.5"/></svg>Vegetariano</span><ul class="al" aria-label="Alérgenos: Gluten, Huevos, Leche, Frutos de cáscara"><li title="Gluten"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V8"/><path d="M12 8c-2.4-.4-3.6-2-3.6-4.4C10.8 4 12 5.6 12 8z"/><path d="M12 8c2.4-.4 3.6-2 3.6-4.4C13.2 4 12 5.6 12 8z"/><path d="M12 12.5c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 12.5c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2zM12 17c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 17c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2z"/></svg><span class="al-t">Gluten</span></li><li title="Huevos"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c-3.6 0-6.2 5.4-6.2 9.6A6.2 6.2 0 0 0 12 19a6.2 6.2 0 0 0 6.2-6.4C18.2 8.4 15.6 3 12 3z" transform="translate(0 1)"/></svg><span class="al-t">Huevos</span></li><li title="Leche"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 3h5M10 3v3L7.5 9.5V20a1 1 0 0 0 1 1h7a1 1 0 0 0 1-1V9.5L14 6V3"/><path d="M7.5 13h9"/></svg><span class="al-t">Leche</span></li><li title="Frutos de cáscara"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4c4.4 0 7.5 3.4 7.5 8s-3.1 8-7.5 8-7.5-3.4-7.5-8 3.1-8 7.5-8z"/><path d="M12 4v16"/><path d="M8 8.5c1.4.6 1.4 2 0 2.6s-1.4 2 0 2.6M16 10.5c-1.4.6-1.4 2 0 2.6s1.4 2 0 2.6"/></svg><span class="al-t">Frutos de cáscara</span></li></ul></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Tarta de la abuela"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
+  </article>
+</li>
+<li class="dish" id="d-s-pasticceria-p2" data-al="glutine uova latte frutta" data-diet="veg" data-p="4" data-q="profiteroles de pistacho tres piezas bigne al pistacchio tre pezzi gluten huevos leche frutos de cascara">
+  <article class="dish-in" aria-labelledby="d-s-pasticceria-p2-n">
+    
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-pasticceria-p2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Profiteroles de pistacho</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="4">4,00 €</data></p>
+    </div>
+    <p class="dish-d">Tres piezas</p>
+    <div class="dish-meta"><span class="flag f-novita">Novedad</span><span class="tag tag-veg"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C5 10 10 5 20 4c-.5 9.5-5.5 15-15 15z"/><path d="M5 19c3-4 6-7 10-9.5"/></svg>Vegetariano</span><ul class="al" aria-label="Alérgenos: Gluten, Huevos, Leche, Frutos de cáscara"><li title="Gluten"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V8"/><path d="M12 8c-2.4-.4-3.6-2-3.6-4.4C10.8 4 12 5.6 12 8z"/><path d="M12 8c2.4-.4 3.6-2 3.6-4.4C13.2 4 12 5.6 12 8z"/><path d="M12 12.5c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 12.5c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2zM12 17c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 17c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2z"/></svg><span class="al-t">Gluten</span></li><li title="Huevos"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c-3.6 0-6.2 5.4-6.2 9.6A6.2 6.2 0 0 0 12 19a6.2 6.2 0 0 0 6.2-6.4C18.2 8.4 15.6 3 12 3z" transform="translate(0 1)"/></svg><span class="al-t">Huevos</span></li><li title="Leche"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 3h5M10 3v3L7.5 9.5V20a1 1 0 0 0 1 1h7a1 1 0 0 0 1-1V9.5L14 6V3"/><path d="M7.5 13h9"/></svg><span class="al-t">Leche</span></li><li title="Frutos de cáscara"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4c4.4 0 7.5 3.4 7.5 8s-3.1 8-7.5 8-7.5-3.4-7.5-8 3.1-8 7.5-8z"/><path d="M12 4v16"/><path d="M8 8.5c1.4.6 1.4 2 0 2.6s-1.4 2 0 2.6M16 10.5c-1.4.6-1.4 2 0 2.6s1.4 2 0 2.6"/></svg><span class="al-t">Frutos de cáscara</span></li></ul></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Profiteroles de pistacho"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
+  </article>
+</li>
+<li class="dish" id="d-s-pasticceria-p3" data-al="glutine uova latte" data-diet="veg" data-p="4.5" data-q="tarta de frutas fruta de temporada, crema ligera crostata di frutta frutta di stagione, crema leggera gluten huevos leche">
+  <article class="dish-in" aria-labelledby="d-s-pasticceria-p3-n">
+    
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-pasticceria-p3-n"><button type="button" class="dish-open" aria-haspopup="dialog">Tarta de frutas</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="4.5">4,50 €</data></p>
+    </div>
+    <p class="dish-d">Fruta de temporada, crema ligera</p>
+    <div class="dish-meta"><span class="flag f-stagione">De temporada</span><span class="tag tag-veg"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C5 10 10 5 20 4c-.5 9.5-5.5 15-15 15z"/><path d="M5 19c3-4 6-7 10-9.5"/></svg>Vegetariano</span><ul class="al" aria-label="Alérgenos: Gluten, Huevos, Leche"><li title="Gluten"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V8"/><path d="M12 8c-2.4-.4-3.6-2-3.6-4.4C10.8 4 12 5.6 12 8z"/><path d="M12 8c2.4-.4 3.6-2 3.6-4.4C13.2 4 12 5.6 12 8z"/><path d="M12 12.5c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 12.5c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2zM12 17c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 17c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2z"/></svg><span class="al-t">Gluten</span></li><li title="Huevos"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c-3.6 0-6.2 5.4-6.2 9.6A6.2 6.2 0 0 0 12 19a6.2 6.2 0 0 0 6.2-6.4C18.2 8.4 15.6 3 12 3z" transform="translate(0 1)"/></svg><span class="al-t">Huevos</span></li><li title="Leche"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 3h5M10 3v3L7.5 9.5V20a1 1 0 0 0 1 1h7a1 1 0 0 0 1-1V9.5L14 6V3"/><path d="M7.5 13h9"/></svg><span class="al-t">Leche</span></li></ul></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Tarta de frutas"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
+  </article>
+</li>
+  </ul>
+</section>
+<section class="sec" id="s-caffe" aria-labelledby="s-caffe-t">
+  <header class="sec-h">
+    <p class="sec-no" aria-hidden="true">03</p>
+    <h2 id="s-caffe-t">Cafetería</h2>
+    
+    <p class="sec-meta"><span>3 propuestas</span></p>
+  </header>
+  <ul class="dishes" role="list">
+<li class="dish" id="d-s-caffe-k1" data-al="" data-p="1.3" data-q="espresso mezcla de la casa u origen unico espresso miscela della casa o monorigine">
+  <article class="dish-in" aria-labelledby="d-s-caffe-k1-n">
+    
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-caffe-k1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Espresso</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="1.3">1,30 €</data></p>
+    </div>
+    <p class="dish-d">Mezcla de la casa u origen único</p>
+    
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Espresso"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
+  </article>
+</li>
+<li class="dish" id="d-s-caffe-k2" data-al="latte" data-p="1.8" data-q="capuchino tambien con bebida vegetal cappuccino anche con latte vegetale leche">
+  <article class="dish-in" aria-labelledby="d-s-caffe-k2-n">
+    
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-caffe-k2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Capuchino</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="1.8">1,80 €</data></p>
+    </div>
+    <p class="dish-d">También con bebida vegetal</p>
+    <div class="dish-meta"><ul class="al" aria-label="Alérgenos: Leche"><li title="Leche"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 3h5M10 3v3L7.5 9.5V20a1 1 0 0 0 1 1h7a1 1 0 0 0 1-1V9.5L14 6V3"/><path d="M7.5 13h9"/></svg><span class="al-t">Leche</span></li></ul></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Capuchino"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
+  </article>
+</li>
+<li class="dish" id="d-s-caffe-k3" data-al="latte" data-diet="veg" data-p="3.5" data-q="chocolate caliente espeso, nata aparte cioccolata calda densa, con panna a parte leche">
+  <article class="dish-in" aria-labelledby="d-s-caffe-k3-n">
+    
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-caffe-k3-n"><button type="button" class="dish-open" aria-haspopup="dialog">Chocolate caliente</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="3.5">3,50 €</data></p>
+    </div>
+    <p class="dish-d">Espeso, nata aparte</p>
+    <div class="dish-meta"><span class="tag tag-veg"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C5 10 10 5 20 4c-.5 9.5-5.5 15-15 15z"/><path d="M5 19c3-4 6-7 10-9.5"/></svg>Vegetariano</span><ul class="al" aria-label="Alérgenos: Leche"><li title="Leche"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 3h5M10 3v3L7.5 9.5V20a1 1 0 0 0 1 1h7a1 1 0 0 0 1-1V9.5L14 6V3"/><path d="M7.5 13h9"/></svg><span class="al-t">Leche</span></li></ul></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Chocolate caliente"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
+  </article>
+</li>
+  </ul>
+</section>
+<section class="sec" id="s-aperitivo" aria-labelledby="s-aperitivo-t" data-from="18" data-to="20">
+  <header class="sec-h">
+    <p class="sec-no" aria-hidden="true">04</p>
+    <h2 id="s-aperitivo-t">Aperitivo</h2>
+    <p class="sec-sub">Desde las 18</p>
+    <p class="sec-meta"><span>2 propuestas</span><span class="sec-hours"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg><time>18:00</time>–<time>20:00</time></span><span class="sec-now" hidden>Ahora en servicio</span></p>
+  </header>
+  <ul class="dishes" role="list">
+<li class="dish" id="d-s-aperitivo-a1" data-al="solfiti" data-p="6" data-q="spritz con aperitivos spritz con stuzzichini sulfitos">
+  <article class="dish-in" aria-labelledby="d-s-aperitivo-a1-n">
+    
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-aperitivo-a1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Spritz</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="6">6,00 €</data></p>
+    </div>
+    <p class="dish-d">Con aperitivos</p>
+    <div class="dish-meta"><ul class="al" aria-label="Alérgenos: Sulfitos"><li title="Sulfitos"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 3h9l.3 3.6a4.8 4.8 0 0 1-9.6 0z"/><path d="M12 11.4V20M8.5 20h7"/><path d="M7.7 6.5h8.6"/></svg><span class="al-t">Sulfitos</span></li></ul></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Spritz"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
+  </article>
+</li>
+<li class="dish" id="d-s-aperitivo-a2" data-al="solfiti" data-p="5" data-q="copa de vino blanco o tinto toscano calice di vino bianco o rosso toscano sulfitos">
+  <article class="dish-in" aria-labelledby="d-s-aperitivo-a2-n">
+    
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-aperitivo-a2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Copa de vino</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="5">5,00 €</data></p>
+    </div>
+    <p class="dish-d">Blanco o tinto toscano</p>
+    <div class="dish-meta"><ul class="al" aria-label="Alérgenos: Sulfitos"><li title="Sulfitos"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 3h9l.3 3.6a4.8 4.8 0 0 1-9.6 0z"/><path d="M12 11.4V20M8.5 20h7"/><path d="M7.7 6.5h8.6"/></svg><span class="al-t">Sulfitos</span></li></ul></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Copa de vino"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
+  </article>
+</li>
+  </ul>
+</section>
+<p class="empty" data-empty hidden>Ningún plato coincide. Quita un filtro o pregunta al personal.</p>
+</main>
+<footer class="foot">
+  <div class="foot-in">
+    <p class="foot-name">Caffè Vetrina</p>
+    <dl class="foot-info"><div><dt>Dónde estamos</dt><dd>Borgo degli Albizi 12, Firenze</dd></div><div><dt>Tel.</dt><dd><a href="tel:+390000000000">+39 000 000 0000</a></dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></dt><dd>Todos los días 7–20 h</dd></div></dl>
+    <nav class="foot-act" aria-label="Contacto"><a class="act" href="tel:+390000000000"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6.6 3.5 9 4l1.2 4-2 1.6a12 12 0 0 0 6.2 6.2l1.6-2 4 1.2.5 2.4c-.2 1.8-1.7 3.1-3.5 3A16 16 0 0 1 3.6 7c-.1-1.8 1.2-3.3 3-3.5z"/></svg><span>Llamar</span></a><a class="act" href="https://maps.google.com/?q=Borgo%20degli%20Albizi%2012%2C%20Firenze" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6.5-6.1-6.5-11.2a6.5 6.5 0 0 1 13 0C18.5 14.9 12 21 12 21z"/><circle cx="12" cy="9.8" r="2.3"/></svg><span>Dónde estamos</span></a><a class="act" href="https://example.com" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.2 4.2 0 0 0 6 0l3-3a4.2 4.2 0 0 0-6-6l-1 1"/><path d="M14 10a4.2 4.2 0 0 0-6 0l-3 3a4.2 4.2 0 0 0 6 6l1-1"/></svg><span>Sitio web</span></a></nav>
+    <nav class="foot-soc" aria-label="Síguenos"><a href="https://instagram.com/example" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></svg></a></nav>
+    <p class="foot-al" role="note">Alérgenos (Reg. UE 1169/2011): los alérgenos se indican en cada plato. Si tienes alergias o intolerancias alimentarias, pregunta siempre al personal antes de pedir: los platos pueden contener trazas de otros alérgenos por contaminación durante la preparación.</p>
+    <p class="foot-by">Menú digital by <a href="https://dsmenu.it/es?utm_source=dsmenu&amp;utm_medium=menu&amp;utm_campaign=mdc-106" target="_blank" rel="noopener">DS Service</a> · <a href="https://dsmenu.it/es?utm_source=dsmenu&amp;utm_medium=menu&amp;utm_campaign=mdc-106" target="_blank" rel="noopener">¿Lo quieres para tu local?</a> · <a href="https://dsfabio.com/es/privacy#menu" target="_blank" rel="noopener">Privacidad</a></p>
+  </div>
+</footer>
+<dialog class="sheet" id="filters" aria-labelledby="filters-t">
+  <form method="dialog" class="sheet-in">
+    <header class="sheet-h"><h2 id="filters-t">Tus necesidades</h2><button type="submit" value="close" class="sheet-x" aria-label="Cerrar"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button></header>
+    <p class="sheet-hint">Elige qué evitar y verás solo los platos adecuados. Si tienes una alergia grave, confírmalo siempre con el personal.</p>
+    <fieldset class="f-diet"><legend>Alimentación</legend>
+      <label><input type="checkbox" name="diet" value="veg"><span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C5 10 10 5 20 4c-.5 9.5-5.5 15-15 15z"/><path d="M5 19c3-4 6-7 10-9.5"/></svg>Vegetariano</span></label>
+      <label><input type="checkbox" name="diet" value="vegan"><span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C5 10 10 5 20 4c-.5 9.5-5.5 15-15 15z"/><path d="M5 19c3-4 6-7 10-9.5"/></svg>Vegano</span></label>
+    </fieldset>
+    <fieldset class="f-al"><legend>Sin…</legend>
+      <label><input type="checkbox" name="al" value="glutine"><span data-al-icon="glutine"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V8"/><path d="M12 8c-2.4-.4-3.6-2-3.6-4.4C10.8 4 12 5.6 12 8z"/><path d="M12 8c2.4-.4 3.6-2 3.6-4.4C13.2 4 12 5.6 12 8z"/><path d="M12 12.5c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 12.5c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2zM12 17c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 17c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2z"/></svg>Gluten</span></label>
+      <label><input type="checkbox" name="al" value="crostacei"><span data-al-icon="crostacei"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M18.5 6.5C14 4 7 5.5 5.5 11c-1 3.7 1.5 7 5 7.5"/><path d="M18.5 6.5c.6 3.8-2 7-5.8 7.4-2 .2-3.4 1.3-3.7 3.1"/><path d="M10.5 18.5 8 21M10.5 18.5 12.6 21"/><path d="M18.5 6.5 21 3M17 5.6 18 2.5"/><path d="M9 9.3l2 1.5M8 12.6l2.3.6"/></svg>Crustáceos</span></label>
+      <label><input type="checkbox" name="al" value="uova"><span data-al-icon="uova"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c-3.6 0-6.2 5.4-6.2 9.6A6.2 6.2 0 0 0 12 19a6.2 6.2 0 0 0 6.2-6.4C18.2 8.4 15.6 3 12 3z" transform="translate(0 1)"/></svg>Huevos</span></label>
+      <label><input type="checkbox" name="al" value="pesce"><span data-al-icon="pesce"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12c3-4.2 6.6-6 10.2-6 3.8 0 6.8 2.3 8.3 6-1.5 3.7-4.5 6-8.3 6-3.6 0-7.2-1.8-10.2-6z"/><path d="M2.5 12 1 7.8M2.5 12 1 16.2"/><path d="M13.6 8.2c1 2.4 1 5.2 0 7.6"/><circle cx="17.2" cy="11" r="1" fill="currentColor" stroke="none"/></svg>Pescado</span></label>
+      <label><input type="checkbox" name="al" value="arachidi"><span data-al-icon="arachidi"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9.2 3.5c2.6 0 4.2 2 3.9 4.3-.2 1.3.4 2.2 1.6 2.6 2.5.8 3.8 3 3.2 5.6-.6 2.7-3.3 4.4-6 3.7-2.2-.6-3.4-2.4-3.3-4.6.1-1.3-.5-2.1-1.7-2.6C4.6 11.6 3.6 9.5 4.3 7.2c.6-2.2 2.6-3.7 4.9-3.7z"/><path d="M8 7.2h.01M10.4 6.2h.01M15 15.4h.01M13.2 17.2h.01" stroke-width="2.2"/></svg>Cacahuetes</span></label>
+      <label><input type="checkbox" name="al" value="soia"><span data-al-icon="soia"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19c-1.6-3.2.4-7.6 4.4-10.4C13.4 5.8 17.6 4.4 20 5c.6 2.4-.8 6.6-3.6 10.6C13.6 19.6 8.2 20.6 5 19z"/><circle cx="9" cy="15" r="1.6"/><circle cx="12.4" cy="11.6" r="1.6"/><circle cx="15.8" cy="8.2" r="1.6"/></svg>Soja</span></label>
+      <label><input type="checkbox" name="al" value="latte"><span data-al-icon="latte"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 3h5M10 3v3L7.5 9.5V20a1 1 0 0 0 1 1h7a1 1 0 0 0 1-1V9.5L14 6V3"/><path d="M7.5 13h9"/></svg>Leche</span></label>
+      <label><input type="checkbox" name="al" value="frutta"><span data-al-icon="frutta"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4c4.4 0 7.5 3.4 7.5 8s-3.1 8-7.5 8-7.5-3.4-7.5-8 3.1-8 7.5-8z"/><path d="M12 4v16"/><path d="M8 8.5c1.4.6 1.4 2 0 2.6s-1.4 2 0 2.6M16 10.5c-1.4.6-1.4 2 0 2.6s1.4 2 0 2.6"/></svg>Frutos de cáscara</span></label>
+      <label><input type="checkbox" name="al" value="sedano"><span data-al-icon="sedano"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21c-.6-4.8-.6-8.6 0-12M12 21c-.3-5-.3-9 0-12M16 21c.6-4.8.6-8.6 0-12"/><path d="M8 9c-2.2-.6-3.3-2.4-3-5 2 .3 3.2 1.6 3 5zM12 9c-1.4-1.4-1.6-3.4-.2-6 1.6 2 1.6 4 .2 6zM16 9c-.2-3.4 1-4.7 3-5 .3 2.6-.8 4.4-3 5z"/></svg>Apio</span></label>
+      <label><input type="checkbox" name="al" value="senape"><span data-al-icon="senape"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 8h8l1 12a1 1 0 0 1-1 1H8a1 1 0 0 1-1-1z"/><path d="M9 8V5.5h6V8M12 5.5V3"/><path d="M9.6 14.2c1.6-1.4 3.2 1.4 4.8 0"/></svg>Mostaza</span></label>
+      <label><input type="checkbox" name="al" value="sesamo"><span data-al-icon="sesamo"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5.5c1.8 1.2 1.8 4.8 0 6-1.8-1.2-1.8-4.8 0-6zM16 6c1.8 1.2 1.8 4.8 0 6-1.8-1.2-1.8-4.8 0-6zM12 12.5c1.8 1.2 1.8 4.8 0 6-1.8-1.2-1.8-4.8 0-6z"/></svg>Sésamo</span></label>
+      <label><input type="checkbox" name="al" value="solfiti"><span data-al-icon="solfiti"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 3h9l.3 3.6a4.8 4.8 0 0 1-9.6 0z"/><path d="M12 11.4V20M8.5 20h7"/><path d="M7.7 6.5h8.6"/></svg>Sulfitos</span></label>
+      <label><input type="checkbox" name="al" value="lupini"><span data-al-icon="lupini"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V10"/><path d="M12 4.5c1.2.5 1.2 2 0 2.5-1.2-.5-1.2-2 0-2.5zM9.6 8c1.3 0 1.9 1.4 1 2.3-1.3 0-1.9-1.4-1-2.3zM14.4 8c.9.9.3 2.3-1 2.3-.9-.9-.3-2.3 1-2.3zM9.2 12c1.3.1 1.8 1.5.9 2.4-1.3-.1-1.8-1.5-.9-2.4zM14.8 12c.9.9.4 2.3-.9 2.4-.9-.9-.4-2.3.9-2.4z"/><path d="M12 18c-1.8-.2-3.2-1.2-3.6-3M12 18c1.8-.2 3.2-1.2 3.6-3"/></svg>Altramuces</span></label>
+      <label><input type="checkbox" name="al" value="molluschi"><span data-al-icon="molluschi"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20 4.6 11.4C4 7 7.4 4 12 4s8 3 7.4 7.4z"/><path d="M12 20V4.5M12 20 8.2 5M12 20l3.8-15M12 20 5.4 8M12 20l6.6-12"/><path d="M10 20h4"/></svg>Moluscos</span></label>
+    </fieldset>
+    <footer class="sheet-f"><button type="button" class="btn-ghost" data-filters-reset>Restablecer</button><button type="submit" value="apply" class="btn" data-filters-apply>Ver los platos</button></footer>
+  </form>
+</dialog>
+<dialog class="sheet sheet-dish" id="dish" aria-labelledby="dish-t">
+  <div class="sheet-in">
+    <header class="sheet-h"><p class="sd-k0" data-dish-sec></p><button type="button" class="sheet-x" data-close aria-label="Cerrar"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button></header>
+    <div data-dish-body></div>
+  </div>
+</dialog>
+<dialog class="sheet" id="picks" aria-labelledby="picks-t">
+  <div class="sheet-in">
+    <header class="sheet-h"><h2 id="picks-t">Mi selección</h2><button type="button" class="sheet-x" data-close aria-label="Cerrar"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button></header>
+    <p class="picks-empty" data-picks-empty>Todavía no has elegido nada. Toca + junto a los platos.</p>
+    <ul class="picks" data-picks-list role="list"></ul>
+    <p class="picks-total" data-picks-total hidden><span>Total orientativo</span><strong></strong></p>
+    <p class="sheet-hint">Muestra esta pantalla al personal para pedir. El menú no envía pedidos.</p>
+    <footer class="sheet-f"><button type="button" class="btn-ghost" data-picks-clear>Vaciar</button><button type="button" class="btn" data-close>Cerrar</button></footer>
+  </div>
+</dialog>
+<button type="button" class="picks-bar" data-picks-open hidden aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6h11M9 12h11M9 18h11"/><path d="M4.5 6h.01M4.5 12h.01M4.5 18h.01" stroke-width="2.6"/></svg><span>Mi selección</span><span class="picks-bar-n" data-picks-n></span><span class="picks-bar-t" data-picks-sum></span></button>
+<aside class="lang-hint" data-lang-hint aria-label="Idioma" hidden></aside>
+<script>window.__DSM={"slug":"mdc-106","lang":"es","base":"it","t":{"hidden1":"1 plato oculto","hiddenN":"{n} platos ocultos","allergens":"Alérgenos","noAllergens":"Sin alérgenos declarados","add":"Añadir a mi selección","added":"En tu selección","remove":"Quitar","noResults":"Ningún plato coincide. Quita un filtro o pregunta al personal.","readIn":{"it":"Leggi il menu in italiano","fr":"Lire le menu en français","en":"Read the menu in English","es":"Leer el menú en español"},"close":"Cerrar"},"al":{"glutine":"Gluten","crostacei":"Crustáceos","uova":"Huevos","pesce":"Pescado","arachidi":"Cacahuetes","soia":"Soja","latte":"Leche","frutta":"Frutos de cáscara","sedano":"Apio","senape":"Mostaza","sesamo":"Sésamo","solfiti":"Sulfitos","lupini":"Altramuces","molluschi":"Moluscos"},"locale":"es","langUrls":{"it":"/mdc-106","fr":"/fr/mdc-106","en":"/en/mdc-106","es":"/es/mdc-106"}};</script>
+<script>/* Menu v2 · comportamento nel telefono (nessuna libreria).
+   Il menu si legge anche senza questo script: qui ci sono solo gli aiuti
+   (indice attivo, ricerca, esigenze, scheda del piatto, la mia scelta). */
+(function () {
+  'use strict';
+  var C = window.__DSM || {};
+  var T = C.t || {};
+  var d = document;
+  var $ = function (s, r) { return (r || d).querySelector(s); };
+  var $$ = function (s, r) { return Array.prototype.slice.call((r || d).querySelectorAll(s)); };
+  var dishes = $$('.dish');
+  var secs = $$('.sec');
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var nf;
+  try { nf = new Intl.NumberFormat({ it: 'it-IT', fr: 'fr-FR', en: 'en-GB', es: 'es-ES' }[C.lang] || 'it-IT', { style: 'currency', currency: 'EUR' }); } catch (e) { nf = { format: function (v) { return v.toFixed(2) + ' €'; } }; }
+  var money = function (v) { return nf.format(v).replace(/ /g, ' '); };
+  var store = {
+    get: function (k) { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } },
+    set: function (k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* navigazione privata */ } }
+  };
+  var fold = function (s) { return String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').trim(); };
+  d.documentElement.classList.add('js');
+
+  /* ---------- dialoghi (con ripiego per i browser vecchi) ---------- */
+  function openDlg(dl) {
+    if (!dl) return;
+    if (typeof dl.showModal === 'function') { if (!dl.open) dl.showModal(); } else dl.setAttribute('open', '');
+    d.documentElement.classList.add('dlg-open');
+  }
+  function closeDlg(dl) {
+    if (!dl) return;
+    if (typeof dl.close === 'function') dl.close(); else dl.removeAttribute('open');
+  }
+  $$('dialog').forEach(function (dl) {
+    dl.addEventListener('close', function () { if (!$('dialog[open]')) d.documentElement.classList.remove('dlg-open'); });
+    // tocco fuori dal foglio = chiudi
+    dl.addEventListener('click', function (e) { if (e.target === dl) closeDlg(dl); });
+    $$('[data-close]', dl).forEach(function (b) { b.addEventListener('click', function () { closeDlg(dl); }); });
+  });
+
+  /* ---------- indice: sezione attiva ---------- */
+  var idxLinks = $$('.idx a');
+  var idxNav = $('.idx');
+  function setActive(id) {
+    idxLinks.forEach(function (a) {
+      var on = a.getAttribute('href') === '#' + id;
+      if (on) {
+        a.setAttribute('aria-current', 'true');
+        if (idxNav) {
+          var l = a.offsetLeft - (idxNav.clientWidth - a.offsetWidth) / 2;
+          idxNav.scrollTo({ left: Math.max(0, l), behavior: reduce ? 'auto' : 'smooth' });
+        }
+      } else a.removeAttribute('aria-current');
+    });
+  }
+  if ('IntersectionObserver' in window && secs.length) {
+    var visible = {};
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { visible[e.target.id] = e.isIntersecting; });
+      for (var i = 0; i < secs.length; i++) if (visible[secs[i].id]) { setActive(secs[i].id); break; }
+    }, { rootMargin: '-35% 0px -60% 0px' });
+    secs.forEach(function (s) { io.observe(s); });
+  }
+
+  /* ---------- sezioni "ora in servizio" ---------- */
+  var now = new Date(), h = now.getHours() + now.getMinutes() / 60;
+  secs.forEach(function (s) {
+    var f = parseFloat(s.getAttribute('data-from')), t = parseFloat(s.getAttribute('data-to'));
+    if (!isNaN(f) && !isNaN(t) && h >= f && h < t) {
+      s.classList.add('is-now');
+      var b = $('.sec-now', s); if (b) b.hidden = false;
+      var a = $('.idx a[href="#' + s.id + '"]'); if (a) a.classList.add('is-now');
+    }
+  });
+
+  /* ---------- ricerca ed esigenze ---------- */
+  var qBox = $('#q-box'), q = $('#q'), qToggle = $('[data-search-toggle]');
+  var fDlg = $('#filters'), fCount = $('[data-filter-count]');
+  var note = $('[data-hidden-note]'), noteText = $('[data-hidden-text]'), empty = $('[data-empty]');
+  var FKEY = 'dsm2-needs';
+  var needs = store.get(FKEY) || { al: [], diet: [] };
+  var query = '';
+
+  function fits(li) {
+    var al = (li.getAttribute('data-al') || '').split(' ');
+    for (var i = 0; i < needs.al.length; i++) if (al.indexOf(needs.al[i]) !== -1) return false;
+    var diet = li.getAttribute('data-diet');
+    if (needs.diet.indexOf('vegan') !== -1 && diet !== 'vegan') return false;
+    if (needs.diet.indexOf('veg') !== -1 && !diet) return false;
+    if (query && (li.getAttribute('data-q') || '').indexOf(query) === -1) return false;
+    return true;
+  }
+  function apply() {
+    var hidden = 0;
+    dishes.forEach(function (li) { var ok = fits(li); li.hidden = !ok; if (!ok) hidden++; });
+    secs.forEach(function (s) { s.hidden = !$$('.dish', s).some(function (li) { return !li.hidden; }); });
+    var tast = $('.tasting'); if (tast) tast.hidden = !!(query || needs.al.length || needs.diet.length);
+    var n = needs.al.length + needs.diet.length;
+    if (fCount) { fCount.hidden = !n; fCount.textContent = n; }
+    if (note) {
+      note.hidden = !hidden || hidden === dishes.length;
+      if (noteText) noteText.textContent = hidden === 1 ? T.hidden1 : String(T.hiddenN || '').replace('{n}', hidden);
+    }
+    if (empty) empty.hidden = !(dishes.length && hidden === dishes.length);
+    idxLinks.forEach(function (a) {
+      var s = d.getElementById(a.getAttribute('href').slice(1));
+      a.parentNode.hidden = !!(s && s.hidden);
+    });
+  }
+  function syncForm() {
+    if (!fDlg) return;
+    $$('input[name=al]', fDlg).forEach(function (i) { i.checked = needs.al.indexOf(i.value) !== -1; });
+    $$('input[name=diet]', fDlg).forEach(function (i) { i.checked = needs.diet.indexOf(i.value) !== -1; });
+  }
+  function readForm() {
+    needs = {
+      al: $$('input[name=al]:checked', fDlg).map(function (i) { return i.value; }),
+      diet: $$('input[name=diet]:checked', fDlg).map(function (i) { return i.value; })
+    };
+    store.set(FKEY, needs);
+  }
+  var fOpen = $('[data-filters-open]');
+  if (fOpen && fDlg) {
+    fOpen.addEventListener('click', function () { syncForm(); openDlg(fDlg); });
+    fDlg.addEventListener('close', function () { if (fDlg.returnValue === 'apply') { readForm(); apply(); } syncForm(); });
+    $('[data-filters-reset]', fDlg).addEventListener('click', function () {
+      $$('input', fDlg).forEach(function (i) { i.checked = false; });
+    });
+    // vegano comprende vegetariano
+    $$('input[name=diet]', fDlg).forEach(function (i) {
+      i.addEventListener('change', function () {
+        var veg = $('input[value=veg]', fDlg), vegan = $('input[value=vegan]', fDlg);
+        if (i === vegan && vegan.checked) veg.checked = false;
+        if (i === veg && veg.checked) vegan.checked = false;
+      });
+    });
+  }
+  var showAll = $('[data-show-all]');
+  if (showAll) showAll.addEventListener('click', function () {
+    needs = { al: [], diet: [] }; store.set(FKEY, needs); query = '';
+    if (q) q.value = '';
+    closeSearch(); apply();
+  });
+
+  function closeSearch() {
+    if (!qBox) return;
+    qBox.hidden = true; qToggle.setAttribute('aria-expanded', 'false');
+    d.documentElement.classList.remove('q-open');
+  }
+  if (qToggle && qBox && q) {
+    qToggle.addEventListener('click', function () {
+      var open = qBox.hidden;
+      if (open) {
+        qBox.hidden = false; qToggle.setAttribute('aria-expanded', 'true');
+        d.documentElement.classList.add('q-open'); q.focus();
+      } else { query = ''; q.value = ''; closeSearch(); apply(); }
+    });
+    var timer;
+    q.addEventListener('input', function () {
+      clearTimeout(timer);
+      timer = setTimeout(function () {
+        query = fold(q.value); apply();
+        if (query) { var m = $('#menu'); var top = m.getBoundingClientRect().top + scrollY - ($('[data-bar]').offsetHeight || 0) - 8; if (scrollY > top) scrollTo({ top: top }); }
+      }, 120);
+    });
+    q.addEventListener('keydown', function (e) { if (e.key === 'Escape') { query = ''; q.value = ''; closeSearch(); apply(); qToggle.focus(); } });
+    $('[data-search-close]').addEventListener('click', function () { query = ''; q.value = ''; closeSearch(); apply(); qToggle.focus(); });
+  }
+
+  /* ---------- la mia scelta ---------- */
+  var PKEY = 'dsm2-picks-' + (C.slug || '');
+  var picks = store.get(PKEY) || {};
+  var pDlg = $('#picks'), pBar = $('[data-picks-open]');
+  function dishName(li) { var b = $('.dish-open', li); return b ? b.textContent.trim() : ''; }
+  function renderPicks() {
+    var ids = Object.keys(picks).filter(function (id) { return d.getElementById(id); });
+    var count = 0, sum = 0;
+    ids.forEach(function (id) { count += picks[id]; sum += picks[id] * (parseFloat(d.getElementById(id).getAttribute('data-p')) || 0); });
+    dishes.forEach(function (li) {
+      var b = $('.dish-add', li); if (!b) return;
+      var on = !!picks[li.id];
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+      li.classList.toggle('is-picked', on);
+    });
+    if (pBar) {
+      pBar.hidden = !count;
+      $('[data-picks-n]', pBar).textContent = count;
+      $('[data-picks-sum]', pBar).textContent = sum ? money(sum) : '';
+    }
+    if (!pDlg) return;
+    var list = $('[data-picks-list]', pDlg);
+    list.innerHTML = '';
+    ids.forEach(function (id) {
+      var li = d.getElementById(id), n = picks[id];
+      var p = parseFloat(li.getAttribute('data-p')) || 0;
+      var row = d.createElement('li');
+      var name = d.createElement('span'); name.className = 'pk-n'; name.textContent = dishName(li);
+      var qty = d.createElement('span'); qty.className = 'pk-q';
+      var minus = d.createElement('button'); minus.type = 'button'; minus.textContent = '−'; minus.setAttribute('aria-label', T.remove + ': ' + dishName(li));
+      var val = d.createElement('output'); val.textContent = n;
+      var plus = d.createElement('button'); plus.type = 'button'; plus.textContent = '+'; plus.setAttribute('aria-label', T.add + ': ' + dishName(li));
+      minus.addEventListener('click', function () { if (--picks[id] <= 0) delete picks[id]; save(); });
+      plus.addEventListener('click', function () { picks[id]++; save(); });
+      qty.appendChild(minus); qty.appendChild(val); qty.appendChild(plus);
+      var pr = d.createElement('span'); pr.className = 'pk-p'; pr.textContent = p ? money(p * n) : '';
+      row.appendChild(name); row.appendChild(qty); row.appendChild(pr);
+      list.appendChild(row);
+    });
+    $('[data-picks-empty]', pDlg).hidden = !!ids.length;
+    var tot = $('[data-picks-total]', pDlg);
+    tot.hidden = !sum; $('strong', tot).textContent = money(sum);
+  }
+  function save() { store.set(PKEY, picks); renderPicks(); }
+  function toggle(li) {
+    if (picks[li.id]) delete picks[li.id]; else picks[li.id] = 1;
+    save();
+    if (pBar && !reduce) { pBar.classList.remove('bump'); void pBar.offsetWidth; pBar.classList.add('bump'); }
+  }
+  dishes.forEach(function (li) {
+    var b = $('.dish-add', li);
+    if (b) b.addEventListener('click', function () { toggle(li); });
+  });
+  if (pBar && pDlg) pBar.addEventListener('click', function () { renderPicks(); openDlg(pDlg); });
+  var pClear = $('[data-picks-clear]');
+  if (pClear) pClear.addEventListener('click', function () { picks = {}; save(); });
+  renderPicks();
+
+  /* ---------- scheda del piatto ---------- */
+  var dDlg = $('#dish'), dBody = dDlg && $('[data-dish-body]', dDlg);
+  var iconOf = function (a) { var s = fDlg && $('[data-al-icon="' + a + '"] svg', fDlg); return s ? s.outerHTML : ''; };
+  function openDish(li) {
+    if (!dDlg) return;
+    var art = $('.dish-in', li);
+    var ph = $('.dish-ph img', art);
+    var name = $('.dish-open', art), price = $('.dish-p', art), desc = $('.dish-d', art);
+    var tags = $$('.flag, .tag', art);
+    var al = (li.getAttribute('data-al') || '').split(' ').filter(Boolean);
+    var h = '';
+    if (ph) h += '<figure class="sd-ph"><img src="' + ph.getAttribute('src') + '" alt=""></figure>';
+    h += '<h2 id="dish-t" class="sd-n"' + (name.getAttribute('lang') ? ' lang="' + name.getAttribute('lang') + '"' : '') + '></h2>';
+    if (price) h += '<p class="sd-p">' + price.innerHTML + '</p>';
+    if (desc) h += '<p class="sd-d"' + (desc.getAttribute('lang') ? ' lang="' + desc.getAttribute('lang') + '"' : '') + '>' + desc.innerHTML + '</p>';
+    if (tags.length) h += '<p class="sd-tags">' + tags.map(function (t) { return t.outerHTML; }).join('') + '</p>';
+    h += '<h3 class="sd-k">' + T.allergens + '</h3>';
+    h += al.length ? '<ul class="sd-al" role="list">' + al.map(function (a) { return '<li>' + iconOf(a) + '<span>' + (C.al[a] || a) + '</span></li>'; }).join('') + '</ul>'
+      : '<p class="sd-none">' + T.noAllergens + '</p>';
+    if (!li.classList.contains('is-so')) h += '<p class="sd-act"><button type="button" class="btn" data-sd-add></button></p>';
+    dBody.innerHTML = h;
+    var sec = li.closest('.sec'), sh = sec && $('h2', sec), k0 = $('[data-dish-sec]', dDlg);
+    if (k0) k0.textContent = sh ? sh.textContent : '';
+    $('.sd-n', dBody).textContent = name.textContent;
+    var add = $('[data-sd-add]', dBody);
+    var label = function () { add.textContent = picks[li.id] ? '✓ ' + T.added : '+ ' + T.add; add.setAttribute('aria-pressed', picks[li.id] ? 'true' : 'false'); };
+    if (add) { label(); add.addEventListener('click', function () { toggle(li); label(); }); }
+    openDlg(dDlg);
+  }
+  dishes.forEach(function (li) {
+    var b = $('.dish-open', li);
+    if (b) b.addEventListener('click', function () { openDish(li); });
+  });
+
+  /* ---------- suggerimento di lingua (mai un cambio automatico) ---------- */
+  var hint = $('[data-lang-hint]');
+  var url = new URL(location.href);
+  // mai dentro un'anteprima (iframe del sito o ?anteprima): coprirebbe i pulsanti intorno
+  var framed = false; try { framed = window.self !== window.top; } catch (e) { framed = true; }
+  if (hint && !framed && !url.searchParams.has('anteprima') && !url.searchParams.has('lang') && !store.get('dsm2-lang-no')) {
+    var prefs = (navigator.languages || [navigator.language || '']).map(function (l) { return String(l).slice(0, 2).toLowerCase(); });
+    var want = null;
+    for (var i = 0; i < prefs.length; i++) { if (C.langUrls && C.langUrls[prefs[i]]) { want = prefs[i]; break; } }
+    if (want && want !== C.lang) {
+      var a = d.createElement('a'); a.href = C.langUrls[want]; a.lang = want; a.hreflang = want; a.textContent = T.readIn[want];
+      var x = d.createElement('button'); x.type = 'button'; x.setAttribute('aria-label', T.close); x.textContent = '×';
+      x.addEventListener('click', function () { hint.hidden = true; store.set('dsm2-lang-no', 1); });
+      hint.appendChild(a); hint.appendChild(x); hint.hidden = false;
+    }
+  }
+
+  apply();
+  if (needs.al.length || needs.diet.length) syncForm();
+})();
+</script>
+<script src="/assets/trial.js" data-model="Vetrina" defer></script>
+</body>
+</html>

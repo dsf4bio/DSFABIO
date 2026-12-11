@@ -2639,7 +2639,6 @@
  "Apri l'anteprima del modello Fuoco &amp; Brace": "Ouvrir l'aperçu du modèle Fuoco &amp; Brace",
  "Pizzeria e griglia: fondo scuro acceso dalle braci, serif caldo e la “&amp;” del nome in corsivo infuocato.": "Pizzeria et grill : fond sombre éclairé par les braises, empattements chaleureux et le « &amp; » du nom en italique ardent.",
  "<1>🖼️</1> Logo, copertina e colore <2>facoltativi</2>": "<1>🖼️</1> Logo, couverture et couleur <2>facultatifs</2>",
- "Il nome del locale lo scrive il modello, sempre leggibile; il logo va accanto, piccolo. La copertina chiude la testata. Il colore sostituisce quello del modello: lo scuriamo noi quanto serve perché si legga bene.": "Le nom de l'établissement est composé par le modèle, toujours lisible ; le logo se place à côté, en petit. La photo de couverture ferme l'en-tête. La couleur remplace celle du modèle : nous la fonçons juste ce qu'il faut pour qu'elle reste lisible.",
  "Colore del locale": "Couleur de l'établissement",
  "Scegli un altro colore": "Choisir une autre couleur",
  "👁 Guarda il tuo menu con logo, copertina e colore": "👁 Voir votre menu avec logo, couverture et couleur",
@@ -2653,5 +2652,6 @@
  "<1/><2></2><3>Ocra</3>": "<1/><2></2><3>Ocre</3>",
  "<1/><2></2><3>Lampone</3>": "<1/><2></2><3>Framboise</3>",
  "<1/><2></2><3>Viola</3>": "<1/><2></2><3>Violet</3>",
- "<1/><2></2><3>Altro…</3>": "<1/><2></2><3>Autre…</3>"
+ "<1/><2></2><3>Altro…</3>": "<1/><2></2><3>Autre…</3>",
+ "Il nome del locale lo scrive il modello, sempre leggibile; il logo va accanto, piccolo. La copertina chiude la testata. Il colore sostituisce quello del modello: lo adattiamo noi quanto serve perché si legga bene.": "Le nom de l'établissement est composé par le modèle, toujours lisible ; le logo se place à côté, en petit. La photo de couverture ferme l'en-tête. La couleur remplace celle du modèle : nous l'ajustons juste ce qu'il faut pour qu'elle reste lisible."
 }

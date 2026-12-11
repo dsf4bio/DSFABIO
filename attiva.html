@@ -462,7 +462,7 @@
 
                 <div class="dsf-block">
                   <div class="dsf-q"><span class="dsf-ico">🖼️</span> Logo, copertina e colore <em class="dsf-opt">facoltativi</em></div>
-                  <p class="dsf-sub">Il nome del locale lo scrive il modello, sempre leggibile; il logo va accanto, piccolo. La copertina chiude la testata. Il colore sostituisce quello del modello: lo scuriamo noi quanto serve perché si legga bene.</p>
+                  <p class="dsf-sub">Il nome del locale lo scrive il modello, sempre leggibile; il logo va accanto, piccolo. La copertina chiude la testata. Il colore sostituisce quello del modello: lo adattiamo noi quanto serve perché si legga bene.</p>
                   <div class="dsf-brand">
                     <div class="dsf-bt">
                       <label class="dsf-bt-pick" for="dsf-logo"><span class="dsf-bt-img dsf-bt-round" id="bt-logo"><i>＋</i></span><b>Logo</b><small>meglio quadrato</small></label>
@@ -1022,11 +1022,21 @@
               function hexOf(c) { return '#' + c.map(function (v) { return Math.round(Math.max(0, Math.min(255, v))).toString(16).padStart(2, '0'); }).join(''); }
               function lumOf(c) { var l = c.map(function (v) { v /= 255; return v <= 0.03928 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4); }); return 0.2126 * l[0] + 0.7152 * l[1] + 0.0722 * l[2]; }
               function ratio(a, b) { var x = lumOf(rgbOf(a)), y = lumOf(rgbOf(b)); return (Math.max(x, y) + 0.05) / (Math.min(x, y) + 0.05); }
-              function brandColors(color, bg) {
+              // fill: il colore fa solo da fondo (es. Smash, <html data-accent="fill">)
+              function brandColors(color, bg, fill) {
                 if (!HEXC.test(color || '') || !HEXC.test(bg || '')) return null;
-                var base = rgbOf(color.toLowerCase()), target = lumOf(rgbOf(bg)) < 0.25 ? [255, 255, 255] : [0, 0, 0], out = hexOf(base);
-                for (var i = 1; i <= 20 && ratio(out, bg) < 4.5; i++) out = hexOf(base.map(function (v, k) { return v + (target[k] - v) * i * 0.05; }));
-                return { accent: out, onAccent: ratio(out, '#ffffff') >= ratio(out, '#111111') ? '#ffffff' : '#111111' };
+                var base = rgbOf(color.toLowerCase()), out = hexOf(base), i = 0, target;
+                var onOf = function (c) { return ratio(c, '#ffffff') >= ratio(c, '#111111') ? '#ffffff' : '#111111'; };
+                var step = function (n) { return hexOf(base.map(function (v, k) { return v + (target[k] - v) * n * 0.05; })); };
+                if (!fill) {
+                  target = lumOf(rgbOf(bg)) < 0.25 ? [255, 255, 255] : [0, 0, 0];
+                  while (i < 20 && ratio(out, bg) < 5) out = step(++i);
+                  while (i < 20 && ratio(out, onOf(out)) < 4.5) out = step(++i);
+                } else {
+                  target = onOf(out) === '#ffffff' ? [0, 0, 0] : [255, 255, 255];
+                  while (i < 20 && ratio(out, onOf(out)) < 4.5) out = step(++i);
+                }
+                return { accent: out, onAccent: onOf(out) };
               }
               function brandColor() {
                 var c = form.querySelector('input[name=brand_color]:checked');
@@ -1040,7 +1050,7 @@
                 // lo sfondo del modello: dal colore di fondo della pagina
                 var m = (doc.defaultView.getComputedStyle(doc.body).backgroundColor || '').match(/\d+(\.\d+)?/g);
                 var bg = m && (m.length < 4 || +m[3] > 0) ? hexOf(m.slice(0, 3).map(Number)) : '#ffffff';
-                var b = brandColors(c, bg); if (!b) return;
+                var b = brandColors(c, bg, doc.documentElement.getAttribute('data-accent') === 'fill'); if (!b) return;
                 if (!st) { st = doc.createElement('style'); st.id = 'dsf-color'; doc.head.appendChild(st); }
                 st.textContent = ':root{--accent:' + b.accent + ';--on-accent:' + b.onAccent + '}';
               }

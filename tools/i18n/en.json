@@ -2638,7 +2638,6 @@
  "Apri l'anteprima del modello Fuoco &amp; Brace": "Open the preview of the Fuoco &amp; Brace template",
  "Pizzeria e griglia: fondo scuro acceso dalle braci, serif caldo e la “&amp;” del nome in corsivo infuocato.": "Pizzeria and grill: dark background lit by embers, warm serif and the “&amp;” of the name in fiery italics.",
  "<1>🖼️</1> Logo, copertina e colore <2>facoltativi</2>": "<1>🖼️</1> Logo, cover and colour <2>optional</2>",
- "Il nome del locale lo scrive il modello, sempre leggibile; il logo va accanto, piccolo. La copertina chiude la testata. Il colore sostituisce quello del modello: lo scuriamo noi quanto serve perché si legga bene.": "The template sets your venue's name, always legible; the logo sits small beside it. The cover photo closes the header. The colour replaces the template's own: we darken it as much as needed so it stays easy to read.",
  "Colore del locale": "Your colour",
  "Scegli un altro colore": "Choose another colour",
  "👁 Guarda il tuo menu con logo, copertina e colore": "👁 See your menu with logo, cover and colour",
@@ -2652,5 +2651,6 @@
  "<1/><2></2><3>Ocra</3>": "<1/><2></2><3>Ochre</3>",
  "<1/><2></2><3>Lampone</3>": "<1/><2></2><3>Raspberry</3>",
  "<1/><2></2><3>Viola</3>": "<1/><2></2><3>Purple</3>",
- "<1/><2></2><3>Altro…</3>": "<1/><2></2><3>Other…</3>"
+ "<1/><2></2><3>Altro…</3>": "<1/><2></2><3>Other…</3>",
+ "Il nome del locale lo scrive il modello, sempre leggibile; il logo va accanto, piccolo. La copertina chiude la testata. Il colore sostituisce quello del modello: lo adattiamo noi quanto serve perché si legga bene.": "The template sets your venue's name, always legible; the logo sits small beside it. The cover photo closes the header. The colour replaces the template's own: we adjust it as much as needed so it stays easy to read."
 }

@@ -21,7 +21,10 @@ PAGES += SETTORI
 GUIDE = ['allergeni-menu-ristorante', 'menu-digitale-cos-e', 'quanto-costa-menu-digitale', 'come-creare-menu-qr-code', 'menu-digitale-o-cartaceo', 'menu-in-piu-lingue', 'qr-code-tavoli-ristorante', 'guide']
 PAGES += GUIDE
 # Menu dimostrativi della pagina Modelli (mdc-*, demo-*): piatti e testi negli script
-DEMOS = sorted(f[:-5] for f in os.listdir(ROOT) if re.match(r'(mdc|demo)-[\w-]+\.html$', f))
+# Modelli v2 (mdc-101 e seguenti): pagine generate in tutte le lingue dal motore di dsmenu
+# (node tools/v2-demo-dsfabio.mjs ../dsfabio, da eseguire nella cartella di dsmenu): qui non si traducono
+V2_DEMOS = {f[:-5] for f in os.listdir(ROOT) if re.match(r'mdc-1\d\d\.html$', f)}
+DEMOS = sorted(f[:-5] for f in os.listdir(ROOT) if re.match(r'(mdc|demo)-[\w-]+\.html$', f) and f[:-5] not in V2_DEMOS)
 PAGES += DEMOS
 # pagine di servizio (dopo il pagamento): tradotte ma fuori dalla sitemap
 NO_SITEMAP = {'pagamento-ok', 'pagamento-info', 'scheda', 'blocca', 'disdici', 'paga', 'assistenza'} | set(DEMOS)

@@ -43,7 +43,8 @@ var CSS = [
 
 function el(html) { var d = document.createElement('div'); d.innerHTML = html.trim(); return d.firstChild; }
 /* Testi nella lingua della pagina (/en/mdc-001 ha <html lang="en">) */
-var LANG = (document.documentElement.getAttribute('lang') || 'it').slice(0, 2);
+// data-site-lang: lingua del sito quando il menu è in un'altra (modelli v2: pagina de/pt con il menu in inglese)
+var LANG = (document.documentElement.getAttribute('data-site-lang') || document.documentElement.getAttribute('lang') || 'it').slice(0, 2);
 var TX = {
   it: {eye: 'Ti piace questo menu?', h: 'Questo menu può essere <span class="dsf-gt">il tuo</span>, già da domani',
     lead: 'Compila il modulo e allega il tuo menu, anche solo in foto: lo prepariamo noi con i tuoi piatti, il tuo logo e i tuoi colori. Tu stampi il QR e lo metti sui tavoli.',

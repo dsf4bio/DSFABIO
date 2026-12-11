@@ -851,6 +851,7 @@
 
               // ---- modello del menu: stessi modelli e stessi nomi del gestionale (assets/js/menu.js → THEMES) ----
               var THEMES = [
+                ['mdc-101', 'Carta', 'osteria e trattoria, menu em 4 línguas', 'mdc-101'],
                 ['mdc-016', 'Aura', 'restaurante moderno, animado', 'mdc-014'],
                 ['mdc-017', 'Il Focolare', 'cantina rústica, animado', 'mdc-015'],
                 ['mdc-018', 'Vesuvio', 'pizzaria, pizza-roda', 'mdc-016'],
@@ -1005,7 +1006,49 @@
                 h1.appendChild(e);
               }
               // anteprima con logo, copertina e nome del ristoratore: la copertina è uguale in tutti i modelli
+              // modelli v2 (mdc-101 e seguenti, motore di dsmenu/engine): testata diversa, stessi dati
+              function personalizeV2(doc) {
+                var head = doc.querySelector('header.mast'); if (!head) return;
+                var logo = brand.logo && brand.logo.url, cover = brand.cover && brand.cover.url, name = $('f-business').value.trim();
+                var keep = function (n, k) { if (n && n.dataset[k] == null) n.dataset[k] = n.innerHTML; return n; };
+                // nome: parola per parola, come lo scrive il motore
+                var h1 = keep(head.querySelector('.mast-name'), 'orig');
+                if (h1) {
+                  if (h1.dataset.origLabel == null) h1.dataset.origLabel = h1.getAttribute('aria-label') || '';
+                  if (name) {
+                    h1.setAttribute('aria-label', name);
+                    var wrap = doc.createElement('span'); wrap.setAttribute('aria-hidden', 'true');
+                    name.split(/\s+/).forEach(function (w, i) {
+                      if (i) wrap.appendChild(doc.createTextNode(' '));
+                      var sp = doc.createElement('span'); sp.className = 'w'; sp.style.setProperty('--i', i); sp.textContent = w; wrap.appendChild(sp);
+                    });
+                    h1.textContent = ''; h1.appendChild(wrap);
+                  } else { h1.innerHTML = h1.dataset.orig; h1.setAttribute('aria-label', h1.dataset.origLabel); }
+                }
+                // slogan
+                var tg = head.querySelector('.mast-tag'), tgv = ($('f-tagline') || { value: '' }).value.trim();
+                if (head.dataset.tg == null) head.dataset.tg = tg ? tg.textContent : '\u0000';
+                if (tgv) {
+                  if (!tg) { tg = doc.createElement('p'); tg.className = 'mast-tag'; head.querySelector('.mast-rule').insertAdjacentElement('afterend', tg); }
+                  tg.textContent = tgv;
+                } else if (head.dataset.tg === '\u0000') { if (tg) tg.remove(); }
+                else if (tg) tg.textContent = head.dataset.tg;
+                // logo accanto alla prima riga
+                var kick = head.querySelector('.mast-kicker'), im = kick && kick.querySelector('img.mast-logo');
+                if (kick) {
+                  if (logo) { if (!im) { im = doc.createElement('img'); im.className = 'mast-logo'; im.alt = ''; kick.insertBefore(im, kick.firstChild); } if (im.getAttribute('src') !== logo) im.src = logo; }
+                  else if (im) im.remove();
+                }
+                // copertina in fondo alla testata
+                var fig = head.querySelector('.mast-cover');
+                if (cover) {
+                  if (!fig) { fig = doc.createElement('figure'); fig.className = 'mast-cover'; fig.appendChild(doc.createElement('img')); head.appendChild(fig); }
+                  var ci = fig.querySelector('img'); if (ci.getAttribute('src') !== cover) { ci.src = cover; ci.alt = ''; }
+                  head.classList.add('has-cover');
+                } else if (fig) { fig.remove(); head.classList.remove('has-cover'); }
+              }
               function personalize(doc, t) {
+                if (/^mdc-1\d\d$/.test(t[0])) { if (doc) personalizeV2(doc); return; }
                 // si può riapplicare a ogni modifica: rimette com'era quello che il ristoratore ha tolto
                 var cfg = BRAND_LOOK[t[0]];
                 if (!doc || !cfg) return;

@@ -453,9 +453,9 @@
  "<1>15 modelli pronti</1>, uno per ogni tipo di locale. Aprili dal telefono come un tuo cliente al tavolo.<2/>Scegli quello che ti piace: <3>lo personalizziamo</3> con logo, colori, piatti e allergeni.<4/><5>Pronto in 24 ore · Gratis per 30 giorni</5>": "<1>15 ready-made templates</1>, one for every kind of venue. Open them on your phone like a guest at the table.<2/>Pick the one you like: <3>we customise it</3> with your logo, colours, dishes and allergens.<4/><5>Ready in 24 hours · Free for 30 days</5>",
  "Dicci quale modello ti piace e mandaci il menu: in circa 24 ore è online.": "Tell us which template you like and send us your menu: it'll be online in about 24 hours.",
  "Sono Fabio e creo menu digitali con QR code per ristoranti, pizzerie e bar. Un unico referente, menu pronto in 24 ore e 30 giorni di prova gratuita.": "I'm Fabio and I create QR code digital menus for restaurants, pizzerias and bars. One single contact person, menu ready in 24 hours and a 30-day free trial.",
- "Ventuno stili diversi, con menu completi e piatti di fantasia: il tuo sarà creato su misura.": "Twenty-one different styles, with complete menus and made-up dishes: yours will be tailor-made.",
- "<1>Vedi tutti i 21 modelli →</1>": "<1>See all 21 templates →</1>",
- "<1>21 modelli pronti</1>, uno per ogni tipo di locale. Aprili dal telefono come un tuo cliente al tavolo.<2/>Scegli quello che ti piace: <3>lo personalizziamo</3> con logo, colori, piatti e allergeni.<4/><5>Pronto in 24 ore · Gratis per 30 giorni</5>": "<1>21 ready-made templates</1>, one for every kind of venue. Open them on your phone like a guest at the table.<2/>Pick the one you like: <3>we customise it</3> with your logo, colours, dishes and allergens.<4/><5>Ready in 24 hours · Free for 30 days</5>",
+ "Ventidue stili diversi, con menu completi e piatti di fantasia: il tuo sarà creato su misura.": "Twenty-two different styles, with complete menus and made-up dishes: yours will be tailor-made.",
+ "<1>Vedi tutti i 22 modelli →</1>": "<1>See all 22 templates →</1>",
+ "<1>22 modelli pronti</1>, uno per ogni tipo di locale. Aprili dal telefono come un tuo cliente al tavolo.<2/>Scegli quello che ti piace: <3>lo personalizziamo</3> con logo, colori, piatti e allergeni.<4/><5>Pronto in 24 ore · Gratis per 30 giorni</5>": "<1>22 ready-made templates</1>, one for every kind of venue. Open them on your phone like a guest at the table.<2/>Pick the one you like: <3>we customise it</3> with your logo, colours, dishes and allergens.<4/><5>Ready in 24 hours · Free for 30 days</5>",
  "Aura": "Aura",
  "Anteprima animata del menu Aura": "Animated preview of the Aura menu",
  "Apri l'anteprima del modello Aura": "Open the preview of the Aura template",
@@ -2541,5 +2541,11 @@
  "menu digitale personalizzato e QR code in diverse dimensioni, pronti da stampare per tavoli, bancone e vetrina;": "a personalised digital menu and QR codes in several sizes, ready to print for tables, counter and window;",
  "Sì. Chiedi di cambiare piatti e prezzi dalla tua area riservata: il nostro staff verifica la modifica e la pubblica in pochi minuti. Sono incluse fino a 10 modifiche al mese e il QR sui tavoli resta sempre lo stesso.": "Yes. Request changes to dishes and prices from your private area: our staff checks the change and publishes it within minutes. Up to 10 changes a month are included and the QR on the tables always stays the same.",
  "Aumenta la mozzarella? Chiedi la modifica dalla tua area riservata: dopo la verifica è online in pochi minuti, senza ristampare nulla.": "Mozzarella prices going up? Request the change from your private area: once checked, it's live within minutes, with nothing to reprint.",
- "Sì: chiedi la modifica dalla tua area riservata, il nostro staff la verifica e la pubblica in pochi minuti, con notifica immediata. Sono incluse fino a 10 modifiche al mese.": "Yes: request the change from your private area, our staff checks it and publishes it within minutes, with an instant notification. Up to 10 changes a month are included."
+ "Sì: chiedi la modifica dalla tua area riservata, il nostro staff la verifica e la pubblica in pochi minuti, con notifica immediata. Sono incluse fino a 10 modifiche al mese.": "Yes: request the change from your private area, our staff checks it and publishes it within minutes, with an instant notification. Up to 10 changes a month are included.",
+ "Carta": "Carta",
+ "Anteprima animata del menu Carta": "Animated preview of the Carta menu",
+ "Apri l'anteprima del modello Carta": "Open the preview of the Carta template",
+ "Osteria e trattoria: il menu composto come una carta stampata, con filtri per allergeni, ricerca e il menu in quattro lingue (italiano, francese, inglese, spagnolo).": "Osteria and trattoria: the menu set like a printed card, with allergen filters, search and the menu in four languages (Italian, French, English, Spanish).",
+ "<1>Osteria</1><2>Trattoria</2><3>4 lingue</3>": "<1>Osteria</1><2>Trattoria</2><3>4 languages</3>",
+ "osteria e trattoria, menu in 4 lingue": "osteria and trattoria, menu in 4 languages"
 }

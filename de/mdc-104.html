@@ -135,6 +135,13 @@ abbr[title]{text-decoration:none}
 .foot-soc a{display:grid;place-items:center;width:44px;height:44px}.foot-soc svg{width:20px;height:20px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 @media print{.bar,.picks-bar,.lang-hint,.dish-add,dialog,.skip,.langs{display:none!important}.dish{break-inside:avoid}}
+.dish-add.dish-add.dish-add{background:none;border:0;box-shadow:none;border-radius:50%;color:var(--ink-2);transform:none}
+.dish-add.dish-add.dish-add::before,.dish-add.dish-add.dish-add::after{content:none;display:none}
+.dish-add.dish-add.dish-add svg{position:static;width:24px;height:24px;stroke-width:1.8}
+.dish-add.dish-add.dish-add:hover{color:#e0245e}
+.dish-add.dish-add.dish-add[aria-pressed=true]{color:#e0245e}
+@media (prefers-reduced-motion:no-preference){.dish-add[aria-pressed=true] svg+svg{animation:like .4s cubic-bezier(.2,1.6,.4,1)}}
+@keyframes like{0%{transform:scale(.4)}60%{transform:scale(1.25)}100%{transform:scale(1)}}
 @font-face{font-family:"Zen Mincho V2";src:url(/assets/fonts/v2-zenmincho-400.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:"Zen Mincho V2";src:url(/assets/fonts/v2-zenmincho-700.woff2) format("woff2");font-weight:700;font-display:swap}
 @font-face{font-family:"Jost V2";src:url(/assets/fonts/v2-jost.woff2) format("woff2");font-weight:300 600;font-display:swap}
@@ -334,7 +341,7 @@ background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/200
     </div>
     <p class="dish-d">Salmon</p>
     <div class="dish-meta"><ul class="al" aria-label="Allergens: Fish"><li title="Fish"><span class="al-t">Fish</span></li></ul></div>
-    <button type="button" class="dish-add" aria-pressed="false" aria-label="Add to my picks: Sake"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Add to my picks: Sake"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
 <li class="dish" id="d-s-nigiri-n2" data-al="pesce" data-p="6" data-q="maguro tuna maguro tonno fish">
@@ -346,7 +353,7 @@ background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/200
     </div>
     <p class="dish-d">Tuna</p>
     <div class="dish-meta"><ul class="al" aria-label="Allergens: Fish"><li title="Fish"><span class="al-t">Fish</span></li></ul></div>
-    <button type="button" class="dish-add" aria-pressed="false" aria-label="Add to my picks: Maguro"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Add to my picks: Maguro"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
 <li class="dish" id="d-s-nigiri-n3" data-al="crostacei" data-p="5" data-q="ebi cooked prawn ebi gambero cotto crustaceans">
@@ -358,7 +365,7 @@ background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/200
     </div>
     <p class="dish-d">Cooked prawn</p>
     <div class="dish-meta"><ul class="al" aria-label="Allergens: Crustaceans"><li title="Crustaceans"><span class="al-t">Crustaceans</span></li></ul></div>
-    <button type="button" class="dish-add" aria-pressed="false" aria-label="Add to my picks: Ebi"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Add to my picks: Ebi"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
 <li class="dish" id="d-s-nigiri-n4" data-al="pesce soia glutine" data-p="7" data-q="unagi glazed eel, kabayaki sauce unagi anguilla laccata, salsa kabayaki fish soy gluten">
@@ -370,7 +377,7 @@ background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/200
     </div>
     <p class="dish-d">Glazed eel, kabayaki sauce</p>
     <div class="dish-meta"><span class="flag f-consigliato">Recommended</span><ul class="al" aria-label="Allergens: Fish, Soy, Gluten"><li title="Fish"><span class="al-t">Fish</span></li><li title="Soy"><span class="al-t">Soy</span></li><li title="Gluten"><span class="al-t">Gluten</span></li></ul></div>
-    <button type="button" class="dish-add" aria-pressed="false" aria-label="Add to my picks: Unagi"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Add to my picks: Unagi"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
   </ul>
@@ -392,7 +399,7 @@ background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/200
     </div>
     <p class="dish-d">Crab, avocado, cucumber, sesame</p>
     <div class="dish-meta"><ul class="al" aria-label="Allergens: Crustaceans, Sesame, Eggs"><li title="Crustaceans"><span class="al-t">Crustaceans</span></li><li title="Sesame"><span class="al-t">Sesame</span></li><li title="Eggs"><span class="al-t">Eggs</span></li></ul></div>
-    <button type="button" class="dish-add" aria-pressed="false" aria-label="Add to my picks: California"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Add to my picks: California"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
 <li class="dish" id="d-s-maki-u2" data-al="crostacei glutine uova" data-hot data-p="12" data-q="ebiten tempura prawn, spicy mayo ebiten gambero in tempura, maionese piccante crustaceans gluten eggs">
@@ -404,7 +411,7 @@ background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/200
     </div>
     <p class="dish-d">Tempura prawn, spicy mayo</p>
     <div class="dish-meta"><span class="tag tag-hot"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6.5c-1.6 0-2.6 1.2-3 3-1 4.6-3.6 8-8 9.5 6 1.6 12.6-1 14-7 .6-3-.8-5.5-3-5.5z"/><path d="M15 6.5c0-1.6.8-3 2.5-3.5"/></svg>Spicy</span><ul class="al" aria-label="Allergens: Crustaceans, Gluten, Eggs"><li title="Crustaceans"><span class="al-t">Crustaceans</span></li><li title="Gluten"><span class="al-t">Gluten</span></li><li title="Eggs"><span class="al-t">Eggs</span></li></ul></div>
-    <button type="button" class="dish-add" aria-pressed="false" aria-label="Add to my picks: Ebiten"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Add to my picks: Ebiten"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
 <li class="dish" id="d-s-maki-u3" data-al="sesamo" data-diet="vegan" data-p="9" data-q="yasai avocado, cucumber, mango, sesame yasai avocado, cetriolo, mango, sesamo sesame">
@@ -416,7 +423,7 @@ background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/200
     </div>
     <p class="dish-d">Avocado, cucumber, mango, sesame</p>
     <div class="dish-meta"><span class="tag tag-veg"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C5 10 10 5 20 4c-.5 9.5-5.5 15-15 15z"/><path d="M5 19c3-4 6-7 10-9.5"/></svg>Vegan</span><ul class="al" aria-label="Allergens: Sesame"><li title="Sesame"><span class="al-t">Sesame</span></li></ul></div>
-    <button type="button" class="dish-add" aria-pressed="false" aria-label="Add to my picks: Yasai"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Add to my picks: Yasai"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
   </ul>
@@ -438,7 +445,7 @@ background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/200
     </div>
     <p class="dish-d">Twelve slices: salmon, tuna, amberjack</p>
     <div class="dish-meta"><ul class="al" aria-label="Allergens: Fish"><li title="Fish"><span class="al-t">Fish</span></li></ul></div>
-    <button type="button" class="dish-add" aria-pressed="false" aria-label="Add to my picks: Mixed sashimi"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Add to my picks: Mixed sashimi"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
 <li class="dish" id="d-s-sashimi-h2" data-al="pesce soia glutine" data-p="14" data-q="amberjack and yuzu six slices, ponzu, fresh chilli ricciola e yuzu sei fette, ponzu, peperoncino fresco fish soy gluten">
@@ -450,7 +457,7 @@ background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/200
     </div>
     <p class="dish-d">Six slices, ponzu, fresh chilli</p>
     <div class="dish-meta"><span class="flag f-stagione">Seasonal</span><ul class="al" aria-label="Allergens: Fish, Soy, Gluten"><li title="Fish"><span class="al-t">Fish</span></li><li title="Soy"><span class="al-t">Soy</span></li><li title="Gluten"><span class="al-t">Gluten</span></li></ul></div>
-    <button type="button" class="dish-add" aria-pressed="false" aria-label="Add to my picks: Amberjack and yuzu"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Add to my picks: Amberjack and yuzu"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
   </ul>
@@ -472,7 +479,7 @@ background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/200
     </div>
     <p class="dish-d">Pork broth, chashu, marinated egg</p>
     <div class="dish-meta"><span class="flag f-consigliato">Recommended</span><ul class="al" aria-label="Allergens: Gluten, Eggs, Soy, Sesame"><li title="Gluten"><span class="al-t">Gluten</span></li><li title="Eggs"><span class="al-t">Eggs</span></li><li title="Soy"><span class="al-t">Soy</span></li><li title="Sesame"><span class="al-t">Sesame</span></li></ul></div>
-    <button type="button" class="dish-add" aria-pressed="false" aria-label="Add to my picks: Tonkotsu ramen"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Add to my picks: Tonkotsu ramen"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
 <li class="dish" id="d-s-caldi-w2" data-al="glutine soia" data-p="8" data-q="gyoza six pan-fried dumplings, pork and cabbage gyoza sei ravioli alla piastra, maiale e verza gluten soy">
@@ -484,7 +491,7 @@ background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/200
     </div>
     <p class="dish-d">Six pan-fried dumplings, pork and cabbage</p>
     <div class="dish-meta"><ul class="al" aria-label="Allergens: Gluten, Soy"><li title="Gluten"><span class="al-t">Gluten</span></li><li title="Soy"><span class="al-t">Soy</span></li></ul></div>
-    <button type="button" class="dish-add" aria-pressed="false" aria-label="Add to my picks: Gyoza"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Add to my picks: Gyoza"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
 <li class="dish" id="d-s-caldi-w3" data-al="soia" data-diet="vegan" data-p="5" data-q="edamame sea salt edamame sale marino soy">
@@ -496,7 +503,7 @@ background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/200
     </div>
     <p class="dish-d">Sea salt</p>
     <div class="dish-meta"><span class="tag tag-veg"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C5 10 10 5 20 4c-.5 9.5-5.5 15-15 15z"/><path d="M5 19c3-4 6-7 10-9.5"/></svg>Vegan</span><ul class="al" aria-label="Allergens: Soy"><li title="Soy"><span class="al-t">Soy</span></li></ul></div>
-    <button type="button" class="dish-add" aria-pressed="false" aria-label="Add to my picks: Edamame"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Add to my picks: Edamame"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
   </ul>

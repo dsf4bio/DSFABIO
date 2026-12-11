@@ -302,11 +302,9 @@
               #dsf-assistenza .dsf-sw input { position: absolute; opacity: 0; width: 1px; height: 1px; }
               #dsf-assistenza .dsf-sw span { width: 40px; height: 40px; border-radius: 50%; background: var(--c, #fff); box-shadow: inset 0 0 0 1px rgba(0,0,0,.12); transition: transform .12s; }
               #dsf-assistenza .dsf-sw-auto span { background: conic-gradient(#a9351a 0 25%, #1d5a34 0 50%, #1e4fa8 0 75%, #b07a12 0); }
-              #dsf-assistenza .dsf-sw-any span { background: conic-gradient(red, yellow, lime, aqua, blue, magenta, red); }
               #dsf-assistenza .dsf-sw b { font-size: .72em; font-weight: 600; color: #5b5470; text-align: center; line-height: 1.2; }
               #dsf-assistenza .dsf-sw input:checked + span { box-shadow: 0 0 0 3px #fff, 0 0 0 5px var(--acc, #6d4aff); transform: scale(1.04); }
               #dsf-assistenza .dsf-sw input:focus-visible + span { outline: 3px solid #1a1a1a; outline-offset: 5px; }
-              #dsf-assistenza #f-color { margin-top: 10px; width: 64px; height: 40px; border: 0; padding: 0; background: none; cursor: pointer; }
               /* logo */
               #dsf-assistenza .dsf-brand { display: grid; grid-template-columns: 130px; gap: 12px; }
               #dsf-assistenza .dsf-bt { position: relative; }
@@ -472,18 +470,12 @@
                     <legend>Color del local</legend>
                     <div class="dsf-col-row" id="dsf-col-row">
                       <label class="dsf-sw dsf-sw-auto"><input type="radio" name="brand_color" value="" checked><span aria-hidden="true"></span><b>La de la plantilla</b></label>
-                      <label class="dsf-sw" id="dsf-sw-logo" hidden><input type="radio" name="brand_color" value=""><span aria-hidden="true"></span><b>Del logo</b></label>
-                      <label class="dsf-sw"><input type="radio" name="brand_color" value="#a9351a"><span aria-hidden="true" style="--c:#a9351a"></span><b>Terracota</b></label>
-                      <label class="dsf-sw"><input type="radio" name="brand_color" value="#c8102e"><span aria-hidden="true" style="--c:#c8102e"></span><b>Rojo</b></label>
+                      <label class="dsf-sw"><input type="radio" name="brand_color" value="#b8202e"><span aria-hidden="true" style="--c:#b8202e"></span><b>Rojo</b></label>
                       <label class="dsf-sw"><input type="radio" name="brand_color" value="#1d5a34"><span aria-hidden="true" style="--c:#1d5a34"></span><b>Verde</b></label>
                       <label class="dsf-sw"><input type="radio" name="brand_color" value="#1e4fa8"><span aria-hidden="true" style="--c:#1e4fa8"></span><b>Azul</b></label>
-                      <label class="dsf-sw"><input type="radio" name="brand_color" value="#0f6f78"><span aria-hidden="true" style="--c:#0f6f78"></span><b>Petróleo</b></label>
-                      <label class="dsf-sw"><input type="radio" name="brand_color" value="#b07a12"><span aria-hidden="true" style="--c:#b07a12"></span><b>Ocre</b></label>
-                      <label class="dsf-sw"><input type="radio" name="brand_color" value="#b23f5a"><span aria-hidden="true" style="--c:#b23f5a"></span><b>Frambuesa</b></label>
-                      <label class="dsf-sw"><input type="radio" name="brand_color" value="#5b3a8c"><span aria-hidden="true" style="--c:#5b3a8c"></span><b>Morado</b></label>
-                      <label class="dsf-sw dsf-sw-any"><input type="radio" name="brand_color" value="" id="dsf-sw-any"><span aria-hidden="true"></span><b>Otro…</b></label>
+                      <label class="dsf-sw"><input type="radio" name="brand_color" value="#b07a12"><span aria-hidden="true" style="--c:#b07a12"></span><b>Oro</b></label>
+                      <label class="dsf-sw"><input type="radio" name="brand_color" value="#7b2140"><span aria-hidden="true" style="--c:#7b2140"></span><b>Burdeos</b></label>
                     </div>
-                    <input type="color" id="f-color" value="#a9351a" aria-label="Elegir otro color" hidden>
                   </fieldset>
                   <button type="button" class="dsf-bt-see" id="bt-see" hidden>👁 Mira tu menú con logo y color</button>
                   <input class="dsf-hidden-input" id="dsf-logo" type="file" accept="image/jpeg,image/png,image/webp">
@@ -881,7 +873,6 @@
                 ['mdc-001', 'Gusto 360°', 'elegante, restaurante, menú en 4 idiomas', 'mdc-001'],
                 ['mdc-002', 'Bella Napoli', 'pizzería, azulejos, menú en 4 idiomas', 'mdc-002'],
                 ['mdc-003', 'Verde & Arancio', 'bistró fresco, menú en 4 idiomas', 'mdc-003'],
-                ['mdc-004', 'Bistrot Urbano', 'bar y cafetería, horarios, menú en 4 idiomas', 'mdc-004'],
                 ['mdc-005', 'Osteria del Borgo', 'trattoria, pizarra, menú en 4 idiomas', 'mdc-005'],
                 ['mdc-006', 'Onda Blu', 'pescado, olas, menú en 4 idiomas', 'mdc-006'],
                 ['mdc-007', 'Hop House', 'pub, cerveza de barril, menú en 4 idiomas', 'mdc-007'],
@@ -891,14 +882,15 @@
                 ['mdc-011', 'Smoke & Steel', 'barbacoa y ahumados, menú en 4 idiomas', 'mdc-011'],
                 ['mdc-012', 'Al Testo', 'piadinería, menú en 4 idiomas', 'mdc-012'],
                 ['mdc-013', 'Bosforo Kebab', 'kebab y street food, menú en 4 idiomas', 'mdc-013'],
-                ['mdc-014', 'Fuoco & Brace', 'pizzería y parrilla, menú en 4 idiomas', 'mdc-014'],
                 ['mdc-015', 'Sakura Neon', 'sushi, neón, menú en 4 idiomas', 'mdc-015'],
-                ['mdc-016', 'Aura', 'restaurante moderno, menú en 4 idiomas', 'mdc-016'],
-                ['mdc-017', 'Il Focolare', 'trattoria rústica, menú en 4 idiomas', 'mdc-017'],
-                ['mdc-018', 'Vesuvio', 'pizzería, mantel de cuadros, menú en 4 idiomas', 'mdc-018'],
-                ['mdc-019', 'La Piadaia', 'piadinería, menú en 4 idiomas', 'mdc-019'],
-                ['mdc-020', 'Zucchero Velo', 'cafetería pastelería, menú en 4 idiomas', 'mdc-020'],
-                ['mdc-021', 'The Copper Fox', 'pub, letrero de neón, menú en 4 idiomas', 'mdc-021'],
+                ['mdc-004', 'Linea', 'bar y cafetería, señalética de metro, menú en 4 idiomas', 'mdc-004'],
+                ['mdc-014', 'Fuoco & Brace', 'carne a la brasa, etiquetas de carnicería, menú en 4 idiomas', 'mdc-014'],
+                ['mdc-016', 'Aura', 'cocina contemporánea, bloques de color, menú en 4 idiomas', 'mdc-016'],
+                ['mdc-017', 'Il Focolare', 'trattoria familiar, cuaderno de rayas, menú en 4 idiomas', 'mdc-017'],
+                ['mdc-018', 'Vesuvio', 'pizza frita, postal de Nápoles, menú en 4 idiomas', 'mdc-018'],
+                ['mdc-019', 'La Piadaia', 'quiosco de piadinas en la playa, menú en 4 idiomas', 'mdc-019'],
+                ['mdc-020', 'Zucchero Velo', 'café histórico modernista, menú en 4 idiomas', 'mdc-020'],
+                ['mdc-021', 'The Copper Fox', 'cervecería, etiquetas de cerveza, menú en 4 idiomas', 'mdc-021'],
                 // modelli v2: fine
               ];
               var themesBox = $('dsf-themes'), chosen = $('dsf-theme-chosen');
@@ -909,7 +901,7 @@
                 input.type = 'radio'; input.name = 'theme'; input.value = t ? t[0] : ''; input.id = 'th-' + (t ? t[0] : 'any');
                 var label = document.createElement('label'); label.htmlFor = input.id;
                 var pic = el('span', 'dsf-theme-img' + (t ? '' : ' dsf-any'));
-                if (t) { var img = document.createElement('img'); img.src = '/assets/anteprime/' + t[3] + '.jpg?v=20261211b'; img.alt = ''; img.loading = 'lazy'; img.decoding = 'async'; img.width = 390; img.height = 520; pic.appendChild(img); }
+                if (t) { var img = document.createElement('img'); img.src = '/assets/anteprime/' + t[3] + '.jpg?v=20261211c'; img.alt = ''; img.loading = 'lazy'; img.decoding = 'async'; img.width = 390; img.height = 520; pic.appendChild(img); }
                 else pic.textContent = '✨';
                 label.appendChild(pic);
                 label.appendChild(el('b', '', t ? t[1] : 'Recomendádmelo vosotros'));
@@ -1028,7 +1020,6 @@
               function brandColor() {
                 var c = form.querySelector('input[name=brand_color]:checked');
                 if (!c) return null;
-                if (c.id === 'dsf-sw-any') return $('f-color').value.toLowerCase();
                 return HEXC.test(c.value) ? c.value.toLowerCase() : null;
               }
               function applyColor(doc) {
@@ -1041,48 +1032,7 @@
                 if (!st) { st = doc.createElement('style'); st.id = 'dsf-color'; doc.head.appendChild(st); }
                 st.textContent = ':root{--accent:' + b.accent + ';--on-accent:' + b.onAccent + '}';
               }
-              // colore del logo: il più presente tra quelli vivi (niente bianco, nero e grigi)
-              function logoColor(url) {
-                return new Promise(function (res) {
-                  var im = new Image();
-                  im.onload = function () {
-                    try {
-                      var c = document.createElement('canvas'), s = 48; c.width = s; c.height = s;
-                      var x = c.getContext('2d', { willReadFrequently: true }); x.drawImage(im, 0, 0, s, s);
-                      var d = x.getImageData(0, 0, s, s).data, bins = {};
-                      for (var i = 0; i < d.length; i += 4) {
-                        if (d[i + 3] < 200) continue;
-                        var r = d[i], g = d[i + 1], b = d[i + 2], mx = Math.max(r, g, b), mn = Math.min(r, g, b);
-                        if (mx < 40 || mx - mn < 50) continue; // troppo scuro o grigio
-                        var k = (r >> 5) + ',' + (g >> 5) + ',' + (b >> 5), e = bins[k] || (bins[k] = [0, 0, 0, 0]);
-                        e[0] += r; e[1] += g; e[2] += b; e[3]++;
-                      }
-                      var best = null; Object.keys(bins).forEach(function (k) { if (!best || bins[k][3] > best[3]) best = bins[k]; });
-                      res(best && best[3] >= 20 ? hexOf([best[0] / best[3], best[1] / best[3], best[2] / best[3]]) : null);
-                    } catch (e) { res(null); }
-                  };
-                  im.onerror = function () { res(null); };
-                  im.src = url;
-                });
-              }
-              var colorTouched = false;
-              function suggestFromLogo() {
-                var sw = $('dsf-sw-logo'), inp = sw.querySelector('input'), url = brand.logo && brand.logo.url;
-                if (!url) { if (inp.checked) form.querySelector('.dsf-sw-auto input').checked = true; sw.hidden = true; inp.value = ''; refreshLive(); return; }
-                logoColor(url).then(function (c) {
-                  if (!brand.logo || brand.logo.url !== url) return;
-                  if (!c) { sw.hidden = true; inp.value = ''; return; }
-                  inp.value = c; sw.querySelector('span').style.setProperty('--c', c); sw.hidden = false;
-                  if (!colorTouched) { inp.checked = true; refreshLive(); }
-                });
-              }
-              $('dsf-col-row').addEventListener('change', function (e) {
-                colorTouched = true;
-                $('f-color').hidden = e.target.id !== 'dsf-sw-any';
-                if (e.target.id === 'dsf-sw-any') $('f-color').click();
-                refreshLive();
-              });
-              $('f-color').addEventListener('input', function () { $('dsf-sw-any').checked = true; refreshLive(); });
+              $('dsf-col-row').addEventListener('change', function () { refreshLive(); });
 
               function personalize(doc, t) {
                 if (!doc || !t) return;
@@ -1321,13 +1271,12 @@
               function setBrand(kind, file) {
                 var old = brand[kind]; if (old && old.url) URL.revokeObjectURL(old.url);
                 brand[kind] = null; drawBrand();
-                if (!file) { if (kind === 'logo') suggestFromLogo(); return; }
+                if (!file) return;
                 var item = { file: file, working: true }; brand[kind] = item; drawBrand();
                 prepare(file).then(function (f) {
                   if (brand[kind] !== item) return;
                   item.file = new File([f], 'logo-' + f.name, { type: f.type });
                   item.url = URL.createObjectURL(item.file); item.working = false; drawBrand();
-                  if (kind === 'logo') suggestFromLogo();
                 }, function (err) { if (brand[kind] === item) { brand[kind] = null; drawBrand(); } showError(err.message); });
               }
               function drawBrand() {
@@ -1357,14 +1306,14 @@
                 if (typeof refreshLive === 'function') refreshLive();
                 var mi = $('mini-img'), ma = $('mini-any');
                 if (mi) {
-                  if (t) { mi.src = '/assets/anteprime/' + t[3] + '.jpg?v=20261211b'; mi.hidden = false; ma.hidden = true; $('mini-theme').textContent = 'Modelo «' + t[1] + '»'; }
+                  if (t) { mi.src = '/assets/anteprime/' + t[3] + '.jpg?v=20261211c'; mi.hidden = false; ma.hidden = true; $('mini-theme').textContent = 'Modelo «' + t[1] + '»'; }
                   else { mi.hidden = true; ma.hidden = false; $('mini-theme').textContent = 'El estilo lo elegimos nosotros por ti'; }
                   $('mini-open').hidden = !t;
                   $('mini-open').onclick = t ? function () { openPreview(t, $('mini-open')); } : null;
                   var mp = document.querySelector('.mini-phone'); if (mp) { mp.classList.remove('bump'); void mp.offsetWidth; mp.classList.add('bump'); }
                 }
                 var img = $('live-img'), any = $('live-any'); if (!img) return;
-                if (t) { img.src = '/assets/anteprime/' + t[3] + '.jpg?v=20261211b'; img.hidden = false; any.hidden = true; $('live-theme').textContent = 'Modelo «' + t[1] + '» · ' + t[2]; }
+                if (t) { img.src = '/assets/anteprime/' + t[3] + '.jpg?v=20261211c'; img.hidden = false; any.hidden = true; $('live-theme').textContent = 'Modelo «' + t[1] + '» · ' + t[2]; }
                 else { img.hidden = true; any.hidden = false; $('live-theme').textContent = 'El estilo lo elegimos nosotros por ti'; }
                 bump();
               }

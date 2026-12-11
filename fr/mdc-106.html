@@ -91,7 +91,6 @@ abbr[title]{text-decoration:none}
 .tag{display:inline-flex;align-items:center;gap:4px}
 .tag svg{width:14px;height:14px}
 .is-so .dish-in{opacity:.5}
-.dish-ph img{width:100%;height:100%;object-fit:cover}
 .sheet{border:0;padding:0;margin:auto auto 0;width:100%;max-width:560px;max-height:min(88vh,860px);background:var(--bg);color:var(--ink);overflow:auto;overscroll-behavior:contain}
 .sheet::backdrop{background:rgba(10,8,6,.5)}
 @media (min-width:700px){.sheet{margin:auto}}
@@ -111,8 +110,6 @@ abbr[title]{text-decoration:none}
 .btn,.btn-ghost{min-height:48px;padding:0 var(--s-5);border-radius:var(--r-pill)}
 .btn{border:0;background:var(--ink);color:var(--bg)}
 .btn-ghost{border:1px solid var(--line);background:none}
-.sd-ph{margin:0 calc(-1 * var(--gutter)) var(--s-4)}
-.sd-ph img{width:100%;aspect-ratio:4/3;object-fit:cover}
 .sd-al{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:var(--s-2)}
 .sd-al li{display:flex;align-items:center;gap:var(--s-2)}
 .sd-al svg{width:22px;height:22px}
@@ -138,9 +135,6 @@ abbr[title]{text-decoration:none}
 .foot-soc a{display:grid;place-items:center;width:44px;height:44px}.foot-soc svg{width:20px;height:20px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 @media print{.bar,.picks-bar,.lang-hint,.dish-add,dialog,.skip,.langs{display:none!important}.dish{break-inside:avoid}}
-.dish-art{display:grid;place-items:center;background:none!important}
-.dish-art svg,.dish-art img{width:100%;height:100%;object-fit:contain}
-.sd-art{display:grid;place-items:center;padding:var(--s-4) 0}.sd-art svg{width:min(240px,60%);height:auto}
 @font-face{font-family:"DM Serif V2";src:url(/assets/fonts/v2-dmserif-roman.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}
 @font-face{font-family:"DM Serif V2";src:url(/assets/fonts/v2-dmserif-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
 @font-face{font-family:"Outfit V2";src:url(/assets/fonts/v2-outfit.woff2) format("woff2");font-weight:300 700;font-display:swap}
@@ -170,8 +164,6 @@ body{font:400 1rem/1.55 var(--f-text)}
 .mast-rule{width:64px;height:8px;margin:var(--s-5) auto 0;background:radial-gradient(circle,var(--accent) 3px,transparent 3.5px) 0 50%/16px 8px repeat-x}
 .mast-tag{max-width:32ch;margin:var(--s-4) auto 0;font:italic 400 clamp(1.15rem,3.8vw,1.45rem)/1.35 var(--f-display);color:var(--ink-2);text-wrap:balance}
 .mast-meta{margin-top:var(--s-3);font:500 .74rem/1.5 var(--f-ui);letter-spacing:.16em;text-transform:uppercase;color:var(--ink-2)}
-.mast-cover{margin:var(--s-6) auto 0;max-width:560px}
-.mast-cover img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:999px 999px var(--r-2) var(--r-2)}
 @media (prefers-reduced-motion:no-preference){
 .mast-name .w{animation:float-in .9s var(--ease) both;animation-delay:calc(var(--i) * 140ms + 120ms)}
 .mast-top+.mast-name::before{animation:arch 1s var(--ease) both}
@@ -207,8 +199,6 @@ body{font:400 1rem/1.55 var(--f-text)}
 .dish-head,.dish-d,.dish-meta{grid-column:1}
 .dish-add{grid-column:2;grid-row:1/span 3;align-self:start;margin:-6px -6px 0 0}
 @media (min-width:680px){.dish-in{grid-template-columns:1fr}.dish-add{grid-column:1;grid-row:auto;justify-self:center;margin:var(--s-3) 0 0}}
-.has-ph .dish-in{padding-top:var(--s-4)!important}
-.dish-ph{grid-column:1/-1;width:min(180px,60%);aspect-ratio:1;margin:0 auto var(--s-3);border-radius:50%;overflow:hidden;box-shadow:0 0 0 6px var(--bg-2)}
 .dish-head{grid-template-columns:1fr;row-gap:4px}
 .dish-lead{display:none}
 .dish-n{font:400 1.32rem/1.15 var(--f-display)}
@@ -270,7 +260,6 @@ body{font:400 1rem/1.55 var(--f-text)}
 .btn{background:var(--accent);color:var(--on-accent)}.btn:hover{background:var(--ink)}
 .btn-ghost{border-color:var(--line-2)}
 .sd-k0{font:600 .7rem/1 var(--f-ui);letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
-.sd-ph img{border-radius:0 0 50% 50% / 0 0 18% 18%}
 .sd-n{font:400 clamp(2rem,8vw,2.6rem)/1.05 var(--f-display)}
 .sd-p{margin-top:var(--s-2);font:600 1.2rem/1 var(--f-num);color:var(--accent)}
 .sd-d{margin-top:var(--s-3);font:300 1.05rem/1.5 var(--f-text);color:var(--ink-2)}
@@ -301,7 +290,6 @@ body{font:400 1rem/1.55 var(--f-text)}
   <div class="mast-rule" aria-hidden="true"></div>
   <p class="mast-tag">Viennoiseries sorties du four chaque matin, café torréfié en petits lots.</p>
   <p class="mast-meta">Firenze<span aria-hidden="true"> · </span>Tous les jours 7h–20h</p>
-  
 </header>
 <div class="bar" data-bar>
   <nav class="idx" aria-label="Sections du menu"><ol><li><a href="#s-colazione"><span class="n" aria-hidden="true">01</span>Petit-déjeuner</a></li><li><a href="#s-pasticceria"><span class="n" aria-hidden="true">02</span>Pâtisserie</a></li><li><a href="#s-caffe"><span class="n" aria-hidden="true">03</span>Caféterie</a></li><li><a href="#s-aperitivo"><span class="n" aria-hidden="true">04</span>Apéritif</a></li></ol></nav>
@@ -328,7 +316,6 @@ body{font:400 1rem/1.55 var(--f-text)}
   <ul class="dishes" role="list">
 <li class="dish" id="d-s-colazione-c1" data-al="glutine uova latte" data-diet="veg" data-p="1.6" data-q="cornetto nature, a la creme ou a l’abricot cornetto vuoto, alla crema o all’albicocca gluten œufs lait">
   <article class="dish-in" aria-labelledby="d-s-colazione-c1-n">
-    
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-colazione-c1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Cornetto</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -341,7 +328,6 @@ body{font:400 1rem/1.55 var(--f-text)}
 </li>
 <li class="dish" id="d-s-colazione-c2" data-al="glutine uova latte" data-diet="veg" data-p="2.2" data-q="beignet a la creme frit et sucre bomba alla crema fritta e zuccherata gluten œufs lait">
   <article class="dish-in" aria-labelledby="d-s-colazione-c2-n">
-    
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-colazione-c2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Beignet à la crème</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -354,7 +340,6 @@ body{font:400 1rem/1.55 var(--f-text)}
 </li>
 <li class="dish" id="d-s-colazione-c3" data-al="glutine latte" data-p="4" data-q="toast jambon et fromage toast prosciutto cotto e formaggio gluten lait">
   <article class="dish-in" aria-labelledby="d-s-colazione-c3-n">
-    
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-colazione-c3-n"><button type="button" class="dish-open" aria-haspopup="dialog">Toast</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -377,7 +362,6 @@ body{font:400 1rem/1.55 var(--f-text)}
   <ul class="dishes" role="list">
 <li class="dish" id="d-s-pasticceria-p1" data-al="glutine uova latte frutta" data-diet="veg" data-p="4.5" data-q="tarte de grand-mere pate sablee, creme, pignons torta della nonna frolla, crema, pinoli gluten œufs lait fruits a coque">
   <article class="dish-in" aria-labelledby="d-s-pasticceria-p1-n">
-    
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-pasticceria-p1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Tarte de grand-mère</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -390,7 +374,6 @@ body{font:400 1rem/1.55 var(--f-text)}
 </li>
 <li class="dish" id="d-s-pasticceria-p2" data-al="glutine uova latte frutta" data-diet="veg" data-p="4" data-q="choux a la pistache trois pieces bigne al pistacchio tre pezzi gluten œufs lait fruits a coque">
   <article class="dish-in" aria-labelledby="d-s-pasticceria-p2-n">
-    
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-pasticceria-p2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Choux à la pistache</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -403,7 +386,6 @@ body{font:400 1rem/1.55 var(--f-text)}
 </li>
 <li class="dish" id="d-s-pasticceria-p3" data-al="glutine uova latte" data-diet="veg" data-p="4.5" data-q="tarte aux fruits fruits de saison, creme legere crostata di frutta frutta di stagione, crema leggera gluten œufs lait">
   <article class="dish-in" aria-labelledby="d-s-pasticceria-p3-n">
-    
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-pasticceria-p3-n"><button type="button" class="dish-open" aria-haspopup="dialog">Tarte aux fruits</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -426,7 +408,6 @@ body{font:400 1rem/1.55 var(--f-text)}
   <ul class="dishes" role="list">
 <li class="dish" id="d-s-caffe-k1" data-al="" data-p="1.3" data-q="espresso melange maison ou pure origine espresso miscela della casa o monorigine">
   <article class="dish-in" aria-labelledby="d-s-caffe-k1-n">
-    
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-caffe-k1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Espresso</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -439,7 +420,6 @@ body{font:400 1rem/1.55 var(--f-text)}
 </li>
 <li class="dish" id="d-s-caffe-k2" data-al="latte" data-p="1.8" data-q="cappuccino aussi au lait vegetal cappuccino anche con latte vegetale lait">
   <article class="dish-in" aria-labelledby="d-s-caffe-k2-n">
-    
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-caffe-k2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Cappuccino</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -452,7 +432,6 @@ body{font:400 1rem/1.55 var(--f-text)}
 </li>
 <li class="dish" id="d-s-caffe-k3" data-al="latte" data-diet="veg" data-p="3.5" data-q="chocolat chaud epais, chantilly a part cioccolata calda densa, con panna a parte lait">
   <article class="dish-in" aria-labelledby="d-s-caffe-k3-n">
-    
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-caffe-k3-n"><button type="button" class="dish-open" aria-haspopup="dialog">Chocolat chaud</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -475,7 +454,6 @@ body{font:400 1rem/1.55 var(--f-text)}
   <ul class="dishes" role="list">
 <li class="dish" id="d-s-aperitivo-a1" data-al="solfiti" data-p="6" data-q="spritz avec amuse-bouches spritz con stuzzichini sulfites">
   <article class="dish-in" aria-labelledby="d-s-aperitivo-a1-n">
-    
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-aperitivo-a1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Spritz</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -488,7 +466,6 @@ body{font:400 1rem/1.55 var(--f-text)}
 </li>
 <li class="dish" id="d-s-aperitivo-a2" data-al="solfiti" data-p="5" data-q="verre de vin blanc ou rouge de toscane calice di vino bianco o rosso toscano sulfites">
   <article class="dish-in" aria-labelledby="d-s-aperitivo-a2-n">
-    
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-aperitivo-a2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Verre de vin</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -648,15 +625,6 @@ body{font:400 1rem/1.55 var(--f-text)}
     // tocco fuori dal foglio = chiudi
     dl.addEventListener('click', function (e) { if (e.target === dl) closeDlg(dl); });
     $$('[data-close]', dl).forEach(function (b) { b.addEventListener('click', function () { closeDlg(dl); }); });
-  });
-
-  /* ---------- piatti disegnati (modelli con i disegni: assets/piatti.js) ---------- */
-  $$('[data-art]').forEach(function (f) {
-    var P = window.Piatti, li = f.closest('.dish');
-    var n = f.getAttribute('data-n') || '', dd = f.getAttribute('data-d') || '', c = f.getAttribute('data-c') || '';
-    var ok = P && (P.guess(n) || P.guess(n + ' ' + dd) || P.guess(c));
-    if (!ok) { f.remove(); if (li) li.classList.remove('has-ph'); return; }
-    f.innerHTML = P.art({ n: n, d: dd }, { n: c });
   });
 
   /* ---------- indice: sezione attiva ---------- */
@@ -852,13 +820,10 @@ body{font:400 1rem/1.55 var(--f-text)}
   function openDish(li) {
     if (!dDlg) return;
     var art = $('.dish-in', li);
-    var ph = $('.dish-ph img', art), drawn = $('.dish-art', art);
     var name = $('.dish-open', art), price = $('.dish-p', art), desc = $('.dish-d', art);
     var tags = $$('.flag, .tag', art);
     var al = (li.getAttribute('data-al') || '').split(' ').filter(Boolean);
     var h = '';
-    if (ph) h += '<figure class="sd-ph"><img src="' + ph.getAttribute('src') + '" alt=""></figure>';
-    else if (drawn && drawn.innerHTML) h += '<figure class="sd-ph sd-art" aria-hidden="true">' + drawn.innerHTML + '</figure>';
     h += '<h2 id="dish-t" class="sd-n"' + (name.getAttribute('lang') ? ' lang="' + name.getAttribute('lang') + '"' : '') + '></h2>';
     if (price) h += '<p class="sd-p">' + price.innerHTML + '</p>';
     if (desc) h += '<p class="sd-d"' + (desc.getAttribute('lang') ? ' lang="' + desc.getAttribute('lang') + '"' : '') + '>' + desc.innerHTML + '</p>';

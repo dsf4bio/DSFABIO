@@ -91,7 +91,6 @@ abbr[title]{text-decoration:none}
 .tag{display:inline-flex;align-items:center;gap:4px}
 .tag svg{width:14px;height:14px}
 .is-so .dish-in{opacity:.5}
-.dish-ph img{width:100%;height:100%;object-fit:cover}
 .sheet{border:0;padding:0;margin:auto auto 0;width:100%;max-width:560px;max-height:min(88vh,860px);background:var(--bg);color:var(--ink);overflow:auto;overscroll-behavior:contain}
 .sheet::backdrop{background:rgba(10,8,6,.5)}
 @media (min-width:700px){.sheet{margin:auto}}
@@ -111,8 +110,6 @@ abbr[title]{text-decoration:none}
 .btn,.btn-ghost{min-height:48px;padding:0 var(--s-5);border-radius:var(--r-pill)}
 .btn{border:0;background:var(--ink);color:var(--bg)}
 .btn-ghost{border:1px solid var(--line);background:none}
-.sd-ph{margin:0 calc(-1 * var(--gutter)) var(--s-4)}
-.sd-ph img{width:100%;aspect-ratio:4/3;object-fit:cover}
 .sd-al{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:var(--s-2)}
 .sd-al li{display:flex;align-items:center;gap:var(--s-2)}
 .sd-al svg{width:22px;height:22px}
@@ -138,9 +135,6 @@ abbr[title]{text-decoration:none}
 .foot-soc a{display:grid;place-items:center;width:44px;height:44px}.foot-soc svg{width:20px;height:20px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 @media print{.bar,.picks-bar,.lang-hint,.dish-add,dialog,.skip,.langs{display:none!important}.dish{break-inside:avoid}}
-.dish-art{display:grid;place-items:center;background:none!important}
-.dish-art svg,.dish-art img{width:100%;height:100%;object-fit:contain}
-.sd-art{display:grid;place-items:center;padding:var(--s-4) 0}.sd-art svg{width:min(240px,60%);height:auto}
 @font-face{font-family:"Cormorant V2";src:url(/assets/fonts/v2-cormorant-roman.woff2) format("woff2");font-weight:300 700;font-style:normal;font-display:swap}
 @font-face{font-family:"Cormorant V2";src:url(/assets/fonts/v2-cormorant-italic.woff2) format("woff2");font-weight:300 600;font-style:italic;font-display:swap}
 @font-face{font-family:"Jost V2";src:url(/assets/fonts/v2-jost.woff2) format("woff2");font-weight:300 600;font-display:swap}
@@ -172,8 +166,6 @@ body{background:var(--bg) radial-gradient(120% 60% at 50% -10%,rgba(209,173,99,.
 .mast-rule::after{content:"";position:absolute;left:50%;top:50%;width:9px;height:9px;transform:translate(-50%,-50%) rotate(45deg);background:var(--accent)}
 .mast-tag{max-width:34ch;margin:var(--s-4) auto 0;font:italic 400 clamp(1.2rem,4vw,1.6rem)/1.35 var(--f-text);color:var(--ink);text-wrap:balance}
 .mast-meta{margin-top:var(--s-3);font:400 .72rem/1.6 var(--f-ui);letter-spacing:.24em;text-transform:uppercase;color:var(--ink-2)}
-.mast-cover{margin:var(--s-6) auto 0;max-width:720px}
-.mast-cover img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:999px 999px 0 0;filter:saturate(.85) brightness(.85)}
 @media (prefers-reduced-motion:no-preference){
 .mast-name .w{animation:glow 1.6s ease both;animation-delay:calc(var(--i) * 160ms + 100ms)}
 .mast-rule{animation:spread 1.2s var(--ease) .6s both}
@@ -203,7 +195,6 @@ body{background:var(--bg) radial-gradient(120% 60% at 50% -10%,rgba(209,173,99,.
 .dish{position:relative}
 .dish+.dish::before{content:"";display:block;width:60px;height:1px;margin:0 auto;background:var(--line-2)}
 .dish-in{display:flex;flex-direction:column;align-items:center;padding:var(--s-5) 0;text-align:center}
-.dish-ph{order:-1;width:110px;aspect-ratio:1;margin-bottom:var(--s-3);border-radius:50%;overflow:hidden;border:1px solid var(--line-2)}
 .dish-head{display:flex;flex-direction:column;align-items:center;gap:var(--s-2)}
 .dish-lead{display:none}
 .dish-n{font:500 clamp(1.35rem,5vw,1.6rem)/1.1 var(--f-display);letter-spacing:.06em;text-transform:uppercase}
@@ -309,7 +300,6 @@ body{background:var(--bg) radial-gradient(120% 60% at 50% -10%,rgba(209,173,99,.
   <div class="mast-rule" aria-hidden="true"></div>
   <p class="mast-tag">Cócteles de autor, música baja, luz cálida. Desde el atardecer.</p>
   <p class="mast-meta">Milano<span aria-hidden="true"> · </span>Mar–Dom 18–2 h</p>
-  
 </header>
 <div class="bar" data-bar>
   <nav class="idx" aria-label="Secciones del menú"><ol><li><a href="#s-signature">De autor</a></li><li><a href="#s-classici">Clásicos</a></li><li><a href="#s-zero">Sin alcohol</a></li><li><a href="#s-cucina">Para comer</a></li></ol></nav>
@@ -336,7 +326,6 @@ body{background:var(--bg) radial-gradient(120% 60% at 50% -10%,rgba(209,173,99,.
   <ul class="dishes" role="list">
 <li class="dish" id="d-s-signature-g1" data-al="solfiti" data-p="12" data-q="terciopelo rojo ginebra, bitter, vermut de cacao, piel de naranja velluto rosso gin, bitter, vermouth al cacao, scorza d’arancia sulfitos">
   <article class="dish-in" aria-labelledby="d-s-signature-g1-n">
-    
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-signature-g1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Terciopelo Rojo</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -349,7 +338,6 @@ body{background:var(--bg) radial-gradient(120% 60% at 50% -10%,rgba(209,173,99,.
 </li>
 <li class="dish" id="d-s-signature-g2" data-al="" data-p="12" data-q="niebla vodka, sake, pepino, flor de sauco nebbia vodka, sake, cetriolo, fiori di sambuco">
   <article class="dish-in" aria-labelledby="d-s-signature-g2-n">
-    
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-signature-g2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Niebla</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -362,7 +350,6 @@ body{background:var(--bg) radial-gradient(120% 60% at 50% -10%,rgba(209,173,99,.
 </li>
 <li class="dish" id="d-s-signature-g3" data-al="" data-p="13" data-q="ultima luz ron anejo, miel, lima, pimienta rosa ultima luce rum invecchiato, miele, lime, pepe rosa">
   <article class="dish-in" aria-labelledby="d-s-signature-g3-n">
-    
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-signature-g3-n"><button type="button" class="dish-open" aria-haspopup="dialog">Última Luz</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -385,7 +372,6 @@ body{background:var(--bg) radial-gradient(120% 60% at 50% -10%,rgba(209,173,99,.
   <ul class="dishes" role="list">
 <li class="dish" id="d-s-classici-k1" data-al="solfiti" data-p="10" data-q="negroni ginebra, campari, vermut rojo negroni gin, campari, vermouth rosso sulfitos">
   <article class="dish-in" aria-labelledby="d-s-classici-k1-n">
-    
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-classici-k1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Negroni</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -398,7 +384,6 @@ body{background:var(--bg) radial-gradient(120% 60% at 50% -10%,rgba(209,173,99,.
 </li>
 <li class="dish" id="d-s-classici-k2" data-al="" data-p="11" data-q="old fashioned bourbon, azucar, angostura old fashioned bourbon, zucchero, angostura">
   <article class="dish-in" aria-labelledby="d-s-classici-k2-n">
-    
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-classici-k2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Old Fashioned</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -411,7 +396,6 @@ body{background:var(--bg) radial-gradient(120% 60% at 50% -10%,rgba(209,173,99,.
 </li>
 <li class="dish" id="d-s-classici-k3" data-al="solfiti" data-p="11" data-q="martini ginebra o vodka, vermut seco, aceituna o piel martini gin o vodka, vermouth secco, oliva o scorza sulfitos">
   <article class="dish-in" aria-labelledby="d-s-classici-k3-n">
-    
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-classici-k3-n"><button type="button" class="dish-open" aria-haspopup="dialog">Martini</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -424,7 +408,6 @@ body{background:var(--bg) radial-gradient(120% 60% at 50% -10%,rgba(209,173,99,.
 </li>
 <li class="dish" id="d-s-classici-k4" data-al="uova" data-p="10" data-q="whisky sour whisky, limon, azucar, clara de huevo whisky sour whisky, limone, zucchero, albume huevos">
   <article class="dish-in" aria-labelledby="d-s-classici-k4-n">
-    
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-classici-k4-n"><button type="button" class="dish-open" aria-haspopup="dialog">Whisky Sour</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -447,7 +430,6 @@ body{background:var(--bg) radial-gradient(120% 60% at 50% -10%,rgba(209,173,99,.
   <ul class="dishes" role="list">
 <li class="dish" id="d-s-zero-z1" data-al="" data-diet="vegan" data-p="8" data-q="jardin albahaca, manzana verde, lima, tonica giardino basilico, mela verde, lime, acqua tonica">
   <article class="dish-in" aria-labelledby="d-s-zero-z1-n">
-    
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-zero-z1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Jardín</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -460,7 +442,6 @@ body{background:var(--bg) radial-gradient(120% 60% at 50% -10%,rgba(209,173,99,.
 </li>
 <li class="dish" id="d-s-zero-z2" data-al="" data-diet="vegan" data-p="7" data-q="spritz cero aperitivo sin alcohol, soda, naranja spritz zero aperitivo analcolico, soda, arancia">
   <article class="dish-in" aria-labelledby="d-s-zero-z2-n">
-    
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-zero-z2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Spritz Cero</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -483,7 +464,6 @@ body{background:var(--bg) radial-gradient(120% 60% at 50% -10%,rgba(209,173,99,.
   <ul class="dishes" role="list">
 <li class="dish" id="d-s-cucina-m1" data-al="frutta" data-diet="vegan" data-p="5" data-q="aceitunas y almendras tostadas olive e mandorle tostate frutos de cascara">
   <article class="dish-in" aria-labelledby="d-s-cucina-m1-n">
-    
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-cucina-m1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Aceitunas y almendras tostadas</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -496,7 +476,6 @@ body{background:var(--bg) radial-gradient(120% 60% at 50% -10%,rgba(209,173,99,.
 </li>
 <li class="dish" id="d-s-cucina-m2" data-al="latte solfiti" data-p="16" data-q="tabla de embutidos y quesos para dos personas tagliere di salumi e formaggi per due persone leche sulfitos">
   <article class="dish-in" aria-labelledby="d-s-cucina-m2-n">
-    
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-cucina-m2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Tabla de embutidos y quesos</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -509,7 +488,6 @@ body{background:var(--bg) radial-gradient(120% 60% at 50% -10%,rgba(209,173,99,.
 </li>
 <li class="dish" id="d-s-cucina-m3" data-al="pesce sesamo soia" data-p="14" data-q="tartar de atun aguacate, sesamo, lima tartare di tonno avocado, sesamo, lime pescado sesamo soja">
   <article class="dish-in" aria-labelledby="d-s-cucina-m3-n">
-    
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-cucina-m3-n"><button type="button" class="dish-open" aria-haspopup="dialog">Tartar de atún</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -669,15 +647,6 @@ body{background:var(--bg) radial-gradient(120% 60% at 50% -10%,rgba(209,173,99,.
     // tocco fuori dal foglio = chiudi
     dl.addEventListener('click', function (e) { if (e.target === dl) closeDlg(dl); });
     $$('[data-close]', dl).forEach(function (b) { b.addEventListener('click', function () { closeDlg(dl); }); });
-  });
-
-  /* ---------- piatti disegnati (modelli con i disegni: assets/piatti.js) ---------- */
-  $$('[data-art]').forEach(function (f) {
-    var P = window.Piatti, li = f.closest('.dish');
-    var n = f.getAttribute('data-n') || '', dd = f.getAttribute('data-d') || '', c = f.getAttribute('data-c') || '';
-    var ok = P && (P.guess(n) || P.guess(n + ' ' + dd) || P.guess(c));
-    if (!ok) { f.remove(); if (li) li.classList.remove('has-ph'); return; }
-    f.innerHTML = P.art({ n: n, d: dd }, { n: c });
   });
 
   /* ---------- indice: sezione attiva ---------- */
@@ -873,13 +842,10 @@ body{background:var(--bg) radial-gradient(120% 60% at 50% -10%,rgba(209,173,99,.
   function openDish(li) {
     if (!dDlg) return;
     var art = $('.dish-in', li);
-    var ph = $('.dish-ph img', art), drawn = $('.dish-art', art);
     var name = $('.dish-open', art), price = $('.dish-p', art), desc = $('.dish-d', art);
     var tags = $$('.flag, .tag', art);
     var al = (li.getAttribute('data-al') || '').split(' ').filter(Boolean);
     var h = '';
-    if (ph) h += '<figure class="sd-ph"><img src="' + ph.getAttribute('src') + '" alt=""></figure>';
-    else if (drawn && drawn.innerHTML) h += '<figure class="sd-ph sd-art" aria-hidden="true">' + drawn.innerHTML + '</figure>';
     h += '<h2 id="dish-t" class="sd-n"' + (name.getAttribute('lang') ? ' lang="' + name.getAttribute('lang') + '"' : '') + '></h2>';
     if (price) h += '<p class="sd-p">' + price.innerHTML + '</p>';
     if (desc) h += '<p class="sd-d"' + (desc.getAttribute('lang') ? ' lang="' + desc.getAttribute('lang') + '"' : '') + '>' + desc.innerHTML + '</p>';

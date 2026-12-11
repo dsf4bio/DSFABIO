@@ -90,7 +90,6 @@ abbr[title]{text-decoration:none}
 .tag{display:inline-flex;align-items:center;gap:4px}
 .tag svg{width:14px;height:14px}
 .is-so .dish-in{opacity:.5}
-.dish-ph img{width:100%;height:100%;object-fit:cover}
 .sheet{border:0;padding:0;margin:auto auto 0;width:100%;max-width:560px;max-height:min(88vh,860px);background:var(--bg);color:var(--ink);overflow:auto;overscroll-behavior:contain}
 .sheet::backdrop{background:rgba(10,8,6,.5)}
 @media (min-width:700px){.sheet{margin:auto}}
@@ -110,8 +109,6 @@ abbr[title]{text-decoration:none}
 .btn,.btn-ghost{min-height:48px;padding:0 var(--s-5);border-radius:var(--r-pill)}
 .btn{border:0;background:var(--ink);color:var(--bg)}
 .btn-ghost{border:1px solid var(--line);background:none}
-.sd-ph{margin:0 calc(-1 * var(--gutter)) var(--s-4)}
-.sd-ph img{width:100%;aspect-ratio:4/3;object-fit:cover}
 .sd-al{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:var(--s-2)}
 .sd-al li{display:flex;align-items:center;gap:var(--s-2)}
 .sd-al svg{width:22px;height:22px}
@@ -137,9 +134,6 @@ abbr[title]{text-decoration:none}
 .foot-soc a{display:grid;place-items:center;width:44px;height:44px}.foot-soc svg{width:20px;height:20px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 @media print{.bar,.picks-bar,.lang-hint,.dish-add,dialog,.skip,.langs{display:none!important}.dish{break-inside:avoid}}
-.dish-art{display:grid;place-items:center;background:none!important}
-.dish-art svg,.dish-art img{width:100%;height:100%;object-fit:contain}
-.sd-art{display:grid;place-items:center;padding:var(--s-4) 0}.sd-art svg{width:min(240px,60%);height:auto}
 @font-face {
 font-family: 'Alfa Slab One';
 font-style: normal;
@@ -245,8 +239,6 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
 .mast-rule{display:none}
 .mast-tag{max-width:36ch;margin-top:var(--s-4);font:400 clamp(1.05rem,3.4vw,1.3rem)/1.45 var(--f-text);color:inherit;text-wrap:balance}
 .mast-meta{margin-top:var(--s-3);font:600 .74rem/1.5 var(--f-ui);letter-spacing:.14em;text-transform:uppercase;opacity:.85}
-.mast-cover{margin-top:var(--s-5)}
-.mast-cover img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:var(--card-r)}
 @media (prefers-reduced-motion:no-preference){.mast-name .w{animation:r-in .8s var(--ease) both;animation-delay:calc(var(--i) * 90ms + 60ms)}}
 @keyframes r-in{from{opacity:0;transform:translateY(.25em)}}
 .bar{background:color-mix(in srgb,var(--bg) 92%,transparent);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
@@ -283,7 +275,7 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
 .f-novita{background:var(--acc2);color:var(--on-acc2)}
 .f-esaurito{background:var(--bg-2);color:var(--ink-2)}
 .tag{padding-inline:2px}.tag-veg{color:#2f7a3a}.tag-hot{color:#c0392b}.tag-lb{color:var(--ink-2)}
-.is-so .dish-in{opacity:1}.is-so .dish-n,.is-so .dish-p,.is-so .dish-d{color:var(--ink-2)}.is-so .dish-p{text-decoration:line-through}.is-so .dish-art,.is-so .dish-ph{opacity:.5;filter:grayscale(1)}
+.is-so .dish-in{opacity:1}.is-so .dish-n,.is-so .dish-p,.is-so .dish-d{color:var(--ink-2)}.is-so .dish-p{text-decoration:line-through}
 .dish-open{text-decoration:none}
 .dish-add{color:var(--accent)}
 .dish-add::before{content:"";position:absolute;inset:7px;border-radius:50%;border:1.5px solid currentColor;transition:background .2s,transform .25s var(--ease)}
@@ -340,7 +332,6 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
 .sd-tags{display:flex;flex-wrap:wrap;gap:6px 10px;margin-top:var(--s-3)}
 .sd-k{margin-top:var(--s-5);padding-top:var(--s-3);border-top:1px solid var(--line);font:700 .7rem/1 var(--f-ui);letter-spacing:.14em;text-transform:uppercase}
 .sd-al{margin-top:var(--s-3)}.sd-al li{font:500 .98rem/1.3 var(--f-text)}.sd-none{margin-top:var(--s-3);color:var(--ink-2)}
-.sd-ph img{border-radius:0}
 .pk-n{font:800 1.1rem/1.25 var(--f-text);font-size:1.05rem;text-transform:none}
 .pk-q button{border-color:var(--line-2);color:var(--ink)}
 .picks li{border-color:var(--line)}
@@ -360,9 +351,6 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
 .dish-in{display:grid;grid-template-columns:1fr 44px;column-gap:var(--s-2);padding:var(--s-4) 0}
 .dish-head,.dish-d,.dish-meta{grid-column:1}
 .dish-add{grid-column:2;grid-row:1/span 3;align-self:start;margin-top:-8px}
-.has-ph .dish-in{grid-template-columns:clamp(68px,20vw,104px) 1fr 44px;column-gap:var(--s-3)}
-.has-ph .dish-head,.has-ph .dish-d,.has-ph .dish-meta{grid-column:2}.has-ph .dish-add{grid-column:3}
-.dish-ph{grid-column:1;grid-row:1/span 3;align-self:start;aspect-ratio:1;border-radius:var(--r-2);overflow:hidden}
 .dish-lead{align-self:end;margin-bottom:.35em;border-bottom:1px dotted var(--line-2)}
 @media (min-width:980px){.dishes{display:grid;grid-template-columns:1fr 1fr;column-gap:var(--s-7)}}
 .mast::before,.mast::after{content:"";position:absolute;left:0;right:0;height:26px;background:radial-gradient(circle at 50% 50%,#b4472a 0 5px,transparent 5.5px) 0 0/26px 26px,linear-gradient(45deg,transparent 42%,#b4472a 42% 58%,transparent 58%) 0 0/26px 26px;opacity:.85}
@@ -385,7 +373,6 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
   <div class="mast-rule" aria-hidden="true"></div>
   <p class="mast-tag">Piadina rolled by hand and cooked on a terracotta griddle.</p>
   <p class="mast-meta">Rimini<span aria-hidden="true"> · </span>Every day 11 am–11 pm</p>
-  
 </header>
 <div class="bar" data-bar>
   <nav class="idx" aria-label="Menu sections"><ol><li><a href="#s-piadine"><span class="n" aria-hidden="true">01</span>Piadinas</a></li><li><a href="#s-crescioni"><span class="n" aria-hidden="true">02</span>Crescioni</a></li><li><a href="#s-dolci"><span class="n" aria-hidden="true">03</span>Sweet</a></li></ol></nav>
@@ -412,7 +399,6 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
   <ul class="dishes" role="list">
 <li class="dish" id="d-s-piadine-p1" data-al="glutine latte" data-p="7.5" data-q="parma ham, squacquerone and rocket the great romagna classic crudo, squacquerone e rucola il grande classico romagnolo gluten milk">
   <article class="dish-in" aria-labelledby="d-s-piadine-p1-n">
-    
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-piadine-p1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Parma ham, squacquerone and rocket</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -425,7 +411,6 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
 </li>
 <li class="dish" id="d-s-piadine-p2" data-al="glutine" data-p="8" data-q="sausage and onion grilled sausage, stewed onion salsiccia e cipolla salsiccia alla piastra, cipolla stufata gluten">
   <article class="dish-in" aria-labelledby="d-s-piadine-p2-n">
-    
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-piadine-p2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Sausage and onion</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -438,7 +423,6 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
 </li>
 <li class="dish" id="d-s-piadine-p3" data-al="glutine latte" data-diet="veg" data-p="7" data-q="grilled vegetables courgette, aubergine, peppers, stracchino verdure grigliate zucchine, melanzane, peperoni, stracchino gluten milk">
   <article class="dish-in" aria-labelledby="d-s-piadine-p3-n">
-    
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-piadine-p3-n"><button type="button" class="dish-open" aria-haspopup="dialog">Grilled vegetables</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -461,7 +445,6 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
   <ul class="dishes" role="list">
 <li class="dish" id="d-s-crescioni-c1" data-al="glutine latte" data-diet="veg" data-p="7" data-q="wild greens chard, spinach, pecorino erbe di campo bietole, spinaci, pecorino gluten milk">
   <article class="dish-in" aria-labelledby="d-s-crescioni-c1-n">
-    
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-crescioni-c1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Wild greens</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -474,7 +457,6 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
 </li>
 <li class="dish" id="d-s-crescioni-c2" data-al="glutine latte" data-diet="veg" data-p="6.5" data-q="tomato and mozzarella oregano pomodoro e mozzarella origano gluten milk">
   <article class="dish-in" aria-labelledby="d-s-crescioni-c2-n">
-    
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-crescioni-c2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Tomato and mozzarella</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -487,7 +469,6 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
 </li>
 <li class="dish" id="d-s-crescioni-c3" data-al="glutine" data-p="7.5" data-q="potato and sausage rosemary patate e salsiccia rosmarino gluten">
   <article class="dish-in" aria-labelledby="d-s-crescioni-c3-n">
-    
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-crescioni-c3-n"><button type="button" class="dish-open" aria-haspopup="dialog">Potato and sausage</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -510,7 +491,6 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
   <ul class="dishes" role="list">
 <li class="dish" id="d-s-dolci-d1" data-al="glutine latte frutta soia" data-diet="veg" data-p="5" data-q="nutella piadina piadina alla nutella gluten milk tree nuts soy">
   <article class="dish-in" aria-labelledby="d-s-dolci-d1-n">
-    
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-dolci-d1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Nutella piadina</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -523,7 +503,6 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
 </li>
 <li class="dish" id="d-s-dolci-d2" data-al="solfiti" data-p="4.5" data-q="sangiovese glass sangiovese calice sulphites">
   <article class="dish-in" aria-labelledby="d-s-dolci-d2-n">
-    
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-dolci-d2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Sangiovese</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -683,15 +662,6 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
     // tocco fuori dal foglio = chiudi
     dl.addEventListener('click', function (e) { if (e.target === dl) closeDlg(dl); });
     $$('[data-close]', dl).forEach(function (b) { b.addEventListener('click', function () { closeDlg(dl); }); });
-  });
-
-  /* ---------- piatti disegnati (modelli con i disegni: assets/piatti.js) ---------- */
-  $$('[data-art]').forEach(function (f) {
-    var P = window.Piatti, li = f.closest('.dish');
-    var n = f.getAttribute('data-n') || '', dd = f.getAttribute('data-d') || '', c = f.getAttribute('data-c') || '';
-    var ok = P && (P.guess(n) || P.guess(n + ' ' + dd) || P.guess(c));
-    if (!ok) { f.remove(); if (li) li.classList.remove('has-ph'); return; }
-    f.innerHTML = P.art({ n: n, d: dd }, { n: c });
   });
 
   /* ---------- indice: sezione attiva ---------- */
@@ -887,13 +857,10 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
   function openDish(li) {
     if (!dDlg) return;
     var art = $('.dish-in', li);
-    var ph = $('.dish-ph img', art), drawn = $('.dish-art', art);
     var name = $('.dish-open', art), price = $('.dish-p', art), desc = $('.dish-d', art);
     var tags = $$('.flag, .tag', art);
     var al = (li.getAttribute('data-al') || '').split(' ').filter(Boolean);
     var h = '';
-    if (ph) h += '<figure class="sd-ph"><img src="' + ph.getAttribute('src') + '" alt=""></figure>';
-    else if (drawn && drawn.innerHTML) h += '<figure class="sd-ph sd-art" aria-hidden="true">' + drawn.innerHTML + '</figure>';
     h += '<h2 id="dish-t" class="sd-n"' + (name.getAttribute('lang') ? ' lang="' + name.getAttribute('lang') + '"' : '') + '></h2>';
     if (price) h += '<p class="sd-p">' + price.innerHTML + '</p>';
     if (desc) h += '<p class="sd-d"' + (desc.getAttribute('lang') ? ' lang="' + desc.getAttribute('lang') + '"' : '') + '>' + desc.innerHTML + '</p>';

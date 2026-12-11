@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex, follow">
 <title>Zucchero Velo · Plantilla de menú digital (ejemplo) | DS Service</title>
-<meta name="description" content="Cafetería pastelería: rosa caramelo, pistacho y cacao, dulces dibujados en platitos de colores y el nombre en cursiva. Pruébala en el móvil, 30 días gratis.">
+<meta name="description" content="Cafetería pastelería: rosa confite, pistacho y cacao, fichas delicadas y el nombre en cursiva. Pruébala en el móvil, 30 días gratis.">
 <meta name="theme-color" content="#fff8f0">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="DS Service">
 <meta property="og:title" content="Zucchero Velo · Plantilla de menú digital (ejemplo) | DS Service">
-<meta property="og:description" content="Cafetería pastelería: rosa caramelo, pistacho y cacao, dulces dibujados en platitos de colores y el nombre en cursiva. Pruébala en el móvil, 30 días gratis.">
+<meta property="og:description" content="Cafetería pastelería: rosa confite, pistacho y cacao, fichas delicadas y el nombre en cursiva. Pruébala en el móvil, 30 días gratis.">
 <meta property="og:url" content="https://dsfabio.com/es/mdc-020">
 <meta property="og:image" content="https://dsfabio.com/og-image.png">
 <meta property="og:locale" content="es_ES">
@@ -90,7 +90,6 @@ abbr[title]{text-decoration:none}
 .tag{display:inline-flex;align-items:center;gap:4px}
 .tag svg{width:14px;height:14px}
 .is-so .dish-in{opacity:.5}
-.dish-ph img{width:100%;height:100%;object-fit:cover}
 .sheet{border:0;padding:0;margin:auto auto 0;width:100%;max-width:560px;max-height:min(88vh,860px);background:var(--bg);color:var(--ink);overflow:auto;overscroll-behavior:contain}
 .sheet::backdrop{background:rgba(10,8,6,.5)}
 @media (min-width:700px){.sheet{margin:auto}}
@@ -110,8 +109,6 @@ abbr[title]{text-decoration:none}
 .btn,.btn-ghost{min-height:48px;padding:0 var(--s-5);border-radius:var(--r-pill)}
 .btn{border:0;background:var(--ink);color:var(--bg)}
 .btn-ghost{border:1px solid var(--line);background:none}
-.sd-ph{margin:0 calc(-1 * var(--gutter)) var(--s-4)}
-.sd-ph img{width:100%;aspect-ratio:4/3;object-fit:cover}
 .sd-al{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:var(--s-2)}
 .sd-al li{display:flex;align-items:center;gap:var(--s-2)}
 .sd-al svg{width:22px;height:22px}
@@ -137,9 +134,6 @@ abbr[title]{text-decoration:none}
 .foot-soc a{display:grid;place-items:center;width:44px;height:44px}.foot-soc svg{width:20px;height:20px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 @media print{.bar,.picks-bar,.lang-hint,.dish-add,dialog,.skip,.langs{display:none!important}.dish{break-inside:avoid}}
-.dish-art{display:grid;place-items:center;background:none!important}
-.dish-art svg,.dish-art img{width:100%;height:100%;object-fit:contain}
-.sd-art{display:grid;place-items:center;padding:var(--s-4) 0}.sd-art svg{width:min(240px,60%);height:auto}
 @font-face {
 font-family: 'DM Sans';
 font-style: normal;
@@ -229,8 +223,6 @@ body{background:radial-gradient(circle at 20% 10%,#ffe3e8 0 120px,transparent 12
 .mast-rule{display:none}
 .mast-tag{max-width:36ch;margin-top:var(--s-4);font:400 clamp(1.05rem,3.4vw,1.3rem)/1.45 var(--f-text);color:inherit;text-wrap:balance}
 .mast-meta{margin-top:var(--s-3);font:600 .74rem/1.5 var(--f-ui);letter-spacing:.14em;text-transform:uppercase;opacity:.85}
-.mast-cover{margin-top:var(--s-5)}
-.mast-cover img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:var(--card-r)}
 @media (prefers-reduced-motion:no-preference){.mast-name .w{animation:r-in .8s var(--ease) both;animation-delay:calc(var(--i) * 90ms + 60ms)}}
 @keyframes r-in{from{opacity:0;transform:translateY(.25em)}}
 .bar{background:color-mix(in srgb,var(--bg) 92%,transparent);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
@@ -267,7 +259,7 @@ body{background:radial-gradient(circle at 20% 10%,#ffe3e8 0 120px,transparent 12
 .f-novita{background:var(--acc2);color:var(--on-acc2)}
 .f-esaurito{background:var(--bg-2);color:var(--ink-2)}
 .tag{padding-inline:2px}.tag-veg{color:#2f7a3a}.tag-hot{color:#c0392b}.tag-lb{color:var(--ink-2)}
-.is-so .dish-in{opacity:1}.is-so .dish-n,.is-so .dish-p,.is-so .dish-d{color:var(--ink-2)}.is-so .dish-p{text-decoration:line-through}.is-so .dish-art,.is-so .dish-ph{opacity:.5;filter:grayscale(1)}
+.is-so .dish-in{opacity:1}.is-so .dish-n,.is-so .dish-p,.is-so .dish-d{color:var(--ink-2)}.is-so .dish-p{text-decoration:line-through}
 .dish-open{text-decoration:none}
 .dish-add{color:var(--accent)}
 .dish-add::before{content:"";position:absolute;inset:7px;border-radius:50%;border:1.5px solid currentColor;transition:background .2s,transform .25s var(--ease)}
@@ -324,7 +316,6 @@ body{background:radial-gradient(circle at 20% 10%,#ffe3e8 0 120px,transparent 12
 .sd-tags{display:flex;flex-wrap:wrap;gap:6px 10px;margin-top:var(--s-3)}
 .sd-k{margin-top:var(--s-5);padding-top:var(--s-3);border-top:1px solid var(--line);font:700 .7rem/1 var(--f-ui);letter-spacing:.14em;text-transform:uppercase}
 .sd-al{margin-top:var(--s-3)}.sd-al li{font:500 .98rem/1.3 var(--f-text)}.sd-none{margin-top:var(--s-3);color:var(--ink-2)}
-.sd-ph img{border-radius:0}
 .pk-n{font:400 1.3rem/1.15 var(--f-display);font-size:1.05rem;text-transform:none}
 .pk-q button{border-color:var(--line-2);color:var(--ink)}
 .picks li{border-color:var(--line)}
@@ -348,17 +339,10 @@ body{background:radial-gradient(circle at 20% 10%,#ffe3e8 0 120px,transparent 12
 .dish-in{display:grid;grid-template-columns:1fr 44px;column-gap:var(--s-2);padding:var(--s-4)}
 .dish-head,.dish-d,.dish-meta{grid-column:1}
 .dish-add{grid-column:2;grid-row:1/span 3;align-self:start;margin:-6px -6px 0 0}
-.has-ph .dish-in{grid-template-columns:1fr 44px;padding-top:0}
-.has-ph .dish-add{grid-row:2/span 3}
-.dish-ph{grid-column:1/-1;margin:0 calc(-1 * var(--s-4)) var(--s-4);aspect-ratio:16/10;overflow:hidden;background:var(--bg-2)}
-.dish-art{aspect-ratio:auto;height:clamp(120px,34vw,160px);padding:var(--s-3) 0;background:radial-gradient(circle,#ffe3e8 0 56%,transparent 57%)!important}
-.dish-art svg,.dish-art img{width:auto;height:100%;max-width:70%}
 .dish-head{grid-template-columns:1fr auto;align-items:baseline}
 .dish-lead{display:none}
 .mast-name .w:last-child{font-style:italic;color:var(--accent)}
 .mast-name .w:only-child{font-style:normal;color:var(--ink)}
-.dish:nth-child(3n+2) .dish-art{background:radial-gradient(circle,#d6eedb 0 56%,transparent 57%)!important}
-.dish:nth-child(3n) .dish-art{background:radial-gradient(circle,#fff1c9 0 56%,transparent 57%)!important}
 .demo{background:var(--ink);color:var(--bg);text-align:center;font:500 .7rem/1.4 var(--f-ui);letter-spacing:.06em;padding:8px 12px}
 </style>
 
@@ -376,7 +360,6 @@ body{background:radial-gradient(circle at 20% 10%,#ffe3e8 0 120px,transparent 12
   <div class="mast-rule" aria-hidden="true"></div>
   <p class="mast-tag">Bollería recién horneada cada mañana, café tostado en pequeños lotes.</p>
   <p class="mast-meta">Torino<span aria-hidden="true"> · </span>Todos los días 7–20 h</p>
-  
 </header>
 <div class="bar" data-bar>
   <nav class="idx" aria-label="Secciones del menú"><ol><li><a href="#s-colazione">Desayuno</a></li><li><a href="#s-pasticceria">Pastelería</a></li><li><a href="#s-caffe">Cafetería</a></li><li><a href="#s-aperitivo">Aperitivo</a></li></ol></nav>
@@ -401,9 +384,8 @@ body{background:radial-gradient(circle at 20% 10%,#ffe3e8 0 120px,transparent 12
     <p class="sec-meta"><span>3 propuestas</span><span class="sec-hours"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg><time>07:00</time>–<time>11:00</time></span><span class="sec-now" hidden>Ahora en servicio</span></p>
   </header>
   <ul class="dishes" role="list">
-<li class="dish has-ph" id="d-s-colazione-c1" data-al="glutine uova latte" data-diet="veg" data-p="1.6" data-q="cornetto solo, de crema o de albaricoque cornetto vuoto, alla crema o all’albicocca gluten huevos leche">
+<li class="dish" id="d-s-colazione-c1" data-al="glutine uova latte" data-diet="veg" data-p="1.6" data-q="cornetto solo, de crema o de albaricoque cornetto vuoto, alla crema o all’albicocca gluten huevos leche">
   <article class="dish-in" aria-labelledby="d-s-colazione-c1-n">
-    <figure class="dish-ph dish-art" aria-hidden="true" data-art data-n="Cornetto" data-d="Vuoto, alla crema o all’albicocca" data-c="Colazione"></figure>
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-colazione-c1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Cornetto</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -414,9 +396,8 @@ body{background:radial-gradient(circle at 20% 10%,#ffe3e8 0 120px,transparent 12
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Cornetto"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
   </article>
 </li>
-<li class="dish has-ph" id="d-s-colazione-c2" data-al="glutine uova latte" data-diet="veg" data-p="2.2" data-q="bomba de crema frita y azucarada bomba alla crema fritta e zuccherata gluten huevos leche">
+<li class="dish" id="d-s-colazione-c2" data-al="glutine uova latte" data-diet="veg" data-p="2.2" data-q="bomba de crema frita y azucarada bomba alla crema fritta e zuccherata gluten huevos leche">
   <article class="dish-in" aria-labelledby="d-s-colazione-c2-n">
-    <figure class="dish-ph dish-art" aria-hidden="true" data-art data-n="Bomba alla crema" data-d="Fritta e zuccherata" data-c="Colazione"></figure>
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-colazione-c2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Bomba de crema</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -427,9 +408,8 @@ body{background:radial-gradient(circle at 20% 10%,#ffe3e8 0 120px,transparent 12
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Bomba de crema"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
   </article>
 </li>
-<li class="dish has-ph" id="d-s-colazione-c3" data-al="glutine latte" data-p="4" data-q="tostada jamon cocido y queso toast prosciutto cotto e formaggio gluten leche">
+<li class="dish" id="d-s-colazione-c3" data-al="glutine latte" data-p="4" data-q="tostada jamon cocido y queso toast prosciutto cotto e formaggio gluten leche">
   <article class="dish-in" aria-labelledby="d-s-colazione-c3-n">
-    <figure class="dish-ph dish-art" aria-hidden="true" data-art data-n="Toast" data-d="Prosciutto cotto e formaggio" data-c="Colazione"></figure>
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-colazione-c3-n"><button type="button" class="dish-open" aria-haspopup="dialog">Tostada</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -450,9 +430,8 @@ body{background:radial-gradient(circle at 20% 10%,#ffe3e8 0 120px,transparent 12
     <p class="sec-meta"><span>3 propuestas</span></p>
   </header>
   <ul class="dishes" role="list">
-<li class="dish has-ph" id="d-s-pasticceria-p1" data-al="glutine uova latte frutta" data-diet="veg" data-p="4.5" data-q="tarta de la abuela masa quebrada, crema, pinones torta della nonna frolla, crema, pinoli gluten huevos leche frutos de cascara">
+<li class="dish" id="d-s-pasticceria-p1" data-al="glutine uova latte frutta" data-diet="veg" data-p="4.5" data-q="tarta de la abuela masa quebrada, crema, pinones torta della nonna frolla, crema, pinoli gluten huevos leche frutos de cascara">
   <article class="dish-in" aria-labelledby="d-s-pasticceria-p1-n">
-    <figure class="dish-ph dish-art" aria-hidden="true" data-art data-n="Torta della nonna" data-d="Frolla, crema, pinoli" data-c="Pasticceria"></figure>
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-pasticceria-p1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Tarta de la abuela</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -463,9 +442,8 @@ body{background:radial-gradient(circle at 20% 10%,#ffe3e8 0 120px,transparent 12
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Tarta de la abuela"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
   </article>
 </li>
-<li class="dish has-ph" id="d-s-pasticceria-p2" data-al="glutine uova latte frutta" data-diet="veg" data-p="4" data-q="profiteroles de pistacho tres piezas bigne al pistacchio tre pezzi gluten huevos leche frutos de cascara">
+<li class="dish" id="d-s-pasticceria-p2" data-al="glutine uova latte frutta" data-diet="veg" data-p="4" data-q="profiteroles de pistacho tres piezas bigne al pistacchio tre pezzi gluten huevos leche frutos de cascara">
   <article class="dish-in" aria-labelledby="d-s-pasticceria-p2-n">
-    <figure class="dish-ph dish-art" aria-hidden="true" data-art data-n="Bignè al pistacchio" data-d="Tre pezzi" data-c="Pasticceria"></figure>
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-pasticceria-p2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Profiteroles de pistacho</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -476,9 +454,8 @@ body{background:radial-gradient(circle at 20% 10%,#ffe3e8 0 120px,transparent 12
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Profiteroles de pistacho"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
   </article>
 </li>
-<li class="dish has-ph" id="d-s-pasticceria-p3" data-al="glutine uova latte" data-diet="veg" data-p="4.5" data-q="tarta de frutas fruta de temporada, crema ligera crostata di frutta frutta di stagione, crema leggera gluten huevos leche">
+<li class="dish" id="d-s-pasticceria-p3" data-al="glutine uova latte" data-diet="veg" data-p="4.5" data-q="tarta de frutas fruta de temporada, crema ligera crostata di frutta frutta di stagione, crema leggera gluten huevos leche">
   <article class="dish-in" aria-labelledby="d-s-pasticceria-p3-n">
-    <figure class="dish-ph dish-art" aria-hidden="true" data-art data-n="Crostata di frutta" data-d="Frutta di stagione, crema leggera" data-c="Pasticceria"></figure>
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-pasticceria-p3-n"><button type="button" class="dish-open" aria-haspopup="dialog">Tarta de frutas</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -499,9 +476,8 @@ body{background:radial-gradient(circle at 20% 10%,#ffe3e8 0 120px,transparent 12
     <p class="sec-meta"><span>3 propuestas</span></p>
   </header>
   <ul class="dishes" role="list">
-<li class="dish has-ph" id="d-s-caffe-k1" data-al="" data-p="1.3" data-q="espresso mezcla de la casa u origen unico espresso miscela della casa o monorigine">
+<li class="dish" id="d-s-caffe-k1" data-al="" data-p="1.3" data-q="espresso mezcla de la casa u origen unico espresso miscela della casa o monorigine">
   <article class="dish-in" aria-labelledby="d-s-caffe-k1-n">
-    <figure class="dish-ph dish-art" aria-hidden="true" data-art data-n="Espresso" data-d="Miscela della casa o monorigine" data-c="Caffetteria"></figure>
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-caffe-k1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Espresso</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -512,9 +488,8 @@ body{background:radial-gradient(circle at 20% 10%,#ffe3e8 0 120px,transparent 12
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Espresso"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
   </article>
 </li>
-<li class="dish has-ph" id="d-s-caffe-k2" data-al="latte" data-p="1.8" data-q="capuchino tambien con bebida vegetal cappuccino anche con latte vegetale leche">
+<li class="dish" id="d-s-caffe-k2" data-al="latte" data-p="1.8" data-q="capuchino tambien con bebida vegetal cappuccino anche con latte vegetale leche">
   <article class="dish-in" aria-labelledby="d-s-caffe-k2-n">
-    <figure class="dish-ph dish-art" aria-hidden="true" data-art data-n="Cappuccino" data-d="Anche con latte vegetale" data-c="Caffetteria"></figure>
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-caffe-k2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Capuchino</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -525,9 +500,8 @@ body{background:radial-gradient(circle at 20% 10%,#ffe3e8 0 120px,transparent 12
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Capuchino"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
   </article>
 </li>
-<li class="dish has-ph" id="d-s-caffe-k3" data-al="latte" data-diet="veg" data-p="3.5" data-q="chocolate caliente espeso, nata aparte cioccolata calda densa, con panna a parte leche">
+<li class="dish" id="d-s-caffe-k3" data-al="latte" data-diet="veg" data-p="3.5" data-q="chocolate caliente espeso, nata aparte cioccolata calda densa, con panna a parte leche">
   <article class="dish-in" aria-labelledby="d-s-caffe-k3-n">
-    <figure class="dish-ph dish-art" aria-hidden="true" data-art data-n="Cioccolata calda" data-d="Densa, con panna a parte" data-c="Caffetteria"></figure>
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-caffe-k3-n"><button type="button" class="dish-open" aria-haspopup="dialog">Chocolate caliente</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -548,9 +522,8 @@ body{background:radial-gradient(circle at 20% 10%,#ffe3e8 0 120px,transparent 12
     <p class="sec-meta"><span>2 propuestas</span><span class="sec-hours"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg><time>18:00</time>–<time>20:00</time></span><span class="sec-now" hidden>Ahora en servicio</span></p>
   </header>
   <ul class="dishes" role="list">
-<li class="dish has-ph" id="d-s-aperitivo-a1" data-al="solfiti" data-p="6" data-q="spritz con aperitivos spritz con stuzzichini sulfitos">
+<li class="dish" id="d-s-aperitivo-a1" data-al="solfiti" data-p="6" data-q="spritz con aperitivos spritz con stuzzichini sulfitos">
   <article class="dish-in" aria-labelledby="d-s-aperitivo-a1-n">
-    <figure class="dish-ph dish-art" aria-hidden="true" data-art data-n="Spritz" data-d="Con stuzzichini" data-c="Aperitivo"></figure>
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-aperitivo-a1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Spritz</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -561,9 +534,8 @@ body{background:radial-gradient(circle at 20% 10%,#ffe3e8 0 120px,transparent 12
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Spritz"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>
   </article>
 </li>
-<li class="dish has-ph" id="d-s-aperitivo-a2" data-al="solfiti" data-p="5" data-q="copa de vino blanco o tinto toscano calice di vino bianco o rosso toscano sulfitos">
+<li class="dish" id="d-s-aperitivo-a2" data-al="solfiti" data-p="5" data-q="copa de vino blanco o tinto toscano calice di vino bianco o rosso toscano sulfitos">
   <article class="dish-in" aria-labelledby="d-s-aperitivo-a2-n">
-    <figure class="dish-ph dish-art" aria-hidden="true" data-art data-n="Calice di vino" data-d="Bianco o rosso toscano" data-c="Aperitivo"></figure>
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-aperitivo-a2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Copa de vino</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
@@ -634,7 +606,6 @@ body{background:radial-gradient(circle at 20% 10%,#ffe3e8 0 120px,transparent 12
 <button type="button" class="picks-bar" data-picks-open hidden aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6h11M9 12h11M9 18h11"/><path d="M4.5 6h.01M4.5 12h.01M4.5 18h.01" stroke-width="2.6"/></svg><span>Mi selección</span><span class="picks-bar-n" data-picks-n></span><span class="picks-bar-t" data-picks-sum></span></button>
 <aside class="lang-hint" data-lang-hint aria-label="Idioma" hidden></aside>
 <script>window.__DSM={"slug":"mdc-020","lang":"es","base":"it","t":{"hidden1":"1 plato oculto","hiddenN":"{n} platos ocultos","allergens":"Alérgenos","noAllergens":"Sin alérgenos declarados","add":"Añadir a mi selección","added":"En tu selección","remove":"Quitar","noResults":"Ningún plato coincide. Quita un filtro o pregunta al personal.","readIn":{"it":"Leggi il menu in italiano","fr":"Lire le menu en français","en":"Read the menu in English","es":"Leer el menú en español"},"close":"Cerrar"},"al":{"glutine":"Gluten","crostacei":"Crustáceos","uova":"Huevos","pesce":"Pescado","arachidi":"Cacahuetes","soia":"Soja","latte":"Leche","frutta":"Frutos de cáscara","sedano":"Apio","senape":"Mostaza","sesamo":"Sésamo","solfiti":"Sulfitos","lupini":"Altramuces","molluschi":"Moluscos"},"locale":"es","langUrls":{"it":"/mdc-020","fr":"/fr/mdc-020","en":"/en/mdc-020","es":"/es/mdc-020"}};</script>
-<script src="/assets/piatti.js"></script>
 <script>/* Nome del locale sempre dentro lo schermo, in tutti i modelli (vecchi e v2).
    Se la parola più lunga del titolo è più larga dello spazio, o il titolo occupa
    più di metà dello schermo, il carattere si riduce quanto basta (mai sotto 26 px).
@@ -724,15 +695,6 @@ body{background:radial-gradient(circle at 20% 10%,#ffe3e8 0 120px,transparent 12
     // tocco fuori dal foglio = chiudi
     dl.addEventListener('click', function (e) { if (e.target === dl) closeDlg(dl); });
     $$('[data-close]', dl).forEach(function (b) { b.addEventListener('click', function () { closeDlg(dl); }); });
-  });
-
-  /* ---------- piatti disegnati (modelli con i disegni: assets/piatti.js) ---------- */
-  $$('[data-art]').forEach(function (f) {
-    var P = window.Piatti, li = f.closest('.dish');
-    var n = f.getAttribute('data-n') || '', dd = f.getAttribute('data-d') || '', c = f.getAttribute('data-c') || '';
-    var ok = P && (P.guess(n) || P.guess(n + ' ' + dd) || P.guess(c));
-    if (!ok) { f.remove(); if (li) li.classList.remove('has-ph'); return; }
-    f.innerHTML = P.art({ n: n, d: dd }, { n: c });
   });
 
   /* ---------- indice: sezione attiva ---------- */
@@ -928,13 +890,10 @@ body{background:radial-gradient(circle at 20% 10%,#ffe3e8 0 120px,transparent 12
   function openDish(li) {
     if (!dDlg) return;
     var art = $('.dish-in', li);
-    var ph = $('.dish-ph img', art), drawn = $('.dish-art', art);
     var name = $('.dish-open', art), price = $('.dish-p', art), desc = $('.dish-d', art);
     var tags = $$('.flag, .tag', art);
     var al = (li.getAttribute('data-al') || '').split(' ').filter(Boolean);
     var h = '';
-    if (ph) h += '<figure class="sd-ph"><img src="' + ph.getAttribute('src') + '" alt=""></figure>';
-    else if (drawn && drawn.innerHTML) h += '<figure class="sd-ph sd-art" aria-hidden="true">' + drawn.innerHTML + '</figure>';
     h += '<h2 id="dish-t" class="sd-n"' + (name.getAttribute('lang') ? ' lang="' + name.getAttribute('lang') + '"' : '') + '></h2>';
     if (price) h += '<p class="sd-p">' + price.innerHTML + '</p>';
     if (desc) h += '<p class="sd-d"' + (desc.getAttribute('lang') ? ' lang="' + desc.getAttribute('lang') + '"' : '') + '>' + desc.innerHTML + '</p>';

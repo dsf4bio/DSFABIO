@@ -353,19 +353,37 @@ body{background:radial-gradient(rgba(17,17,17,.12) 1.5px,transparent 1.6px) 0 0/
 .dish-add{grid-column:2;grid-row:1/span 3;align-self:start;margin:-6px -6px 0 0}
 .dish-head{grid-template-columns:1fr auto;align-items:baseline}
 .dish-lead{display:none}
-.mast{background:linear-gradient(rgba(224,37,27,.16) 1px,transparent 1px) 0 0/22px 22px,linear-gradient(90deg,rgba(224,37,27,.16) 1px,transparent 1px) 0 0/22px 22px,#fffdf6;border-bottom:4px solid #111;padding-bottom:var(--s-6)}
-.mast-kicker{display:inline-flex;padding:4px 8px;border:2px solid #111;background:#fff;font-family:var(--f-ui)}
-.mast-name{margin-top:clamp(40px,10vw,72px);color:#111;letter-spacing:-.01em}
-.mast-name .w:last-child{color:#e0251b}
-.mast-rule{display:block;position:relative;height:16px;margin-top:var(--s-3);max-width:520px;border-inline:2px solid #111;background:linear-gradient(#111,#111) 0 50%/100% 2px no-repeat}
-.mast-rule::after{content:"100% manzo · 2 × 80 g";position:absolute;left:50%;top:-12px;transform:translateX(-50%);padding:0 8px;background:#fffdf6;font:700 .7rem/1.6 var(--f-ui);letter-spacing:.08em;text-transform:uppercase}
-.mast-tag{max-width:30ch;padding-left:var(--s-3);border-left:4px solid #e0251b;color:#111;font:600 1.05rem/1.45 var(--f-text)}
-.mast::after{content:"TESTATO";position:absolute;right:16px;top:74px;display:grid;place-items:center;width:84px;height:84px;border:3px solid #e0251b;border-radius:50%;color:#e0251b;font:400 .9rem/1 var(--f-display);transform:rotate(14deg)}
 .dish{border:3px solid #111}
 .dish-p{padding:6px 10px;border-radius:12px;background:#e0251b;transform:rotate(-3deg)}
 .bar{background:#fff;border-bottom:3px solid #111}
 .sec{background:none}
 .note p{background:#fff;border:3px solid #111;border-radius:16px}
+.mast{padding-bottom:var(--s-6);background:#d6201a;color:#fff;border-bottom:4px solid #111}
+.mast::before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;
+background:radial-gradient(circle,rgba(17,17,17,.3) 32%,transparent 36%) 0 0/14px 14px,radial-gradient(circle,rgba(17,17,17,.3) 32%,transparent 36%) 7px 7px/14px 14px;
+-webkit-mask:linear-gradient(200deg,#000 0,transparent 55%);mask:linear-gradient(200deg,#000 0,transparent 55%)}
+.mast::after,.mast .mast-rule{content:"";position:absolute;z-index:0;top:64px;right:clamp(-90px,-16vw,-20px);width:clamp(210px,56vw,380px);aspect-ratio:1;margin:0;max-width:none;
+clip-path:polygon(50% 0%,58% 14.9%,71.7% 5%,72.4% 21.9%,89.1% 18.8%,82.4% 34.4%,98.7% 38.9%,86% 50%,98.7% 61.1%,82.4% 65.6%,89.1% 81.2%,72.4% 78.1%,71.7% 95%,58% 85.1%,50% 100%,42% 85.1%,28.3% 95%,27.6% 78.1%,10.9% 81.2%,17.6% 65.6%,1.3% 61.1%,14% 50%,1.3% 38.9%,17.6% 34.4%,10.9% 18.8%,27.6% 21.9%,28.3% 5%,42% 14.9%)}
+.mast::after{background:repeating-conic-gradient(#ffd23f 0 9deg,#ffc414 9deg 18deg)}
+.mast .mast-rule{display:block;background:#111;transform:translate(10px,10px)}
+.mast>*:not(.mast-rule){z-index:1}
+.mast-kicker{padding:5px 9px;background:#111;color:#fff;font-family:var(--f-ui)}
+.mast .langs{padding:2px;border:2px solid #111;border-radius:var(--r-pill);background:#fff;color:#111}
+.mast .langs a{opacity:1}
+.mast .langs a[aria-current]{background:#111;color:#ffd23f}
+.mast-name{position:relative;margin-top:clamp(44px,12vw,80px);color:#fff;letter-spacing:0;
+text-shadow:2px 0 #111,-2px 0 #111,0 2px #111,0 -2px #111,2px 2px #111,-2px -2px #111,2px -2px #111,-2px 2px #111,6px 6px 0 #111}
+.mast-name .w{transform:rotate(-3deg)}
+.mast-name .w:nth-child(2n){color:#ffd23f;transform:rotate(2deg)}
+.mast-tag{position:relative;width:fit-content;max-width:min(30ch,100%);margin-left:max(0px,calc((100% - var(--wrap)) / 2 + var(--gutter)));margin-top:var(--s-5);padding:var(--s-3) var(--s-4);border:3px solid #111;border-radius:22px;background:#fff;color:#111;box-shadow:5px 5px 0 #111;font:600 1.05rem/1.45 var(--f-text)}
+.mast-tag::before{content:"";position:absolute;left:30px;top:-12px;width:18px;height:18px;background:#fff;border-left:3px solid #111;border-top:3px solid #111;transform:rotate(45deg) skew(8deg,8deg)}
+.mast-meta{margin-top:var(--s-4);color:#fff;opacity:1;font-weight:800}
+@media (prefers-reduced-motion:no-preference){
+.mast::after,.mast .mast-rule{animation:boom .7s cubic-bezier(.3,1.6,.5,1) both}
+.mast .mast-rule{animation-name:boom-o}
+}
+@keyframes boom{from{transform:scale(.2) rotate(-40deg);opacity:0}}
+@keyframes boom-o{from{transform:translate(10px,10px) scale(.2) rotate(-40deg);opacity:0}}
 .demo{background:var(--ink);color:var(--bg);text-align:center;font:500 .7rem/1.4 var(--f-ui);letter-spacing:.06em;padding:8px 12px}
 </style>
 

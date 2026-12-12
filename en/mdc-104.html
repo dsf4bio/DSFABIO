@@ -1071,7 +1071,19 @@ background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/200
   if (pBar && pDlg) pBar.addEventListener('click', function () { renderPicks(); openDlg(pDlg); });
   var pClear = $('[data-picks-clear]');
   if (pClear) pClear.addEventListener('click', function () { picks = {}; save(); });
-  renderPicks();
+  // la lista vale per tutte le pagine dello stesso menu (lingue, schede, pagina «indietro» del browser):
+  // si rilegge ogni volta che la pagina torna visibile, così una lista svuotata altrove non ricompare
+  function reloadPicks() {
+    var saved = store.get(PKEY) || {}, clean = {};
+    Object.keys(saved).forEach(function (id) { if (d.getElementById(id) && saved[id] > 0) clean[id] = saved[id]; });
+    picks = clean;
+    renderPicks();
+  }
+  addEventListener('pageshow', reloadPicks);
+  addEventListener('storage', function (e) { if (e.key === PKEY || e.key === null) reloadPicks(); });
+  d.addEventListener('visibilitychange', function () { if (d.visibilityState === 'visible') reloadPicks(); });
+  reloadPicks();
+  if (JSON.stringify(picks) !== JSON.stringify(store.get(PKEY) || {})) store.set(PKEY, picks);   // via i piatti che non ci sono più
 
   /* ---------- scheda del piatto ---------- */
   var dDlg = $('#dish'), dBody = dDlg && $('[data-dish-body]', dDlg);

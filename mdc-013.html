@@ -90,6 +90,11 @@ abbr[title]{text-decoration:none}
 .tag{display:inline-flex;align-items:center;gap:4px}
 .tag svg{width:14px;height:14px}
 .is-so .dish-in{opacity:.5}
+.dish-ic{display:block;flex:none}
+.fi{display:block;width:100%;height:100%;color:var(--ic-ink,currentColor);overflow:visible}
+.fi .f{fill:var(--ic-f,#f6d7a4)}.fi .k{fill:var(--ic-k,#c46a2c)}.fi .r{fill:var(--ic-r,#d9653b)}.fi .y{fill:var(--ic-y,#f2b33d)}
+.fi .w{fill:var(--ic-w,#fffaf0)}.fi .g{fill:var(--ic-g,#8aa43f);stroke:var(--ic-gs,currentColor)}.fi .d{stroke:currentColor}
+.sd-ic{width:96px;height:96px;margin:0 0 var(--s-3)}
 .sheet{border:0;padding:0;margin:auto auto 0;width:100%;max-width:560px;max-height:min(88vh,860px);background:var(--bg);color:var(--ink);overflow:auto;overscroll-behavior:contain}
 .sheet::backdrop{background:rgba(10,8,6,.5)}
 @media (min-width:700px){.sheet{margin:auto}}
@@ -353,7 +358,7 @@ body{font:400 1rem/1.55 var(--f-text)}
   <p class="mast-meta">Bologna<span aria-hidden="true"> · </span>Tutti i giorni 11–2</p>
 </header>
 <div class="bar" data-bar>
-  <nav class="idx" aria-label="Sezioni del menu"><ol><li><a href="#s-kebab">Kebab</a></li><li><a href="#s-veg">Falafel e veg</a></li><li><a href="#s-piatti">Al piatto</a></li></ol></nav>
+  <nav class="idx" aria-label="Sezioni del menu"><ol><li><a href="#s-kebab">Kebab</a></li><li><a href="#s-griglia">Dalla griglia</a></li><li><a href="#s-veg">Falafel e veg</a></li><li><a href="#s-contorni">Contorni e salse</a></li><li><a href="#s-dolci">Dolci</a></li><li><a href="#s-bere">Da bere</a></li></ol></nav>
   <div class="bar-tools">
     <button type="button" class="tool" data-search-toggle aria-expanded="false" aria-controls="q-box"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5.5 5.5"/></svg><span class="tool-l">Cerca</span></button>
     <button type="button" class="tool" data-filters-open aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M7 12h10M10 18h4"/></svg><span class="tool-l">Esigenze</span><span class="tool-badge" data-filter-count hidden></span></button>
@@ -366,13 +371,13 @@ body{font:400 1rem/1.55 var(--f-text)}
 </div>
 <p class="hidden-note" data-hidden-note hidden><span data-hidden-text></span> <button type="button" data-show-all>Mostra tutto</button></p>
 <main id="menu" tabindex="-1">
-
+<aside class="note" aria-label="Da sapere"><p>Carne <b>halal</b>. Pane pita anche <b>senza glutine</b> su richiesta.</p></aside>
 <section class="sec" id="s-kebab" aria-labelledby="s-kebab-t">
   <header class="sec-h">
     
     <h2 id="s-kebab-t">Kebab</h2>
     <p class="sec-sub">Nel pane pita o nella piadina dürüm</p>
-    <p class="sec-meta"><span>3 proposte</span></p>
+    <p class="sec-meta"><span>6 proposte</span></p>
   </header>
   <ul class="dishes" role="list">
 <li class="dish" id="d-s-kebab-k1" data-al="glutine latte sesamo" data-p="6.5" data-q="kebab classico vitello e tacchino, insalata, pomodoro, salsa yogurt kebab classico vitello e tacchino, insalata, pomodoro, salsa yogurt glutine latte sesamo">
@@ -399,16 +404,110 @@ body{font:400 1rem/1.55 var(--f-text)}
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Aggiungi alla mia scelta: Kebab piccante"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-kebab-k3" data-al="glutine" data-hot data-p="10" data-q="adana kebab spiedino di agnello speziato, bulgur adana kebab spiedino di agnello speziato, bulgur glutine">
+<li class="dish" id="d-s-kebab-k3" data-al="glutine latte" data-p="7" data-q="durum pollo pollo marinato al limone, cipolla rossa, sumac durum pollo pollo marinato al limone, cipolla rossa, sumac glutine latte">
   <article class="dish-in" aria-labelledby="d-s-kebab-k3-n">
     <div class="dish-head">
-      <h3 class="dish-n" id="d-s-kebab-k3-n"><button type="button" class="dish-open" aria-haspopup="dialog">Adana kebab</button></h3>
+      <h3 class="dish-n" id="d-s-kebab-k3-n"><button type="button" class="dish-open" aria-haspopup="dialog">Dürüm pollo</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
-      <p class="dish-p"><data value="10">10,00 €</data></p>
+      <p class="dish-p"><data value="7">7,00 €</data></p>
+    </div>
+    <p class="dish-d">Pollo marinato al limone, cipolla rossa, sumac</p>
+    <div class="dish-meta"><ul class="al" aria-label="Allergeni: Glutine, Latte"><li title="Glutine"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V8"/><path d="M12 8c-2.4-.4-3.6-2-3.6-4.4C10.8 4 12 5.6 12 8z"/><path d="M12 8c2.4-.4 3.6-2 3.6-4.4C13.2 4 12 5.6 12 8z"/><path d="M12 12.5c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 12.5c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2zM12 17c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 17c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2z"/></svg><span class="al-t">Glutine</span></li><li title="Latte"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 3h5M10 3v3L7.5 9.5V20a1 1 0 0 0 1 1h7a1 1 0 0 0 1-1V9.5L14 6V3"/><path d="M7.5 13h9"/></svg><span class="al-t">Latte</span></li></ul></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Aggiungi alla mia scelta: Dürüm pollo"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
+  </article>
+</li>
+<li class="dish" id="d-s-kebab-k4" data-al="latte sesamo" data-p="11" data-q="kebab al piatto carne, riso, insalata, patatine e salse kebab al piatto carne, riso, insalata, patatine e salse latte sesamo">
+  <article class="dish-in" aria-labelledby="d-s-kebab-k4-n">
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-kebab-k4-n"><button type="button" class="dish-open" aria-haspopup="dialog">Kebab al piatto</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="11">11,00 €</data></p>
+    </div>
+    <p class="dish-d">Carne, riso, insalata, patatine e salse</p>
+    <div class="dish-meta"><ul class="al" aria-label="Allergeni: Latte, Sesamo"><li title="Latte"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 3h5M10 3v3L7.5 9.5V20a1 1 0 0 0 1 1h7a1 1 0 0 0 1-1V9.5L14 6V3"/><path d="M7.5 13h9"/></svg><span class="al-t">Latte</span></li><li title="Sesamo"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5.5c1.8 1.2 1.8 4.8 0 6-1.8-1.2-1.8-4.8 0-6zM16 6c1.8 1.2 1.8 4.8 0 6-1.8-1.2-1.8-4.8 0-6zM12 12.5c1.8 1.2 1.8 4.8 0 6-1.8-1.2-1.8-4.8 0-6z"/></svg><span class="al-t">Sesamo</span></li></ul></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Aggiungi alla mia scelta: Kebab al piatto"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
+  </article>
+</li>
+<li class="dish" id="d-s-kebab-k5" data-al="latte" data-p="8" data-q="box kebab carne, patatine e salse in vaschetta box kebab carne, patatine e salse in vaschetta latte">
+  <article class="dish-in" aria-labelledby="d-s-kebab-k5-n">
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-kebab-k5-n"><button type="button" class="dish-open" aria-haspopup="dialog">Box kebab</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="8">8,00 €</data></p>
+    </div>
+    <p class="dish-d">Carne, patatine e salse in vaschetta</p>
+    <div class="dish-meta"><ul class="al" aria-label="Allergeni: Latte"><li title="Latte"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 3h5M10 3v3L7.5 9.5V20a1 1 0 0 0 1 1h7a1 1 0 0 0 1-1V9.5L14 6V3"/><path d="M7.5 13h9"/></svg><span class="al-t">Latte</span></li></ul></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Aggiungi alla mia scelta: Box kebab"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
+  </article>
+</li>
+<li class="dish" id="d-s-kebab-k6" data-al="glutine latte" data-p="13" data-q="iskender kebab su pane pide, salsa di pomodoro, burro e yogurt iskender kebab su pane pide, salsa di pomodoro, burro e yogurt glutine latte">
+  <article class="dish-in" aria-labelledby="d-s-kebab-k6-n">
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-kebab-k6-n"><button type="button" class="dish-open" aria-haspopup="dialog">Iskender</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="13">13,00 €</data></p>
+    </div>
+    <p class="dish-d">Kebab su pane pide, salsa di pomodoro, burro e yogurt</p>
+    <div class="dish-meta"><span class="flag f-novita">Novità</span><ul class="al" aria-label="Allergeni: Glutine, Latte"><li title="Glutine"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V8"/><path d="M12 8c-2.4-.4-3.6-2-3.6-4.4C10.8 4 12 5.6 12 8z"/><path d="M12 8c2.4-.4 3.6-2 3.6-4.4C13.2 4 12 5.6 12 8z"/><path d="M12 12.5c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 12.5c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2zM12 17c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 17c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2z"/></svg><span class="al-t">Glutine</span></li><li title="Latte"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 3h5M10 3v3L7.5 9.5V20a1 1 0 0 0 1 1h7a1 1 0 0 0 1-1V9.5L14 6V3"/><path d="M7.5 13h9"/></svg><span class="al-t">Latte</span></li></ul></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Aggiungi alla mia scelta: Iskender"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
+  </article>
+</li>
+  </ul>
+</section>
+<section class="sec" id="s-griglia" aria-labelledby="s-griglia-t">
+  <header class="sec-h">
+    
+    <h2 id="s-griglia-t">Dalla griglia</h2>
+    <p class="sec-sub">Spiedini sulla brace di carbone</p>
+    <p class="sec-meta"><span>4 proposte</span></p>
+  </header>
+  <ul class="dishes" role="list">
+<li class="dish" id="d-s-griglia-g1" data-al="glutine" data-hot data-p="12" data-q="adana kebab spiedino di agnello speziato, bulgur adana kebab spiedino di agnello speziato, bulgur glutine">
+  <article class="dish-in" aria-labelledby="d-s-griglia-g1-n">
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-griglia-g1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Adana kebab</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="12">12,00 €</data></p>
     </div>
     <p class="dish-d">Spiedino di agnello speziato, bulgur</p>
     <div class="dish-meta"><span class="tag tag-hot"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6.5c-1.6 0-2.6 1.2-3 3-1 4.6-3.6 8-8 9.5 6 1.6 12.6-1 14-7 .6-3-.8-5.5-3-5.5z"/><path d="M15 6.5c0-1.6.8-3 2.5-3.5"/></svg>Piccante</span><ul class="al" aria-label="Allergeni: Glutine"><li title="Glutine"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V8"/><path d="M12 8c-2.4-.4-3.6-2-3.6-4.4C10.8 4 12 5.6 12 8z"/><path d="M12 8c2.4-.4 3.6-2 3.6-4.4C13.2 4 12 5.6 12 8z"/><path d="M12 12.5c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 12.5c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2zM12 17c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 17c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2z"/></svg><span class="al-t">Glutine</span></li></ul></div>
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Aggiungi alla mia scelta: Adana kebab"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
+  </article>
+</li>
+<li class="dish" id="d-s-griglia-g2" data-al="latte" data-p="11" data-q="shish tavuk spiedino di pollo allo yogurt, riso pilaf shish tavuk spiedino di pollo allo yogurt, riso pilaf latte">
+  <article class="dish-in" aria-labelledby="d-s-griglia-g2-n">
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-griglia-g2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Shish tavuk</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="11">11,00 €</data></p>
+    </div>
+    <p class="dish-d">Spiedino di pollo allo yogurt, riso pilaf</p>
+    <div class="dish-meta"><ul class="al" aria-label="Allergeni: Latte"><li title="Latte"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 3h5M10 3v3L7.5 9.5V20a1 1 0 0 0 1 1h7a1 1 0 0 0 1-1V9.5L14 6V3"/><path d="M7.5 13h9"/></svg><span class="al-t">Latte</span></li></ul></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Aggiungi alla mia scelta: Shish tavuk"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
+  </article>
+</li>
+<li class="dish" id="d-s-griglia-g3" data-al="glutine uova" data-p="11" data-q="kofte polpette di manzo alla griglia, peperoni kofte polpette di manzo alla griglia, peperoni glutine uova">
+  <article class="dish-in" aria-labelledby="d-s-griglia-g3-n">
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-griglia-g3-n"><button type="button" class="dish-open" aria-haspopup="dialog">Köfte</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="11">11,00 €</data></p>
+    </div>
+    <p class="dish-d">Polpette di manzo alla griglia, peperoni</p>
+    <div class="dish-meta"><ul class="al" aria-label="Allergeni: Glutine, Uova"><li title="Glutine"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V8"/><path d="M12 8c-2.4-.4-3.6-2-3.6-4.4C10.8 4 12 5.6 12 8z"/><path d="M12 8c2.4-.4 3.6-2 3.6-4.4C13.2 4 12 5.6 12 8z"/><path d="M12 12.5c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 12.5c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2zM12 17c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 17c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2z"/></svg><span class="al-t">Glutine</span></li><li title="Uova"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c-3.6 0-6.2 5.4-6.2 9.6A6.2 6.2 0 0 0 12 19a6.2 6.2 0 0 0 6.2-6.4C18.2 8.4 15.6 3 12 3z" transform="translate(0 1)"/></svg><span class="al-t">Uova</span></li></ul></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Aggiungi alla mia scelta: Köfte"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
+  </article>
+</li>
+<li class="dish" id="d-s-griglia-g4" data-al="glutine latte uova" data-p="26" data-q="grigliata mista adana, shish, kofte, per due grigliata mista adana, shish, kofte, per due glutine latte uova">
+  <article class="dish-in" aria-labelledby="d-s-griglia-g4-n">
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-griglia-g4-n"><button type="button" class="dish-open" aria-haspopup="dialog">Grigliata mista</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="26">26,00 €</data></p>
+    </div>
+    <p class="dish-d">Adana, shish, köfte, per due</p>
+    <div class="dish-meta"><ul class="al" aria-label="Allergeni: Glutine, Latte, Uova"><li title="Glutine"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V8"/><path d="M12 8c-2.4-.4-3.6-2-3.6-4.4C10.8 4 12 5.6 12 8z"/><path d="M12 8c2.4-.4 3.6-2 3.6-4.4C13.2 4 12 5.6 12 8z"/><path d="M12 12.5c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 12.5c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2zM12 17c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 17c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2z"/></svg><span class="al-t">Glutine</span></li><li title="Latte"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 3h5M10 3v3L7.5 9.5V20a1 1 0 0 0 1 1h7a1 1 0 0 0 1-1V9.5L14 6V3"/><path d="M7.5 13h9"/></svg><span class="al-t">Latte</span></li><li title="Uova"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c-3.6 0-6.2 5.4-6.2 9.6A6.2 6.2 0 0 0 12 19a6.2 6.2 0 0 0 6.2-6.4C18.2 8.4 15.6 3 12 3z" transform="translate(0 1)"/></svg><span class="al-t">Uova</span></li></ul></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Aggiungi alla mia scelta: Grigliata mista"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
   </ul>
@@ -418,7 +517,7 @@ body{font:400 1rem/1.55 var(--f-text)}
     
     <h2 id="s-veg-t">Falafel e veg</h2>
     
-    <p class="sec-meta"><span>2 proposte</span></p>
+    <p class="sec-meta"><span>4 proposte</span></p>
   </header>
   <ul class="dishes" role="list">
 <li class="dish" id="d-s-veg-v1" data-al="glutine sesamo" data-diet="vegan" data-p="6" data-q="falafel ceci, erbe, salsa tahina falafel ceci, erbe, salsa tahina glutine sesamo">
@@ -433,62 +532,226 @@ body{font:400 1rem/1.55 var(--f-text)}
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Aggiungi alla mia scelta: Falafel"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-veg-v2" data-al="latte glutine" data-diet="veg" data-p="7.5" data-q="halloumi alla griglia verdure, menta, melograno halloumi alla griglia verdure, menta, melograno latte glutine">
+<li class="dish" id="d-s-veg-v2" data-al="glutine latte" data-diet="veg" data-p="7.5" data-q="durum halloumi halloumi alla piastra, verdure, menta durum halloumi halloumi alla piastra, verdure, menta glutine latte">
   <article class="dish-in" aria-labelledby="d-s-veg-v2-n">
     <div class="dish-head">
-      <h3 class="dish-n" id="d-s-veg-v2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Halloumi alla griglia</button></h3>
+      <h3 class="dish-n" id="d-s-veg-v2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Dürüm halloumi</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
       <p class="dish-p"><data value="7.5">7,50 €</data></p>
     </div>
-    <p class="dish-d">Verdure, menta, melograno</p>
-    <div class="dish-meta"><span class="flag f-novita">Novità</span><span class="tag tag-veg"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C5 10 10 5 20 4c-.5 9.5-5.5 15-15 15z"/><path d="M5 19c3-4 6-7 10-9.5"/></svg>Vegetariano</span><ul class="al" aria-label="Allergeni: Latte, Glutine"><li title="Latte"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 3h5M10 3v3L7.5 9.5V20a1 1 0 0 0 1 1h7a1 1 0 0 0 1-1V9.5L14 6V3"/><path d="M7.5 13h9"/></svg><span class="al-t">Latte</span></li><li title="Glutine"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V8"/><path d="M12 8c-2.4-.4-3.6-2-3.6-4.4C10.8 4 12 5.6 12 8z"/><path d="M12 8c2.4-.4 3.6-2 3.6-4.4C13.2 4 12 5.6 12 8z"/><path d="M12 12.5c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 12.5c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2zM12 17c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 17c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2z"/></svg><span class="al-t">Glutine</span></li></ul></div>
-    <button type="button" class="dish-add" aria-pressed="false" aria-label="Aggiungi alla mia scelta: Halloumi alla griglia"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
+    <p class="dish-d">Halloumi alla piastra, verdure, menta</p>
+    <div class="dish-meta"><span class="tag tag-veg"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C5 10 10 5 20 4c-.5 9.5-5.5 15-15 15z"/><path d="M5 19c3-4 6-7 10-9.5"/></svg>Vegetariano</span><ul class="al" aria-label="Allergeni: Glutine, Latte"><li title="Glutine"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V8"/><path d="M12 8c-2.4-.4-3.6-2-3.6-4.4C10.8 4 12 5.6 12 8z"/><path d="M12 8c2.4-.4 3.6-2 3.6-4.4C13.2 4 12 5.6 12 8z"/><path d="M12 12.5c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 12.5c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2zM12 17c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 17c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2z"/></svg><span class="al-t">Glutine</span></li><li title="Latte"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 3h5M10 3v3L7.5 9.5V20a1 1 0 0 0 1 1h7a1 1 0 0 0 1-1V9.5L14 6V3"/><path d="M7.5 13h9"/></svg><span class="al-t">Latte</span></li></ul></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Aggiungi alla mia scelta: Dürüm halloumi"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
+  </article>
+</li>
+<li class="dish" id="d-s-veg-v3" data-al="glutine sesamo" data-diet="vegan" data-p="12" data-q="piatto mezze hummus, baba ganoush, tabule, falafel, pane piatto mezze hummus, baba ganoush, tabule, falafel, pane glutine sesamo">
+  <article class="dish-in" aria-labelledby="d-s-veg-v3-n">
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-veg-v3-n"><button type="button" class="dish-open" aria-haspopup="dialog">Piatto mezze</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="12">12,00 €</data></p>
+    </div>
+    <p class="dish-d">Hummus, baba ganoush, tabulè, falafel, pane</p>
+    <div class="dish-meta"><span class="flag f-consigliato">Consigliato</span><span class="tag tag-veg"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C5 10 10 5 20 4c-.5 9.5-5.5 15-15 15z"/><path d="M5 19c3-4 6-7 10-9.5"/></svg>Vegano</span><ul class="al" aria-label="Allergeni: Glutine, Sesamo"><li title="Glutine"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V8"/><path d="M12 8c-2.4-.4-3.6-2-3.6-4.4C10.8 4 12 5.6 12 8z"/><path d="M12 8c2.4-.4 3.6-2 3.6-4.4C13.2 4 12 5.6 12 8z"/><path d="M12 12.5c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 12.5c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2zM12 17c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 17c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2z"/></svg><span class="al-t">Glutine</span></li><li title="Sesamo"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5.5c1.8 1.2 1.8 4.8 0 6-1.8-1.2-1.8-4.8 0-6zM16 6c1.8 1.2 1.8 4.8 0 6-1.8-1.2-1.8-4.8 0-6zM12 12.5c1.8 1.2 1.8 4.8 0 6-1.8-1.2-1.8-4.8 0-6z"/></svg><span class="al-t">Sesamo</span></li></ul></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Aggiungi alla mia scelta: Piatto mezze"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
+  </article>
+</li>
+<li class="dish" id="d-s-veg-v4" data-al="glutine" data-p="6" data-q="lahmacun pizza turca sottile, carne macinata, prezzemolo, limone lahmacun pizza turca sottile, carne macinata, prezzemolo, limone glutine">
+  <article class="dish-in" aria-labelledby="d-s-veg-v4-n">
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-veg-v4-n"><button type="button" class="dish-open" aria-haspopup="dialog">Lahmacun</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="6">6,00 €</data></p>
+    </div>
+    <p class="dish-d">Pizza turca sottile, carne macinata, prezzemolo, limone</p>
+    <div class="dish-meta"><ul class="al" aria-label="Allergeni: Glutine"><li title="Glutine"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V8"/><path d="M12 8c-2.4-.4-3.6-2-3.6-4.4C10.8 4 12 5.6 12 8z"/><path d="M12 8c2.4-.4 3.6-2 3.6-4.4C13.2 4 12 5.6 12 8z"/><path d="M12 12.5c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 12.5c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2zM12 17c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 17c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2z"/></svg><span class="al-t">Glutine</span></li></ul></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Aggiungi alla mia scelta: Lahmacun"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
   </ul>
 </section>
-<section class="sec" id="s-piatti" aria-labelledby="s-piatti-t">
+<section class="sec" id="s-contorni" aria-labelledby="s-contorni-t">
   <header class="sec-h">
     
-    <h2 id="s-piatti-t">Al piatto</h2>
-    <p class="sec-sub">Con riso, insalata e patatine</p>
+    <h2 id="s-contorni-t">Contorni e salse</h2>
+    
+    <p class="sec-meta"><span>5 proposte</span></p>
+  </header>
+  <ul class="dishes" role="list">
+<li class="dish" id="d-s-contorni-s1" data-al="" data-diet="vegan" data-p="3.5" data-q="patatine fritte patatine fritte">
+  <article class="dish-in" aria-labelledby="d-s-contorni-s1-n">
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-contorni-s1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Patatine fritte</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="3.5">3,50 €</data></p>
+    </div>
+    
+    <div class="dish-meta"><span class="tag tag-veg"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C5 10 10 5 20 4c-.5 9.5-5.5 15-15 15z"/><path d="M5 19c3-4 6-7 10-9.5"/></svg>Vegano</span></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Aggiungi alla mia scelta: Patatine fritte"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
+  </article>
+</li>
+<li class="dish" id="d-s-contorni-s2" data-al="latte" data-hot data-p="6.5" data-q="patatine kebab con carne, salsa yogurt e piccante patatine kebab con carne, salsa yogurt e piccante latte">
+  <article class="dish-in" aria-labelledby="d-s-contorni-s2-n">
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-contorni-s2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Patatine kebab</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="6.5">6,50 €</data></p>
+    </div>
+    <p class="dish-d">Con carne, salsa yogurt e piccante</p>
+    <div class="dish-meta"><span class="tag tag-hot"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6.5c-1.6 0-2.6 1.2-3 3-1 4.6-3.6 8-8 9.5 6 1.6 12.6-1 14-7 .6-3-.8-5.5-3-5.5z"/><path d="M15 6.5c0-1.6.8-3 2.5-3.5"/></svg>Piccante</span><ul class="al" aria-label="Allergeni: Latte"><li title="Latte"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 3h5M10 3v3L7.5 9.5V20a1 1 0 0 0 1 1h7a1 1 0 0 0 1-1V9.5L14 6V3"/><path d="M7.5 13h9"/></svg><span class="al-t">Latte</span></li></ul></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Aggiungi alla mia scelta: Patatine kebab"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
+  </article>
+</li>
+<li class="dish" id="d-s-contorni-s3" data-al="glutine latte" data-p="3.5" data-q="riso pilaf al burro con orzo tostato riso pilaf al burro con orzo tostato glutine latte">
+  <article class="dish-in" aria-labelledby="d-s-contorni-s3-n">
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-contorni-s3-n"><button type="button" class="dish-open" aria-haspopup="dialog">Riso pilaf</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="3.5">3,50 €</data></p>
+    </div>
+    <p class="dish-d">Al burro con orzo tostato</p>
+    <div class="dish-meta"><ul class="al" aria-label="Allergeni: Glutine, Latte"><li title="Glutine"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V8"/><path d="M12 8c-2.4-.4-3.6-2-3.6-4.4C10.8 4 12 5.6 12 8z"/><path d="M12 8c2.4-.4 3.6-2 3.6-4.4C13.2 4 12 5.6 12 8z"/><path d="M12 12.5c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 12.5c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2zM12 17c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 17c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2z"/></svg><span class="al-t">Glutine</span></li><li title="Latte"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 3h5M10 3v3L7.5 9.5V20a1 1 0 0 0 1 1h7a1 1 0 0 0 1-1V9.5L14 6V3"/><path d="M7.5 13h9"/></svg><span class="al-t">Latte</span></li></ul></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Aggiungi alla mia scelta: Riso pilaf"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
+  </article>
+</li>
+<li class="dish" id="d-s-contorni-s4" data-al="" data-diet="vegan" data-p="4.5" data-q="insalata coban pomodoro, cetriolo, cipolla, prezzemolo insalata coban pomodoro, cetriolo, cipolla, prezzemolo">
+  <article class="dish-in" aria-labelledby="d-s-contorni-s4-n">
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-contorni-s4-n"><button type="button" class="dish-open" aria-haspopup="dialog">Insalata çoban</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="4.5">4,50 €</data></p>
+    </div>
+    <p class="dish-d">Pomodoro, cetriolo, cipolla, prezzemolo</p>
+    <div class="dish-meta"><span class="tag tag-veg"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C5 10 10 5 20 4c-.5 9.5-5.5 15-15 15z"/><path d="M5 19c3-4 6-7 10-9.5"/></svg>Vegano</span></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Aggiungi alla mia scelta: Insalata çoban"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
+  </article>
+</li>
+<li class="dish" id="d-s-contorni-s5" data-al="latte sesamo" data-p="0.5" data-q="salse yogurt, aglio, piccante, tahina salse yogurt, aglio, piccante, tahina latte sesamo">
+  <article class="dish-in" aria-labelledby="d-s-contorni-s5-n">
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-contorni-s5-n"><button type="button" class="dish-open" aria-haspopup="dialog">Salse</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="0.5">0,50 €</data></p>
+    </div>
+    <p class="dish-d">Yogurt, aglio, piccante, tahina</p>
+    <div class="dish-meta"><ul class="al" aria-label="Allergeni: Latte, Sesamo"><li title="Latte"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 3h5M10 3v3L7.5 9.5V20a1 1 0 0 0 1 1h7a1 1 0 0 0 1-1V9.5L14 6V3"/><path d="M7.5 13h9"/></svg><span class="al-t">Latte</span></li><li title="Sesamo"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5.5c1.8 1.2 1.8 4.8 0 6-1.8-1.2-1.8-4.8 0-6zM16 6c1.8 1.2 1.8 4.8 0 6-1.8-1.2-1.8-4.8 0-6zM12 12.5c1.8 1.2 1.8 4.8 0 6-1.8-1.2-1.8-4.8 0-6z"/></svg><span class="al-t">Sesamo</span></li></ul></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Aggiungi alla mia scelta: Salse"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
+  </article>
+</li>
+  </ul>
+</section>
+<section class="sec" id="s-dolci" aria-labelledby="s-dolci-t">
+  <header class="sec-h">
+    
+    <h2 id="s-dolci-t">Dolci</h2>
+    
     <p class="sec-meta"><span>3 proposte</span></p>
   </header>
   <ul class="dishes" role="list">
-<li class="dish" id="d-s-piatti-p1" data-al="latte sesamo" data-p="11" data-q="piatto kebab doppia carne piatto kebab doppia carne latte sesamo">
-  <article class="dish-in" aria-labelledby="d-s-piatti-p1-n">
+<li class="dish" id="d-s-dolci-d1" data-al="glutine frutta latte" data-p="4" data-q="baklava pasta fillo, pistacchi, sciroppo baklava pasta fillo, pistacchi, sciroppo glutine frutta a guscio latte">
+  <article class="dish-in" aria-labelledby="d-s-dolci-d1-n">
     <div class="dish-head">
-      <h3 class="dish-n" id="d-s-piatti-p1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Piatto kebab</button></h3>
-      <span class="dish-lead" aria-hidden="true"></span>
-      <p class="dish-p"><data value="11">11,00 €</data></p>
-    </div>
-    <p class="dish-d">Doppia carne</p>
-    <div class="dish-meta"><ul class="al" aria-label="Allergeni: Latte, Sesamo"><li title="Latte"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 3h5M10 3v3L7.5 9.5V20a1 1 0 0 0 1 1h7a1 1 0 0 0 1-1V9.5L14 6V3"/><path d="M7.5 13h9"/></svg><span class="al-t">Latte</span></li><li title="Sesamo"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5.5c1.8 1.2 1.8 4.8 0 6-1.8-1.2-1.8-4.8 0-6zM16 6c1.8 1.2 1.8 4.8 0 6-1.8-1.2-1.8-4.8 0-6zM12 12.5c1.8 1.2 1.8 4.8 0 6-1.8-1.2-1.8-4.8 0-6z"/></svg><span class="al-t">Sesamo</span></li></ul></div>
-    <button type="button" class="dish-add" aria-pressed="false" aria-label="Aggiungi alla mia scelta: Piatto kebab"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
-  </article>
-</li>
-<li class="dish" id="d-s-piatti-p2" data-al="glutine latte" data-p="12" data-q="iskender kebab su pane, salsa di pomodoro, yogurt, burro iskender kebab su pane, salsa di pomodoro, yogurt, burro glutine latte">
-  <article class="dish-in" aria-labelledby="d-s-piatti-p2-n">
-    <div class="dish-head">
-      <h3 class="dish-n" id="d-s-piatti-p2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Iskender</button></h3>
-      <span class="dish-lead" aria-hidden="true"></span>
-      <p class="dish-p"><data value="12">12,00 €</data></p>
-    </div>
-    <p class="dish-d">Kebab su pane, salsa di pomodoro, yogurt, burro</p>
-    <div class="dish-meta"><ul class="al" aria-label="Allergeni: Glutine, Latte"><li title="Glutine"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V8"/><path d="M12 8c-2.4-.4-3.6-2-3.6-4.4C10.8 4 12 5.6 12 8z"/><path d="M12 8c2.4-.4 3.6-2 3.6-4.4C13.2 4 12 5.6 12 8z"/><path d="M12 12.5c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 12.5c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2zM12 17c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 17c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2z"/></svg><span class="al-t">Glutine</span></li><li title="Latte"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 3h5M10 3v3L7.5 9.5V20a1 1 0 0 0 1 1h7a1 1 0 0 0 1-1V9.5L14 6V3"/><path d="M7.5 13h9"/></svg><span class="al-t">Latte</span></li></ul></div>
-    <button type="button" class="dish-add" aria-pressed="false" aria-label="Aggiungi alla mia scelta: Iskender"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
-  </article>
-</li>
-<li class="dish" id="d-s-piatti-p3" data-al="glutine frutta latte" data-diet="veg" data-p="4" data-q="baklava tre pezzi, pistacchio baklava tre pezzi, pistacchio glutine frutta a guscio latte">
-  <article class="dish-in" aria-labelledby="d-s-piatti-p3-n">
-    <div class="dish-head">
-      <h3 class="dish-n" id="d-s-piatti-p3-n"><button type="button" class="dish-open" aria-haspopup="dialog">Baklava</button></h3>
+      <h3 class="dish-n" id="d-s-dolci-d1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Baklava</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
       <p class="dish-p"><data value="4">4,00 €</data></p>
     </div>
-    <p class="dish-d">Tre pezzi, pistacchio</p>
-    <div class="dish-meta"><span class="tag tag-veg"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C5 10 10 5 20 4c-.5 9.5-5.5 15-15 15z"/><path d="M5 19c3-4 6-7 10-9.5"/></svg>Vegetariano</span><ul class="al" aria-label="Allergeni: Glutine, Frutta a guscio, Latte"><li title="Glutine"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V8"/><path d="M12 8c-2.4-.4-3.6-2-3.6-4.4C10.8 4 12 5.6 12 8z"/><path d="M12 8c2.4-.4 3.6-2 3.6-4.4C13.2 4 12 5.6 12 8z"/><path d="M12 12.5c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 12.5c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2zM12 17c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 17c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2z"/></svg><span class="al-t">Glutine</span></li><li title="Frutta a guscio"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4c4.4 0 7.5 3.4 7.5 8s-3.1 8-7.5 8-7.5-3.4-7.5-8 3.1-8 7.5-8z"/><path d="M12 4v16"/><path d="M8 8.5c1.4.6 1.4 2 0 2.6s-1.4 2 0 2.6M16 10.5c-1.4.6-1.4 2 0 2.6s1.4 2 0 2.6"/></svg><span class="al-t">Frutta a guscio</span></li><li title="Latte"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 3h5M10 3v3L7.5 9.5V20a1 1 0 0 0 1 1h7a1 1 0 0 0 1-1V9.5L14 6V3"/><path d="M7.5 13h9"/></svg><span class="al-t">Latte</span></li></ul></div>
+    <p class="dish-d">Pasta fillo, pistacchi, sciroppo</p>
+    <div class="dish-meta"><ul class="al" aria-label="Allergeni: Glutine, Frutta a guscio, Latte"><li title="Glutine"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V8"/><path d="M12 8c-2.4-.4-3.6-2-3.6-4.4C10.8 4 12 5.6 12 8z"/><path d="M12 8c2.4-.4 3.6-2 3.6-4.4C13.2 4 12 5.6 12 8z"/><path d="M12 12.5c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 12.5c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2zM12 17c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 17c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2z"/></svg><span class="al-t">Glutine</span></li><li title="Frutta a guscio"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4c4.4 0 7.5 3.4 7.5 8s-3.1 8-7.5 8-7.5-3.4-7.5-8 3.1-8 7.5-8z"/><path d="M12 4v16"/><path d="M8 8.5c1.4.6 1.4 2 0 2.6s-1.4 2 0 2.6M16 10.5c-1.4.6-1.4 2 0 2.6s1.4 2 0 2.6"/></svg><span class="al-t">Frutta a guscio</span></li><li title="Latte"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 3h5M10 3v3L7.5 9.5V20a1 1 0 0 0 1 1h7a1 1 0 0 0 1-1V9.5L14 6V3"/><path d="M7.5 13h9"/></svg><span class="al-t">Latte</span></li></ul></div>
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Aggiungi alla mia scelta: Baklava"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
+  </article>
+</li>
+<li class="dish" id="d-s-dolci-d2" data-al="glutine latte frutta" data-p="6" data-q="kunefe kadaifi croccante e formaggio filante, caldo kunefe kadaifi croccante e formaggio filante, caldo glutine latte frutta a guscio">
+  <article class="dish-in" aria-labelledby="d-s-dolci-d2-n">
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-dolci-d2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Künefe</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="6">6,00 €</data></p>
+    </div>
+    <p class="dish-d">Kadaifi croccante e formaggio filante, caldo</p>
+    <div class="dish-meta"><ul class="al" aria-label="Allergeni: Glutine, Latte, Frutta a guscio"><li title="Glutine"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V8"/><path d="M12 8c-2.4-.4-3.6-2-3.6-4.4C10.8 4 12 5.6 12 8z"/><path d="M12 8c2.4-.4 3.6-2 3.6-4.4C13.2 4 12 5.6 12 8z"/><path d="M12 12.5c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 12.5c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2zM12 17c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 17c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2z"/></svg><span class="al-t">Glutine</span></li><li title="Latte"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 3h5M10 3v3L7.5 9.5V20a1 1 0 0 0 1 1h7a1 1 0 0 0 1-1V9.5L14 6V3"/><path d="M7.5 13h9"/></svg><span class="al-t">Latte</span></li><li title="Frutta a guscio"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4c4.4 0 7.5 3.4 7.5 8s-3.1 8-7.5 8-7.5-3.4-7.5-8 3.1-8 7.5-8z"/><path d="M12 4v16"/><path d="M8 8.5c1.4.6 1.4 2 0 2.6s-1.4 2 0 2.6M16 10.5c-1.4.6-1.4 2 0 2.6s1.4 2 0 2.6"/></svg><span class="al-t">Frutta a guscio</span></li></ul></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Aggiungi alla mia scelta: Künefe"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
+  </article>
+</li>
+<li class="dish" id="d-s-dolci-d3" data-al="frutta" data-p="3" data-q="lokum quattro pezzi, rosa e pistacchio lokum quattro pezzi, rosa e pistacchio frutta a guscio">
+  <article class="dish-in" aria-labelledby="d-s-dolci-d3-n">
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-dolci-d3-n"><button type="button" class="dish-open" aria-haspopup="dialog">Lokum</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="3">3,00 €</data></p>
+    </div>
+    <p class="dish-d">Quattro pezzi, rosa e pistacchio</p>
+    <div class="dish-meta"><ul class="al" aria-label="Allergeni: Frutta a guscio"><li title="Frutta a guscio"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4c4.4 0 7.5 3.4 7.5 8s-3.1 8-7.5 8-7.5-3.4-7.5-8 3.1-8 7.5-8z"/><path d="M12 4v16"/><path d="M8 8.5c1.4.6 1.4 2 0 2.6s-1.4 2 0 2.6M16 10.5c-1.4.6-1.4 2 0 2.6s1.4 2 0 2.6"/></svg><span class="al-t">Frutta a guscio</span></li></ul></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Aggiungi alla mia scelta: Lokum"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
+  </article>
+</li>
+  </ul>
+</section>
+<section class="sec" id="s-bere" aria-labelledby="s-bere-t">
+  <header class="sec-h">
+    
+    <h2 id="s-bere-t">Da bere</h2>
+    
+    <p class="sec-meta"><span>5 proposte</span></p>
+  </header>
+  <ul class="dishes" role="list">
+<li class="dish" id="d-s-bere-b1" data-al="latte" data-p="2.5" data-q="ayran yogurt salato da bere ayran yogurt salato da bere latte">
+  <article class="dish-in" aria-labelledby="d-s-bere-b1-n">
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-bere-b1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Ayran</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="2.5">2,50 €</data></p>
+    </div>
+    <p class="dish-d">Yogurt salato da bere</p>
+    <div class="dish-meta"><ul class="al" aria-label="Allergeni: Latte"><li title="Latte"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 3h5M10 3v3L7.5 9.5V20a1 1 0 0 0 1 1h7a1 1 0 0 0 1-1V9.5L14 6V3"/><path d="M7.5 13h9"/></svg><span class="al-t">Latte</span></li></ul></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Aggiungi alla mia scelta: Ayran"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
+  </article>
+</li>
+<li class="dish" id="d-s-bere-b2" data-al="" data-p="2" data-q="te turco nel bicchierino a tulipano te turco nel bicchierino a tulipano">
+  <article class="dish-in" aria-labelledby="d-s-bere-b2-n">
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-bere-b2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Tè turco</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="2">2,00 €</data></p>
+    </div>
+    <p class="dish-d">Nel bicchierino a tulipano</p>
+    
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Aggiungi alla mia scelta: Tè turco"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
+  </article>
+</li>
+<li class="dish" id="d-s-bere-b3" data-al="" data-p="2.5" data-q="bibite in lattina bibite in lattina">
+  <article class="dish-in" aria-labelledby="d-s-bere-b3-n">
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-bere-b3-n"><button type="button" class="dish-open" aria-haspopup="dialog">Bibite</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="2.5">2,50 €</data></p>
+    </div>
+    <p class="dish-d">In lattina</p>
+    
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Aggiungi alla mia scelta: Bibite"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
+  </article>
+</li>
+<li class="dish" id="d-s-bere-b4" data-al="glutine" data-p="4" data-q="birra efes, 0,33 l birra efes, 0,33 l glutine">
+  <article class="dish-in" aria-labelledby="d-s-bere-b4-n">
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-bere-b4-n"><button type="button" class="dish-open" aria-haspopup="dialog">Birra</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="4">4,00 €</data></p>
+    </div>
+    <p class="dish-d">Efes, 0,33 l</p>
+    <div class="dish-meta"><ul class="al" aria-label="Allergeni: Glutine"><li title="Glutine"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21V8"/><path d="M12 8c-2.4-.4-3.6-2-3.6-4.4C10.8 4 12 5.6 12 8z"/><path d="M12 8c2.4-.4 3.6-2 3.6-4.4C13.2 4 12 5.6 12 8z"/><path d="M12 12.5c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 12.5c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2zM12 17c-2.6-.2-4-1.8-4.2-4.2 2.6.2 4 1.8 4.2 4.2zM12 17c2.6-.2 4-1.8 4.2-4.2-2.6.2-4 1.8-4.2 4.2z"/></svg><span class="al-t">Glutine</span></li></ul></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Aggiungi alla mia scelta: Birra"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
+  </article>
+</li>
+<li class="dish" id="d-s-bere-b5" data-al="" data-p="1.5" data-q="acqua 0,5 l acqua 0,5 l">
+  <article class="dish-in" aria-labelledby="d-s-bere-b5-n">
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-bere-b5-n"><button type="button" class="dish-open" aria-haspopup="dialog">Acqua</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="1.5">1,50 €</data></p>
+    </div>
+    <p class="dish-d">0,5 l</p>
+    
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Aggiungi alla mia scelta: Acqua"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
   </ul>
@@ -500,7 +763,7 @@ body{font:400 1rem/1.55 var(--f-text)}
     <p class="foot-name">Bosforo Kebab</p>
     <dl class="foot-info"><div><dt>Dove siamo</dt><dd>Via Indipendenza 70, Bologna</dd></div><div><dt>Tel.</dt><dd><a href="tel:+390000000000">+39 000 000 0000</a></dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></dt><dd>Tutti i giorni 11–2</dd></div></dl>
     <nav class="foot-act" aria-label="Contatti"><a class="act" href="tel:+390000000000"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6.6 3.5 9 4l1.2 4-2 1.6a12 12 0 0 0 6.2 6.2l1.6-2 4 1.2.5 2.4c-.2 1.8-1.7 3.1-3.5 3A16 16 0 0 1 3.6 7c-.1-1.8 1.2-3.3 3-3.5z"/></svg><span>Chiama</span></a><a class="act" href="https://maps.google.com/?q=Via%20Indipendenza%2070%2C%20Bologna" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6.5-6.1-6.5-11.2a6.5 6.5 0 0 1 13 0C18.5 14.9 12 21 12 21z"/><circle cx="12" cy="9.8" r="2.3"/></svg><span>Dove siamo</span></a><a class="act" href="https://example.com" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.2 4.2 0 0 0 6 0l3-3a4.2 4.2 0 0 0-6-6l-1 1"/><path d="M14 10a4.2 4.2 0 0 0-6 0l-3 3a4.2 4.2 0 0 0 6 6l1-1"/></svg><span>Sito web</span></a></nav>
-    <nav class="foot-soc" aria-label="Seguici"><a href="https://instagram.com/example" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></svg></a></nav>
+    <nav class="foot-soc" aria-label="Seguici"><a href="https://instagram.com/example" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></svg></a><a href="https://facebook.com/example" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M9.1 23.7v-8H6.6V12h2.5v-1.6c0-4.1 1.9-6 5.9-6l1.6.1v3.3h-1.3c-1.6 0-2.1.6-2.1 2.1V12h3.3l-.6 3.7h-2.7v8a12 12 0 1 0-4.1 0z"/></svg></a><a href="https://wa.me/390000000000" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12.04 2a9.9 9.9 0 0 0-8.5 15l-1.3 4.8 4.9-1.3A9.9 9.9 0 1 0 12.04 2zm5.8 14.1c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1a17 17 0 0 1-1.7-.6 13.4 13.4 0 0 1-5.1-4.5c-.4-.5-1.3-1.7-1.3-3.3s.8-2.3 1.1-2.6c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.6 2.1 1.1 1 2.1 1.3 2.4 1.4.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.3.1.2.1.8-.1 1.4z"/></svg></a></nav>
     <p class="foot-al" role="note">Allergeni (Reg. UE 1169/2011): gli allergeni sono indicati per ogni piatto. Se hai allergie o intolleranze alimentari chiedi sempre al personale prima di ordinare: i piatti possono contenere tracce di altri allergeni per contaminazione durante la preparazione.</p>
     <p class="foot-by">Menu digitale by <a href="https://dsmenu.it/?utm_source=dsmenu&amp;utm_medium=menu&amp;utm_campaign=mdc-013" target="_blank" rel="noopener">DS Service</a> · <a href="https://dsmenu.it/?utm_source=dsmenu&amp;utm_medium=menu&amp;utm_campaign=mdc-013" target="_blank" rel="noopener">Lo vuoi per il tuo locale?</a> · <a href="https://dsfabio.com/privacy#menu" target="_blank" rel="noopener">Privacy</a></p>
   </div>
@@ -839,6 +1102,8 @@ body{font:400 1rem/1.55 var(--f-text)}
     var tags = $$('.flag, .tag', art);
     var al = (li.getAttribute('data-al') || '').split(' ').filter(Boolean);
     var h = '';
+    var ic = $('.dish-ic', art);
+    if (ic) h += '<p class="sd-ic" aria-hidden="true">' + ic.innerHTML + '</p>';
     h += '<h2 id="dish-t" class="sd-n"' + (name.getAttribute('lang') ? ' lang="' + name.getAttribute('lang') + '"' : '') + '></h2>';
     if (price) h += '<p class="sd-p">' + price.innerHTML + '</p>';
     if (desc) h += '<p class="sd-d"' + (desc.getAttribute('lang') ? ' lang="' + desc.getAttribute('lang') + '"' : '') + '>' + desc.innerHTML + '</p>';

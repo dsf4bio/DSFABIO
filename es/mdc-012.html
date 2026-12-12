@@ -90,6 +90,11 @@ abbr[title]{text-decoration:none}
 .tag{display:inline-flex;align-items:center;gap:4px}
 .tag svg{width:14px;height:14px}
 .is-so .dish-in{opacity:.5}
+.dish-ic{display:block;flex:none}
+.fi{display:block;width:100%;height:100%;color:var(--ic-ink,currentColor);overflow:visible}
+.fi .f{fill:var(--ic-f,#f6d7a4)}.fi .k{fill:var(--ic-k,#c46a2c)}.fi .r{fill:var(--ic-r,#d9653b)}.fi .y{fill:var(--ic-y,#f2b33d)}
+.fi .w{fill:var(--ic-w,#fffaf0)}.fi .g{fill:var(--ic-g,#8aa43f);stroke:var(--ic-gs,currentColor)}.fi .d{stroke:currentColor}
+.sd-ic{width:96px;height:96px;margin:0 0 var(--s-3)}
 .sheet{border:0;padding:0;margin:auto auto 0;width:100%;max-width:560px;max-height:min(88vh,860px);background:var(--bg);color:var(--ink);overflow:auto;overscroll-behavior:contain}
 .sheet::backdrop{background:rgba(10,8,6,.5)}
 @media (min-width:700px){.sheet{margin:auto}}
@@ -373,16 +378,16 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
 
 <header class="mast">
   <div class="mast-top">
-    <p class="mast-kicker">Piadinería romañola</p>
+    <p class="mast-kicker">Piadinería de Romaña</p>
     <nav class="langs" aria-label="Idioma"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.4 2.4 3.4 5.2 3.4 8.5s-1 6.1-3.4 8.5c-2.4-2.4-3.4-5.2-3.4-8.5s1-6.1 3.4-8.5z"/></svg><ul><li><a href="/mdc-012" hreflang="it" lang="it" data-lang="it"><abbr title="Italiano">IT</abbr></a></li><li><a href="/fr/mdc-012" hreflang="fr" lang="fr" data-lang="fr"><abbr title="Français">FR</abbr></a></li><li><a href="/en/mdc-012" hreflang="en" lang="en" data-lang="en"><abbr title="English">EN</abbr></a></li><li><a href="/es/mdc-012" hreflang="es" lang="es" data-lang="es" aria-current="true"><abbr title="Español">ES</abbr></a></li></ul></nav>
   </div>
   <h1 class="mast-name" aria-label="Al Testo"><span aria-hidden="true"><span class="w" style="--i:0">Al</span> <span class="w" style="--i:1">Testo</span></span></h1>
   <div class="mast-rule" aria-hidden="true"></div>
-  <p class="mast-tag">Piadina estirada a mano y cocida en el testo de barro.</p>
+  <p class="mast-tag">Piadina estirada a mano y cocida en el testo, como la hacía la abuela.</p>
   <p class="mast-meta">Rimini<span aria-hidden="true"> · </span>Todos los días 11–23 h</p>
 </header>
 <div class="bar" data-bar>
-  <nav class="idx" aria-label="Secciones del menú"><ol><li><a href="#s-piadine"><span class="n" aria-hidden="true">01</span>Piadinas</a></li><li><a href="#s-crescioni"><span class="n" aria-hidden="true">02</span>Crescioni</a></li><li><a href="#s-dolci"><span class="n" aria-hidden="true">03</span>Dulces</a></li></ol></nav>
+  <nav class="idx" aria-label="Secciones del menú"><ol><li><a href="#s-classiche"><span class="n" aria-hidden="true">01</span>Piadinas clásicas</a></li><li><a href="#s-crescioni"><span class="n" aria-hidden="true">02</span>Crescioni</a></li><li><a href="#s-rotoli"><span class="n" aria-hidden="true">03</span>Rollos y wraps</a></li><li><a href="#s-fritti"><span class="n" aria-hidden="true">04</span>Fritos y guarniciones</a></li><li><a href="#s-dolci"><span class="n" aria-hidden="true">05</span>Postres</a></li><li><a href="#s-bere"><span class="n" aria-hidden="true">06</span>Bebidas</a></li></ol></nav>
   <div class="bar-tools">
     <button type="button" class="tool" data-search-toggle aria-expanded="false" aria-controls="q-box"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5.5 5.5"/></svg><span class="tool-l">Buscar</span></button>
     <button type="button" class="tool" data-filters-open aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M7 12h10M10 18h4"/></svg><span class="tool-l">Necesidades</span><span class="tool-badge" data-filter-count hidden></span></button>
@@ -395,49 +400,85 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
 </div>
 <p class="hidden-note" data-hidden-note hidden><span data-hidden-text></span> <button type="button" data-show-all>Mostrar todo</button></p>
 <main id="menu" tabindex="-1">
-
-<section class="sec" id="s-piadine" aria-labelledby="s-piadine-t">
+<aside class="note" aria-label="A tener en cuenta"><p>Piadina también <b>sin manteca</b> o <b>integral</b>, pregunta.</p></aside>
+<section class="sec" id="s-classiche" aria-labelledby="s-classiche-t">
   <header class="sec-h">
     <p class="sec-no" aria-hidden="true">01</p>
-    <h2 id="s-piadine-t">Piadinas</h2>
-    <p class="sec-sub">Rellenas y dobladas por la mitad</p>
-    <p class="sec-meta"><span>3 propuestas</span></p>
+    <h2 id="s-classiche-t">Piadinas clásicas</h2>
+    <p class="sec-sub">Nuestra masa con manteca u aceite, a elegir</p>
+    <p class="sec-meta"><span>6 propuestas</span></p>
   </header>
   <ul class="dishes" role="list">
-<li class="dish" id="d-s-piadine-p1" data-al="glutine latte" data-p="7.5" data-q="jamon, squacquerone y rucula el gran clasico de la romana crudo, squacquerone e rucola il grande classico romagnolo gluten leche">
-  <article class="dish-in" aria-labelledby="d-s-piadine-p1-n">
+<li class="dish" id="d-s-classiche-p1" data-al="glutine latte" data-p="7.5" data-q="jamon, squacquerone y rucula jamon de parma 24 meses crudo, squacquerone e rucola prosciutto di parma 24 mesi gluten leche">
+  <article class="dish-in" aria-labelledby="d-s-classiche-p1-n">
     <div class="dish-head">
-      <h3 class="dish-n" id="d-s-piadine-p1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Jamón, squacquerone y rúcula</button></h3>
+      <h3 class="dish-n" id="d-s-classiche-p1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Jamón, squacquerone y rúcula</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
       <p class="dish-p"><data value="7.5">7,50 €</data></p>
     </div>
-    <p class="dish-d">El gran clásico de la Romaña</p>
+    <p class="dish-d">Jamón de Parma 24 meses</p>
     <div class="dish-meta"><span class="flag f-consigliato">Recomendado</span><ul class="al" aria-label="Alérgenos: Gluten, Leche"><li title="Gluten"><span class="al-t">Gluten</span></li><li title="Leche"><span class="al-t">Leche</span></li></ul></div>
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Jamón, squacquerone y rúcula"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-piadine-p2" data-al="glutine" data-p="8" data-q="salchicha y cebolla salchicha a la plancha, cebolla pochada salsiccia e cipolla salsiccia alla piastra, cipolla stufata gluten">
-  <article class="dish-in" aria-labelledby="d-s-piadine-p2-n">
+<li class="dish" id="d-s-classiche-p2" data-al="glutine" data-p="8" data-q="salchicha y cebolla salchicha mora romanola a la plancha, cebolla pochada salsiccia e cipolla salsiccia mora romagnola alla piastra, cipolla stufata gluten">
+  <article class="dish-in" aria-labelledby="d-s-classiche-p2-n">
     <div class="dish-head">
-      <h3 class="dish-n" id="d-s-piadine-p2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Salchicha y cebolla</button></h3>
+      <h3 class="dish-n" id="d-s-classiche-p2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Salchicha y cebolla</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
       <p class="dish-p"><data value="8">8,00 €</data></p>
     </div>
-    <p class="dish-d">Salchicha a la plancha, cebolla pochada</p>
+    <p class="dish-d">Salchicha mora romañola a la plancha, cebolla pochada</p>
     <div class="dish-meta"><ul class="al" aria-label="Alérgenos: Gluten"><li title="Gluten"><span class="al-t">Gluten</span></li></ul></div>
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Salchicha y cebolla"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-piadine-p3" data-al="glutine latte" data-diet="veg" data-p="7" data-q="verduras a la parrilla calabacin, berenjena, pimientos, stracchino verdure grigliate zucchine, melanzane, peperoni, stracchino gluten leche">
-  <article class="dish-in" aria-labelledby="d-s-piadine-p3-n">
+<li class="dish" id="d-s-classiche-p3" data-al="glutine" data-p="8.5" data-q="porchetta y patatas porchetta al hinojo, patatas al horno porchetta e patate porchetta al finocchietto, patate al forno gluten">
+  <article class="dish-in" aria-labelledby="d-s-classiche-p3-n">
     <div class="dish-head">
-      <h3 class="dish-n" id="d-s-piadine-p3-n"><button type="button" class="dish-open" aria-haspopup="dialog">Verduras a la parrilla</button></h3>
+      <h3 class="dish-n" id="d-s-classiche-p3-n"><button type="button" class="dish-open" aria-haspopup="dialog">Porchetta y patatas</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
-      <p class="dish-p"><data value="7">7,00 €</data></p>
+      <p class="dish-p"><data value="8.5">8,50 €</data></p>
     </div>
-    <p class="dish-d">Calabacín, berenjena, pimientos, stracchino</p>
-    <div class="dish-meta"><span class="tag tag-veg"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C5 10 10 5 20 4c-.5 9.5-5.5 15-15 15z"/><path d="M5 19c3-4 6-7 10-9.5"/></svg>Vegetariano</span><ul class="al" aria-label="Alérgenos: Gluten, Leche"><li title="Gluten"><span class="al-t">Gluten</span></li><li title="Leche"><span class="al-t">Leche</span></li></ul></div>
-    <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Verduras a la parrilla"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
+    <p class="dish-d">Porchetta al hinojo, patatas al horno</p>
+    <div class="dish-meta"><ul class="al" aria-label="Alérgenos: Gluten"><li title="Gluten"><span class="al-t">Gluten</span></li></ul></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Porchetta y patatas"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
+  </article>
+</li>
+<li class="dish" id="d-s-classiche-p4" data-al="glutine latte frutta" data-p="8.5" data-q="mortadela y stracciatella con pistacho picado mortadella e stracciatella con granella di pistacchio gluten leche frutos de cascara">
+  <article class="dish-in" aria-labelledby="d-s-classiche-p4-n">
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-classiche-p4-n"><button type="button" class="dish-open" aria-haspopup="dialog">Mortadela y stracciatella</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="8.5">8,50 €</data></p>
+    </div>
+    <p class="dish-d">Con pistacho picado</p>
+    <div class="dish-meta"><span class="flag f-novita">Novedad</span><ul class="al" aria-label="Alérgenos: Gluten, Leche, Frutos de cáscara"><li title="Gluten"><span class="al-t">Gluten</span></li><li title="Leche"><span class="al-t">Leche</span></li><li title="Frutos de cáscara"><span class="al-t">Frutos de cáscara</span></li></ul></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Mortadela y stracciatella"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
+  </article>
+</li>
+<li class="dish" id="d-s-classiche-p5" data-al="glutine latte" data-p="6.5" data-q="jamon cocido y fontina el clasico de los ninos cotto e fontina il classico dei bambini gluten leche">
+  <article class="dish-in" aria-labelledby="d-s-classiche-p5-n">
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-classiche-p5-n"><button type="button" class="dish-open" aria-haspopup="dialog">Jamón cocido y fontina</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="6.5">6,50 €</data></p>
+    </div>
+    <p class="dish-d">El clásico de los niños</p>
+    <div class="dish-meta"><ul class="al" aria-label="Alérgenos: Gluten, Leche"><li title="Gluten"><span class="al-t">Gluten</span></li><li title="Leche"><span class="al-t">Leche</span></li></ul></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Jamón cocido y fontina"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
+  </article>
+</li>
+<li class="dish" id="d-s-classiche-p6" data-al="glutine pesce" data-p="7.5" data-q="atun, tomate y cebolla atun en aceite, cebolla de tropea tonno, pomodoro e cipolla tonno sott’olio, cipolla di tropea gluten pescado">
+  <article class="dish-in" aria-labelledby="d-s-classiche-p6-n">
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-classiche-p6-n"><button type="button" class="dish-open" aria-haspopup="dialog">Atún, tomate y cebolla</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="7.5">7,50 €</data></p>
+    </div>
+    <p class="dish-d">Atún en aceite, cebolla de Tropea</p>
+    <div class="dish-meta"><ul class="al" aria-label="Alérgenos: Gluten, Pescado"><li title="Gluten"><span class="al-t">Gluten</span></li><li title="Pescado"><span class="al-t">Pescado</span></li></ul></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Atún, tomate y cebolla"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
   </ul>
@@ -446,78 +487,276 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
   <header class="sec-h">
     <p class="sec-no" aria-hidden="true">02</p>
     <h2 id="s-crescioni-t">Crescioni</h2>
-    <p class="sec-sub">Cerrados y cocidos en el testo</p>
-    <p class="sec-meta"><span>3 propuestas</span></p>
+    <p class="sec-sub">La piadina cerrada en media luna y cocida en el testo</p>
+    <p class="sec-meta"><span>4 propuestas</span></p>
   </header>
   <ul class="dishes" role="list">
-<li class="dish" id="d-s-crescioni-c1" data-al="glutine latte" data-diet="veg" data-p="7" data-q="hierbas del campo acelgas, espinacas, pecorino erbe di campo bietole, spinaci, pecorino gluten leche">
+<li class="dish" id="d-s-crescioni-c1" data-al="glutine latte" data-diet="veg" data-p="7" data-q="crescione de hierbas acelgas, espinacas, cebolleta y pecorino crescione erbe bietole, spinaci, cipollotto e pecorino gluten leche">
   <article class="dish-in" aria-labelledby="d-s-crescioni-c1-n">
     <div class="dish-head">
-      <h3 class="dish-n" id="d-s-crescioni-c1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Hierbas del campo</button></h3>
+      <h3 class="dish-n" id="d-s-crescioni-c1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Crescione de hierbas</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
       <p class="dish-p"><data value="7">7,00 €</data></p>
     </div>
-    <p class="dish-d">Acelgas, espinacas, pecorino</p>
-    <div class="dish-meta"><span class="flag f-stagione">De temporada</span><span class="tag tag-veg"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C5 10 10 5 20 4c-.5 9.5-5.5 15-15 15z"/><path d="M5 19c3-4 6-7 10-9.5"/></svg>Vegetariano</span><ul class="al" aria-label="Alérgenos: Gluten, Leche"><li title="Gluten"><span class="al-t">Gluten</span></li><li title="Leche"><span class="al-t">Leche</span></li></ul></div>
-    <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Hierbas del campo"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
+    <p class="dish-d">Acelgas, espinacas, cebolleta y pecorino</p>
+    <div class="dish-meta"><span class="tag tag-veg"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C5 10 10 5 20 4c-.5 9.5-5.5 15-15 15z"/><path d="M5 19c3-4 6-7 10-9.5"/></svg>Vegetariano</span><ul class="al" aria-label="Alérgenos: Gluten, Leche"><li title="Gluten"><span class="al-t">Gluten</span></li><li title="Leche"><span class="al-t">Leche</span></li></ul></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Crescione de hierbas"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-crescioni-c2" data-al="glutine latte" data-diet="veg" data-p="6.5" data-q="tomate y mozzarella oregano pomodoro e mozzarella origano gluten leche">
+<li class="dish" id="d-s-crescioni-c2" data-al="glutine latte" data-diet="veg" data-p="7" data-q="tomate y mozzarella con oregano y aceite en crudo pomodoro e mozzarella con origano e olio a crudo gluten leche">
   <article class="dish-in" aria-labelledby="d-s-crescioni-c2-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-crescioni-c2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Tomate y mozzarella</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
-      <p class="dish-p"><data value="6.5">6,50 €</data></p>
+      <p class="dish-p"><data value="7">7,00 €</data></p>
     </div>
-    <p class="dish-d">Orégano</p>
+    <p class="dish-d">Con orégano y aceite en crudo</p>
     <div class="dish-meta"><span class="tag tag-veg"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C5 10 10 5 20 4c-.5 9.5-5.5 15-15 15z"/><path d="M5 19c3-4 6-7 10-9.5"/></svg>Vegetariano</span><ul class="al" aria-label="Alérgenos: Gluten, Leche"><li title="Gluten"><span class="al-t">Gluten</span></li><li title="Leche"><span class="al-t">Leche</span></li></ul></div>
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Tomate y mozzarella"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-crescioni-c3" data-al="glutine" data-p="7.5" data-q="patata y salchicha romero patate e salsiccia rosmarino gluten">
+<li class="dish" id="d-s-crescioni-c3" data-al="glutine" data-p="8" data-q="patata y salchicha patata machacada y salchicha desmenuzada patate e salsiccia patate schiacciate e salsiccia sbriciolata gluten">
   <article class="dish-in" aria-labelledby="d-s-crescioni-c3-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-crescioni-c3-n"><button type="button" class="dish-open" aria-haspopup="dialog">Patata y salchicha</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
-      <p class="dish-p"><data value="7.5">7,50 €</data></p>
+      <p class="dish-p"><data value="8">8,00 €</data></p>
     </div>
-    <p class="dish-d">Romero</p>
+    <p class="dish-d">Patata machacada y salchicha desmenuzada</p>
     <div class="dish-meta"><ul class="al" aria-label="Alérgenos: Gluten"><li title="Gluten"><span class="al-t">Gluten</span></li></ul></div>
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Patata y salchicha"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
+  </article>
+</li>
+<li class="dish" id="d-s-crescioni-c4" data-al="glutine latte" data-diet="veg" data-p="8" data-q="calabaza y taleggio calabaza al horno, taleggio, salvia zucca e taleggio zucca al forno, taleggio, salvia gluten leche">
+  <article class="dish-in" aria-labelledby="d-s-crescioni-c4-n">
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-crescioni-c4-n"><button type="button" class="dish-open" aria-haspopup="dialog">Calabaza y taleggio</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="8">8,00 €</data></p>
+    </div>
+    <p class="dish-d">Calabaza al horno, taleggio, salvia</p>
+    <div class="dish-meta"><span class="flag f-stagione">De temporada</span><span class="tag tag-veg"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C5 10 10 5 20 4c-.5 9.5-5.5 15-15 15z"/><path d="M5 19c3-4 6-7 10-9.5"/></svg>Vegetariano</span><ul class="al" aria-label="Alérgenos: Gluten, Leche"><li title="Gluten"><span class="al-t">Gluten</span></li><li title="Leche"><span class="al-t">Leche</span></li></ul></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Calabaza y taleggio"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
+  </article>
+</li>
+  </ul>
+</section>
+<section class="sec" id="s-rotoli" aria-labelledby="s-rotoli-t">
+  <header class="sec-h">
+    <p class="sec-no" aria-hidden="true">03</p>
+    <h2 id="s-rotoli-t">Rollos y wraps</h2>
+    <p class="sec-sub">Enrollados y cortados por la mitad, para llevar</p>
+    <p class="sec-meta"><span>3 propuestas</span></p>
+  </header>
+  <ul class="dishes" role="list">
+<li class="dish" id="d-s-rotoli-r1" data-al="glutine latte" data-p="8" data-q="rollo de pollo pollo a la plancha, lechuga, salsa de yogur rotolo di pollo pollo alla piastra, insalata, salsa yogurt gluten leche">
+  <article class="dish-in" aria-labelledby="d-s-rotoli-r1-n">
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-rotoli-r1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Rollo de pollo</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="8">8,00 €</data></p>
+    </div>
+    <p class="dish-d">Pollo a la plancha, lechuga, salsa de yogur</p>
+    <div class="dish-meta"><ul class="al" aria-label="Alérgenos: Gluten, Leche"><li title="Gluten"><span class="al-t">Gluten</span></li><li title="Leche"><span class="al-t">Leche</span></li></ul></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Rollo de pollo"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
+  </article>
+</li>
+<li class="dish" id="d-s-rotoli-r2" data-al="glutine sesamo" data-diet="vegan" data-p="7.5" data-q="wrap vegano hummus, verduras a la parrilla, rucula wrap vegano hummus, verdure grigliate, rucola gluten sesamo">
+  <article class="dish-in" aria-labelledby="d-s-rotoli-r2-n">
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-rotoli-r2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Wrap vegano</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="7.5">7,50 €</data></p>
+    </div>
+    <p class="dish-d">Hummus, verduras a la parrilla, rúcula</p>
+    <div class="dish-meta"><span class="tag tag-veg"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C5 10 10 5 20 4c-.5 9.5-5.5 15-15 15z"/><path d="M5 19c3-4 6-7 10-9.5"/></svg>Vegano</span><ul class="al" aria-label="Alérgenos: Gluten, Sésamo"><li title="Gluten"><span class="al-t">Gluten</span></li><li title="Sésamo"><span class="al-t">Sésamo</span></li></ul></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Wrap vegano"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
+  </article>
+</li>
+<li class="dish" id="d-s-rotoli-r3" data-al="glutine latte" data-p="8.5" data-q="rollo romanolo salami, squacquerone, higos caramelizados rotolo romagnolo salame, squacquerone, fichi caramellati gluten leche">
+  <article class="dish-in" aria-labelledby="d-s-rotoli-r3-n">
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-rotoli-r3-n"><button type="button" class="dish-open" aria-haspopup="dialog">Rollo romañolo</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="8.5">8,50 €</data></p>
+    </div>
+    <p class="dish-d">Salami, squacquerone, higos caramelizados</p>
+    <div class="dish-meta"><ul class="al" aria-label="Alérgenos: Gluten, Leche"><li title="Gluten"><span class="al-t">Gluten</span></li><li title="Leche"><span class="al-t">Leche</span></li></ul></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Rollo romañolo"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
+  </article>
+</li>
+  </ul>
+</section>
+<section class="sec" id="s-fritti" aria-labelledby="s-fritti-t">
+  <header class="sec-h">
+    <p class="sec-no" aria-hidden="true">04</p>
+    <h2 id="s-fritti-t">Fritos y guarniciones</h2>
+    
+    <p class="sec-meta"><span>4 propuestas</span></p>
+  </header>
+  <ul class="dishes" role="list">
+<li class="dish" id="d-s-fritti-f1" data-al="" data-diet="vegan" data-p="3.5" data-q="patatas fritas con sal de hierbas patatine fritte con sale alle erbe">
+  <article class="dish-in" aria-labelledby="d-s-fritti-f1-n">
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-fritti-f1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Patatas fritas</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="3.5">3,50 €</data></p>
+    </div>
+    <p class="dish-d">Con sal de hierbas</p>
+    <div class="dish-meta"><span class="tag tag-veg"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C5 10 10 5 20 4c-.5 9.5-5.5 15-15 15z"/><path d="M5 19c3-4 6-7 10-9.5"/></svg>Vegano</span></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Patatas fritas"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
+  </article>
+</li>
+<li class="dish" id="d-s-fritti-f2" data-al="glutine uova latte" data-p="5" data-q="aceitunas a la ascolana seis piezas olive all’ascolana sei pezzi gluten huevos leche">
+  <article class="dish-in" aria-labelledby="d-s-fritti-f2-n">
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-fritti-f2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Aceitunas a la ascolana</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="5">5,00 €</data></p>
+    </div>
+    <p class="dish-d">Seis piezas</p>
+    <div class="dish-meta"><ul class="al" aria-label="Alérgenos: Gluten, Huevos, Leche"><li title="Gluten"><span class="al-t">Gluten</span></li><li title="Huevos"><span class="al-t">Huevos</span></li><li title="Leche"><span class="al-t">Leche</span></li></ul></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Aceitunas a la ascolana"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
+  </article>
+</li>
+<li class="dish" id="d-s-fritti-f3" data-al="" data-diet="vegan" data-p="5.5" data-q="ensalada de temporada mezclum, hinojo, naranjas insalata di stagione misticanza, finocchi, arance">
+  <article class="dish-in" aria-labelledby="d-s-fritti-f3-n">
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-fritti-f3-n"><button type="button" class="dish-open" aria-haspopup="dialog">Ensalada de temporada</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="5.5">5,50 €</data></p>
+    </div>
+    <p class="dish-d">Mezclum, hinojo, naranjas</p>
+    <div class="dish-meta"><span class="tag tag-veg"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C5 10 10 5 20 4c-.5 9.5-5.5 15-15 15z"/><path d="M5 19c3-4 6-7 10-9.5"/></svg>Vegano</span></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Ensalada de temporada"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
+  </article>
+</li>
+<li class="dish" id="d-s-fritti-f4" data-al="glutine latte" data-p="6" data-q="cassoni fritos mini crescioni fritos, tres rellenos cassoni fritti mini crescioni fritti, tre gusti gluten leche">
+  <article class="dish-in" aria-labelledby="d-s-fritti-f4-n">
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-fritti-f4-n"><button type="button" class="dish-open" aria-haspopup="dialog">Cassoni fritos</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="6">6,00 €</data></p>
+    </div>
+    <p class="dish-d">Mini crescioni fritos, tres rellenos</p>
+    <div class="dish-meta"><ul class="al" aria-label="Alérgenos: Gluten, Leche"><li title="Gluten"><span class="al-t">Gluten</span></li><li title="Leche"><span class="al-t">Leche</span></li></ul></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Cassoni fritos"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
   </ul>
 </section>
 <section class="sec" id="s-dolci" aria-labelledby="s-dolci-t">
   <header class="sec-h">
-    <p class="sec-no" aria-hidden="true">03</p>
-    <h2 id="s-dolci-t">Dulces</h2>
+    <p class="sec-no" aria-hidden="true">05</p>
+    <h2 id="s-dolci-t">Postres</h2>
     
-    <p class="sec-meta"><span>2 propuestas</span></p>
+    <p class="sec-meta"><span>3 propuestas</span></p>
   </header>
   <ul class="dishes" role="list">
-<li class="dish" id="d-s-dolci-d1" data-al="glutine latte frutta soia" data-diet="veg" data-p="5" data-q="piadina de nutella piadina alla nutella gluten leche frutos de cascara soja">
+<li class="dish" id="d-s-dolci-d1" data-al="glutine latte frutta" data-p="5" data-q="piadina de nutella con avellana picada piadina alla nutella con granella di nocciole gluten leche frutos de cascara">
   <article class="dish-in" aria-labelledby="d-s-dolci-d1-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-dolci-d1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Piadina de Nutella</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
       <p class="dish-p"><data value="5">5,00 €</data></p>
     </div>
-    
-    <div class="dish-meta"><span class="tag tag-veg"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19C5 10 10 5 20 4c-.5 9.5-5.5 15-15 15z"/><path d="M5 19c3-4 6-7 10-9.5"/></svg>Vegetariano</span><ul class="al" aria-label="Alérgenos: Gluten, Leche, Frutos de cáscara, Soja"><li title="Gluten"><span class="al-t">Gluten</span></li><li title="Leche"><span class="al-t">Leche</span></li><li title="Frutos de cáscara"><span class="al-t">Frutos de cáscara</span></li><li title="Soja"><span class="al-t">Soja</span></li></ul></div>
+    <p class="dish-d">Con avellana picada</p>
+    <div class="dish-meta"><ul class="al" aria-label="Alérgenos: Gluten, Leche, Frutos de cáscara"><li title="Gluten"><span class="al-t">Gluten</span></li><li title="Leche"><span class="al-t">Leche</span></li><li title="Frutos de cáscara"><span class="al-t">Frutos de cáscara</span></li></ul></div>
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Piadina de Nutella"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-dolci-d2" data-al="solfiti" data-p="4.5" data-q="sangiovese copa sangiovese calice sulfitos">
+<li class="dish" id="d-s-dolci-d2" data-al="glutine uova latte" data-p="5" data-q="zuppa inglese crema, chocolate, alquermes zuppa inglese crema, cioccolato, alchermes gluten huevos leche">
   <article class="dish-in" aria-labelledby="d-s-dolci-d2-n">
     <div class="dish-head">
-      <h3 class="dish-n" id="d-s-dolci-d2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Sangiovese</button></h3>
+      <h3 class="dish-n" id="d-s-dolci-d2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Zuppa inglese</button></h3>
       <span class="dish-lead" aria-hidden="true"></span>
-      <p class="dish-p"><data value="4.5">4,50 €</data></p>
+      <p class="dish-p"><data value="5">5,00 €</data></p>
+    </div>
+    <p class="dish-d">Crema, chocolate, alquermes</p>
+    <div class="dish-meta"><ul class="al" aria-label="Alérgenos: Gluten, Huevos, Leche"><li title="Gluten"><span class="al-t">Gluten</span></li><li title="Huevos"><span class="al-t">Huevos</span></li><li title="Leche"><span class="al-t">Leche</span></li></ul></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Zuppa inglese"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
+  </article>
+</li>
+<li class="dish" id="d-s-dolci-d3" data-al="latte" data-p="4" data-q="helado artesanal dos sabores a elegir gelato artigianale due gusti a scelta leche">
+  <article class="dish-in" aria-labelledby="d-s-dolci-d3-n">
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-dolci-d3-n"><button type="button" class="dish-open" aria-haspopup="dialog">Helado artesanal</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="4">4,00 €</data></p>
+    </div>
+    <p class="dish-d">Dos sabores a elegir</p>
+    <div class="dish-meta"><ul class="al" aria-label="Alérgenos: Leche"><li title="Leche"><span class="al-t">Leche</span></li></ul></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Helado artesanal"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
+  </article>
+</li>
+  </ul>
+</section>
+<section class="sec" id="s-bere" aria-labelledby="s-bere-t">
+  <header class="sec-h">
+    <p class="sec-no" aria-hidden="true">06</p>
+    <h2 id="s-bere-t">Bebidas</h2>
+    
+    <p class="sec-meta"><span>5 propuestas</span></p>
+  </header>
+  <ul class="dishes" role="list">
+<li class="dish" id="d-s-bere-b1" data-al="solfiti" data-p="5" data-q="sangiovese de romana copa sangiovese di romagna calice sulfitos">
+  <article class="dish-in" aria-labelledby="d-s-bere-b1-n">
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-bere-b1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Sangiovese de Romaña</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="5">5,00 €</data></p>
     </div>
     <p class="dish-d">Copa</p>
     <div class="dish-meta"><ul class="al" aria-label="Alérgenos: Sulfitos"><li title="Sulfitos"><span class="al-t">Sulfitos</span></li></ul></div>
-    <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Sangiovese"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Sangiovese de Romaña"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
+  </article>
+</li>
+<li class="dish" id="d-s-bere-b2" data-al="solfiti" data-p="5" data-q="albana seco copa albana secca calice sulfitos">
+  <article class="dish-in" aria-labelledby="d-s-bere-b2-n">
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-bere-b2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Albana seco</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="5">5,00 €</data></p>
+    </div>
+    <p class="dish-d">Copa</p>
+    <div class="dish-meta"><ul class="al" aria-label="Alérgenos: Sulfitos"><li title="Sulfitos"><span class="al-t">Sulfitos</span></li></ul></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Albana seco"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
+  </article>
+</li>
+<li class="dish" id="d-s-bere-b3" data-al="glutine" data-p="5" data-q="cerveza de barril rubia, 0,4 l birra alla spina bionda, 0,4 l gluten">
+  <article class="dish-in" aria-labelledby="d-s-bere-b3-n">
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-bere-b3-n"><button type="button" class="dish-open" aria-haspopup="dialog">Cerveza de barril</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="5">5,00 €</data></p>
+    </div>
+    <p class="dish-d">Rubia, 0,4 l</p>
+    <div class="dish-meta"><ul class="al" aria-label="Alérgenos: Gluten"><li title="Gluten"><span class="al-t">Gluten</span></li></ul></div>
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Cerveza de barril"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
+  </article>
+</li>
+<li class="dish" id="d-s-bere-b4" data-al="" data-p="3" data-q="refrescos lata bibite in lattina">
+  <article class="dish-in" aria-labelledby="d-s-bere-b4-n">
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-bere-b4-n"><button type="button" class="dish-open" aria-haspopup="dialog">Refrescos</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="3">3,00 €</data></p>
+    </div>
+    <p class="dish-d">Lata</p>
+    
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Refrescos"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
+  </article>
+</li>
+<li class="dish" id="d-s-bere-b5" data-al="" data-p="1.5" data-q="agua sin o con gas, 0,5 l acqua naturale o frizzante, 0,5 l">
+  <article class="dish-in" aria-labelledby="d-s-bere-b5-n">
+    <div class="dish-head">
+      <h3 class="dish-n" id="d-s-bere-b5-n"><button type="button" class="dish-open" aria-haspopup="dialog">Agua</button></h3>
+      <span class="dish-lead" aria-hidden="true"></span>
+      <p class="dish-p"><data value="1.5">1,50 €</data></p>
+    </div>
+    <p class="dish-d">Sin o con gas, 0,5 l</p>
+    
+    <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Agua"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
   </ul>
@@ -527,9 +766,9 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
 <footer class="foot">
   <div class="foot-in">
     <p class="foot-name">Al Testo</p>
-    <dl class="foot-info"><div><dt>Dónde estamos</dt><dd>Via Garibaldi 3, Rimini</dd></div><div><dt>Tel.</dt><dd><a href="tel:+390000000000">+39 000 000 0000</a></dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></dt><dd>Todos los días 11–23 h</dd></div></dl>
-    <nav class="foot-act" aria-label="Contacto"><a class="act" href="tel:+390000000000"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6.6 3.5 9 4l1.2 4-2 1.6a12 12 0 0 0 6.2 6.2l1.6-2 4 1.2.5 2.4c-.2 1.8-1.7 3.1-3.5 3A16 16 0 0 1 3.6 7c-.1-1.8 1.2-3.3 3-3.5z"/></svg><span>Llamar</span></a><a class="act" href="https://maps.google.com/?q=Via%20Garibaldi%203%2C%20Rimini" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6.5-6.1-6.5-11.2a6.5 6.5 0 0 1 13 0C18.5 14.9 12 21 12 21z"/><circle cx="12" cy="9.8" r="2.3"/></svg><span>Dónde estamos</span></a><a class="act" href="https://example.com" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.2 4.2 0 0 0 6 0l3-3a4.2 4.2 0 0 0-6-6l-1 1"/><path d="M14 10a4.2 4.2 0 0 0-6 0l-3 3a4.2 4.2 0 0 0 6 6l1-1"/></svg><span>Sitio web</span></a></nav>
-    <nav class="foot-soc" aria-label="Síguenos"><a href="https://instagram.com/example" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></svg></a></nav>
+    <dl class="foot-info"><div><dt>Dónde estamos</dt><dd>Viale Vespucci 12, Rimini</dd></div><div><dt>Tel.</dt><dd><a href="tel:+390000000000">+39 000 000 0000</a></dd></div><div><dt><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></dt><dd>Todos los días 11–23 h</dd></div></dl>
+    <nav class="foot-act" aria-label="Contacto"><a class="act" href="tel:+390000000000"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6.6 3.5 9 4l1.2 4-2 1.6a12 12 0 0 0 6.2 6.2l1.6-2 4 1.2.5 2.4c-.2 1.8-1.7 3.1-3.5 3A16 16 0 0 1 3.6 7c-.1-1.8 1.2-3.3 3-3.5z"/></svg><span>Llamar</span></a><a class="act" href="https://maps.google.com/?q=Viale%20Vespucci%2012%2C%20Rimini" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6.5-6.1-6.5-11.2a6.5 6.5 0 0 1 13 0C18.5 14.9 12 21 12 21z"/><circle cx="12" cy="9.8" r="2.3"/></svg><span>Dónde estamos</span></a><a class="act" href="https://example.com" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.2 4.2 0 0 0 6 0l3-3a4.2 4.2 0 0 0-6-6l-1 1"/><path d="M14 10a4.2 4.2 0 0 0-6 0l-3 3a4.2 4.2 0 0 0 6 6l1-1"/></svg><span>Sitio web</span></a></nav>
+    <nav class="foot-soc" aria-label="Síguenos"><a href="https://instagram.com/example" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></svg></a><a href="https://facebook.com/example" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M9.1 23.7v-8H6.6V12h2.5v-1.6c0-4.1 1.9-6 5.9-6l1.6.1v3.3h-1.3c-1.6 0-2.1.6-2.1 2.1V12h3.3l-.6 3.7h-2.7v8a12 12 0 1 0-4.1 0z"/></svg></a><a href="https://wa.me/390000000000" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12.04 2a9.9 9.9 0 0 0-8.5 15l-1.3 4.8 4.9-1.3A9.9 9.9 0 1 0 12.04 2zm5.8 14.1c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1a17 17 0 0 1-1.7-.6 13.4 13.4 0 0 1-5.1-4.5c-.4-.5-1.3-1.7-1.3-3.3s.8-2.3 1.1-2.6c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.6 2.1 1.1 1 2.1 1.3 2.4 1.4.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.3.1.2.1.8-.1 1.4z"/></svg></a></nav>
     <p class="foot-al" role="note">Alérgenos (Reg. UE 1169/2011): los alérgenos se indican en cada plato. Si tienes alergias o intolerancias alimentarias, pregunta siempre al personal antes de pedir: los platos pueden contener trazas de otros alérgenos por contaminación durante la preparación.</p>
     <p class="foot-by">Menú digital by <a href="https://dsmenu.it/es?utm_source=dsmenu&amp;utm_medium=menu&amp;utm_campaign=mdc-012" target="_blank" rel="noopener">DS Service</a> · <a href="https://dsmenu.it/es?utm_source=dsmenu&amp;utm_medium=menu&amp;utm_campaign=mdc-012" target="_blank" rel="noopener">¿Lo quieres para tu local?</a> · <a href="https://dsfabio.com/es/privacy#menu" target="_blank" rel="noopener">Privacidad</a></p>
   </div>
@@ -868,6 +1107,8 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
     var tags = $$('.flag, .tag', art);
     var al = (li.getAttribute('data-al') || '').split(' ').filter(Boolean);
     var h = '';
+    var ic = $('.dish-ic', art);
+    if (ic) h += '<p class="sd-ic" aria-hidden="true">' + ic.innerHTML + '</p>';
     h += '<h2 id="dish-t" class="sd-n"' + (name.getAttribute('lang') ? ' lang="' + name.getAttribute('lang') + '"' : '') + '></h2>';
     if (price) h += '<p class="sd-p">' + price.innerHTML + '</p>';
     if (desc) h += '<p class="sd-d"' + (desc.getAttribute('lang') ? ' lang="' + desc.getAttribute('lang') + '"' : '') + '>' + desc.innerHTML + '</p>';

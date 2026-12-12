@@ -1295,7 +1295,7 @@
               }
               $('dsf-logo').addEventListener('change', function (e) { setBrand('logo', e.target.files[0]); e.target.value = ''; });
               $('bt-see').addEventListener('click', function () {
-                // il modello scelto con il tuo logo e il tuo colore (se non l'hai ancora scelto: Aura, poi scegli tu)
+                // il modello scelto con il tuo logo e il tuo colore (se non l'hai ancora scelto: Carta, poi scegli tu)
                 var id = selectedTheme();
                 openPreview(THEMES.filter(function (x) { return x[0] === (id || 'mdc-101'); })[0], this);
               });

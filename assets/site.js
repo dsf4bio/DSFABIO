@@ -13,17 +13,17 @@ document.body.classList.remove('no-js');
 
 /* ---------- Testi degli script nelle 6 lingue del sito (<html lang>) ---------- */
 var I18N = {
-  it: {open: 'Apri il menu', close: 'Chiudi il menu',  bar: 'Prova gratuita', barBtn: '🚀 Prova gratis 30 giorni',
+  it: {open: 'Apri il menu', close: 'Chiudi il menu',  bar: 'Prova gratuita', barBtn: '🚀 Prova gratis 32 giorni',
     ck: 'Questo sito usa solo cookie tecnici, necessari a farlo funzionare: niente profilazione, statistiche o pubblicità.', ckMore: 'Informativa', ckOk: 'Ok, ho capito', ckAria: 'Avviso sui cookie'},
-  en: {open: 'Open menu', close: 'Close menu',  bar: 'Free trial', barBtn: '🚀 Try it free for 30 days',
+  en: {open: 'Open menu', close: 'Close menu',  bar: 'Free trial', barBtn: '🚀 Try it free for 32 days',
     ck: 'This site only uses technical cookies needed to make it work: no profiling, analytics or advertising.', ckMore: 'Learn more', ckOk: 'Ok, got it', ckAria: 'Cookie notice'},
-  es: {open: 'Abrir el menú', close: 'Cerrar el menú',  bar: 'Prueba gratuita', barBtn: '🚀 Prueba gratis 30 días',
+  es: {open: 'Abrir el menú', close: 'Cerrar el menú',  bar: 'Prueba gratuita', barBtn: '🚀 Prueba gratis 32 días',
     ck: 'Este sitio solo usa cookies técnicas, necesarias para su funcionamiento: sin perfiles, estadísticas ni publicidad.', ckMore: 'Más información', ckOk: 'Vale, entendido', ckAria: 'Aviso de cookies'},
-  pt: {open: 'Abrir o menu', close: 'Fechar o menu',  bar: 'Teste gratuito', barBtn: '🚀 Teste grátis por 30 dias',
+  pt: {open: 'Abrir o menu', close: 'Fechar o menu',  bar: 'Teste gratuito', barBtn: '🚀 Teste grátis por 32 dias',
     ck: 'Este site usa apenas cookies técnicos, necessários para o seu funcionamento: sem criação de perfis, estatísticas ou publicidade.', ckMore: 'Saiba mais', ckOk: 'Ok, percebi', ckAria: 'Aviso sobre cookies'},
-  de: {open: 'Menü öffnen', close: 'Menü schließen',  bar: 'Kostenloser Test', barBtn: '🚀 30 Tage kostenlos testen',
+  de: {open: 'Menü öffnen', close: 'Menü schließen',  bar: 'Kostenloser Test', barBtn: '🚀 32 Tage kostenlos testen',
     ck: 'Diese Website verwendet nur technische Cookies, die für den Betrieb nötig sind: kein Profiling, keine Statistiken, keine Werbung.', ckMore: 'Mehr erfahren', ckOk: 'Ok, verstanden', ckAria: 'Cookie-Hinweis'},
-  fr: {open: 'Ouvrir le menu', close: 'Fermer le menu',  bar: 'Essai gratuit', barBtn: '🚀 Essai gratuit 30 jours',
+  fr: {open: 'Ouvrir le menu', close: 'Fermer le menu',  bar: 'Essai gratuit', barBtn: '🚀 Essai gratuit 32 jours',
     ck: 'Ce site utilise uniquement des cookies techniques, nécessaires à son fonctionnement : ni profilage, ni statistiques, ni publicité.', ckMore: 'En savoir plus', ckOk: 'Ok, compris', ckAria: 'Avis sur les cookies'}
 };
 var LANG = (document.documentElement.lang || 'it').slice(0, 2);
@@ -107,7 +107,7 @@ function trialLink(model) {
   if (!hero || sessionStorage.getItem('dsf-hi-menu') === '1') return;
   var box = document.createElement('div');
   box.className = 'from-menu';
-  box.innerHTML = '<span aria-hidden="true">👋</span><p><strong>Hai appena sfogliato il menu digitale di un locale?</strong> Lo facciamo anche per il tuo: pronto in 1 ora, con i tuoi piatti e il tuo stile. I primi 30 giorni sono gratis.</p><button type="button" aria-label="Chiudi">×</button>';
+  box.innerHTML = '<span aria-hidden="true">👋</span><p><strong>Hai appena sfogliato il menu digitale di un locale?</strong> Lo facciamo anche per il tuo: pronto in 1 ora, con i tuoi piatti e il tuo stile. I primi 32 giorni sono gratis.</p><button type="button" aria-label="Chiudi">×</button>';
   box.querySelector('button').addEventListener('click', function () { box.remove(); try { sessionStorage.setItem('dsf-hi-menu', '1'); } catch (err) {} });
   hero.parentNode.insertBefore(box, hero);
 })();

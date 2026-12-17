@@ -176,7 +176,7 @@
     <section class="hero">
       <div class="wrap">
         <span class="badge">🎁 30 días gratis · sin tarjeta</span>
-        <h1 id="dsf-hero-title">Tu <em>menú digital</em>,<br>listo en 24 horas</h1>
+        <h1 id="dsf-hero-title">Tu <em>menú digital</em>,<br>listo en 1 hora</h1>
         <p id="dsf-hero-text">Dos pasos y 1 minuto: envíanos el menú que usas hoy, del resto nos ocupamos nosotros.</p>
       </div>
     </section>
@@ -634,7 +634,7 @@
             <ol class="steps">
               <li>Nos envías el menú que usas hoy y los datos del local.</li>
               <li>Confirmas tu email desde el enlace que te enviamos.</li>
-              <li>Preparamos el menú con tu código QR, normalmente en 24 horas.</li>
+              <li>Preparamos el menú con tu código QR, normalmente en 1 hora.</li>
               <li>Lo pruebas gratis durante 30 días: sin tarjeta, sin compromiso.</li>
             </ol>
             <h2 style="margin-top:18px">¿Tienes alguna pregunta?</h2>
@@ -851,7 +851,7 @@
                 rpc('signup_confirm', { p_token: token }).then(function (d) {
 
                   if (d && d.ok) {
-                    done('✓', '¡Email confirmado!', 'Gracias' + (d.business ? ', hemos recibido la solicitud para ' + d.business : '') + '. Te contactaremos pronto: tu menú estará listo en unas 24 horas.',
+                    done('✓', '¡Email confirmado!', 'Gracias' + (d.business ? ', hemos recibido la solicitud para ' + d.business : '') + '. Te contactaremos pronto: tu menú estará listo en unas 1 hora.',
                          'Mientras tanto puedes echar un vistazo a los modelos en dsfabio.com/modelli.');
                   } else {
                     done('!', 'Enlace no válido', (d && d.message) || 'Este enlace no es válido.', '¿Necesitas ayuda? Escribe a info@dsfabio.com.', true);

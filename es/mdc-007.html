@@ -128,12 +128,10 @@ html.js .mast .mast-top{padding-right:52px;flex-wrap:wrap}
 .sd-al li{display:flex;align-items:center;gap:var(--s-2)}
 .sd-al svg{width:22px;height:22px}
 .sd-act{margin-top:var(--s-5)}.sd-act .btn{width:100%}
-.picks li{display:grid;grid-template-columns:1fr auto auto;align-items:center;gap:var(--s-3);padding:var(--s-2) 0;border-bottom:1px solid var(--line)}
+.picks li{display:grid;grid-template-columns:1fr auto;align-items:center;gap:var(--s-3);padding:var(--s-2) 0;border-bottom:1px solid var(--line)}
 .pk-q{display:flex;align-items:center}
 .pk-q button{width:40px;height:40px;border:1px solid var(--line);background:none;border-radius:var(--r-pill);font-size:1.1rem}
 .pk-q output{min-width:28px;text-align:center;font-variant-numeric:tabular-nums}
-.pk-p{min-width:72px;text-align:right;font-variant-numeric:tabular-nums}
-.picks-total{display:flex;justify-content:space-between;padding:var(--s-3) 0}
 .picks-bar{position:fixed;z-index:50;left:50%;bottom:calc(14px + env(safe-area-inset-bottom));transform:translateX(-50%);display:flex;align-items:center;gap:var(--s-2);min-height:52px;padding:0 var(--s-5);border:0;border-radius:var(--r-pill);background:var(--ink);color:var(--bg);white-space:nowrap}
 .picks-bar svg{width:20px;height:20px}
 .picks-bar-n{min-width:22px;height:22px;border-radius:11px;background:var(--accent);color:var(--on-accent);font-size:.75rem;line-height:22px;text-align:center}
@@ -403,7 +401,7 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
     <p class="sec-meta"><span>10 propuestas</span></p>
   </header>
   <ul class="dishes" role="list">
-<li class="dish" id="d-s-spine-t1" data-al="glutine" data-p="5" data-q="pils de la casa seca, herbacea, facil de beber pils della casa secca, erbacea, beverina pils 4,8% gluten">
+<li class="dish" id="d-s-spine-t1" data-al="glutine" data-q="pils de la casa seca, herbacea, facil de beber pils della casa secca, erbacea, beverina pils 4,8% gluten">
   <article class="dish-in" aria-labelledby="d-s-spine-t1-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-spine-t1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Pils de la casa</button></h3>
@@ -415,7 +413,7 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Pils de la casa"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-spine-t2" data-al="glutine" data-p="5" data-q="helles maltosa y suave, al estilo bavaro helles maltata e morbida, alla bavarese helles 5,0% gluten">
+<li class="dish" id="d-s-spine-t2" data-al="glutine" data-q="helles maltosa y suave, al estilo bavaro helles maltata e morbida, alla bavarese helles 5,0% gluten">
   <article class="dish-in" aria-labelledby="d-s-spine-t2-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-spine-t2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Helles</button></h3>
@@ -427,7 +425,7 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Helles"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-spine-t3" data-al="glutine" data-p="5.5" data-q="weizen trigo, platano y clavo weizen frumento, banana e chiodi di garofano weizen 5,2% gluten">
+<li class="dish" id="d-s-spine-t3" data-al="glutine" data-q="weizen trigo, platano y clavo weizen frumento, banana e chiodi di garofano weizen 5,2% gluten">
   <article class="dish-in" aria-labelledby="d-s-spine-t3-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-spine-t3-n"><button type="button" class="dish-open" aria-haspopup="dialog">Weizen</button></h3>
@@ -439,7 +437,7 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Weizen"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-spine-t4" data-al="glutine" data-p="6.5" data-q="lupulo rebelde citricos y resina, amargor marcado luppolo ribelle agrumi e resina, amaro deciso ipa 6,5% gluten">
+<li class="dish" id="d-s-spine-t4" data-al="glutine" data-q="lupulo rebelde citricos y resina, amargor marcado luppolo ribelle agrumi e resina, amaro deciso ipa 6,5% gluten">
   <article class="dish-in" aria-labelledby="d-s-spine-t4-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-spine-t4-n"><button type="button" class="dish-open" aria-haspopup="dialog">Lúpulo Rebelde</button></h3>
@@ -451,7 +449,7 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Lúpulo Rebelde"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-spine-t5" data-al="glutine" data-p="7" data-q="niebla turbia, mango y melocoton, poco amarga nebbia torbida, mango e pesca, poco amara neipa 6,8% gluten">
+<li class="dish" id="d-s-spine-t5" data-al="glutine" data-q="niebla turbia, mango y melocoton, poco amarga nebbia torbida, mango e pesca, poco amara neipa 6,8% gluten">
   <article class="dish-in" aria-labelledby="d-s-spine-t5-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-spine-t5-n"><button type="button" class="dish-open" aria-haspopup="dialog">Niebla</button></h3>
@@ -463,7 +461,7 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Niebla"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-spine-t6" data-al="glutine" data-p="7" data-q="roja de abadia caramelo, frutos secos, final calido rossa d’abbazia caramello, frutta secca, finale caldo dubbel 7,2% gluten">
+<li class="dish" id="d-s-spine-t6" data-al="glutine" data-q="roja de abadia caramelo, frutos secos, final calido rossa d’abbazia caramello, frutta secca, finale caldo dubbel 7,2% gluten">
   <article class="dish-in" aria-labelledby="d-s-spine-t6-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-spine-t6-n"><button type="button" class="dish-open" aria-haspopup="dialog">Roja de Abadía</button></h3>
@@ -475,7 +473,7 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Roja de Abadía"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-spine-t7" data-al="glutine" data-p="6.5" data-q="noche negra cafe, cacao, cremosa notte nera caffe, cacao, cremosa stout 5,8% gluten">
+<li class="dish" id="d-s-spine-t7" data-al="glutine" data-q="noche negra cafe, cacao, cremosa notte nera caffe, cacao, cremosa stout 5,8% gluten">
   <article class="dish-in" aria-labelledby="d-s-spine-t7-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-spine-t7-n"><button type="button" class="dish-open" aria-haspopup="dialog">Noche Negra</button></h3>
@@ -487,7 +485,7 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Noche Negra"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-spine-t8" data-al="glutine" data-p="7" data-q="sour de frambuesa acida y afrutada sour ai lamponi acidula e fruttata sour 4,5% gluten">
+<li class="dish" id="d-s-spine-t8" data-al="glutine" data-q="sour de frambuesa acida y afrutada sour ai lamponi acidula e fruttata sour 4,5% gluten">
   <article class="dish-in" aria-labelledby="d-s-spine-t8-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-spine-t8-n"><button type="button" class="dish-open" aria-haspopup="dialog">Sour de frambuesa</button></h3>
@@ -499,7 +497,7 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Sour de frambuesa"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-spine-t9" data-al="glutine" data-p="7.5" data-q="tripel rubia fuerte belga, especiada tripel bionda forte belga, speziata tripel 8,5% gluten">
+<li class="dish" id="d-s-spine-t9" data-al="glutine" data-q="tripel rubia fuerte belga, especiada tripel bionda forte belga, speziata tripel 8,5% gluten">
   <article class="dish-in" aria-labelledby="d-s-spine-t9-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-spine-t9-n"><button type="button" class="dish-open" aria-haspopup="dialog">Tripel</button></h3>
@@ -511,7 +509,7 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Tripel"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-spine-t10" data-al="glutine" data-p="7" data-q="grifo invitado una cervecera amiga cada semana spina ospite un birrificio amico ogni settimana ospite — gluten">
+<li class="dish" id="d-s-spine-t10" data-al="glutine" data-q="grifo invitado una cervecera amiga cada semana spina ospite un birrificio amico ogni settimana ospite — gluten">
   <article class="dish-in" aria-labelledby="d-s-spine-t10-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-spine-t10-n"><button type="button" class="dish-open" aria-haspopup="dialog">Grifo invitado</button></h3>
@@ -533,7 +531,7 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
     <p class="sec-meta"><span>2 propuestas</span></p>
   </header>
   <ul class="dishes" role="list">
-<li class="dish" id="d-s-degustazione-x1" data-al="glutine" data-p="10" data-q="tabla de cuatro cuatro vasitos de 0,15 l a elegir assaggio da quattro quattro bicchierini da 0,15 l a scelta gluten">
+<li class="dish" id="d-s-degustazione-x1" data-al="glutine" data-q="tabla de cuatro cuatro vasitos de 0,15 l a elegir assaggio da quattro quattro bicchierini da 0,15 l a scelta gluten">
   <article class="dish-in" aria-labelledby="d-s-degustazione-x1-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-degustazione-x1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Tabla de cuatro</button></h3>
@@ -545,7 +543,7 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Tabla de cuatro"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-degustazione-x2" data-al="glutine" data-p="18" data-q="ronda completa todos los grifos en vasitos de 0,1 l giro completo tutte le spine in bicchierini da 0,1 l gluten">
+<li class="dish" id="d-s-degustazione-x2" data-al="glutine" data-q="ronda completa todos los grifos en vasitos de 0,1 l giro completo tutte le spine in bicchierini da 0,1 l gluten">
   <article class="dish-in" aria-labelledby="d-s-degustazione-x2-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-degustazione-x2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Ronda completa</button></h3>
@@ -567,7 +565,7 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
     <p class="sec-meta"><span>3 propuestas</span></p>
   </header>
   <ul class="dishes" role="list">
-<li class="dish" id="d-s-bottiglie-y1" data-al="glutine" data-p="16" data-q="saison de granja seca, especiada, 0,75 l saison di campagna secca, pepata, 0,75 l saison 6,2% gluten">
+<li class="dish" id="d-s-bottiglie-y1" data-al="glutine" data-q="saison de granja seca, especiada, 0,75 l saison di campagna secca, pepata, 0,75 l saison 6,2% gluten">
   <article class="dish-in" aria-labelledby="d-s-bottiglie-y1-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-bottiglie-y1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Saison de granja</button></h3>
@@ -579,7 +577,7 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Saison de granja"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-bottiglie-y2" data-al="glutine" data-p="12" data-q="barley wine envejecida en barrica, 0,33 l barley wine invecchiata in botte, 0,33 l barley wine 11% gluten">
+<li class="dish" id="d-s-bottiglie-y2" data-al="glutine" data-q="barley wine envejecida en barrica, 0,33 l barley wine invecchiata in botte, 0,33 l barley wine 11% gluten">
   <article class="dish-in" aria-labelledby="d-s-bottiglie-y2-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-bottiglie-y2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Barley wine</button></h3>
@@ -591,7 +589,7 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Barley wine"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-bottiglie-y3" data-al="glutine" data-p="4.5" data-q="cerveza sin alcohol lager, 0,33 l analcolica lager, 0,33 l 0,0% gluten">
+<li class="dish" id="d-s-bottiglie-y3" data-al="glutine" data-q="cerveza sin alcohol lager, 0,33 l analcolica lager, 0,33 l 0,0% gluten">
   <article class="dish-in" aria-labelledby="d-s-bottiglie-y3-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-bottiglie-y3-n"><button type="button" class="dish-open" aria-haspopup="dialog">Cerveza sin alcohol</button></h3>
@@ -613,7 +611,7 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
     <p class="sec-meta"><span>8 propuestas</span></p>
   </header>
   <ul class="dishes" role="list">
-<li class="dish" id="d-s-cucina-c1" data-al="glutine latte senape solfiti" data-p="16" data-q="tabla del cervecero embutidos, quesos, mostazas y pan de cerveza tagliere del birraio salumi, formaggi, mostarde e pane alla birra gluten leche mostaza sulfitos">
+<li class="dish" id="d-s-cucina-c1" data-al="glutine latte senape solfiti" data-q="tabla del cervecero embutidos, quesos, mostazas y pan de cerveza tagliere del birraio salumi, formaggi, mostarde e pane alla birra gluten leche mostaza sulfitos">
   <article class="dish-in" aria-labelledby="d-s-cucina-c1-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-cucina-c1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Tabla del cervecero</button></h3>
@@ -625,7 +623,7 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Tabla del cervecero"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-cucina-c2" data-al="glutine sedano" data-p="18" data-q="codillo a la cerveza con patatas al horno y chucrut stinco alla birra con patate al forno e crauti gluten apio">
+<li class="dish" id="d-s-cucina-c2" data-al="glutine sedano" data-q="codillo a la cerveza con patatas al horno y chucrut stinco alla birra con patate al forno e crauti gluten apio">
   <article class="dish-in" aria-labelledby="d-s-cucina-c2-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-cucina-c2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Codillo a la cerveza</button></h3>
@@ -637,7 +635,7 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Codillo a la cerveza"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-cucina-c3" data-al="glutine latte sesamo senape" data-p="14" data-q="hamburguesa del pub ternera, cheddar a la cerveza, cebolla caramelizada burger del pub manzo, cheddar alla birra, cipolla caramellata gluten leche sesamo mostaza">
+<li class="dish" id="d-s-cucina-c3" data-al="glutine latte sesamo senape" data-q="hamburguesa del pub ternera, cheddar a la cerveza, cebolla caramelizada burger del pub manzo, cheddar alla birra, cipolla caramellata gluten leche sesamo mostaza">
   <article class="dish-in" aria-labelledby="d-s-cucina-c3-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-cucina-c3-n"><button type="button" class="dish-open" aria-haspopup="dialog">Hamburguesa del pub</button></h3>
@@ -649,7 +647,7 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Hamburguesa del pub"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-cucina-c4" data-al="senape" data-p="12" data-q="bratwurst y chucrut dos salchichas, mostaza dulce bratwurst e crauti due salsicce, senape dolce mostaza">
+<li class="dish" id="d-s-cucina-c4" data-al="senape" data-q="bratwurst y chucrut dos salchichas, mostaza dulce bratwurst e crauti due salsicce, senape dolce mostaza">
   <article class="dish-in" aria-labelledby="d-s-cucina-c4-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-cucina-c4-n"><button type="button" class="dish-open" aria-haspopup="dialog">Bratwurst y chucrut</button></h3>
@@ -661,7 +659,7 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Bratwurst y chucrut"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-cucina-c5" data-al="glutine pesce uova" data-p="15" data-q="fish &amp; chips bacalao rebozado en cerveza, salsa tartara fish &amp; chips merluzzo in pastella alla birra, salsa tartara gluten pescado huevos">
+<li class="dish" id="d-s-cucina-c5" data-al="glutine pesce uova" data-q="fish &amp; chips bacalao rebozado en cerveza, salsa tartara fish &amp; chips merluzzo in pastella alla birra, salsa tartara gluten pescado huevos">
   <article class="dish-in" aria-labelledby="d-s-cucina-c5-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-cucina-c5-n"><button type="button" class="dish-open" aria-haspopup="dialog">Fish &amp; chips</button></h3>
@@ -673,7 +671,7 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Fish &amp; chips"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-cucina-c6" data-al="glutine latte" data-diet="veg" data-p="5" data-q="pretzel caliente con salsa de queso pretzel caldo con salsa al formaggio gluten leche">
+<li class="dish" id="d-s-cucina-c6" data-al="glutine latte" data-diet="veg" data-q="pretzel caliente con salsa de queso pretzel caldo con salsa al formaggio gluten leche">
   <article class="dish-in" aria-labelledby="d-s-cucina-c6-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-cucina-c6-n"><button type="button" class="dish-open" aria-haspopup="dialog">Pretzel caliente</button></h3>
@@ -685,7 +683,7 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Pretzel caliente"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-cucina-c7" data-al="" data-diet="vegan" data-p="5" data-q="patatas rusticas con salsas a elegir patatine rustiche con salse a scelta">
+<li class="dish" id="d-s-cucina-c7" data-al="" data-diet="vegan" data-q="patatas rusticas con salsas a elegir patatine rustiche con salse a scelta">
   <article class="dish-in" aria-labelledby="d-s-cucina-c7-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-cucina-c7-n"><button type="button" class="dish-open" aria-haspopup="dialog">Patatas rústicas</button></h3>
@@ -697,7 +695,7 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Patatas rústicas"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-cucina-c8" data-al="glutine" data-diet="vegan" data-p="5.5" data-q="aros de cebolla rebozados en cerveza anelli di cipolla in pastella alla birra gluten">
+<li class="dish" id="d-s-cucina-c8" data-al="glutine" data-diet="vegan" data-q="aros de cebolla rebozados en cerveza anelli di cipolla in pastella alla birra gluten">
   <article class="dish-in" aria-labelledby="d-s-cucina-c8-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-cucina-c8-n"><button type="button" class="dish-open" aria-haspopup="dialog">Aros de cebolla</button></h3>
@@ -719,7 +717,7 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
     <p class="sec-meta"><span>2 propuestas</span></p>
   </header>
   <ul class="dishes" role="list">
-<li class="dish" id="d-s-dolci-d1" data-al="glutine uova latte" data-p="6" data-q="bizcocho a la stout chocolate y cerveza negra, corazon tierno tortino alla stout cioccolato e birra scura, cuore morbido gluten huevos leche">
+<li class="dish" id="d-s-dolci-d1" data-al="glutine uova latte" data-q="bizcocho a la stout chocolate y cerveza negra, corazon tierno tortino alla stout cioccolato e birra scura, cuore morbido gluten huevos leche">
   <article class="dish-in" aria-labelledby="d-s-dolci-d1-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-dolci-d1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Bizcocho a la stout</button></h3>
@@ -731,7 +729,7 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Bizcocho a la stout"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-dolci-d2" data-al="glutine latte frutta" data-p="5.5" data-q="strudel de manzana con nata montada strudel di mele con panna montata gluten leche frutos de cascara">
+<li class="dish" id="d-s-dolci-d2" data-al="glutine latte frutta" data-q="strudel de manzana con nata montada strudel di mele con panna montata gluten leche frutos de cascara">
   <article class="dish-in" aria-labelledby="d-s-dolci-d2-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-dolci-d2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Strudel de manzana</button></h3>
@@ -807,12 +805,11 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
     <header class="sheet-h"><h2 id="picks-t">Mi selección</h2><button type="button" class="sheet-x" data-close aria-label="Cerrar"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button></header>
     <p class="picks-empty" data-picks-empty>Todavía no has elegido nada. Toca + junto a los platos.</p>
     <ul class="picks" data-picks-list role="list"></ul>
-    <p class="picks-total" data-picks-total hidden><span>Total orientativo</span><strong></strong></p>
     <p class="sheet-hint">Muestra esta pantalla al personal para pedir. El menú no envía pedidos.</p>
     <footer class="sheet-f"><button type="button" class="btn-ghost" data-picks-clear>Vaciar</button><button type="button" class="btn" data-close>Cerrar</button></footer>
   </div>
 </dialog>
-<button type="button" class="picks-bar" data-picks-open hidden aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6h11M9 12h11M9 18h11"/><path d="M4.5 6h.01M4.5 12h.01M4.5 18h.01" stroke-width="2.6"/></svg><span>Mi selección</span><span class="picks-bar-n" data-picks-n></span><span class="picks-bar-t" data-picks-sum></span></button>
+<button type="button" class="picks-bar" data-picks-open hidden aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6h11M9 12h11M9 18h11"/><path d="M4.5 6h.01M4.5 12h.01M4.5 18h.01" stroke-width="2.6"/></svg><span>Mi selección</span><span class="picks-bar-n" data-picks-n></span></button>
 <aside class="lang-hint" data-lang-hint aria-label="Idioma" hidden></aside>
 <script>window.__DSM={"slug":"mdc-007","lang":"es","base":"it","sharePath":"/es/mdc-007","t":{"hidden1":"1 plato oculto","hiddenN":"{n} platos ocultos","allergens":"Alérgenos","noAllergens":"Sin alérgenos declarados","add":"Añadir a mi selección","added":"En tu selección","remove":"Quitar","noResults":"Ningún plato coincide. Quita un filtro o pregunta al personal.","readIn":{"it":"Leggi il menu in italiano","fr":"Lire le menu en français","en":"Read the menu in English","es":"Leer el menú en español"},"close":"Cerrar","linkCopied":"Enlace copiado","copyFailed":"No se pudo copiar automáticamente. Selecciona y copia el enlace."},"al":{"glutine":"Gluten","crostacei":"Crustáceos","uova":"Huevos","pesce":"Pescado","arachidi":"Cacahuetes","soia":"Soja","latte":"Leche","frutta":"Frutos de cáscara","sedano":"Apio","senape":"Mostaza","sesamo":"Sésamo","solfiti":"Sulfitos","lupini":"Altramuces","molluschi":"Moluscos"},"locale":"es","langUrls":{"it":"/mdc-007","fr":"/fr/mdc-007","en":"/en/mdc-007","es":"/es/mdc-007"}};</script>
 <script>/* Nome del locale sempre dentro lo schermo, in tutti i modelli (vecchi e v2).
@@ -879,9 +876,6 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
   var dishes = $$('.dish');
   var secs = $$('.sec');
   var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var nf;
-  try { nf = new Intl.NumberFormat({ it: 'it-IT', fr: 'fr-FR', en: 'en-GB', es: 'es-ES' }[C.lang] || 'it-IT', { style: 'currency', currency: 'EUR' }); } catch (e) { nf = { format: function (v) { return v.toFixed(2) + ' €'; } }; }
-  var money = function (v) { return nf.format(v).replace(/ /g, ' '); };
   var store = {
     get: function (k) { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } },
     set: function (k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* navigazione privata */ } }
@@ -1073,8 +1067,8 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
   function dishName(li) { var b = $('.dish-open', li); return b ? b.textContent.trim() : ''; }
   function renderPicks() {
     var ids = Object.keys(picks).filter(function (id) { return d.getElementById(id); });
-    var count = 0, sum = 0;
-    ids.forEach(function (id) { count += picks[id]; sum += picks[id] * (parseFloat(d.getElementById(id).getAttribute('data-p')) || 0); });
+    var count = 0;
+    ids.forEach(function (id) { count += picks[id]; });
     dishes.forEach(function (li) {
       var b = $('.dish-add', li); if (!b) return;
       var on = !!picks[li.id];
@@ -1084,14 +1078,12 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
     if (pBar) {
       pBar.hidden = !count;
       $('[data-picks-n]', pBar).textContent = count;
-      $('[data-picks-sum]', pBar).textContent = sum ? money(sum) : '';
     }
     if (!pDlg) return;
     var list = $('[data-picks-list]', pDlg);
     list.innerHTML = '';
     ids.forEach(function (id) {
       var li = d.getElementById(id), n = picks[id];
-      var p = parseFloat(li.getAttribute('data-p')) || 0;
       var row = d.createElement('li');
       var name = d.createElement('span'); name.className = 'pk-n'; name.textContent = dishName(li);
       var qty = d.createElement('span'); qty.className = 'pk-q';
@@ -1101,13 +1093,10 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
       minus.addEventListener('click', function () { if (--picks[id] <= 0) delete picks[id]; save(); });
       plus.addEventListener('click', function () { picks[id]++; save(); });
       qty.appendChild(minus); qty.appendChild(val); qty.appendChild(plus);
-      var pr = d.createElement('span'); pr.className = 'pk-p'; pr.textContent = p ? money(p * n) : '';
-      row.appendChild(name); row.appendChild(qty); row.appendChild(pr);
+      row.appendChild(name); row.appendChild(qty);
       list.appendChild(row);
     });
     $('[data-picks-empty]', pDlg).hidden = !!ids.length;
-    var tot = $('[data-picks-total]', pDlg);
-    tot.hidden = !sum; $('strong', tot).textContent = money(sum);
   }
   function save() { store.set(PKEY, picks); renderPicks(); }
   function toggle(li) {

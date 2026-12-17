@@ -35,6 +35,19 @@ class MenuLocalizationTest(unittest.TestCase):
                 if lang == 'pt':
                     self.assertIn('Partilhar o menu', dialog)
 
+    def test_picks_have_no_prices_but_dishes_still_do(self):
+        models = sorted(ROOT.glob('mdc-[0-9][0-9][0-9].html'))
+        self.assertEqual(len(models), 29)
+        for lang in ('it', 'en', 'es', 'pt', 'de', 'fr'):
+            for model in models:
+                page = (model if lang == 'it' else ROOT / lang / model.name).read_text(encoding='utf-8')
+                dialog = re.search(r'<dialog class="sheet" id="picks".*?</dialog>', page, re.S).group()
+                bar = re.search(r'<button type="button" class="picks-bar".*?</button>', page, re.S).group()
+                self.assertIn('data-picks-list', dialog)
+                self.assertNotIn('data-picks-total', dialog)
+                self.assertNotIn('data-picks-sum', bar)
+                self.assertRegex(page, r'<p class="dish-p"><data value="[^"]+">')
+
 
 if __name__ == '__main__':
     unittest.main()

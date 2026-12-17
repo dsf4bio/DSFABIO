@@ -128,12 +128,10 @@ html.js .mast .mast-top{padding-right:52px;flex-wrap:wrap}
 .sd-al li{display:flex;align-items:center;gap:var(--s-2)}
 .sd-al svg{width:22px;height:22px}
 .sd-act{margin-top:var(--s-5)}.sd-act .btn{width:100%}
-.picks li{display:grid;grid-template-columns:1fr auto auto;align-items:center;gap:var(--s-3);padding:var(--s-2) 0;border-bottom:1px solid var(--line)}
+.picks li{display:grid;grid-template-columns:1fr auto;align-items:center;gap:var(--s-3);padding:var(--s-2) 0;border-bottom:1px solid var(--line)}
 .pk-q{display:flex;align-items:center}
 .pk-q button{width:40px;height:40px;border:1px solid var(--line);background:none;border-radius:var(--r-pill);font-size:1.1rem}
 .pk-q output{min-width:28px;text-align:center;font-variant-numeric:tabular-nums}
-.pk-p{min-width:72px;text-align:right;font-variant-numeric:tabular-nums}
-.picks-total{display:flex;justify-content:space-between;padding:var(--s-3) 0}
 .picks-bar{position:fixed;z-index:50;left:50%;bottom:calc(14px + env(safe-area-inset-bottom));transform:translateX(-50%);display:flex;align-items:center;gap:var(--s-2);min-height:52px;padding:0 var(--s-5);border:0;border-radius:var(--r-pill);background:var(--ink);color:var(--bg);white-space:nowrap}
 .picks-bar svg{width:20px;height:20px}
 .picks-bar-n{min-width:22px;height:22px;border-radius:11px;background:var(--accent);color:var(--on-accent);font-size:.75rem;line-height:22px;text-align:center}
@@ -426,7 +424,7 @@ filter:drop-shadow(0 0 1px #0b3550) drop-shadow(0 0 .5px #0b3550) drop-shadow(0 
     <p class="sec-meta"><span>6 propositions</span></p>
   </header>
   <ul class="dishes" role="list">
-<li class="dish" id="d-s-classiche-p1" data-al="glutine latte" data-p="7.5" data-q="jambon cru, squacquerone et roquette jambon de parme 24 mois crudo, squacquerone e rucola prosciutto di parma 24 mesi gluten lait">
+<li class="dish" id="d-s-classiche-p1" data-al="glutine latte" data-q="jambon cru, squacquerone et roquette jambon de parme 24 mois crudo, squacquerone e rucola prosciutto di parma 24 mesi gluten lait">
   <article class="dish-in" aria-labelledby="d-s-classiche-p1-n">
     <span class="dish-ic" aria-hidden="true"><svg class="fi" viewBox="0 0 48 48" aria-hidden="true" focusable="false" fill="none" stroke="#4a3426" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path fill="#f5cf96" d="M4.4 31.6h39.2l-2 4.2c-.8 1.6-2.4 2.6-4.2 2.6H10.6c-1.8 0-3.4-1-4.2-2.6z"/><path fill="#72b84c" d="M4.4 31c1.6-2 3.4-2 5 0 1.6-2 3.4-2 5 0 1.6-2 3.4-2 5 0 1.6-2 3.4-2 5 0 1.6-2 3.4-2 5 0 1.6-2 3.4-2 5 0 1.6-2 3.4-2 5 0 1.4-1.6 2.8-1.8 4.2-.6l-.4 2.6H4.8z"/><path fill="#f6a9a1" d="M5.6 31.4c5-1.2 10 .8 15-.2s10 .8 15-.2c2.6-.4 5 0 7 .6l-.4 1.6H6z"/><circle fill="#e8553e" cx="12.6" cy="31.2" r="2.2"/><circle fill="#e8553e" cx="24.4" cy="31" r="2.2"/><circle fill="#e8553e" cx="35.6" cy="31.2" r="2.2"/><path fill="#f5cf96" d="M5 29.4C5 18.8 13.6 10.4 24 10.4s19 8.4 19 19c-1.8-.8-3.4-.6-5 .4-1.6-1-3.4-1-5 0-1.6-1-3.4-1-5 0-1.6-1-3.4-1-5 0-1.6-1-3.4-1-5 0-1.6-1-3.4-1-5 0-1.4-.8-2.8-.8-4 0z"/><path d="M15 18.4h.4M22 15.6h.4M30 15h.4M18.6 22.4h.4M27 20h.4M35 21h.4M12 24.6h.4" stroke="#c98a42" stroke-width="2.4"/></svg></span>
     <div class="dish-head">
@@ -439,7 +437,7 @@ filter:drop-shadow(0 0 1px #0b3550) drop-shadow(0 0 .5px #0b3550) drop-shadow(0 
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Jambon cru, squacquerone et roquette"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-classiche-p2" data-al="glutine" data-p="8" data-q="saucisse et oignon saucisse mora romagnola grillee, oignon fondant salsiccia e cipolla salsiccia mora romagnola alla piastra, cipolla stufata gluten">
+<li class="dish" id="d-s-classiche-p2" data-al="glutine" data-q="saucisse et oignon saucisse mora romagnola grillee, oignon fondant salsiccia e cipolla salsiccia mora romagnola alla piastra, cipolla stufata gluten">
   <article class="dish-in" aria-labelledby="d-s-classiche-p2-n">
     <span class="dish-ic" aria-hidden="true"><svg class="fi" viewBox="0 0 48 48" aria-hidden="true" focusable="false" fill="none" stroke="#4a3426" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path fill="#f5cf96" d="M4.4 31.6h39.2l-2 4.2c-.8 1.6-2.4 2.6-4.2 2.6H10.6c-1.8 0-3.4-1-4.2-2.6z"/><path fill="#72b84c" d="M4.4 31c1.6-2 3.4-2 5 0 1.6-2 3.4-2 5 0 1.6-2 3.4-2 5 0 1.6-2 3.4-2 5 0 1.6-2 3.4-2 5 0 1.6-2 3.4-2 5 0 1.6-2 3.4-2 5 0 1.4-1.6 2.8-1.8 4.2-.6l-.4 2.6H4.8z"/><path fill="#f6a9a1" d="M5.6 31.4c5-1.2 10 .8 15-.2s10 .8 15-.2c2.6-.4 5 0 7 .6l-.4 1.6H6z"/><circle fill="#e8553e" cx="12.6" cy="31.2" r="2.2"/><circle fill="#e8553e" cx="24.4" cy="31" r="2.2"/><circle fill="#e8553e" cx="35.6" cy="31.2" r="2.2"/><path fill="#f5cf96" d="M5 29.4C5 18.8 13.6 10.4 24 10.4s19 8.4 19 19c-1.8-.8-3.4-.6-5 .4-1.6-1-3.4-1-5 0-1.6-1-3.4-1-5 0-1.6-1-3.4-1-5 0-1.6-1-3.4-1-5 0-1.6-1-3.4-1-5 0-1.4-.8-2.8-.8-4 0z"/><path d="M15 18.4h.4M22 15.6h.4M30 15h.4M18.6 22.4h.4M27 20h.4M35 21h.4M12 24.6h.4" stroke="#c98a42" stroke-width="2.4"/></svg></span>
     <div class="dish-head">
@@ -452,7 +450,7 @@ filter:drop-shadow(0 0 1px #0b3550) drop-shadow(0 0 .5px #0b3550) drop-shadow(0 
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Saucisse et oignon"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-classiche-p3" data-al="glutine" data-p="8.5" data-q="porchetta et pommes de terre porchetta au fenouil, pommes de terre roties porchetta e patate porchetta al finocchietto, patate al forno gluten">
+<li class="dish" id="d-s-classiche-p3" data-al="glutine" data-q="porchetta et pommes de terre porchetta au fenouil, pommes de terre roties porchetta e patate porchetta al finocchietto, patate al forno gluten">
   <article class="dish-in" aria-labelledby="d-s-classiche-p3-n">
     <span class="dish-ic" aria-hidden="true"><svg class="fi" viewBox="0 0 48 48" aria-hidden="true" focusable="false" fill="none" stroke="#4a3426" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path fill="#f5cf96" d="M4.4 31.6h39.2l-2 4.2c-.8 1.6-2.4 2.6-4.2 2.6H10.6c-1.8 0-3.4-1-4.2-2.6z"/><path fill="#72b84c" d="M4.4 31c1.6-2 3.4-2 5 0 1.6-2 3.4-2 5 0 1.6-2 3.4-2 5 0 1.6-2 3.4-2 5 0 1.6-2 3.4-2 5 0 1.6-2 3.4-2 5 0 1.6-2 3.4-2 5 0 1.4-1.6 2.8-1.8 4.2-.6l-.4 2.6H4.8z"/><path fill="#f6a9a1" d="M5.6 31.4c5-1.2 10 .8 15-.2s10 .8 15-.2c2.6-.4 5 0 7 .6l-.4 1.6H6z"/><circle fill="#e8553e" cx="12.6" cy="31.2" r="2.2"/><circle fill="#e8553e" cx="24.4" cy="31" r="2.2"/><circle fill="#e8553e" cx="35.6" cy="31.2" r="2.2"/><path fill="#f5cf96" d="M5 29.4C5 18.8 13.6 10.4 24 10.4s19 8.4 19 19c-1.8-.8-3.4-.6-5 .4-1.6-1-3.4-1-5 0-1.6-1-3.4-1-5 0-1.6-1-3.4-1-5 0-1.6-1-3.4-1-5 0-1.6-1-3.4-1-5 0-1.4-.8-2.8-.8-4 0z"/><path d="M15 18.4h.4M22 15.6h.4M30 15h.4M18.6 22.4h.4M27 20h.4M35 21h.4M12 24.6h.4" stroke="#c98a42" stroke-width="2.4"/></svg></span>
     <div class="dish-head">
@@ -465,7 +463,7 @@ filter:drop-shadow(0 0 1px #0b3550) drop-shadow(0 0 .5px #0b3550) drop-shadow(0 
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Porchetta et pommes de terre"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-classiche-p4" data-al="glutine latte frutta" data-p="8.5" data-q="mortadelle et stracciatella avec pistaches concassees mortadella e stracciatella con granella di pistacchio gluten lait fruits a coque">
+<li class="dish" id="d-s-classiche-p4" data-al="glutine latte frutta" data-q="mortadelle et stracciatella avec pistaches concassees mortadella e stracciatella con granella di pistacchio gluten lait fruits a coque">
   <article class="dish-in" aria-labelledby="d-s-classiche-p4-n">
     <span class="dish-ic" aria-hidden="true"><svg class="fi" viewBox="0 0 48 48" aria-hidden="true" focusable="false" fill="none" stroke="#4a3426" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path fill="#f5cf96" d="M4.4 31.6h39.2l-2 4.2c-.8 1.6-2.4 2.6-4.2 2.6H10.6c-1.8 0-3.4-1-4.2-2.6z"/><path fill="#72b84c" d="M4.4 31c1.6-2 3.4-2 5 0 1.6-2 3.4-2 5 0 1.6-2 3.4-2 5 0 1.6-2 3.4-2 5 0 1.6-2 3.4-2 5 0 1.6-2 3.4-2 5 0 1.6-2 3.4-2 5 0 1.4-1.6 2.8-1.8 4.2-.6l-.4 2.6H4.8z"/><path fill="#f6a9a1" d="M5.6 31.4c5-1.2 10 .8 15-.2s10 .8 15-.2c2.6-.4 5 0 7 .6l-.4 1.6H6z"/><circle fill="#e8553e" cx="12.6" cy="31.2" r="2.2"/><circle fill="#e8553e" cx="24.4" cy="31" r="2.2"/><circle fill="#e8553e" cx="35.6" cy="31.2" r="2.2"/><path fill="#f5cf96" d="M5 29.4C5 18.8 13.6 10.4 24 10.4s19 8.4 19 19c-1.8-.8-3.4-.6-5 .4-1.6-1-3.4-1-5 0-1.6-1-3.4-1-5 0-1.6-1-3.4-1-5 0-1.6-1-3.4-1-5 0-1.6-1-3.4-1-5 0-1.4-.8-2.8-.8-4 0z"/><path d="M15 18.4h.4M22 15.6h.4M30 15h.4M18.6 22.4h.4M27 20h.4M35 21h.4M12 24.6h.4" stroke="#c98a42" stroke-width="2.4"/></svg></span>
     <div class="dish-head">
@@ -478,7 +476,7 @@ filter:drop-shadow(0 0 1px #0b3550) drop-shadow(0 0 .5px #0b3550) drop-shadow(0 
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Mortadelle et stracciatella"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-classiche-p5" data-al="glutine latte" data-p="6.5" data-q="jambon et fontina le classique des enfants cotto e fontina il classico dei bambini gluten lait">
+<li class="dish" id="d-s-classiche-p5" data-al="glutine latte" data-q="jambon et fontina le classique des enfants cotto e fontina il classico dei bambini gluten lait">
   <article class="dish-in" aria-labelledby="d-s-classiche-p5-n">
     <span class="dish-ic" aria-hidden="true"><svg class="fi" viewBox="0 0 48 48" aria-hidden="true" focusable="false" fill="none" stroke="#4a3426" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path fill="#f5cf96" d="M4.4 31.6h39.2l-2 4.2c-.8 1.6-2.4 2.6-4.2 2.6H10.6c-1.8 0-3.4-1-4.2-2.6z"/><path fill="#72b84c" d="M4.4 31c1.6-2 3.4-2 5 0 1.6-2 3.4-2 5 0 1.6-2 3.4-2 5 0 1.6-2 3.4-2 5 0 1.6-2 3.4-2 5 0 1.6-2 3.4-2 5 0 1.6-2 3.4-2 5 0 1.4-1.6 2.8-1.8 4.2-.6l-.4 2.6H4.8z"/><path fill="#f6a9a1" d="M5.6 31.4c5-1.2 10 .8 15-.2s10 .8 15-.2c2.6-.4 5 0 7 .6l-.4 1.6H6z"/><circle fill="#e8553e" cx="12.6" cy="31.2" r="2.2"/><circle fill="#e8553e" cx="24.4" cy="31" r="2.2"/><circle fill="#e8553e" cx="35.6" cy="31.2" r="2.2"/><path fill="#f5cf96" d="M5 29.4C5 18.8 13.6 10.4 24 10.4s19 8.4 19 19c-1.8-.8-3.4-.6-5 .4-1.6-1-3.4-1-5 0-1.6-1-3.4-1-5 0-1.6-1-3.4-1-5 0-1.6-1-3.4-1-5 0-1.6-1-3.4-1-5 0-1.4-.8-2.8-.8-4 0z"/><path d="M15 18.4h.4M22 15.6h.4M30 15h.4M18.6 22.4h.4M27 20h.4M35 21h.4M12 24.6h.4" stroke="#c98a42" stroke-width="2.4"/></svg></span>
     <div class="dish-head">
@@ -491,7 +489,7 @@ filter:drop-shadow(0 0 1px #0b3550) drop-shadow(0 0 .5px #0b3550) drop-shadow(0 
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Jambon et fontina"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-classiche-p6" data-al="glutine pesce" data-p="7.5" data-q="thon, tomate et oignon thon a l’huile, oignon de tropea tonno, pomodoro e cipolla tonno sott’olio, cipolla di tropea gluten poisson">
+<li class="dish" id="d-s-classiche-p6" data-al="glutine pesce" data-q="thon, tomate et oignon thon a l’huile, oignon de tropea tonno, pomodoro e cipolla tonno sott’olio, cipolla di tropea gluten poisson">
   <article class="dish-in" aria-labelledby="d-s-classiche-p6-n">
     <span class="dish-ic" aria-hidden="true"><svg class="fi" viewBox="0 0 48 48" aria-hidden="true" focusable="false" fill="none" stroke="#4a3426" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path fill="#f5cf96" d="M4.4 31.6h39.2l-2 4.2c-.8 1.6-2.4 2.6-4.2 2.6H10.6c-1.8 0-3.4-1-4.2-2.6z"/><path fill="#72b84c" d="M4.4 31c1.6-2 3.4-2 5 0 1.6-2 3.4-2 5 0 1.6-2 3.4-2 5 0 1.6-2 3.4-2 5 0 1.6-2 3.4-2 5 0 1.6-2 3.4-2 5 0 1.6-2 3.4-2 5 0 1.4-1.6 2.8-1.8 4.2-.6l-.4 2.6H4.8z"/><path fill="#f6a9a1" d="M5.6 31.4c5-1.2 10 .8 15-.2s10 .8 15-.2c2.6-.4 5 0 7 .6l-.4 1.6H6z"/><circle fill="#e8553e" cx="12.6" cy="31.2" r="2.2"/><circle fill="#e8553e" cx="24.4" cy="31" r="2.2"/><circle fill="#e8553e" cx="35.6" cy="31.2" r="2.2"/><path fill="#f5cf96" d="M5 29.4C5 18.8 13.6 10.4 24 10.4s19 8.4 19 19c-1.8-.8-3.4-.6-5 .4-1.6-1-3.4-1-5 0-1.6-1-3.4-1-5 0-1.6-1-3.4-1-5 0-1.6-1-3.4-1-5 0-1.6-1-3.4-1-5 0-1.4-.8-2.8-.8-4 0z"/><path d="M15 18.4h.4M22 15.6h.4M30 15h.4M18.6 22.4h.4M27 20h.4M35 21h.4M12 24.6h.4" stroke="#c98a42" stroke-width="2.4"/></svg></span>
     <div class="dish-head">
@@ -514,7 +512,7 @@ filter:drop-shadow(0 0 1px #0b3550) drop-shadow(0 0 .5px #0b3550) drop-shadow(0 
     <p class="sec-meta"><span>4 propositions</span></p>
   </header>
   <ul class="dishes" role="list">
-<li class="dish" id="d-s-crescioni-c1" data-al="glutine latte" data-diet="veg" data-p="7" data-q="crescione aux herbes blettes, epinards, cebette et pecorino crescione erbe bietole, spinaci, cipollotto e pecorino gluten lait">
+<li class="dish" id="d-s-crescioni-c1" data-al="glutine latte" data-diet="veg" data-q="crescione aux herbes blettes, epinards, cebette et pecorino crescione erbe bietole, spinaci, cipollotto e pecorino gluten lait">
   <article class="dish-in" aria-labelledby="d-s-crescioni-c1-n">
     <span class="dish-ic" aria-hidden="true"><svg class="fi" viewBox="0 0 48 48" aria-hidden="true" focusable="false" fill="none" stroke="#4a3426" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path fill="#f5cf96" d="M4.4 31.6h39.2l-2 4.2c-.8 1.6-2.4 2.6-4.2 2.6H10.6c-1.8 0-3.4-1-4.2-2.6z"/><path fill="#72b84c" d="M4.4 31c1.6-2 3.4-2 5 0 1.6-2 3.4-2 5 0 1.6-2 3.4-2 5 0 1.6-2 3.4-2 5 0 1.6-2 3.4-2 5 0 1.6-2 3.4-2 5 0 1.6-2 3.4-2 5 0 1.4-1.6 2.8-1.8 4.2-.6l-.4 2.6H4.8z"/><path fill="#f6a9a1" d="M5.6 31.4c5-1.2 10 .8 15-.2s10 .8 15-.2c2.6-.4 5 0 7 .6l-.4 1.6H6z"/><circle fill="#e8553e" cx="12.6" cy="31.2" r="2.2"/><circle fill="#e8553e" cx="24.4" cy="31" r="2.2"/><circle fill="#e8553e" cx="35.6" cy="31.2" r="2.2"/><path fill="#f5cf96" d="M5 29.4C5 18.8 13.6 10.4 24 10.4s19 8.4 19 19c-1.8-.8-3.4-.6-5 .4-1.6-1-3.4-1-5 0-1.6-1-3.4-1-5 0-1.6-1-3.4-1-5 0-1.6-1-3.4-1-5 0-1.6-1-3.4-1-5 0-1.4-.8-2.8-.8-4 0z"/><path d="M15 18.4h.4M22 15.6h.4M30 15h.4M18.6 22.4h.4M27 20h.4M35 21h.4M12 24.6h.4" stroke="#c98a42" stroke-width="2.4"/></svg></span>
     <div class="dish-head">
@@ -527,7 +525,7 @@ filter:drop-shadow(0 0 1px #0b3550) drop-shadow(0 0 .5px #0b3550) drop-shadow(0 
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Crescione aux herbes"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-crescioni-c2" data-al="glutine latte" data-diet="veg" data-p="7" data-q="tomate et mozzarella a l’origan et huile crue pomodoro e mozzarella con origano e olio a crudo gluten lait">
+<li class="dish" id="d-s-crescioni-c2" data-al="glutine latte" data-diet="veg" data-q="tomate et mozzarella a l’origan et huile crue pomodoro e mozzarella con origano e olio a crudo gluten lait">
   <article class="dish-in" aria-labelledby="d-s-crescioni-c2-n">
     <span class="dish-ic" aria-hidden="true"><svg class="fi" viewBox="0 0 48 48" aria-hidden="true" focusable="false" fill="none" stroke="#4a3426" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path fill="#f5cf96" d="M4.4 31.6h39.2l-2 4.2c-.8 1.6-2.4 2.6-4.2 2.6H10.6c-1.8 0-3.4-1-4.2-2.6z"/><path fill="#72b84c" d="M4.4 31c1.6-2 3.4-2 5 0 1.6-2 3.4-2 5 0 1.6-2 3.4-2 5 0 1.6-2 3.4-2 5 0 1.6-2 3.4-2 5 0 1.6-2 3.4-2 5 0 1.6-2 3.4-2 5 0 1.4-1.6 2.8-1.8 4.2-.6l-.4 2.6H4.8z"/><path fill="#f6a9a1" d="M5.6 31.4c5-1.2 10 .8 15-.2s10 .8 15-.2c2.6-.4 5 0 7 .6l-.4 1.6H6z"/><circle fill="#e8553e" cx="12.6" cy="31.2" r="2.2"/><circle fill="#e8553e" cx="24.4" cy="31" r="2.2"/><circle fill="#e8553e" cx="35.6" cy="31.2" r="2.2"/><path fill="#f5cf96" d="M5 29.4C5 18.8 13.6 10.4 24 10.4s19 8.4 19 19c-1.8-.8-3.4-.6-5 .4-1.6-1-3.4-1-5 0-1.6-1-3.4-1-5 0-1.6-1-3.4-1-5 0-1.6-1-3.4-1-5 0-1.6-1-3.4-1-5 0-1.4-.8-2.8-.8-4 0z"/><path d="M15 18.4h.4M22 15.6h.4M30 15h.4M18.6 22.4h.4M27 20h.4M35 21h.4M12 24.6h.4" stroke="#c98a42" stroke-width="2.4"/></svg></span>
     <div class="dish-head">
@@ -540,7 +538,7 @@ filter:drop-shadow(0 0 1px #0b3550) drop-shadow(0 0 .5px #0b3550) drop-shadow(0 
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Tomate et mozzarella"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-crescioni-c3" data-al="glutine" data-p="8" data-q="pommes de terre et saucisse pommes de terre ecrasees et saucisse emiettee patate e salsiccia patate schiacciate e salsiccia sbriciolata gluten">
+<li class="dish" id="d-s-crescioni-c3" data-al="glutine" data-q="pommes de terre et saucisse pommes de terre ecrasees et saucisse emiettee patate e salsiccia patate schiacciate e salsiccia sbriciolata gluten">
   <article class="dish-in" aria-labelledby="d-s-crescioni-c3-n">
     <span class="dish-ic" aria-hidden="true"><svg class="fi" viewBox="0 0 48 48" aria-hidden="true" focusable="false" fill="none" stroke="#4a3426" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path fill="#f5cf96" d="M4.4 31.6h39.2l-2 4.2c-.8 1.6-2.4 2.6-4.2 2.6H10.6c-1.8 0-3.4-1-4.2-2.6z"/><path fill="#72b84c" d="M4.4 31c1.6-2 3.4-2 5 0 1.6-2 3.4-2 5 0 1.6-2 3.4-2 5 0 1.6-2 3.4-2 5 0 1.6-2 3.4-2 5 0 1.6-2 3.4-2 5 0 1.6-2 3.4-2 5 0 1.4-1.6 2.8-1.8 4.2-.6l-.4 2.6H4.8z"/><path fill="#f6a9a1" d="M5.6 31.4c5-1.2 10 .8 15-.2s10 .8 15-.2c2.6-.4 5 0 7 .6l-.4 1.6H6z"/><circle fill="#e8553e" cx="12.6" cy="31.2" r="2.2"/><circle fill="#e8553e" cx="24.4" cy="31" r="2.2"/><circle fill="#e8553e" cx="35.6" cy="31.2" r="2.2"/><path fill="#f5cf96" d="M5 29.4C5 18.8 13.6 10.4 24 10.4s19 8.4 19 19c-1.8-.8-3.4-.6-5 .4-1.6-1-3.4-1-5 0-1.6-1-3.4-1-5 0-1.6-1-3.4-1-5 0-1.6-1-3.4-1-5 0-1.6-1-3.4-1-5 0-1.4-.8-2.8-.8-4 0z"/><path d="M15 18.4h.4M22 15.6h.4M30 15h.4M18.6 22.4h.4M27 20h.4M35 21h.4M12 24.6h.4" stroke="#c98a42" stroke-width="2.4"/></svg></span>
     <div class="dish-head">
@@ -553,7 +551,7 @@ filter:drop-shadow(0 0 1px #0b3550) drop-shadow(0 0 .5px #0b3550) drop-shadow(0 
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Pommes de terre et saucisse"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-crescioni-c4" data-al="glutine latte" data-diet="veg" data-p="8" data-q="courge et taleggio courge rotie, taleggio, sauge zucca e taleggio zucca al forno, taleggio, salvia gluten lait">
+<li class="dish" id="d-s-crescioni-c4" data-al="glutine latte" data-diet="veg" data-q="courge et taleggio courge rotie, taleggio, sauge zucca e taleggio zucca al forno, taleggio, salvia gluten lait">
   <article class="dish-in" aria-labelledby="d-s-crescioni-c4-n">
     <span class="dish-ic" aria-hidden="true"><svg class="fi" viewBox="0 0 48 48" aria-hidden="true" focusable="false" fill="none" stroke="#4a3426" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path fill="#f5cf96" d="M4.4 31.6h39.2l-2 4.2c-.8 1.6-2.4 2.6-4.2 2.6H10.6c-1.8 0-3.4-1-4.2-2.6z"/><path fill="#72b84c" d="M4.4 31c1.6-2 3.4-2 5 0 1.6-2 3.4-2 5 0 1.6-2 3.4-2 5 0 1.6-2 3.4-2 5 0 1.6-2 3.4-2 5 0 1.6-2 3.4-2 5 0 1.6-2 3.4-2 5 0 1.4-1.6 2.8-1.8 4.2-.6l-.4 2.6H4.8z"/><path fill="#f6a9a1" d="M5.6 31.4c5-1.2 10 .8 15-.2s10 .8 15-.2c2.6-.4 5 0 7 .6l-.4 1.6H6z"/><circle fill="#e8553e" cx="12.6" cy="31.2" r="2.2"/><circle fill="#e8553e" cx="24.4" cy="31" r="2.2"/><circle fill="#e8553e" cx="35.6" cy="31.2" r="2.2"/><path fill="#f5cf96" d="M5 29.4C5 18.8 13.6 10.4 24 10.4s19 8.4 19 19c-1.8-.8-3.4-.6-5 .4-1.6-1-3.4-1-5 0-1.6-1-3.4-1-5 0-1.6-1-3.4-1-5 0-1.6-1-3.4-1-5 0-1.6-1-3.4-1-5 0-1.4-.8-2.8-.8-4 0z"/><path d="M15 18.4h.4M22 15.6h.4M30 15h.4M18.6 22.4h.4M27 20h.4M35 21h.4M12 24.6h.4" stroke="#c98a42" stroke-width="2.4"/></svg></span>
     <div class="dish-head">
@@ -576,7 +574,7 @@ filter:drop-shadow(0 0 1px #0b3550) drop-shadow(0 0 .5px #0b3550) drop-shadow(0 
     <p class="sec-meta"><span>3 propositions</span></p>
   </header>
   <ul class="dishes" role="list">
-<li class="dish" id="d-s-rotoli-r1" data-al="glutine latte" data-p="8" data-q="rouleau au poulet poulet grille, salade, sauce yaourt rotolo di pollo pollo alla piastra, insalata, salsa yogurt gluten lait">
+<li class="dish" id="d-s-rotoli-r1" data-al="glutine latte" data-q="rouleau au poulet poulet grille, salade, sauce yaourt rotolo di pollo pollo alla piastra, insalata, salsa yogurt gluten lait">
   <article class="dish-in" aria-labelledby="d-s-rotoli-r1-n">
     <span class="dish-ic" aria-hidden="true"><svg class="fi" viewBox="0 0 48 48" aria-hidden="true" focusable="false" fill="none" stroke="#4a3426" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path fill="#f5cf96" d="M9.4 34.6 30 9.4c2.4-2.8 6.6-3 9.2-.4 2.6 2.6 2.4 6.8-.4 9.2L13.4 38.8c-1.6 1.4-4 1.2-5.2-.4-1.2-1.4-.6-2.6 1.2-3.8z"/><ellipse fill="#fff3dc" cx="34.6" cy="13.4" rx="5.8" ry="5.6" transform="rotate(-45 34.6 13.4)"/><path fill="#72b84c" d="M30.2 12.4c1-2.6 3.6-4 6-3.2-.2 2.4-2.4 4.6-6 3.2z"/><circle fill="#e8553e" cx="36.6" cy="15.4" r="2"/><path fill="#9a5532" d="M31.6 16.4c1.4.2 2.6 1.2 3 2.6-1.6.2-3-.8-3-2.6z"/><path d="M14 30l5.6 5.2M19 24.2l5.6 5.2M24 18.4l4.8 4.4" stroke-width="1.2"/></svg></span>
     <div class="dish-head">
@@ -589,7 +587,7 @@ filter:drop-shadow(0 0 1px #0b3550) drop-shadow(0 0 .5px #0b3550) drop-shadow(0 
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Rouleau au poulet"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-rotoli-r2" data-al="glutine sesamo" data-diet="vegan" data-p="7.5" data-q="wrap vegan houmous, legumes grilles, roquette wrap vegano hummus, verdure grigliate, rucola gluten sesame">
+<li class="dish" id="d-s-rotoli-r2" data-al="glutine sesamo" data-diet="vegan" data-q="wrap vegan houmous, legumes grilles, roquette wrap vegano hummus, verdure grigliate, rucola gluten sesame">
   <article class="dish-in" aria-labelledby="d-s-rotoli-r2-n">
     <span class="dish-ic" aria-hidden="true"><svg class="fi" viewBox="0 0 48 48" aria-hidden="true" focusable="false" fill="none" stroke="#4a3426" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path fill="#f5cf96" d="M9.4 34.6 30 9.4c2.4-2.8 6.6-3 9.2-.4 2.6 2.6 2.4 6.8-.4 9.2L13.4 38.8c-1.6 1.4-4 1.2-5.2-.4-1.2-1.4-.6-2.6 1.2-3.8z"/><ellipse fill="#fff3dc" cx="34.6" cy="13.4" rx="5.8" ry="5.6" transform="rotate(-45 34.6 13.4)"/><path fill="#72b84c" d="M30.2 12.4c1-2.6 3.6-4 6-3.2-.2 2.4-2.4 4.6-6 3.2z"/><circle fill="#e8553e" cx="36.6" cy="15.4" r="2"/><path fill="#9a5532" d="M31.6 16.4c1.4.2 2.6 1.2 3 2.6-1.6.2-3-.8-3-2.6z"/><path d="M14 30l5.6 5.2M19 24.2l5.6 5.2M24 18.4l4.8 4.4" stroke-width="1.2"/></svg></span>
     <div class="dish-head">
@@ -602,7 +600,7 @@ filter:drop-shadow(0 0 1px #0b3550) drop-shadow(0 0 .5px #0b3550) drop-shadow(0 
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Wrap végan"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-rotoli-r3" data-al="glutine latte" data-p="8.5" data-q="rouleau de romagne salami, squacquerone, figues caramelisees rotolo romagnolo salame, squacquerone, fichi caramellati gluten lait">
+<li class="dish" id="d-s-rotoli-r3" data-al="glutine latte" data-q="rouleau de romagne salami, squacquerone, figues caramelisees rotolo romagnolo salame, squacquerone, fichi caramellati gluten lait">
   <article class="dish-in" aria-labelledby="d-s-rotoli-r3-n">
     <span class="dish-ic" aria-hidden="true"><svg class="fi" viewBox="0 0 48 48" aria-hidden="true" focusable="false" fill="none" stroke="#4a3426" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path fill="#f5cf96" d="M9.4 34.6 30 9.4c2.4-2.8 6.6-3 9.2-.4 2.6 2.6 2.4 6.8-.4 9.2L13.4 38.8c-1.6 1.4-4 1.2-5.2-.4-1.2-1.4-.6-2.6 1.2-3.8z"/><ellipse fill="#fff3dc" cx="34.6" cy="13.4" rx="5.8" ry="5.6" transform="rotate(-45 34.6 13.4)"/><path fill="#72b84c" d="M30.2 12.4c1-2.6 3.6-4 6-3.2-.2 2.4-2.4 4.6-6 3.2z"/><circle fill="#e8553e" cx="36.6" cy="15.4" r="2"/><path fill="#9a5532" d="M31.6 16.4c1.4.2 2.6 1.2 3 2.6-1.6.2-3-.8-3-2.6z"/><path d="M14 30l5.6 5.2M19 24.2l5.6 5.2M24 18.4l4.8 4.4" stroke-width="1.2"/></svg></span>
     <div class="dish-head">
@@ -625,7 +623,7 @@ filter:drop-shadow(0 0 1px #0b3550) drop-shadow(0 0 .5px #0b3550) drop-shadow(0 
     <p class="sec-meta"><span>4 propositions</span></p>
   </header>
   <ul class="dishes" role="list">
-<li class="dish" id="d-s-fritti-f1" data-al="" data-diet="vegan" data-p="3.5" data-q="frites au sel aux herbes patatine fritte con sale alle erbe">
+<li class="dish" id="d-s-fritti-f1" data-al="" data-diet="vegan" data-q="frites au sel aux herbes patatine fritte con sale alle erbe">
   <article class="dish-in" aria-labelledby="d-s-fritti-f1-n">
     <span class="dish-ic" aria-hidden="true"><svg class="fi" viewBox="0 0 48 48" aria-hidden="true" focusable="false" fill="none" stroke="#4a3426" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect fill="#f8c84a" x="13.6" y="8.4" width="3.6" height="18" rx="1"/><rect fill="#f8c84a" x="18.4" y="5.6" width="3.6" height="20" rx="1"/><rect fill="#f8c84a" x="23.2" y="7.6" width="3.6" height="19" rx="1"/><rect fill="#f8c84a" x="28" y="5" width="3.6" height="21" rx="1"/><rect fill="#f8c84a" x="32.4" y="9.6" width="3.4" height="16" rx="1"/><path fill="#e8553e" d="M10.4 20.6h27.2l-3.6 21.8H14z"/><path fill="#c23b2b" d="M11.4 26.4h25.2l-.6 3.6H12z"/></svg></span>
     <div class="dish-head">
@@ -638,7 +636,7 @@ filter:drop-shadow(0 0 1px #0b3550) drop-shadow(0 0 .5px #0b3550) drop-shadow(0 
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Frites"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-fritti-f2" data-al="glutine uova latte" data-p="5" data-q="olives a l’ascolana six pieces olive all’ascolana sei pezzi gluten œufs lait">
+<li class="dish" id="d-s-fritti-f2" data-al="glutine uova latte" data-q="olives a l’ascolana six pieces olive all’ascolana sei pezzi gluten œufs lait">
   <article class="dish-in" aria-labelledby="d-s-fritti-f2-n">
     <span class="dish-ic" aria-hidden="true"><svg class="fi" viewBox="0 0 48 48" aria-hidden="true" focusable="false" fill="none" stroke="#4a3426" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle fill="#f4b43a" cx="15.4" cy="14" r="5.8"/><circle fill="#fff3dc" cx="15.4" cy="14" r="2.4"/><path fill="#f4b43a" d="M23.4 9.6c2.6-2.6 7-2.8 9.6-.4l-2.4 2.4c-1.4-1-3.4-1-4.8.2z"/><path fill="#f4b43a" d="M22.6 12.4c3 2.6 7.6 2.4 10.2-.4l-1.6 4.4c-2.4 1.2-5.4 1-7.4-.6z"/><path fill="#e8553e" d="M32.6 8.6l3-2.6.4 3.6 3 .8-3 1.6"/><circle fill="#f4b43a" cx="34" cy="19.6" r="5.2"/><circle fill="#fff3dc" cx="34" cy="19.6" r="2.2"/><circle fill="#f4b43a" cx="22.4" cy="19.4" r="4.8"/><path d="M13 12h.01M20 18h.01M23.6 21h.01M30.4 18.4h.01M36.4 16.6h.01" stroke="#c98a1e" stroke-width="1.8"/><path fill="#fff3dc" d="M8.6 18h30.8L26.2 44c-1 1.8-3.4 1.8-4.4 0z"/><path fill="#e8553e" d="M12 25h24l-2.6 5.4H14.6z"/><path fill="#f8c84a" d="M37.4 31.6a6.6 6.6 0 0 1 8.6 6.6z"/></svg></span>
     <div class="dish-head">
@@ -651,7 +649,7 @@ filter:drop-shadow(0 0 1px #0b3550) drop-shadow(0 0 .5px #0b3550) drop-shadow(0 
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Olives à l’ascolana"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-fritti-f3" data-al="" data-diet="vegan" data-p="5.5" data-q="salade de saison mesclun, fenouil, oranges insalata di stagione misticanza, finocchi, arance">
+<li class="dish" id="d-s-fritti-f3" data-al="" data-diet="vegan" data-q="salade de saison mesclun, fenouil, oranges insalata di stagione misticanza, finocchi, arance">
   <article class="dish-in" aria-labelledby="d-s-fritti-f3-n">
     <span class="dish-ic" aria-hidden="true"><svg class="fi" viewBox="0 0 48 48" aria-hidden="true" focusable="false" fill="none" stroke="#4a3426" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path fill="#72b84c" d="M8.6 24c-1.2-4 1.4-7.6 5.4-7.6.6-4 4.8-6.4 8.6-4.6 3-3 8.2-2 9.8 1.8 4.2-.2 7.2 3.6 6 7.6 1.8 1.2 2.4 2.8 1.8 4.4z"/><path fill="#4b8f35" d="M14 23.4c.6-3 3.4-4.8 6.2-4.2M26 23.4c.4-3.4 3.4-5.4 6.4-4.8" stroke-width="1.2" fill="none"/><circle fill="#e8553e" cx="17.6" cy="21.6" r="3"/><circle fill="#e8553e" cx="30.6" cy="20.6" r="2.8"/><path fill="#ffffff" d="M5 24h38c-.4 7.8-6 13-13.4 13.6h-11.2C11 37 5.4 31.8 5 24z"/><path fill="#cfc8bf" d="M17.6 37.6V41h12.8v-3.4z"/></svg></span>
     <div class="dish-head">
@@ -664,7 +662,7 @@ filter:drop-shadow(0 0 1px #0b3550) drop-shadow(0 0 .5px #0b3550) drop-shadow(0 
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Salade de saison"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-fritti-f4" data-al="glutine latte" data-p="6" data-q="cassoni frits mini crescioni frits, trois garnitures cassoni fritti mini crescioni fritti, tre gusti gluten lait">
+<li class="dish" id="d-s-fritti-f4" data-al="glutine latte" data-q="cassoni frits mini crescioni frits, trois garnitures cassoni fritti mini crescioni fritti, tre gusti gluten lait">
   <article class="dish-in" aria-labelledby="d-s-fritti-f4-n">
     <span class="dish-ic" aria-hidden="true"><svg class="fi" viewBox="0 0 48 48" aria-hidden="true" focusable="false" fill="none" stroke="#4a3426" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path fill="#f5cf96" d="M4.4 31.6h39.2l-2 4.2c-.8 1.6-2.4 2.6-4.2 2.6H10.6c-1.8 0-3.4-1-4.2-2.6z"/><path fill="#72b84c" d="M4.4 31c1.6-2 3.4-2 5 0 1.6-2 3.4-2 5 0 1.6-2 3.4-2 5 0 1.6-2 3.4-2 5 0 1.6-2 3.4-2 5 0 1.6-2 3.4-2 5 0 1.6-2 3.4-2 5 0 1.4-1.6 2.8-1.8 4.2-.6l-.4 2.6H4.8z"/><path fill="#f6a9a1" d="M5.6 31.4c5-1.2 10 .8 15-.2s10 .8 15-.2c2.6-.4 5 0 7 .6l-.4 1.6H6z"/><circle fill="#e8553e" cx="12.6" cy="31.2" r="2.2"/><circle fill="#e8553e" cx="24.4" cy="31" r="2.2"/><circle fill="#e8553e" cx="35.6" cy="31.2" r="2.2"/><path fill="#f5cf96" d="M5 29.4C5 18.8 13.6 10.4 24 10.4s19 8.4 19 19c-1.8-.8-3.4-.6-5 .4-1.6-1-3.4-1-5 0-1.6-1-3.4-1-5 0-1.6-1-3.4-1-5 0-1.6-1-3.4-1-5 0-1.6-1-3.4-1-5 0-1.4-.8-2.8-.8-4 0z"/><path d="M15 18.4h.4M22 15.6h.4M30 15h.4M18.6 22.4h.4M27 20h.4M35 21h.4M12 24.6h.4" stroke="#c98a42" stroke-width="2.4"/></svg></span>
     <div class="dish-head">
@@ -687,7 +685,7 @@ filter:drop-shadow(0 0 1px #0b3550) drop-shadow(0 0 .5px #0b3550) drop-shadow(0 
     <p class="sec-meta"><span>3 propositions</span></p>
   </header>
   <ul class="dishes" role="list">
-<li class="dish" id="d-s-dolci-d1" data-al="glutine latte frutta" data-p="5" data-q="piadina au nutella aux noisettes concassees piadina alla nutella con granella di nocciole gluten lait fruits a coque">
+<li class="dish" id="d-s-dolci-d1" data-al="glutine latte frutta" data-q="piadina au nutella aux noisettes concassees piadina alla nutella con granella di nocciole gluten lait fruits a coque">
   <article class="dish-in" aria-labelledby="d-s-dolci-d1-n">
     <span class="dish-ic" aria-hidden="true"><svg class="fi" viewBox="0 0 48 48" aria-hidden="true" focusable="false" fill="none" stroke="#4a3426" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path fill="#f5cf96" d="M4.4 31.6h39.2l-2 4.2c-.8 1.6-2.4 2.6-4.2 2.6H10.6c-1.8 0-3.4-1-4.2-2.6z"/><path fill="#72b84c" d="M4.4 31c1.6-2 3.4-2 5 0 1.6-2 3.4-2 5 0 1.6-2 3.4-2 5 0 1.6-2 3.4-2 5 0 1.6-2 3.4-2 5 0 1.6-2 3.4-2 5 0 1.6-2 3.4-2 5 0 1.4-1.6 2.8-1.8 4.2-.6l-.4 2.6H4.8z"/><path fill="#f6a9a1" d="M5.6 31.4c5-1.2 10 .8 15-.2s10 .8 15-.2c2.6-.4 5 0 7 .6l-.4 1.6H6z"/><circle fill="#e8553e" cx="12.6" cy="31.2" r="2.2"/><circle fill="#e8553e" cx="24.4" cy="31" r="2.2"/><circle fill="#e8553e" cx="35.6" cy="31.2" r="2.2"/><path fill="#f5cf96" d="M5 29.4C5 18.8 13.6 10.4 24 10.4s19 8.4 19 19c-1.8-.8-3.4-.6-5 .4-1.6-1-3.4-1-5 0-1.6-1-3.4-1-5 0-1.6-1-3.4-1-5 0-1.6-1-3.4-1-5 0-1.6-1-3.4-1-5 0-1.4-.8-2.8-.8-4 0z"/><path d="M15 18.4h.4M22 15.6h.4M30 15h.4M18.6 22.4h.4M27 20h.4M35 21h.4M12 24.6h.4" stroke="#c98a42" stroke-width="2.4"/></svg></span>
     <div class="dish-head">
@@ -700,7 +698,7 @@ filter:drop-shadow(0 0 1px #0b3550) drop-shadow(0 0 .5px #0b3550) drop-shadow(0 
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Piadina au Nutella"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-dolci-d2" data-al="glutine uova latte" data-p="5" data-q="zuppa inglese creme, chocolat, alkermes zuppa inglese crema, cioccolato, alchermes gluten œufs lait">
+<li class="dish" id="d-s-dolci-d2" data-al="glutine uova latte" data-q="zuppa inglese creme, chocolat, alkermes zuppa inglese crema, cioccolato, alchermes gluten œufs lait">
   <article class="dish-in" aria-labelledby="d-s-dolci-d2-n">
     <span class="dish-ic" aria-hidden="true"><svg class="fi" viewBox="0 0 48 48" aria-hidden="true" focusable="false" fill="none" stroke="#4a3426" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path fill="#ffffff" d="M10 7h28c0 10-4.6 16.6-12 18.4V36h6.6c1.4 0 2.4 1 2.4 2.4v1.2H13v-1.2c0-1.4 1-2.4 2.4-2.4H22V25.4C14.6 23.6 10 17 10 7z" opacity=".95"/><path fill="#fff3dc" d="M10.6 12.6h26.8c-.8 5.4-3.6 9.6-8 11.6h-10.8c-4.4-2-7.2-6.2-8-11.6z"/><path fill="#e8553e" d="M10.4 10.4h27.2c0 1.2-.1 2.2-.2 3.2-2.4-1.6-4.2.8-6.6-.4-2.4-1.2-4.2 1.2-6.8 0s-4.4 1.2-6.8 0-4.4 1-6.6.4c-.1-1-.2-2-.2-3.2z"/><circle fill="#e8553e" cx="24" cy="7.6" r="2.6"/><path fill="#72b84c" d="M25.6 6c.4-1.6 1.8-2.6 3.4-2.4-.4 1.6-1.8 2.6-3.4 2.4z"/></svg></span>
     <div class="dish-head">
@@ -713,7 +711,7 @@ filter:drop-shadow(0 0 1px #0b3550) drop-shadow(0 0 .5px #0b3550) drop-shadow(0 
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Zuppa inglese"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-dolci-d3" data-al="latte" data-p="4" data-q="glace artisanale deux parfums au choix gelato artigianale due gusti a scelta lait">
+<li class="dish" id="d-s-dolci-d3" data-al="latte" data-q="glace artisanale deux parfums au choix gelato artigianale due gusti a scelta lait">
   <article class="dish-in" aria-labelledby="d-s-dolci-d3-n">
     <span class="dish-ic" aria-hidden="true"><svg class="fi" viewBox="0 0 48 48" aria-hidden="true" focusable="false" fill="none" stroke="#4a3426" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path fill="#f5cf96" d="M14.6 23.6h18.8L24 44.4z"/><path d="M17.4 26.4 28.8 34M21.6 26.4l5 8.6M30.6 26.4 19.2 34M26.4 26.4l-5 8.6" stroke-width="1.2"/><path fill="#f7b6c8" d="M12.6 23.8c-2.2-1.4-2.6-4.4-.8-6.2.2-6 5.4-10.6 12.2-10.6s12 4.6 12.2 10.6c1.8 1.8 1.4 4.8-.8 6.2-1 .6-2.2.6-3.2 0-.8 1.2-2.4 1.6-3.6.8-1 1.2-2.8 1.4-4 .4-1.2 1-3 .8-4-.4-1.2.8-2.8.4-3.6-.8-1 .6-2.2.6-3.2 0z"/><path fill="#fff3dc" d="M16 14.4c1-2.4 3.2-4 5.8-4.4" stroke="#fff" stroke-width="1.6" fill="none"/></svg></span>
     <div class="dish-head">
@@ -736,7 +734,7 @@ filter:drop-shadow(0 0 1px #0b3550) drop-shadow(0 0 .5px #0b3550) drop-shadow(0 
     <p class="sec-meta"><span>5 propositions</span></p>
   </header>
   <ul class="dishes" role="list">
-<li class="dish" id="d-s-bere-b1" data-al="solfiti" data-p="5" data-q="sangiovese de romagne verre sangiovese di romagna calice sulfites">
+<li class="dish" id="d-s-bere-b1" data-al="solfiti" data-q="sangiovese de romagne verre sangiovese di romagna calice sulfites">
   <article class="dish-in" aria-labelledby="d-s-bere-b1-n">
     <span class="dish-ic" aria-hidden="true"><svg class="fi" viewBox="0 0 48 48" aria-hidden="true" focusable="false" fill="none" stroke="#4a3426" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path fill="#ffffff" d="M15 43c0-1.7 4-3 9-3s9 1.3 9 3z"/><path d="M24 29v11"/><path fill="#ffffff" d="M13.4 5h21.2c1.2 8.4.6 14.4-2.4 18.6C30 26.8 27.4 28.6 24 28.6s-6-1.8-8.2-5C12.8 19.4 12.2 13.4 13.4 5z"/><path fill="#8f1d38" d="M13 14h22c-.3 3.8-1.2 7-2.8 9.6C30 26.8 27.4 28.6 24 28.6s-6-1.8-8.2-5C14.2 21 13.3 17.8 13 14z"/><path d="M17.4 8.6c-.4 1.8-.5 3.4-.3 5" stroke="#cfc8bf" stroke-width="1.6"/></svg></span>
     <div class="dish-head">
@@ -749,7 +747,7 @@ filter:drop-shadow(0 0 1px #0b3550) drop-shadow(0 0 .5px #0b3550) drop-shadow(0 
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Sangiovese de Romagne"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-bere-b2" data-al="solfiti" data-p="5" data-q="albana sec verre albana secca calice sulfites">
+<li class="dish" id="d-s-bere-b2" data-al="solfiti" data-q="albana sec verre albana secca calice sulfites">
   <article class="dish-in" aria-labelledby="d-s-bere-b2-n">
     <span class="dish-ic" aria-hidden="true"><svg class="fi" viewBox="0 0 48 48" aria-hidden="true" focusable="false" fill="none" stroke="#4a3426" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path fill="#ffffff" d="M15 43c0-1.7 4-3 9-3s9 1.3 9 3z"/><path d="M24 30v10"/><path fill="#ffffff" d="M15.6 4h16.8c1.4 7 1.4 14-.6 19.2C30.2 27.4 27.4 30 24 30s-6.2-2.6-7.8-6.8c-2-5.2-2-12.2-.6-19.2z"/><path fill="#fbd862" d="M15.2 13.4h17.6c0 3.6-.4 6.8-1.4 9.4C30 27 27.4 30 24 30s-6-3-7.4-7.2c-1-2.6-1.4-5.8-1.4-9.4z"/><path d="M18.6 7.6c-.4 1.8-.5 3.6-.3 5.2" stroke="#cfc8bf" stroke-width="1.6"/></svg></span>
     <div class="dish-head">
@@ -762,7 +760,7 @@ filter:drop-shadow(0 0 1px #0b3550) drop-shadow(0 0 .5px #0b3550) drop-shadow(0 
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Albana sec"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-bere-b3" data-al="glutine" data-p="5" data-q="biere pression blonde, 0,4 l birra alla spina bionda, 0,4 l gluten">
+<li class="dish" id="d-s-bere-b3" data-al="glutine" data-q="biere pression blonde, 0,4 l birra alla spina bionda, 0,4 l gluten">
   <article class="dish-in" aria-labelledby="d-s-bere-b3-n">
     <span class="dish-ic" aria-hidden="true"><svg class="fi" viewBox="0 0 48 48" aria-hidden="true" focusable="false" fill="none" stroke="#4a3426" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path fill="#f4b43a" d="M8.6 14.6h24v24.6c0 2.2-1.8 4-4 4h-16c-2.2 0-4-1.8-4-4z"/><path d="M32.6 19.4h3.2c2.4 0 4.4 2 4.4 4.4v6.4c0 2.4-2 4.4-4.4 4.4h-3.2" fill="none" stroke-width="2.4"/><path d="M14.4 20v16.6M20.6 20v16.6M26.8 20v16.6" stroke="#fff3dc" stroke-width="1.8"/><path fill="#fff3dc" d="M7.4 15.6c-1.4-2.4 0-5.4 2.8-5.6.8-2.6 3.6-3.8 6-2.6 1.6-2 4.8-2.2 6.6-.4 2-1.4 5-.8 6 1.4 2.8-.4 5 2.2 4.2 4.8.8 1.6 0 3.6-1.8 3.8z"/></svg></span>
     <div class="dish-head">
@@ -775,7 +773,7 @@ filter:drop-shadow(0 0 1px #0b3550) drop-shadow(0 0 .5px #0b3550) drop-shadow(0 
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Bière pression"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-bere-b4" data-al="" data-p="3" data-q="boissons fraiches canette bibite in lattina">
+<li class="dish" id="d-s-bere-b4" data-al="" data-q="boissons fraiches canette bibite in lattina">
   <article class="dish-in" aria-labelledby="d-s-bere-b4-n">
     <span class="dish-ic" aria-hidden="true"><svg class="fi" viewBox="0 0 48 48" aria-hidden="true" focusable="false" fill="none" stroke="#4a3426" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M27.6 3.4 22.4 30" stroke="#e8553e" stroke-width="3"/><path fill="#ffffff" d="M10.4 10h27.2l-3 30.4c-.2 1.8-1.6 3.2-3.4 3.2H16.8c-1.8 0-3.2-1.4-3.4-3.2z"/><path fill="#e8553e" d="M11.4 17.6h25.2l-2.2 22.6c-.2 1.4-1.2 2.4-2.6 2.4H16.2c-1.4 0-2.4-1-2.6-2.4z"/><rect fill="#9fd8f5" x="15" y="20" width="6" height="6" rx="1.2" transform="rotate(-10 18 23)"/><rect fill="#9fd8f5" x="24" y="22" width="6" height="6" rx="1.2" transform="rotate(12 27 25)"/><path d="M18 33h.01M28 35h.01M23 38h.01" stroke="#fff" stroke-width="2"/></svg></span>
     <div class="dish-head">
@@ -788,7 +786,7 @@ filter:drop-shadow(0 0 1px #0b3550) drop-shadow(0 0 .5px #0b3550) drop-shadow(0 
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Ajouter à mon choix: Boissons fraîches"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-bere-b5" data-al="" data-p="1.5" data-q="eau plate ou gazeuse, 0,5 l acqua naturale o frizzante, 0,5 l">
+<li class="dish" id="d-s-bere-b5" data-al="" data-q="eau plate ou gazeuse, 0,5 l acqua naturale o frizzante, 0,5 l">
   <article class="dish-in" aria-labelledby="d-s-bere-b5-n">
     <span class="dish-ic" aria-hidden="true"><svg class="fi" viewBox="0 0 48 48" aria-hidden="true" focusable="false" fill="none" stroke="#4a3426" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect fill="#7cc2e8" x="19.4" y="3" width="9.2" height="4.6" rx="1.2"/><path fill="#9fd8f5" d="M20.2 7.6h7.6v3c0 1.6 1 2.8 2.6 4.2 2.4 2 3.6 4.4 3.6 7.6V40c0 2.2-1.8 4-4 4H18c-2.2 0-4-1.8-4-4V22.4c0-3.2 1.2-5.6 3.6-7.6 1.6-1.4 2.6-2.6 2.6-4.2z"/><path fill="#7cc2e8" d="M14 26.4h20v9.2H14z"/><path d="M19 31h10" stroke="#fff" stroke-width="1.6"/><path d="M17.6 16.6c-1 1-1.6 2.2-1.8 3.6M17.6 38v-1.6" stroke="#fff" stroke-width="1.8"/></svg></span>
     <div class="dish-head">
@@ -865,12 +863,11 @@ filter:drop-shadow(0 0 1px #0b3550) drop-shadow(0 0 .5px #0b3550) drop-shadow(0 
     <header class="sheet-h"><h2 id="picks-t">Mon choix</h2><button type="button" class="sheet-x" data-close aria-label="Fermer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button></header>
     <p class="picks-empty" data-picks-empty>Vous n’avez encore rien choisi. Touchez + à côté des plats.</p>
     <ul class="picks" data-picks-list role="list"></ul>
-    <p class="picks-total" data-picks-total hidden><span>Total indicatif</span><strong></strong></p>
     <p class="sheet-hint">Montrez cet écran au personnel pour commander. Le menu n’envoie pas de commandes.</p>
     <footer class="sheet-f"><button type="button" class="btn-ghost" data-picks-clear>Vider</button><button type="button" class="btn" data-close>Fermer</button></footer>
   </div>
 </dialog>
-<button type="button" class="picks-bar" data-picks-open hidden aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6h11M9 12h11M9 18h11"/><path d="M4.5 6h.01M4.5 12h.01M4.5 18h.01" stroke-width="2.6"/></svg><span>Mon choix</span><span class="picks-bar-n" data-picks-n></span><span class="picks-bar-t" data-picks-sum></span></button>
+<button type="button" class="picks-bar" data-picks-open hidden aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6h11M9 12h11M9 18h11"/><path d="M4.5 6h.01M4.5 12h.01M4.5 18h.01" stroke-width="2.6"/></svg><span>Mon choix</span><span class="picks-bar-n" data-picks-n></span></button>
 <aside class="lang-hint" data-lang-hint aria-label="Langue" hidden></aside>
 <script>window.__DSM={"slug":"mdc-108","lang":"fr","base":"it","sharePath":"/fr/mdc-108","t":{"hidden1":"1 plat masqué","hiddenN":"{n} plats masqués","allergens":"Allergènes","noAllergens":"Aucun allergène déclaré","add":"Ajouter à mon choix","added":"Dans votre choix","remove":"Retirer","noResults":"Aucun plat ne correspond. Retirez un filtre ou demandez au personnel.","readIn":{"it":"Leggi il menu in italiano","fr":"Lire le menu en français","en":"Read the menu in English","es":"Leer el menú en español"},"close":"Fermer","linkCopied":"Lien copié","copyFailed":"Impossible de copier automatiquement. Sélectionnez et copiez le lien."},"al":{"glutine":"Gluten","crostacei":"Crustacés","uova":"Œufs","pesce":"Poisson","arachidi":"Arachides","soia":"Soja","latte":"Lait","frutta":"Fruits à coque","sedano":"Céleri","senape":"Moutarde","sesamo":"Sésame","solfiti":"Sulfites","lupini":"Lupin","molluschi":"Mollusques"},"locale":"fr","langUrls":{"it":"/mdc-108","fr":"/fr/mdc-108","en":"/en/mdc-108","es":"/es/mdc-108"}};</script>
 <script>/* Nome del locale sempre dentro lo schermo, in tutti i modelli (vecchi e v2).
@@ -937,9 +934,6 @@ filter:drop-shadow(0 0 1px #0b3550) drop-shadow(0 0 .5px #0b3550) drop-shadow(0 
   var dishes = $$('.dish');
   var secs = $$('.sec');
   var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var nf;
-  try { nf = new Intl.NumberFormat({ it: 'it-IT', fr: 'fr-FR', en: 'en-GB', es: 'es-ES' }[C.lang] || 'it-IT', { style: 'currency', currency: 'EUR' }); } catch (e) { nf = { format: function (v) { return v.toFixed(2) + ' €'; } }; }
-  var money = function (v) { return nf.format(v).replace(/ /g, ' '); };
   var store = {
     get: function (k) { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } },
     set: function (k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* navigazione privata */ } }
@@ -1131,8 +1125,8 @@ filter:drop-shadow(0 0 1px #0b3550) drop-shadow(0 0 .5px #0b3550) drop-shadow(0 
   function dishName(li) { var b = $('.dish-open', li); return b ? b.textContent.trim() : ''; }
   function renderPicks() {
     var ids = Object.keys(picks).filter(function (id) { return d.getElementById(id); });
-    var count = 0, sum = 0;
-    ids.forEach(function (id) { count += picks[id]; sum += picks[id] * (parseFloat(d.getElementById(id).getAttribute('data-p')) || 0); });
+    var count = 0;
+    ids.forEach(function (id) { count += picks[id]; });
     dishes.forEach(function (li) {
       var b = $('.dish-add', li); if (!b) return;
       var on = !!picks[li.id];
@@ -1142,14 +1136,12 @@ filter:drop-shadow(0 0 1px #0b3550) drop-shadow(0 0 .5px #0b3550) drop-shadow(0 
     if (pBar) {
       pBar.hidden = !count;
       $('[data-picks-n]', pBar).textContent = count;
-      $('[data-picks-sum]', pBar).textContent = sum ? money(sum) : '';
     }
     if (!pDlg) return;
     var list = $('[data-picks-list]', pDlg);
     list.innerHTML = '';
     ids.forEach(function (id) {
       var li = d.getElementById(id), n = picks[id];
-      var p = parseFloat(li.getAttribute('data-p')) || 0;
       var row = d.createElement('li');
       var name = d.createElement('span'); name.className = 'pk-n'; name.textContent = dishName(li);
       var qty = d.createElement('span'); qty.className = 'pk-q';
@@ -1159,13 +1151,10 @@ filter:drop-shadow(0 0 1px #0b3550) drop-shadow(0 0 .5px #0b3550) drop-shadow(0 
       minus.addEventListener('click', function () { if (--picks[id] <= 0) delete picks[id]; save(); });
       plus.addEventListener('click', function () { picks[id]++; save(); });
       qty.appendChild(minus); qty.appendChild(val); qty.appendChild(plus);
-      var pr = d.createElement('span'); pr.className = 'pk-p'; pr.textContent = p ? money(p * n) : '';
-      row.appendChild(name); row.appendChild(qty); row.appendChild(pr);
+      row.appendChild(name); row.appendChild(qty);
       list.appendChild(row);
     });
     $('[data-picks-empty]', pDlg).hidden = !!ids.length;
-    var tot = $('[data-picks-total]', pDlg);
-    tot.hidden = !sum; $('strong', tot).textContent = money(sum);
   }
   function save() { store.set(PKEY, picks); renderPicks(); }
   function toggle(li) {

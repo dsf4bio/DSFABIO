@@ -128,12 +128,10 @@ html.js .mast .mast-top{padding-right:52px;flex-wrap:wrap}
 .sd-al li{display:flex;align-items:center;gap:var(--s-2)}
 .sd-al svg{width:22px;height:22px}
 .sd-act{margin-top:var(--s-5)}.sd-act .btn{width:100%}
-.picks li{display:grid;grid-template-columns:1fr auto auto;align-items:center;gap:var(--s-3);padding:var(--s-2) 0;border-bottom:1px solid var(--line)}
+.picks li{display:grid;grid-template-columns:1fr auto;align-items:center;gap:var(--s-3);padding:var(--s-2) 0;border-bottom:1px solid var(--line)}
 .pk-q{display:flex;align-items:center}
 .pk-q button{width:40px;height:40px;border:1px solid var(--line);background:none;border-radius:var(--r-pill);font-size:1.1rem}
 .pk-q output{min-width:28px;text-align:center;font-variant-numeric:tabular-nums}
-.pk-p{min-width:72px;text-align:right;font-variant-numeric:tabular-nums}
-.picks-total{display:flex;justify-content:space-between;padding:var(--s-3) 0}
 .picks-bar{position:fixed;z-index:50;left:50%;bottom:calc(14px + env(safe-area-inset-bottom));transform:translateX(-50%);display:flex;align-items:center;gap:var(--s-2);min-height:52px;padding:0 var(--s-5);border:0;border-radius:var(--r-pill);background:var(--ink);color:var(--bg);white-space:nowrap}
 .picks-bar svg{width:20px;height:20px}
 .picks-bar-n{min-width:22px;height:22px;border-radius:11px;background:var(--accent);color:var(--on-accent);font-size:.75rem;line-height:22px;text-align:center}
@@ -391,7 +389,7 @@ body{font:400 1rem/1.55 var(--f-text)}
     <p class="sec-meta"><span>6 propuestas</span></p>
   </header>
   <ul class="dishes" role="list">
-<li class="dish" id="d-s-kebab-k1" data-al="glutine latte sesamo" data-p="6.5" data-q="kebab clasico ternera y pavo, lechuga, tomate, salsa de yogur kebab classico vitello e tacchino, insalata, pomodoro, salsa yogurt gluten leche sesamo">
+<li class="dish" id="d-s-kebab-k1" data-al="glutine latte sesamo" data-q="kebab clasico ternera y pavo, lechuga, tomate, salsa de yogur kebab classico vitello e tacchino, insalata, pomodoro, salsa yogurt gluten leche sesamo">
   <article class="dish-in" aria-labelledby="d-s-kebab-k1-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-kebab-k1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Kebab clásico</button></h3>
@@ -403,7 +401,7 @@ body{font:400 1rem/1.55 var(--f-text)}
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Kebab clásico"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-kebab-k2" data-al="glutine latte sesamo" data-hot data-p="7" data-q="kebab picante con guindilla y harissa kebab piccante con peperoncino e salsa harissa gluten leche sesamo">
+<li class="dish" id="d-s-kebab-k2" data-al="glutine latte sesamo" data-hot data-q="kebab picante con guindilla y harissa kebab piccante con peperoncino e salsa harissa gluten leche sesamo">
   <article class="dish-in" aria-labelledby="d-s-kebab-k2-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-kebab-k2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Kebab picante</button></h3>
@@ -415,7 +413,7 @@ body{font:400 1rem/1.55 var(--f-text)}
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Kebab picante"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-kebab-k3" data-al="glutine latte" data-p="7" data-q="durum de pollo pollo marinado al limon, cebolla roja, zumaque durum pollo pollo marinato al limone, cipolla rossa, sumac gluten leche">
+<li class="dish" id="d-s-kebab-k3" data-al="glutine latte" data-q="durum de pollo pollo marinado al limon, cebolla roja, zumaque durum pollo pollo marinato al limone, cipolla rossa, sumac gluten leche">
   <article class="dish-in" aria-labelledby="d-s-kebab-k3-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-kebab-k3-n"><button type="button" class="dish-open" aria-haspopup="dialog">Dürüm de pollo</button></h3>
@@ -427,7 +425,7 @@ body{font:400 1rem/1.55 var(--f-text)}
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Dürüm de pollo"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-kebab-k4" data-al="latte sesamo" data-p="11" data-q="kebab al plato carne, arroz, ensalada, patatas y salsas kebab al piatto carne, riso, insalata, patatine e salse leche sesamo">
+<li class="dish" id="d-s-kebab-k4" data-al="latte sesamo" data-q="kebab al plato carne, arroz, ensalada, patatas y salsas kebab al piatto carne, riso, insalata, patatine e salse leche sesamo">
   <article class="dish-in" aria-labelledby="d-s-kebab-k4-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-kebab-k4-n"><button type="button" class="dish-open" aria-haspopup="dialog">Kebab al plato</button></h3>
@@ -439,7 +437,7 @@ body{font:400 1rem/1.55 var(--f-text)}
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Kebab al plato"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-kebab-k5" data-al="latte" data-p="8" data-q="caja de kebab carne, patatas y salsas en caja box kebab carne, patatine e salse in vaschetta leche">
+<li class="dish" id="d-s-kebab-k5" data-al="latte" data-q="caja de kebab carne, patatas y salsas en caja box kebab carne, patatine e salse in vaschetta leche">
   <article class="dish-in" aria-labelledby="d-s-kebab-k5-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-kebab-k5-n"><button type="button" class="dish-open" aria-haspopup="dialog">Caja de kebab</button></h3>
@@ -451,7 +449,7 @@ body{font:400 1rem/1.55 var(--f-text)}
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Caja de kebab"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-kebab-k6" data-al="glutine latte" data-p="13" data-q="iskender kebab sobre pan pide, salsa de tomate, mantequilla y yogur iskender kebab su pane pide, salsa di pomodoro, burro e yogurt gluten leche">
+<li class="dish" id="d-s-kebab-k6" data-al="glutine latte" data-q="iskender kebab sobre pan pide, salsa de tomate, mantequilla y yogur iskender kebab su pane pide, salsa di pomodoro, burro e yogurt gluten leche">
   <article class="dish-in" aria-labelledby="d-s-kebab-k6-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-kebab-k6-n"><button type="button" class="dish-open" aria-haspopup="dialog">Iskender</button></h3>
@@ -473,7 +471,7 @@ body{font:400 1rem/1.55 var(--f-text)}
     <p class="sec-meta"><span>4 propuestas</span></p>
   </header>
   <ul class="dishes" role="list">
-<li class="dish" id="d-s-griglia-g1" data-al="glutine" data-hot data-p="12" data-q="adana kebab brocheta de cordero especiada, bulgur adana kebab spiedino di agnello speziato, bulgur gluten">
+<li class="dish" id="d-s-griglia-g1" data-al="glutine" data-hot data-q="adana kebab brocheta de cordero especiada, bulgur adana kebab spiedino di agnello speziato, bulgur gluten">
   <article class="dish-in" aria-labelledby="d-s-griglia-g1-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-griglia-g1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Adana kebab</button></h3>
@@ -485,7 +483,7 @@ body{font:400 1rem/1.55 var(--f-text)}
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Adana kebab"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-griglia-g2" data-al="latte" data-p="11" data-q="shish tavuk brocheta de pollo al yogur, arroz pilaf shish tavuk spiedino di pollo allo yogurt, riso pilaf leche">
+<li class="dish" id="d-s-griglia-g2" data-al="latte" data-q="shish tavuk brocheta de pollo al yogur, arroz pilaf shish tavuk spiedino di pollo allo yogurt, riso pilaf leche">
   <article class="dish-in" aria-labelledby="d-s-griglia-g2-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-griglia-g2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Shish tavuk</button></h3>
@@ -497,7 +495,7 @@ body{font:400 1rem/1.55 var(--f-text)}
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Shish tavuk"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-griglia-g3" data-al="glutine uova" data-p="11" data-q="kofte albondigas de ternera a la parrilla, pimientos kofte polpette di manzo alla griglia, peperoni gluten huevos">
+<li class="dish" id="d-s-griglia-g3" data-al="glutine uova" data-q="kofte albondigas de ternera a la parrilla, pimientos kofte polpette di manzo alla griglia, peperoni gluten huevos">
   <article class="dish-in" aria-labelledby="d-s-griglia-g3-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-griglia-g3-n"><button type="button" class="dish-open" aria-haspopup="dialog">Köfte</button></h3>
@@ -509,7 +507,7 @@ body{font:400 1rem/1.55 var(--f-text)}
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Köfte"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-griglia-g4" data-al="glutine latte uova" data-p="26" data-q="parrillada mixta adana, shish, kofte, para dos grigliata mista adana, shish, kofte, per due gluten leche huevos">
+<li class="dish" id="d-s-griglia-g4" data-al="glutine latte uova" data-q="parrillada mixta adana, shish, kofte, para dos grigliata mista adana, shish, kofte, per due gluten leche huevos">
   <article class="dish-in" aria-labelledby="d-s-griglia-g4-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-griglia-g4-n"><button type="button" class="dish-open" aria-haspopup="dialog">Parrillada mixta</button></h3>
@@ -531,7 +529,7 @@ body{font:400 1rem/1.55 var(--f-text)}
     <p class="sec-meta"><span>4 propuestas</span></p>
   </header>
   <ul class="dishes" role="list">
-<li class="dish" id="d-s-veg-v1" data-al="glutine sesamo" data-diet="vegan" data-p="6" data-q="falafel garbanzos, hierbas, salsa tahini falafel ceci, erbe, salsa tahina gluten sesamo">
+<li class="dish" id="d-s-veg-v1" data-al="glutine sesamo" data-diet="vegan" data-q="falafel garbanzos, hierbas, salsa tahini falafel ceci, erbe, salsa tahina gluten sesamo">
   <article class="dish-in" aria-labelledby="d-s-veg-v1-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-veg-v1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Falafel</button></h3>
@@ -543,7 +541,7 @@ body{font:400 1rem/1.55 var(--f-text)}
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Falafel"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-veg-v2" data-al="glutine latte" data-diet="veg" data-p="7.5" data-q="durum de halloumi halloumi a la plancha, verduras, menta durum halloumi halloumi alla piastra, verdure, menta gluten leche">
+<li class="dish" id="d-s-veg-v2" data-al="glutine latte" data-diet="veg" data-q="durum de halloumi halloumi a la plancha, verduras, menta durum halloumi halloumi alla piastra, verdure, menta gluten leche">
   <article class="dish-in" aria-labelledby="d-s-veg-v2-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-veg-v2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Dürüm de halloumi</button></h3>
@@ -555,7 +553,7 @@ body{font:400 1rem/1.55 var(--f-text)}
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Dürüm de halloumi"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-veg-v3" data-al="glutine sesamo" data-diet="vegan" data-p="12" data-q="plato de mezze hummus, baba ganoush, tabule, falafel, pan piatto mezze hummus, baba ganoush, tabule, falafel, pane gluten sesamo">
+<li class="dish" id="d-s-veg-v3" data-al="glutine sesamo" data-diet="vegan" data-q="plato de mezze hummus, baba ganoush, tabule, falafel, pan piatto mezze hummus, baba ganoush, tabule, falafel, pane gluten sesamo">
   <article class="dish-in" aria-labelledby="d-s-veg-v3-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-veg-v3-n"><button type="button" class="dish-open" aria-haspopup="dialog">Plato de mezze</button></h3>
@@ -567,7 +565,7 @@ body{font:400 1rem/1.55 var(--f-text)}
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Plato de mezze"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-veg-v4" data-al="glutine" data-p="6" data-q="lahmacun pizza turca fina, carne picada, perejil, limon lahmacun pizza turca sottile, carne macinata, prezzemolo, limone gluten">
+<li class="dish" id="d-s-veg-v4" data-al="glutine" data-q="lahmacun pizza turca fina, carne picada, perejil, limon lahmacun pizza turca sottile, carne macinata, prezzemolo, limone gluten">
   <article class="dish-in" aria-labelledby="d-s-veg-v4-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-veg-v4-n"><button type="button" class="dish-open" aria-haspopup="dialog">Lahmacun</button></h3>
@@ -589,7 +587,7 @@ body{font:400 1rem/1.55 var(--f-text)}
     <p class="sec-meta"><span>5 propuestas</span></p>
   </header>
   <ul class="dishes" role="list">
-<li class="dish" id="d-s-contorni-s1" data-al="" data-diet="vegan" data-p="3.5" data-q="patatas fritas patatine fritte">
+<li class="dish" id="d-s-contorni-s1" data-al="" data-diet="vegan" data-q="patatas fritas patatine fritte">
   <article class="dish-in" aria-labelledby="d-s-contorni-s1-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-contorni-s1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Patatas fritas</button></h3>
@@ -601,7 +599,7 @@ body{font:400 1rem/1.55 var(--f-text)}
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Patatas fritas"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-contorni-s2" data-al="latte" data-hot data-p="6.5" data-q="patatas kebab con carne, salsa de yogur y picante patatine kebab con carne, salsa yogurt e piccante leche">
+<li class="dish" id="d-s-contorni-s2" data-al="latte" data-hot data-q="patatas kebab con carne, salsa de yogur y picante patatine kebab con carne, salsa yogurt e piccante leche">
   <article class="dish-in" aria-labelledby="d-s-contorni-s2-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-contorni-s2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Patatas kebab</button></h3>
@@ -613,7 +611,7 @@ body{font:400 1rem/1.55 var(--f-text)}
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Patatas kebab"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-contorni-s3" data-al="glutine latte" data-p="3.5" data-q="arroz pilaf con mantequilla y orzo tostado riso pilaf al burro con orzo tostato gluten leche">
+<li class="dish" id="d-s-contorni-s3" data-al="glutine latte" data-q="arroz pilaf con mantequilla y orzo tostado riso pilaf al burro con orzo tostato gluten leche">
   <article class="dish-in" aria-labelledby="d-s-contorni-s3-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-contorni-s3-n"><button type="button" class="dish-open" aria-haspopup="dialog">Arroz pilaf</button></h3>
@@ -625,7 +623,7 @@ body{font:400 1rem/1.55 var(--f-text)}
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Arroz pilaf"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-contorni-s4" data-al="" data-diet="vegan" data-p="4.5" data-q="ensalada coban tomate, pepino, cebolla, perejil insalata coban pomodoro, cetriolo, cipolla, prezzemolo">
+<li class="dish" id="d-s-contorni-s4" data-al="" data-diet="vegan" data-q="ensalada coban tomate, pepino, cebolla, perejil insalata coban pomodoro, cetriolo, cipolla, prezzemolo">
   <article class="dish-in" aria-labelledby="d-s-contorni-s4-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-contorni-s4-n"><button type="button" class="dish-open" aria-haspopup="dialog">Ensalada çoban</button></h3>
@@ -637,7 +635,7 @@ body{font:400 1rem/1.55 var(--f-text)}
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Ensalada çoban"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-contorni-s5" data-al="latte sesamo" data-p="0.5" data-q="salsas yogur, ajo, picante, tahini salse yogurt, aglio, piccante, tahina leche sesamo">
+<li class="dish" id="d-s-contorni-s5" data-al="latte sesamo" data-q="salsas yogur, ajo, picante, tahini salse yogurt, aglio, piccante, tahina leche sesamo">
   <article class="dish-in" aria-labelledby="d-s-contorni-s5-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-contorni-s5-n"><button type="button" class="dish-open" aria-haspopup="dialog">Salsas</button></h3>
@@ -659,7 +657,7 @@ body{font:400 1rem/1.55 var(--f-text)}
     <p class="sec-meta"><span>3 propuestas</span></p>
   </header>
   <ul class="dishes" role="list">
-<li class="dish" id="d-s-dolci-d1" data-al="glutine frutta latte" data-p="4" data-q="baklava pasta filo, pistachos, almibar baklava pasta fillo, pistacchi, sciroppo gluten frutos de cascara leche">
+<li class="dish" id="d-s-dolci-d1" data-al="glutine frutta latte" data-q="baklava pasta filo, pistachos, almibar baklava pasta fillo, pistacchi, sciroppo gluten frutos de cascara leche">
   <article class="dish-in" aria-labelledby="d-s-dolci-d1-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-dolci-d1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Baklava</button></h3>
@@ -671,7 +669,7 @@ body{font:400 1rem/1.55 var(--f-text)}
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Baklava"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-dolci-d2" data-al="glutine latte frutta" data-p="6" data-q="kunefe kadaifi crujiente y queso fundido, caliente kunefe kadaifi croccante e formaggio filante, caldo gluten leche frutos de cascara">
+<li class="dish" id="d-s-dolci-d2" data-al="glutine latte frutta" data-q="kunefe kadaifi crujiente y queso fundido, caliente kunefe kadaifi croccante e formaggio filante, caldo gluten leche frutos de cascara">
   <article class="dish-in" aria-labelledby="d-s-dolci-d2-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-dolci-d2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Künefe</button></h3>
@@ -683,7 +681,7 @@ body{font:400 1rem/1.55 var(--f-text)}
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Künefe"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-dolci-d3" data-al="frutta" data-p="3" data-q="lokum cuatro piezas, rosa y pistacho lokum quattro pezzi, rosa e pistacchio frutos de cascara">
+<li class="dish" id="d-s-dolci-d3" data-al="frutta" data-q="lokum cuatro piezas, rosa y pistacho lokum quattro pezzi, rosa e pistacchio frutos de cascara">
   <article class="dish-in" aria-labelledby="d-s-dolci-d3-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-dolci-d3-n"><button type="button" class="dish-open" aria-haspopup="dialog">Lokum</button></h3>
@@ -705,7 +703,7 @@ body{font:400 1rem/1.55 var(--f-text)}
     <p class="sec-meta"><span>5 propuestas</span></p>
   </header>
   <ul class="dishes" role="list">
-<li class="dish" id="d-s-bere-b1" data-al="latte" data-p="2.5" data-q="ayran yogur salado para beber ayran yogurt salato da bere leche">
+<li class="dish" id="d-s-bere-b1" data-al="latte" data-q="ayran yogur salado para beber ayran yogurt salato da bere leche">
   <article class="dish-in" aria-labelledby="d-s-bere-b1-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-bere-b1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Ayran</button></h3>
@@ -717,7 +715,7 @@ body{font:400 1rem/1.55 var(--f-text)}
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Ayran"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-bere-b2" data-al="" data-p="2" data-q="te turco en vasito de tulipan te turco nel bicchierino a tulipano">
+<li class="dish" id="d-s-bere-b2" data-al="" data-q="te turco en vasito de tulipan te turco nel bicchierino a tulipano">
   <article class="dish-in" aria-labelledby="d-s-bere-b2-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-bere-b2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Té turco</button></h3>
@@ -729,7 +727,7 @@ body{font:400 1rem/1.55 var(--f-text)}
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Té turco"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-bere-b3" data-al="" data-p="2.5" data-q="refrescos lata bibite in lattina">
+<li class="dish" id="d-s-bere-b3" data-al="" data-q="refrescos lata bibite in lattina">
   <article class="dish-in" aria-labelledby="d-s-bere-b3-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-bere-b3-n"><button type="button" class="dish-open" aria-haspopup="dialog">Refrescos</button></h3>
@@ -741,7 +739,7 @@ body{font:400 1rem/1.55 var(--f-text)}
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Refrescos"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-bere-b4" data-al="glutine" data-p="4" data-q="cerveza efes, 0,33 l birra efes, 0,33 l gluten">
+<li class="dish" id="d-s-bere-b4" data-al="glutine" data-q="cerveza efes, 0,33 l birra efes, 0,33 l gluten">
   <article class="dish-in" aria-labelledby="d-s-bere-b4-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-bere-b4-n"><button type="button" class="dish-open" aria-haspopup="dialog">Cerveza</button></h3>
@@ -753,7 +751,7 @@ body{font:400 1rem/1.55 var(--f-text)}
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Cerveza"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-bere-b5" data-al="" data-p="1.5" data-q="agua 0,5 l acqua 0,5 l">
+<li class="dish" id="d-s-bere-b5" data-al="" data-q="agua 0,5 l acqua 0,5 l">
   <article class="dish-in" aria-labelledby="d-s-bere-b5-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-bere-b5-n"><button type="button" class="dish-open" aria-haspopup="dialog">Agua</button></h3>
@@ -829,12 +827,11 @@ body{font:400 1rem/1.55 var(--f-text)}
     <header class="sheet-h"><h2 id="picks-t">Mi selección</h2><button type="button" class="sheet-x" data-close aria-label="Cerrar"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button></header>
     <p class="picks-empty" data-picks-empty>Todavía no has elegido nada. Toca + junto a los platos.</p>
     <ul class="picks" data-picks-list role="list"></ul>
-    <p class="picks-total" data-picks-total hidden><span>Total orientativo</span><strong></strong></p>
     <p class="sheet-hint">Muestra esta pantalla al personal para pedir. El menú no envía pedidos.</p>
     <footer class="sheet-f"><button type="button" class="btn-ghost" data-picks-clear>Vaciar</button><button type="button" class="btn" data-close>Cerrar</button></footer>
   </div>
 </dialog>
-<button type="button" class="picks-bar" data-picks-open hidden aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6h11M9 12h11M9 18h11"/><path d="M4.5 6h.01M4.5 12h.01M4.5 18h.01" stroke-width="2.6"/></svg><span>Mi selección</span><span class="picks-bar-n" data-picks-n></span><span class="picks-bar-t" data-picks-sum></span></button>
+<button type="button" class="picks-bar" data-picks-open hidden aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6h11M9 12h11M9 18h11"/><path d="M4.5 6h.01M4.5 12h.01M4.5 18h.01" stroke-width="2.6"/></svg><span>Mi selección</span><span class="picks-bar-n" data-picks-n></span></button>
 <aside class="lang-hint" data-lang-hint aria-label="Idioma" hidden></aside>
 <script>window.__DSM={"slug":"mdc-013","lang":"es","base":"it","sharePath":"/es/mdc-013","t":{"hidden1":"1 plato oculto","hiddenN":"{n} platos ocultos","allergens":"Alérgenos","noAllergens":"Sin alérgenos declarados","add":"Añadir a mi selección","added":"En tu selección","remove":"Quitar","noResults":"Ningún plato coincide. Quita un filtro o pregunta al personal.","readIn":{"it":"Leggi il menu in italiano","fr":"Lire le menu en français","en":"Read the menu in English","es":"Leer el menú en español"},"close":"Cerrar","linkCopied":"Enlace copiado","copyFailed":"No se pudo copiar automáticamente. Selecciona y copia el enlace."},"al":{"glutine":"Gluten","crostacei":"Crustáceos","uova":"Huevos","pesce":"Pescado","arachidi":"Cacahuetes","soia":"Soja","latte":"Leche","frutta":"Frutos de cáscara","sedano":"Apio","senape":"Mostaza","sesamo":"Sésamo","solfiti":"Sulfitos","lupini":"Altramuces","molluschi":"Moluscos"},"locale":"es","langUrls":{"it":"/mdc-013","fr":"/fr/mdc-013","en":"/en/mdc-013","es":"/es/mdc-013"}};</script>
 <script>/* Nome del locale sempre dentro lo schermo, in tutti i modelli (vecchi e v2).
@@ -901,9 +898,6 @@ body{font:400 1rem/1.55 var(--f-text)}
   var dishes = $$('.dish');
   var secs = $$('.sec');
   var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var nf;
-  try { nf = new Intl.NumberFormat({ it: 'it-IT', fr: 'fr-FR', en: 'en-GB', es: 'es-ES' }[C.lang] || 'it-IT', { style: 'currency', currency: 'EUR' }); } catch (e) { nf = { format: function (v) { return v.toFixed(2) + ' €'; } }; }
-  var money = function (v) { return nf.format(v).replace(/ /g, ' '); };
   var store = {
     get: function (k) { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } },
     set: function (k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* navigazione privata */ } }
@@ -1095,8 +1089,8 @@ body{font:400 1rem/1.55 var(--f-text)}
   function dishName(li) { var b = $('.dish-open', li); return b ? b.textContent.trim() : ''; }
   function renderPicks() {
     var ids = Object.keys(picks).filter(function (id) { return d.getElementById(id); });
-    var count = 0, sum = 0;
-    ids.forEach(function (id) { count += picks[id]; sum += picks[id] * (parseFloat(d.getElementById(id).getAttribute('data-p')) || 0); });
+    var count = 0;
+    ids.forEach(function (id) { count += picks[id]; });
     dishes.forEach(function (li) {
       var b = $('.dish-add', li); if (!b) return;
       var on = !!picks[li.id];
@@ -1106,14 +1100,12 @@ body{font:400 1rem/1.55 var(--f-text)}
     if (pBar) {
       pBar.hidden = !count;
       $('[data-picks-n]', pBar).textContent = count;
-      $('[data-picks-sum]', pBar).textContent = sum ? money(sum) : '';
     }
     if (!pDlg) return;
     var list = $('[data-picks-list]', pDlg);
     list.innerHTML = '';
     ids.forEach(function (id) {
       var li = d.getElementById(id), n = picks[id];
-      var p = parseFloat(li.getAttribute('data-p')) || 0;
       var row = d.createElement('li');
       var name = d.createElement('span'); name.className = 'pk-n'; name.textContent = dishName(li);
       var qty = d.createElement('span'); qty.className = 'pk-q';
@@ -1123,13 +1115,10 @@ body{font:400 1rem/1.55 var(--f-text)}
       minus.addEventListener('click', function () { if (--picks[id] <= 0) delete picks[id]; save(); });
       plus.addEventListener('click', function () { picks[id]++; save(); });
       qty.appendChild(minus); qty.appendChild(val); qty.appendChild(plus);
-      var pr = d.createElement('span'); pr.className = 'pk-p'; pr.textContent = p ? money(p * n) : '';
-      row.appendChild(name); row.appendChild(qty); row.appendChild(pr);
+      row.appendChild(name); row.appendChild(qty);
       list.appendChild(row);
     });
     $('[data-picks-empty]', pDlg).hidden = !!ids.length;
-    var tot = $('[data-picks-total]', pDlg);
-    tot.hidden = !sum; $('strong', tot).textContent = money(sum);
   }
   function save() { store.set(PKEY, picks); renderPicks(); }
   function toggle(li) {

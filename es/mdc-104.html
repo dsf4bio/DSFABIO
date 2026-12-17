@@ -129,12 +129,10 @@ html.js .mast .mast-top{padding-right:52px;flex-wrap:wrap}
 .sd-al li{display:flex;align-items:center;gap:var(--s-2)}
 .sd-al svg{width:22px;height:22px}
 .sd-act{margin-top:var(--s-5)}.sd-act .btn{width:100%}
-.picks li{display:grid;grid-template-columns:1fr auto auto;align-items:center;gap:var(--s-3);padding:var(--s-2) 0;border-bottom:1px solid var(--line)}
+.picks li{display:grid;grid-template-columns:1fr auto;align-items:center;gap:var(--s-3);padding:var(--s-2) 0;border-bottom:1px solid var(--line)}
 .pk-q{display:flex;align-items:center}
 .pk-q button{width:40px;height:40px;border:1px solid var(--line);background:none;border-radius:var(--r-pill);font-size:1.1rem}
 .pk-q output{min-width:28px;text-align:center;font-variant-numeric:tabular-nums}
-.pk-p{min-width:72px;text-align:right;font-variant-numeric:tabular-nums}
-.picks-total{display:flex;justify-content:space-between;padding:var(--s-3) 0}
 .picks-bar{position:fixed;z-index:50;left:50%;bottom:calc(14px + env(safe-area-inset-bottom));transform:translateX(-50%);display:flex;align-items:center;gap:var(--s-2);min-height:52px;padding:0 var(--s-5);border:0;border-radius:var(--r-pill);background:var(--ink);color:var(--bg);white-space:nowrap}
 .picks-bar svg{width:20px;height:20px}
 .picks-bar-n{min-width:22px;height:22px;border-radius:11px;background:var(--accent);color:var(--on-accent);font-size:.75rem;line-height:22px;text-align:center}
@@ -348,7 +346,7 @@ background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/200
     <p class="sec-meta"><span>5 propuestas</span></p>
   </header>
   <ul class="dishes" role="list">
-<li class="dish" id="d-s-antipasti-a1" data-al="soia" data-diet="vegan" data-p="4.5" data-q="edamame vainas de soja con sal marina edamame baccelli di soia al sale marino soja">
+<li class="dish" id="d-s-antipasti-a1" data-al="soia" data-diet="vegan" data-q="edamame vainas de soja con sal marina edamame baccelli di soia al sale marino soja">
   <article class="dish-in" aria-labelledby="d-s-antipasti-a1-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-antipasti-a1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Edamame</button></h3>
@@ -360,7 +358,7 @@ background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/200
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Edamame"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-antipasti-a2" data-al="glutine soia sesamo" data-p="7" data-q="gyoza de cerdo cinco empanadillas a la plancha, salsa ponzu gyoza di maiale cinque ravioli alla piastra, salsa ponzu gluten soja sesamo">
+<li class="dish" id="d-s-antipasti-a2" data-al="glutine soia sesamo" data-q="gyoza de cerdo cinco empanadillas a la plancha, salsa ponzu gyoza di maiale cinque ravioli alla piastra, salsa ponzu gluten soja sesamo">
   <article class="dish-in" aria-labelledby="d-s-antipasti-a2-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-antipasti-a2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Gyoza de cerdo</button></h3>
@@ -372,7 +370,7 @@ background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/200
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Gyoza de cerdo"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-antipasti-a3" data-al="glutine crostacei soia uova" data-p="9" data-q="ebi tempura langostinos en rebozado ligero, salsa tentsuyu ebi tempura gamberi in pastella leggera, salsa tentsuyu gluten crustaceos soja huevos">
+<li class="dish" id="d-s-antipasti-a3" data-al="glutine crostacei soia uova" data-q="ebi tempura langostinos en rebozado ligero, salsa tentsuyu ebi tempura gamberi in pastella leggera, salsa tentsuyu gluten crustaceos soja huevos">
   <article class="dish-in" aria-labelledby="d-s-antipasti-a3-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-antipasti-a3-n"><button type="button" class="dish-open" aria-haspopup="dialog">Ebi tempura</button></h3>
@@ -384,7 +382,7 @@ background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/200
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Ebi tempura"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-antipasti-a4" data-al="soia" data-diet="vegan" data-p="4" data-q="sopa de miso tofu, alga wakame, cebolleta zuppa di miso tofu, alga wakame, cipollotto soja">
+<li class="dish" id="d-s-antipasti-a4" data-al="soia" data-diet="vegan" data-q="sopa de miso tofu, alga wakame, cebolleta zuppa di miso tofu, alga wakame, cipollotto soja">
   <article class="dish-in" aria-labelledby="d-s-antipasti-a4-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-antipasti-a4-n"><button type="button" class="dish-open" aria-haspopup="dialog">Sopa de miso</button></h3>
@@ -396,7 +394,7 @@ background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/200
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Sopa de miso"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-antipasti-a5" data-al="sesamo soia" data-diet="vegan" data-p="5" data-q="ensalada wakame algas al sesamo wakame alghe al sesamo sesamo soja">
+<li class="dish" id="d-s-antipasti-a5" data-al="sesamo soia" data-diet="vegan" data-q="ensalada wakame algas al sesamo wakame alghe al sesamo sesamo soja">
   <article class="dish-in" aria-labelledby="d-s-antipasti-a5-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-antipasti-a5-n"><button type="button" class="dish-open" aria-haspopup="dialog">Ensalada wakame</button></h3>
@@ -418,7 +416,7 @@ background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/200
     <p class="sec-meta"><span>6 propuestas</span></p>
   </header>
   <ul class="dishes" role="list">
-<li class="dish" id="d-s-nigiri-n1" data-al="pesce" data-p="5" data-q="nigiri de salmon salmon noruego nigiri sake salmone norvegese pescado">
+<li class="dish" id="d-s-nigiri-n1" data-al="pesce" data-q="nigiri de salmon salmon noruego nigiri sake salmone norvegese pescado">
   <article class="dish-in" aria-labelledby="d-s-nigiri-n1-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-nigiri-n1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Nigiri de salmón</button></h3>
@@ -430,7 +428,7 @@ background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/200
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Nigiri de salmón"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-nigiri-n2" data-al="pesce" data-p="6" data-q="nigiri de atun atun de aleta amarilla nigiri maguro tonno pinna gialla pescado">
+<li class="dish" id="d-s-nigiri-n2" data-al="pesce" data-q="nigiri de atun atun de aleta amarilla nigiri maguro tonno pinna gialla pescado">
   <article class="dish-in" aria-labelledby="d-s-nigiri-n2-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-nigiri-n2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Nigiri de atún</button></h3>
@@ -442,7 +440,7 @@ background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/200
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Nigiri de atún"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-nigiri-n3" data-al="crostacei" data-p="5" data-q="nigiri de langostino langostino cocido nigiri ebi gambero cotto crustaceos">
+<li class="dish" id="d-s-nigiri-n3" data-al="crostacei" data-q="nigiri de langostino langostino cocido nigiri ebi gambero cotto crustaceos">
   <article class="dish-in" aria-labelledby="d-s-nigiri-n3-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-nigiri-n3-n"><button type="button" class="dish-open" aria-haspopup="dialog">Nigiri de langostino</button></h3>
@@ -454,7 +452,7 @@ background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/200
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Nigiri de langostino"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-nigiri-n4" data-al="pesce soia glutine" data-p="7" data-q="nigiri de anguila anguila lacada, salsa kabayaki nigiri unagi anguilla laccata, salsa kabayaki pescado soja gluten">
+<li class="dish" id="d-s-nigiri-n4" data-al="pesce soia glutine" data-q="nigiri de anguila anguila lacada, salsa kabayaki nigiri unagi anguilla laccata, salsa kabayaki pescado soja gluten">
   <article class="dish-in" aria-labelledby="d-s-nigiri-n4-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-nigiri-n4-n"><button type="button" class="dish-open" aria-haspopup="dialog">Nigiri de anguila</button></h3>
@@ -466,7 +464,7 @@ background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/200
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Nigiri de anguila"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-nigiri-n5" data-al="pesce" data-p="22" data-q="sashimi mixto quince lonchas de pescado del dia sashimi misto quindici fette di pesce del giorno pescado">
+<li class="dish" id="d-s-nigiri-n5" data-al="pesce" data-q="sashimi mixto quince lonchas de pescado del dia sashimi misto quindici fette di pesce del giorno pescado">
   <article class="dish-in" aria-labelledby="d-s-nigiri-n5-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-nigiri-n5-n"><button type="button" class="dish-open" aria-haspopup="dialog">Sashimi mixto</button></h3>
@@ -478,7 +476,7 @@ background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/200
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Sashimi mixto"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-nigiri-n6" data-al="pesce" data-p="11" data-q="sashimi de salmon sashimi di salmone pescado">
+<li class="dish" id="d-s-nigiri-n6" data-al="pesce" data-q="sashimi de salmon sashimi di salmone pescado">
   <article class="dish-in" aria-labelledby="d-s-nigiri-n6-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-nigiri-n6-n"><button type="button" class="dish-open" aria-haspopup="dialog">Sashimi de salmón</button></h3>
@@ -500,7 +498,7 @@ background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/200
     <p class="sec-meta"><span>6 propuestas</span></p>
   </header>
   <ul class="dishes" role="list">
-<li class="dish" id="d-s-maki-m1" data-al="crostacei pesce uova sesamo" data-p="10" data-q="california cangrejo, aguacate, pepino, tobiko california granchio, avocado, cetriolo, tobiko crustaceos pescado huevos sesamo">
+<li class="dish" id="d-s-maki-m1" data-al="crostacei pesce uova sesamo" data-q="california cangrejo, aguacate, pepino, tobiko california granchio, avocado, cetriolo, tobiko crustaceos pescado huevos sesamo">
   <article class="dish-in" aria-labelledby="d-s-maki-m1-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-maki-m1-n"><button type="button" class="dish-open" aria-haspopup="dialog">California</button></h3>
@@ -512,7 +510,7 @@ background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/200
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: California"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-maki-m2" data-al="pesce uova sesamo" data-hot data-p="11" data-q="spicy tuna atun, mayonesa picante, cebolleta spicy tuna tonno, maionese piccante, cipollotto pescado huevos sesamo">
+<li class="dish" id="d-s-maki-m2" data-al="pesce uova sesamo" data-hot data-q="spicy tuna atun, mayonesa picante, cebolleta spicy tuna tonno, maionese piccante, cipollotto pescado huevos sesamo">
   <article class="dish-in" aria-labelledby="d-s-maki-m2-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-maki-m2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Spicy tuna</button></h3>
@@ -524,7 +522,7 @@ background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/200
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Spicy tuna"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-maki-m3" data-al="glutine crostacei pesce soia uova" data-p="14" data-q="dragon roll ebi tempura dentro, anguila y aguacate encima dragon roll ebi tempura dentro, anguilla e avocado sopra gluten crustaceos pescado soja huevos">
+<li class="dish" id="d-s-maki-m3" data-al="glutine crostacei pesce soia uova" data-q="dragon roll ebi tempura dentro, anguila y aguacate encima dragon roll ebi tempura dentro, anguilla e avocado sopra gluten crustaceos pescado soja huevos">
   <article class="dish-in" aria-labelledby="d-s-maki-m3-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-maki-m3-n"><button type="button" class="dish-open" aria-haspopup="dialog">Dragon roll</button></h3>
@@ -536,7 +534,7 @@ background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/200
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Dragon roll"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-maki-m4" data-al="pesce latte" data-p="10" data-q="philadelphia salmon, queso crema, cebollino philadelphia salmone, formaggio fresco, erba cipollina pescado leche">
+<li class="dish" id="d-s-maki-m4" data-al="pesce latte" data-q="philadelphia salmon, queso crema, cebollino philadelphia salmone, formaggio fresco, erba cipollina pescado leche">
   <article class="dish-in" aria-labelledby="d-s-maki-m4-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-maki-m4-n"><button type="button" class="dish-open" aria-haspopup="dialog">Philadelphia</button></h3>
@@ -548,7 +546,7 @@ background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/200
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Philadelphia"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-maki-m5" data-al="sesamo" data-diet="vegan" data-p="5" data-q="hosomaki kappa pepino y sesamo hosomaki kappa cetriolo e sesamo sesamo">
+<li class="dish" id="d-s-maki-m5" data-al="sesamo" data-diet="vegan" data-q="hosomaki kappa pepino y sesamo hosomaki kappa cetriolo e sesamo sesamo">
   <article class="dish-in" aria-labelledby="d-s-maki-m5-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-maki-m5-n"><button type="button" class="dish-open" aria-haspopup="dialog">Hosomaki kappa</button></h3>
@@ -560,7 +558,7 @@ background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/200
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Hosomaki kappa"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-maki-m6" data-al="soia glutine sesamo" data-diet="vegan" data-p="10" data-q="green roll esparragos, aguacate, mango, salsa teriyaki green roll asparagi, avocado, mango, salsa teriyaki soja gluten sesamo">
+<li class="dish" id="d-s-maki-m6" data-al="soia glutine sesamo" data-diet="vegan" data-q="green roll esparragos, aguacate, mango, salsa teriyaki green roll asparagi, avocado, mango, salsa teriyaki soja gluten sesamo">
   <article class="dish-in" aria-labelledby="d-s-maki-m6-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-maki-m6-n"><button type="button" class="dish-open" aria-haspopup="dialog">Green roll</button></h3>
@@ -582,7 +580,7 @@ background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/200
     <p class="sec-meta"><span>4 propuestas</span></p>
   </header>
   <ul class="dishes" role="list">
-<li class="dish" id="d-s-caldi-h1" data-al="glutine uova soia sesamo" data-p="15" data-q="ramen tonkotsu caldo de cerdo, chashu, huevo marinado, nori ramen tonkotsu brodo di maiale, chashu, uovo marinato, nori gluten huevos soja sesamo">
+<li class="dish" id="d-s-caldi-h1" data-al="glutine uova soia sesamo" data-q="ramen tonkotsu caldo de cerdo, chashu, huevo marinado, nori ramen tonkotsu brodo di maiale, chashu, uovo marinato, nori gluten huevos soja sesamo">
   <article class="dish-in" aria-labelledby="d-s-caldi-h1-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-caldi-h1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Ramen tonkotsu</button></h3>
@@ -594,7 +592,7 @@ background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/200
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Ramen tonkotsu"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-caldi-h2" data-al="glutine soia" data-diet="vegan" data-p="12" data-q="udon con verduras salteados con salsa yakisoba udon con verdure saltati con salsa yakisoba gluten soja">
+<li class="dish" id="d-s-caldi-h2" data-al="glutine soia" data-diet="vegan" data-q="udon con verduras salteados con salsa yakisoba udon con verdure saltati con salsa yakisoba gluten soja">
   <article class="dish-in" aria-labelledby="d-s-caldi-h2-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-caldi-h2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Udon con verduras</button></h3>
@@ -606,7 +604,7 @@ background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/200
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Udon con verduras"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-caldi-h3" data-al="glutine soia sesamo" data-p="13" data-q="pollo teriyaki con arroz gohan pollo teriyaki con riso gohan gluten soja sesamo">
+<li class="dish" id="d-s-caldi-h3" data-al="glutine soia sesamo" data-q="pollo teriyaki con arroz gohan pollo teriyaki con riso gohan gluten soja sesamo">
   <article class="dish-in" aria-labelledby="d-s-caldi-h3-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-caldi-h3-n"><button type="button" class="dish-open" aria-haspopup="dialog">Pollo teriyaki</button></h3>
@@ -618,7 +616,7 @@ background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/200
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Pollo teriyaki"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-caldi-h4" data-al="pesce soia" data-p="17" data-q="salmon a la plancha glaseado al miso, verduras salteadas salmone alla piastra glassato al miso, verdure saltate pescado soja">
+<li class="dish" id="d-s-caldi-h4" data-al="pesce soia" data-q="salmon a la plancha glaseado al miso, verduras salteadas salmone alla piastra glassato al miso, verdure saltate pescado soja">
   <article class="dish-in" aria-labelledby="d-s-caldi-h4-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-caldi-h4-n"><button type="button" class="dish-open" aria-haspopup="dialog">Salmón a la plancha</button></h3>
@@ -640,7 +638,7 @@ background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/200
     <p class="sec-meta"><span>3 propuestas</span></p>
   </header>
   <ul class="dishes" role="list">
-<li class="dish" id="d-s-dolci-d1" data-al="latte sesamo" data-p="6" data-q="mochi tres piezas: matcha, sesamo negro, mango mochi tre pezzi: matcha, sesamo nero, mango leche sesamo">
+<li class="dish" id="d-s-dolci-d1" data-al="latte sesamo" data-q="mochi tres piezas: matcha, sesamo negro, mango mochi tre pezzi: matcha, sesamo nero, mango leche sesamo">
   <article class="dish-in" aria-labelledby="d-s-dolci-d1-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-dolci-d1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Mochi</button></h3>
@@ -652,7 +650,7 @@ background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/200
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Mochi"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-dolci-d2" data-al="glutine uova latte" data-p="5" data-q="dorayaki tortita con crema de judias azuki dorayaki pancake con crema di fagioli azuki gluten huevos leche">
+<li class="dish" id="d-s-dolci-d2" data-al="glutine uova latte" data-q="dorayaki tortita con crema de judias azuki dorayaki pancake con crema di fagioli azuki gluten huevos leche">
   <article class="dish-in" aria-labelledby="d-s-dolci-d2-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-dolci-d2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Dorayaki</button></h3>
@@ -664,7 +662,7 @@ background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/200
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Dorayaki"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-dolci-d3" data-al="latte" data-p="4.5" data-q="helado de te matcha gelato al te matcha leche">
+<li class="dish" id="d-s-dolci-d3" data-al="latte" data-q="helado de te matcha gelato al te matcha leche">
   <article class="dish-in" aria-labelledby="d-s-dolci-d3-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-dolci-d3-n"><button type="button" class="dish-open" aria-haspopup="dialog">Helado de té matcha</button></h3>
@@ -686,7 +684,7 @@ background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/200
     <p class="sec-meta"><span>5 propuestas</span></p>
   </header>
   <ul class="dishes" role="list">
-<li class="dish" id="d-s-bere-b1" data-al="" data-p="8" data-q="sake caliente tokkuri 18 cl sake caldo tokkuri 18 cl">
+<li class="dish" id="d-s-bere-b1" data-al="" data-q="sake caliente tokkuri 18 cl sake caldo tokkuri 18 cl">
   <article class="dish-in" aria-labelledby="d-s-bere-b1-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-bere-b1-n"><button type="button" class="dish-open" aria-haspopup="dialog">Sake caliente</button></h3>
@@ -698,7 +696,7 @@ background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/200
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Sake caliente"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-bere-b2" data-al="glutine" data-p="5" data-q="cerveza japonesa asahi o kirin, 0,33 l birra giapponese asahi o kirin, 0,33 l gluten">
+<li class="dish" id="d-s-bere-b2" data-al="glutine" data-q="cerveza japonesa asahi o kirin, 0,33 l birra giapponese asahi o kirin, 0,33 l gluten">
   <article class="dish-in" aria-labelledby="d-s-bere-b2-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-bere-b2-n"><button type="button" class="dish-open" aria-haspopup="dialog">Cerveza japonesa</button></h3>
@@ -710,7 +708,7 @@ background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/200
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Cerveza japonesa"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-bere-b3" data-al="" data-p="4" data-q="te verde sencha tetera te verde sencha teiera">
+<li class="dish" id="d-s-bere-b3" data-al="" data-q="te verde sencha tetera te verde sencha teiera">
   <article class="dish-in" aria-labelledby="d-s-bere-b3-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-bere-b3-n"><button type="button" class="dish-open" aria-haspopup="dialog">Té verde sencha</button></h3>
@@ -722,7 +720,7 @@ background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/200
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Té verde sencha"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-bere-b4" data-al="solfiti" data-p="6" data-q="copa de vino blanco gewurztraminer alto adigio calice di vino bianco gewurztraminer alto adige sulfitos">
+<li class="dish" id="d-s-bere-b4" data-al="solfiti" data-q="copa de vino blanco gewurztraminer alto adigio calice di vino bianco gewurztraminer alto adige sulfitos">
   <article class="dish-in" aria-labelledby="d-s-bere-b4-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-bere-b4-n"><button type="button" class="dish-open" aria-haspopup="dialog">Copa de vino blanco</button></h3>
@@ -734,7 +732,7 @@ background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/200
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Añadir a mi selección: Copa de vino blanco"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-bere-b5" data-al="" data-p="2.5" data-q="agua 0,75 l acqua 0,75 l">
+<li class="dish" id="d-s-bere-b5" data-al="" data-q="agua 0,75 l acqua 0,75 l">
   <article class="dish-in" aria-labelledby="d-s-bere-b5-n">
     <div class="dish-head">
       <h3 class="dish-n" id="d-s-bere-b5-n"><button type="button" class="dish-open" aria-haspopup="dialog">Agua</button></h3>
@@ -810,12 +808,11 @@ background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/200
     <header class="sheet-h"><h2 id="picks-t">Mi selección</h2><button type="button" class="sheet-x" data-close aria-label="Cerrar"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button></header>
     <p class="picks-empty" data-picks-empty>Todavía no has elegido nada. Toca + junto a los platos.</p>
     <ul class="picks" data-picks-list role="list"></ul>
-    <p class="picks-total" data-picks-total hidden><span>Total orientativo</span><strong></strong></p>
     <p class="sheet-hint">Muestra esta pantalla al personal para pedir. El menú no envía pedidos.</p>
     <footer class="sheet-f"><button type="button" class="btn-ghost" data-picks-clear>Vaciar</button><button type="button" class="btn" data-close>Cerrar</button></footer>
   </div>
 </dialog>
-<button type="button" class="picks-bar" data-picks-open hidden aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6h11M9 12h11M9 18h11"/><path d="M4.5 6h.01M4.5 12h.01M4.5 18h.01" stroke-width="2.6"/></svg><span>Mi selección</span><span class="picks-bar-n" data-picks-n></span><span class="picks-bar-t" data-picks-sum></span></button>
+<button type="button" class="picks-bar" data-picks-open hidden aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6h11M9 12h11M9 18h11"/><path d="M4.5 6h.01M4.5 12h.01M4.5 18h.01" stroke-width="2.6"/></svg><span>Mi selección</span><span class="picks-bar-n" data-picks-n></span></button>
 <aside class="lang-hint" data-lang-hint aria-label="Idioma" hidden></aside>
 <script>window.__DSM={"slug":"mdc-104","lang":"es","base":"it","sharePath":"/es/mdc-104","t":{"hidden1":"1 plato oculto","hiddenN":"{n} platos ocultos","allergens":"Alérgenos","noAllergens":"Sin alérgenos declarados","add":"Añadir a mi selección","added":"En tu selección","remove":"Quitar","noResults":"Ningún plato coincide. Quita un filtro o pregunta al personal.","readIn":{"it":"Leggi il menu in italiano","fr":"Lire le menu en français","en":"Read the menu in English","es":"Leer el menú en español"},"close":"Cerrar","linkCopied":"Enlace copiado","copyFailed":"No se pudo copiar automáticamente. Selecciona y copia el enlace."},"al":{"glutine":"Gluten","crostacei":"Crustáceos","uova":"Huevos","pesce":"Pescado","arachidi":"Cacahuetes","soia":"Soja","latte":"Leche","frutta":"Frutos de cáscara","sedano":"Apio","senape":"Mostaza","sesamo":"Sésamo","solfiti":"Sulfitos","lupini":"Altramuces","molluschi":"Moluscos"},"locale":"es","langUrls":{"it":"/mdc-104","fr":"/fr/mdc-104","en":"/en/mdc-104","es":"/es/mdc-104"}};</script>
 <script>/* Nome del locale sempre dentro lo schermo, in tutti i modelli (vecchi e v2).
@@ -882,9 +879,6 @@ background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/200
   var dishes = $$('.dish');
   var secs = $$('.sec');
   var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var nf;
-  try { nf = new Intl.NumberFormat({ it: 'it-IT', fr: 'fr-FR', en: 'en-GB', es: 'es-ES' }[C.lang] || 'it-IT', { style: 'currency', currency: 'EUR' }); } catch (e) { nf = { format: function (v) { return v.toFixed(2) + ' €'; } }; }
-  var money = function (v) { return nf.format(v).replace(/ /g, ' '); };
   var store = {
     get: function (k) { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } },
     set: function (k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* navigazione privata */ } }
@@ -1076,8 +1070,8 @@ background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/200
   function dishName(li) { var b = $('.dish-open', li); return b ? b.textContent.trim() : ''; }
   function renderPicks() {
     var ids = Object.keys(picks).filter(function (id) { return d.getElementById(id); });
-    var count = 0, sum = 0;
-    ids.forEach(function (id) { count += picks[id]; sum += picks[id] * (parseFloat(d.getElementById(id).getAttribute('data-p')) || 0); });
+    var count = 0;
+    ids.forEach(function (id) { count += picks[id]; });
     dishes.forEach(function (li) {
       var b = $('.dish-add', li); if (!b) return;
       var on = !!picks[li.id];
@@ -1087,14 +1081,12 @@ background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/200
     if (pBar) {
       pBar.hidden = !count;
       $('[data-picks-n]', pBar).textContent = count;
-      $('[data-picks-sum]', pBar).textContent = sum ? money(sum) : '';
     }
     if (!pDlg) return;
     var list = $('[data-picks-list]', pDlg);
     list.innerHTML = '';
     ids.forEach(function (id) {
       var li = d.getElementById(id), n = picks[id];
-      var p = parseFloat(li.getAttribute('data-p')) || 0;
       var row = d.createElement('li');
       var name = d.createElement('span'); name.className = 'pk-n'; name.textContent = dishName(li);
       var qty = d.createElement('span'); qty.className = 'pk-q';
@@ -1104,13 +1096,10 @@ background:var(--bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/200
       minus.addEventListener('click', function () { if (--picks[id] <= 0) delete picks[id]; save(); });
       plus.addEventListener('click', function () { picks[id]++; save(); });
       qty.appendChild(minus); qty.appendChild(val); qty.appendChild(plus);
-      var pr = d.createElement('span'); pr.className = 'pk-p'; pr.textContent = p ? money(p * n) : '';
-      row.appendChild(name); row.appendChild(qty); row.appendChild(pr);
+      row.appendChild(name); row.appendChild(qty);
       list.appendChild(row);
     });
     $('[data-picks-empty]', pDlg).hidden = !!ids.length;
-    var tot = $('[data-picks-total]', pDlg);
-    tot.hidden = !sum; $('strong', tot).textContent = money(sum);
   }
   function save() { store.set(PKEY, picks); renderPicks(); }
   function toggle(li) {

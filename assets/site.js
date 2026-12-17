@@ -107,7 +107,7 @@ function trialLink(model) {
   if (!hero || sessionStorage.getItem('dsf-hi-menu') === '1') return;
   var box = document.createElement('div');
   box.className = 'from-menu';
-  box.innerHTML = '<span aria-hidden="true">👋</span><p><strong>Hai appena sfogliato il menu digitale di un locale?</strong> Lo facciamo anche per il tuo: pronto in 24 ore, con i tuoi piatti e il tuo stile. I primi 30 giorni sono gratis.</p><button type="button" aria-label="Chiudi">×</button>';
+  box.innerHTML = '<span aria-hidden="true">👋</span><p><strong>Hai appena sfogliato il menu digitale di un locale?</strong> Lo facciamo anche per il tuo: pronto in 1 ora, con i tuoi piatti e il tuo stile. I primi 30 giorni sono gratis.</p><button type="button" aria-label="Chiudi">×</button>';
   box.querySelector('button').addEventListener('click', function () { box.remove(); try { sessionStorage.setItem('dsf-hi-menu', '1'); } catch (err) {} });
   hero.parentNode.insertBefore(box, hero);
 })();

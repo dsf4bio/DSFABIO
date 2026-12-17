@@ -176,7 +176,7 @@
     <section class="hero">
       <div class="wrap">
         <span class="badge">🎁 30 Tage gratis · keine Karte nötig</span>
-        <h1 id="dsf-hero-title">Deine <em>digitale Speisekarte</em>,<br>fertig in 24 Stunden</h1>
+        <h1 id="dsf-hero-title">Deine <em>digitale Speisekarte</em>,<br>fertig in 1 Stunde</h1>
         <p id="dsf-hero-text">Zwei Schritte, 1 Minute: Schick uns deine aktuelle Speisekarte, um den Rest kümmern wir uns.</p>
       </div>
     </section>
@@ -634,7 +634,7 @@
             <ol class="steps">
               <li>Du schickst uns deine aktuelle Speisekarte und die Daten des Lokals.</li>
               <li>Du bestätigst deine E-Mail über den Link, den wir dir schicken.</li>
-              <li>Wir erstellen die Karte mit deinem QR-Code, meist innerhalb von 24 Stunden.</li>
+              <li>Wir erstellen die Karte mit deinem QR-Code, meist innerhalb von 1 Stunde.</li>
               <li>Du testest sie 30 Tage kostenlos: ohne Karte, ohne Verpflichtung.</li>
             </ol>
             <h2 style="margin-top:18px">Hast du eine Frage?</h2>
@@ -851,7 +851,7 @@
                 rpc('signup_confirm', { p_token: token }).then(function (d) {
 
                   if (d && d.ok) {
-                    done('✓', 'E-Mail bestätigt!', 'Danke' + (d.business ? ', deine Anfrage ist eingegangen: ' + d.business : '') + '. Wir melden uns bald: Deine Speisekarte ist in etwa 24 Stunden fertig.',
+                    done('✓', 'E-Mail bestätigt!', 'Danke' + (d.business ? ', deine Anfrage ist eingegangen: ' + d.business : '') + '. Wir melden uns bald: Deine Speisekarte ist in etwa 1 Stunde fertig.',
                          'In der Zwischenzeit kannst du dir die Vorlagen auf dsfabio.com/modelli ansehen.');
                   } else {
                     done('!', 'Ungültiger Link', (d && d.message) || 'Dieser Link ist ungültig.', 'Brauchst du Hilfe? Schreib an info@dsfabio.com.', true);

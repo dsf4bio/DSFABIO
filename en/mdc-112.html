@@ -128,12 +128,10 @@ html.js .mast .mast-top{padding-right:52px;flex-wrap:wrap}
 .sd-al li{display:flex;align-items:center;gap:var(--s-2)}
 .sd-al svg{width:22px;height:22px}
 .sd-act{margin-top:var(--s-5)}.sd-act .btn{width:100%}
-.picks li{display:grid;grid-template-columns:1fr auto auto;align-items:center;gap:var(--s-3);padding:var(--s-2) 0;border-bottom:1px solid var(--line)}
+.picks li{display:grid;grid-template-columns:1fr auto;align-items:center;gap:var(--s-3);padding:var(--s-2) 0;border-bottom:1px solid var(--line)}
 .pk-q{display:flex;align-items:center}
 .pk-q button{width:40px;height:40px;border:1px solid var(--line);background:none;border-radius:var(--r-pill);font-size:1.1rem}
 .pk-q output{min-width:28px;text-align:center;font-variant-numeric:tabular-nums}
-.pk-p{min-width:72px;text-align:right;font-variant-numeric:tabular-nums}
-.picks-total{display:flex;justify-content:space-between;padding:var(--s-3) 0}
 .picks-bar{position:fixed;z-index:50;left:50%;bottom:calc(14px + env(safe-area-inset-bottom));transform:translateX(-50%);display:flex;align-items:center;gap:var(--s-2);min-height:52px;padding:0 var(--s-5);border:0;border-radius:var(--r-pill);background:var(--ink);color:var(--bg);white-space:nowrap}
 .picks-bar svg{width:20px;height:20px}
 .picks-bar-n{min-width:22px;height:22px;border-radius:11px;background:var(--accent);color:var(--on-accent);font-size:.75rem;line-height:22px;text-align:center}
@@ -326,7 +324,7 @@ font:italic 400 clamp(2.4rem,11vw,5rem)/1 var(--f-display);color:var(--choco)}
     <p class="sec-meta"><span>6 items</span></p>
   </header>
   <ul class="dishes" role="list">
-<li class="dish" id="d-s-colazione-c1" data-al="glutine uova latte" data-diet="veg" data-p="1.5" data-q="plain croissant french butter, 36-hour rise cornetto vuoto burro francese, 36 ore di lievitazione gluten eggs milk">
+<li class="dish" id="d-s-colazione-c1" data-al="glutine uova latte" data-diet="veg" data-q="plain croissant french butter, 36-hour rise cornetto vuoto burro francese, 36 ore di lievitazione gluten eggs milk">
   <article class="dish-in" aria-labelledby="d-s-colazione-c1-n">
     <span class="dish-ic" aria-hidden="true"><svg class="fi" viewBox="0 0 48 48" aria-hidden="true" focusable="false" fill="none" stroke="#4a3426" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path fill="#df9f55" d="M4.4 30.6C3.2 23.8 7.8 18.6 13.4 19.6c1.6-5.6 6-8.6 10.6-8.6s9 3 10.6 8.6c5.6-1 10.2 4.2 9 11-.6 3-3.4 4.2-5.4 2.8-2.4 3-6.6 3.6-9.4 1.6-1.6 1.4-3.6 2.2-4.8 2.2s-3.2-.8-4.8-2.2c-2.8 2-7 1.4-9.4-1.6-2 1.4-4.8.2-5.4-2.8z"/><path d="M13.4 19.6c1.6 4 1.8 8.6.6 12.4M19.6 13.4c1.4 5.2 1.6 12 .4 21M28.4 13.4c-1.4 5.2-1.6 12-.4 21M34.6 19.6c-1.6 4-1.8 8.6-.6 12.4" stroke-width="1.4"/><path d="M22.6 15.6c.6-1 1.6-1.6 2.8-1.6" stroke="#fff3dc" stroke-width="1.6"/></svg></span>
     <div class="dish-head">
@@ -339,7 +337,7 @@ font:italic 400 clamp(2.4rem,11vw,5rem)/1 var(--f-display);color:var(--choco)}
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Add to my picks: Plain croissant"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-colazione-c2" data-al="glutine uova latte" data-diet="veg" data-p="1.8" data-q="custard croissant vanilla pastry cream cornetto alla crema crema pasticcera alla vaniglia gluten eggs milk">
+<li class="dish" id="d-s-colazione-c2" data-al="glutine uova latte" data-diet="veg" data-q="custard croissant vanilla pastry cream cornetto alla crema crema pasticcera alla vaniglia gluten eggs milk">
   <article class="dish-in" aria-labelledby="d-s-colazione-c2-n">
     <span class="dish-ic" aria-hidden="true"><svg class="fi" viewBox="0 0 48 48" aria-hidden="true" focusable="false" fill="none" stroke="#4a3426" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path fill="#df9f55" d="M4.4 30.6C3.2 23.8 7.8 18.6 13.4 19.6c1.6-5.6 6-8.6 10.6-8.6s9 3 10.6 8.6c5.6-1 10.2 4.2 9 11-.6 3-3.4 4.2-5.4 2.8-2.4 3-6.6 3.6-9.4 1.6-1.6 1.4-3.6 2.2-4.8 2.2s-3.2-.8-4.8-2.2c-2.8 2-7 1.4-9.4-1.6-2 1.4-4.8.2-5.4-2.8z"/><path d="M13.4 19.6c1.6 4 1.8 8.6.6 12.4M19.6 13.4c1.4 5.2 1.6 12 .4 21M28.4 13.4c-1.4 5.2-1.6 12-.4 21M34.6 19.6c-1.6 4-1.8 8.6-.6 12.4" stroke-width="1.4"/><path d="M22.6 15.6c.6-1 1.6-1.6 2.8-1.6" stroke="#fff3dc" stroke-width="1.6"/></svg></span>
     <div class="dish-head">
@@ -352,7 +350,7 @@ font:italic 400 clamp(2.4rem,11vw,5rem)/1 var(--f-display);color:var(--choco)}
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Add to my picks: Custard croissant"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-colazione-c3" data-al="glutine uova latte frutta" data-p="2.2" data-q="pistachio croissant bronte pistachio cream cornetto al pistacchio crema di pistacchio di bronte gluten eggs milk tree nuts">
+<li class="dish" id="d-s-colazione-c3" data-al="glutine uova latte frutta" data-q="pistachio croissant bronte pistachio cream cornetto al pistacchio crema di pistacchio di bronte gluten eggs milk tree nuts">
   <article class="dish-in" aria-labelledby="d-s-colazione-c3-n">
     <span class="dish-ic" aria-hidden="true"><svg class="fi" viewBox="0 0 48 48" aria-hidden="true" focusable="false" fill="none" stroke="#4a3426" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path fill="#df9f55" d="M4.4 30.6C3.2 23.8 7.8 18.6 13.4 19.6c1.6-5.6 6-8.6 10.6-8.6s9 3 10.6 8.6c5.6-1 10.2 4.2 9 11-.6 3-3.4 4.2-5.4 2.8-2.4 3-6.6 3.6-9.4 1.6-1.6 1.4-3.6 2.2-4.8 2.2s-3.2-.8-4.8-2.2c-2.8 2-7 1.4-9.4-1.6-2 1.4-4.8.2-5.4-2.8z"/><path d="M13.4 19.6c1.6 4 1.8 8.6.6 12.4M19.6 13.4c1.4 5.2 1.6 12 .4 21M28.4 13.4c-1.4 5.2-1.6 12-.4 21M34.6 19.6c-1.6 4-1.8 8.6-.6 12.4" stroke-width="1.4"/><path d="M22.6 15.6c.6-1 1.6-1.6 2.8-1.6" stroke="#fff3dc" stroke-width="1.6"/></svg></span>
     <div class="dish-head">
@@ -365,7 +363,7 @@ font:italic 400 clamp(2.4rem,11vw,5rem)/1 var(--f-display);color:var(--choco)}
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Add to my picks: Pistachio croissant"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-colazione-c4" data-al="glutine uova latte" data-p="2" data-q="bombolone fried to order, sugar and custard bombolone fritto al momento, zucchero e crema gluten eggs milk">
+<li class="dish" id="d-s-colazione-c4" data-al="glutine uova latte" data-q="bombolone fried to order, sugar and custard bombolone fritto al momento, zucchero e crema gluten eggs milk">
   <article class="dish-in" aria-labelledby="d-s-colazione-c4-n">
     <span class="dish-ic" aria-hidden="true"><svg class="fi" viewBox="0 0 48 48" aria-hidden="true" focusable="false" fill="none" stroke="#4a3426" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path fill="#df9f55" d="M4.4 30.6C3.2 23.8 7.8 18.6 13.4 19.6c1.6-5.6 6-8.6 10.6-8.6s9 3 10.6 8.6c5.6-1 10.2 4.2 9 11-.6 3-3.4 4.2-5.4 2.8-2.4 3-6.6 3.6-9.4 1.6-1.6 1.4-3.6 2.2-4.8 2.2s-3.2-.8-4.8-2.2c-2.8 2-7 1.4-9.4-1.6-2 1.4-4.8.2-5.4-2.8z"/><path d="M13.4 19.6c1.6 4 1.8 8.6.6 12.4M19.6 13.4c1.4 5.2 1.6 12 .4 21M28.4 13.4c-1.4 5.2-1.6 12-.4 21M34.6 19.6c-1.6 4-1.8 8.6-.6 12.4" stroke-width="1.4"/><path d="M22.6 15.6c.6-1 1.6-1.6 2.8-1.6" stroke="#fff3dc" stroke-width="1.6"/></svg></span>
     <div class="dish-head">
@@ -378,7 +376,7 @@ font:italic 400 clamp(2.4rem,11vw,5rem)/1 var(--f-display);color:var(--choco)}
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Add to my picks: Bombolone"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-colazione-c5" data-al="glutine" data-diet="vegan" data-p="1.8" data-q="vegan brioche with apricot jam brioche vegana alla marmellata di albicocche gluten">
+<li class="dish" id="d-s-colazione-c5" data-al="glutine" data-diet="vegan" data-q="vegan brioche with apricot jam brioche vegana alla marmellata di albicocche gluten">
   <article class="dish-in" aria-labelledby="d-s-colazione-c5-n">
     <span class="dish-ic" aria-hidden="true"><svg class="fi" viewBox="0 0 48 48" aria-hidden="true" focusable="false" fill="none" stroke="#4a3426" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path fill="#df9f55" d="M4.4 30.6C3.2 23.8 7.8 18.6 13.4 19.6c1.6-5.6 6-8.6 10.6-8.6s9 3 10.6 8.6c5.6-1 10.2 4.2 9 11-.6 3-3.4 4.2-5.4 2.8-2.4 3-6.6 3.6-9.4 1.6-1.6 1.4-3.6 2.2-4.8 2.2s-3.2-.8-4.8-2.2c-2.8 2-7 1.4-9.4-1.6-2 1.4-4.8.2-5.4-2.8z"/><path d="M13.4 19.6c1.6 4 1.8 8.6.6 12.4M19.6 13.4c1.4 5.2 1.6 12 .4 21M28.4 13.4c-1.4 5.2-1.6 12-.4 21M34.6 19.6c-1.6 4-1.8 8.6-.6 12.4" stroke-width="1.4"/><path d="M22.6 15.6c.6-1 1.6-1.6 2.8-1.6" stroke="#fff3dc" stroke-width="1.6"/></svg></span>
     <div class="dish-head">
@@ -391,7 +389,7 @@ font:italic 400 clamp(2.4rem,11vw,5rem)/1 var(--f-display);color:var(--choco)}
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Add to my picks: Vegan brioche"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-colazione-c6" data-al="glutine latte" data-p="4" data-q="ham and cheese toastie white bread, ham, fontina toast prosciutto e formaggio pan carre, cotto, fontina gluten milk">
+<li class="dish" id="d-s-colazione-c6" data-al="glutine latte" data-q="ham and cheese toastie white bread, ham, fontina toast prosciutto e formaggio pan carre, cotto, fontina gluten milk">
   <article class="dish-in" aria-labelledby="d-s-colazione-c6-n">
     <span class="dish-ic" aria-hidden="true"><svg class="fi" viewBox="0 0 48 48" aria-hidden="true" focusable="false" fill="none" stroke="#4a3426" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path fill="#df9f55" d="M6.6 19.6c0-6.6 7.6-10.6 17.4-10.6s17.4 4 17.4 10.6z"/><path fill="#fff3dc" d="M15 14.6l2 1M23 12.6l2 .4M31 14.6l2 1" stroke="#fff3dc" stroke-width="1.8"/><path fill="#72b84c" d="M5.4 22.2c2.4 2.4 4.4 2.4 6.6.2 2.2 2.2 4.4 2.2 6.6 0 2.2 2.2 4.4 2.2 6.6 0 2.2 2.2 4.4 2.2 6.6 0 2.2 2.2 4.4 2.2 6.8-.2l-.4-2.6H6z"/><path fill="#f6a9a1" d="M6 23.6h36l-1 3.2H7z"/><path fill="#fbd862" d="M7 26.8h34l-2.6 3.4-3-2-3 2.4-3.2-2.2-3 2.2-3.2-2.2-3 2.2-3-2.2-3 2-2.6-3.6z"/><path fill="#e8553e" d="M7.6 29.8h32.8v2H7.6z"/><path fill="#df9f55" d="M6.6 31.8h34.8v1.8c0 3.2-2.6 5.6-5.8 5.6H12.4c-3.2 0-5.8-2.4-5.8-5.6z"/></svg></span>
     <div class="dish-head">
@@ -414,7 +412,7 @@ font:italic 400 clamp(2.4rem,11vw,5rem)/1 var(--f-display);color:var(--choco)}
     <p class="sec-meta"><span>6 items</span></p>
   </header>
   <ul class="dishes" role="list">
-<li class="dish" id="d-s-caffetteria-k1" data-al="" data-p="1.3" data-q="espresso espresso">
+<li class="dish" id="d-s-caffetteria-k1" data-al="" data-q="espresso espresso">
   <article class="dish-in" aria-labelledby="d-s-caffetteria-k1-n">
     <span class="dish-ic" aria-hidden="true"><svg class="fi" viewBox="0 0 48 48" aria-hidden="true" focusable="false" fill="none" stroke="#4a3426" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 7c-1.6 2 1.6 3.6 0 5.6M26 6c-1.6 2 1.6 3.6 0 5.6" fill="none"/><ellipse fill="#ffffff" cx="24" cy="37.4" rx="19" ry="3.8"/><path d="M33.6 21.6h2.6c2.2 0 4 1.8 4 4s-1.8 4-4 4h-3.6" fill="none" stroke-width="2"/><path fill="#ffffff" d="M12 18h22v6.4c0 6-4.8 10.8-10.8 10.8h-.4C16.8 35.2 12 30.4 12 24.4z"/><ellipse fill="#ffffff" cx="23" cy="18" rx="11" ry="3"/><ellipse fill="#6e4027" cx="23" cy="18" rx="8.6" ry="1.9"/><path d="M16.4 23.4c.4 3 1.6 5.4 3.4 7" stroke="#cfc8bf" stroke-width="1.6"/></svg></span>
     <div class="dish-head">
@@ -427,7 +425,7 @@ font:italic 400 clamp(2.4rem,11vw,5rem)/1 var(--f-display);color:var(--choco)}
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Add to my picks: Espresso"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-caffetteria-k2" data-al="latte" data-p="1.8" data-q="cappuccino oat milk too cappuccino anche con latte d’avena milk">
+<li class="dish" id="d-s-caffetteria-k2" data-al="latte" data-q="cappuccino oat milk too cappuccino anche con latte d’avena milk">
   <article class="dish-in" aria-labelledby="d-s-caffetteria-k2-n">
     <span class="dish-ic" aria-hidden="true"><svg class="fi" viewBox="0 0 48 48" aria-hidden="true" focusable="false" fill="none" stroke="#4a3426" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M16 4.6c-1.6 2 1.6 3.6 0 5.6M22 3.6c-1.6 2 1.6 3.6 0 5.6M28 4.6c-1.6 2 1.6 3.6 0 5.6" fill="none"/><path d="M34 18.6h3c2.8 0 5 2.2 5 5s-2.2 5-5 5h-3" fill="none" stroke-width="2.4"/><path fill="#ffffff" d="M9 13h25v24.4c0 3.6-2.8 6.4-6.4 6.4H15.4c-3.6 0-6.4-2.8-6.4-6.4z"/><path fill="#6e4027" d="M10.2 14h22.6c0 1.4-5 2.6-11.3 2.6s-11.3-1.2-11.3-2.6z"/><path fill="#e8553e" d="M9 25h25v6H9z"/></svg></span>
     <div class="dish-head">
@@ -440,7 +438,7 @@ font:italic 400 clamp(2.4rem,11vw,5rem)/1 var(--f-display);color:var(--choco)}
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Add to my picks: Cappuccino"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-caffetteria-k3" data-al="latte" data-p="2" data-q="marocchino espresso, cocoa, milk foam marocchino espresso, cacao, schiuma di latte milk">
+<li class="dish" id="d-s-caffetteria-k3" data-al="latte" data-q="marocchino espresso, cocoa, milk foam marocchino espresso, cacao, schiuma di latte milk">
   <article class="dish-in" aria-labelledby="d-s-caffetteria-k3-n">
     <span class="dish-ic" aria-hidden="true"><svg class="fi" viewBox="0 0 48 48" aria-hidden="true" focusable="false" fill="none" stroke="#4a3426" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 7c-1.6 2 1.6 3.6 0 5.6M26 6c-1.6 2 1.6 3.6 0 5.6" fill="none"/><ellipse fill="#ffffff" cx="24" cy="37.4" rx="19" ry="3.8"/><path d="M33.6 21.6h2.6c2.2 0 4 1.8 4 4s-1.8 4-4 4h-3.6" fill="none" stroke-width="2"/><path fill="#ffffff" d="M12 18h22v6.4c0 6-4.8 10.8-10.8 10.8h-.4C16.8 35.2 12 30.4 12 24.4z"/><ellipse fill="#ffffff" cx="23" cy="18" rx="11" ry="3"/><ellipse fill="#6e4027" cx="23" cy="18" rx="8.6" ry="1.9"/><path d="M16.4 23.4c.4 3 1.6 5.4 3.4 7" stroke="#cfc8bf" stroke-width="1.6"/></svg></span>
     <div class="dish-head">
@@ -453,7 +451,7 @@ font:italic 400 clamp(2.4rem,11vw,5rem)/1 var(--f-display);color:var(--choco)}
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Add to my picks: Marocchino"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-caffetteria-k4" data-al="" data-p="3.5" data-q="shaken iced coffee with ice and cane sugar caffe shakerato con ghiaccio e zucchero di canna">
+<li class="dish" id="d-s-caffetteria-k4" data-al="" data-q="shaken iced coffee with ice and cane sugar caffe shakerato con ghiaccio e zucchero di canna">
   <article class="dish-in" aria-labelledby="d-s-caffetteria-k4-n">
     <span class="dish-ic" aria-hidden="true"><svg class="fi" viewBox="0 0 48 48" aria-hidden="true" focusable="false" fill="none" stroke="#4a3426" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 7c-1.6 2 1.6 3.6 0 5.6M26 6c-1.6 2 1.6 3.6 0 5.6" fill="none"/><ellipse fill="#ffffff" cx="24" cy="37.4" rx="19" ry="3.8"/><path d="M33.6 21.6h2.6c2.2 0 4 1.8 4 4s-1.8 4-4 4h-3.6" fill="none" stroke-width="2"/><path fill="#ffffff" d="M12 18h22v6.4c0 6-4.8 10.8-10.8 10.8h-.4C16.8 35.2 12 30.4 12 24.4z"/><ellipse fill="#ffffff" cx="23" cy="18" rx="11" ry="3"/><ellipse fill="#6e4027" cx="23" cy="18" rx="8.6" ry="1.9"/><path d="M16.4 23.4c.4 3 1.6 5.4 3.4 7" stroke="#cfc8bf" stroke-width="1.6"/></svg></span>
     <div class="dish-head">
@@ -466,7 +464,7 @@ font:italic 400 clamp(2.4rem,11vw,5rem)/1 var(--f-display);color:var(--choco)}
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Add to my picks: Shaken iced coffee"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-caffetteria-k5" data-al="latte" data-p="4" data-q="hot chocolate thick, with cream cioccolata calda densa, con panna milk">
+<li class="dish" id="d-s-caffetteria-k5" data-al="latte" data-q="hot chocolate thick, with cream cioccolata calda densa, con panna milk">
   <article class="dish-in" aria-labelledby="d-s-caffetteria-k5-n">
     <span class="dish-ic" aria-hidden="true"><svg class="fi" viewBox="0 0 48 48" aria-hidden="true" focusable="false" fill="none" stroke="#4a3426" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M16 4.6c-1.6 2 1.6 3.6 0 5.6M22 3.6c-1.6 2 1.6 3.6 0 5.6M28 4.6c-1.6 2 1.6 3.6 0 5.6" fill="none"/><path d="M34 18.6h3c2.8 0 5 2.2 5 5s-2.2 5-5 5h-3" fill="none" stroke-width="2.4"/><path fill="#ffffff" d="M9 13h25v24.4c0 3.6-2.8 6.4-6.4 6.4H15.4c-3.6 0-6.4-2.8-6.4-6.4z"/><path fill="#6e4027" d="M10.2 14h22.6c0 1.4-5 2.6-11.3 2.6s-11.3-1.2-11.3-2.6z"/><path fill="#e8553e" d="M9 25h25v6H9z"/></svg></span>
     <div class="dish-head">
@@ -479,7 +477,7 @@ font:italic 400 clamp(2.4rem,11vw,5rem)/1 var(--f-display);color:var(--choco)}
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Add to my picks: Hot chocolate"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-caffetteria-k6" data-al="" data-p="3.5" data-q="tea and infusions loose-leaf selection te e tisane selezione di foglie sfuse">
+<li class="dish" id="d-s-caffetteria-k6" data-al="" data-q="tea and infusions loose-leaf selection te e tisane selezione di foglie sfuse">
   <article class="dish-in" aria-labelledby="d-s-caffetteria-k6-n">
     <span class="dish-ic" aria-hidden="true"><svg class="fi" viewBox="0 0 48 48" aria-hidden="true" focusable="false" fill="none" stroke="#4a3426" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M30 4v13" stroke-width="1.4"/><path fill="#f8c84a" d="M27.4 16.6h5.2v5.2h-5.2z"/><ellipse fill="#ffffff" cx="22" cy="38.6" rx="18" ry="3.6"/><path d="M35.4 22.4h2.4c2.4 0 4.2 1.8 4.2 4.2s-1.8 4.2-4.2 4.2h-3.8" fill="none" stroke-width="2"/><path fill="#ffffff" d="M7 20.4h29.6c0 9-6.6 16.2-14.8 16.2S7 29.4 7 20.4z"/><ellipse fill="#f4b43a" cx="21.8" cy="20.4" rx="13.4" ry="2.2"/></svg></span>
     <div class="dish-head">
@@ -502,7 +500,7 @@ font:italic 400 clamp(2.4rem,11vw,5rem)/1 var(--f-display);color:var(--choco)}
     <p class="sec-meta"><span>7 items</span></p>
   </header>
   <ul class="dishes" role="list">
-<li class="dish" id="d-s-pasticceria-p1" data-al="glutine uova latte frutta" data-p="4" data-q="grandma’s cake shortcrust, lemon custard, pine nuts torta della nonna frolla, crema al limone, pinoli gluten eggs milk tree nuts">
+<li class="dish" id="d-s-pasticceria-p1" data-al="glutine uova latte frutta" data-q="grandma’s cake shortcrust, lemon custard, pine nuts torta della nonna frolla, crema al limone, pinoli gluten eggs milk tree nuts">
   <article class="dish-in" aria-labelledby="d-s-pasticceria-p1-n">
     <span class="dish-ic" aria-hidden="true"><svg class="fi" viewBox="0 0 48 48" aria-hidden="true" focusable="false" fill="none" stroke="#4a3426" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path fill="#fff3dc" d="M5.6 26.6 28.4 17l14 6.4v13.4L19.6 44 5.6 39.4z"/><path fill="#f7b6c8" d="M5.6 26.6 28.4 17l14 6.4L19.6 33z"/><path fill="#f7b6c8" d="M19.6 33v11M5.6 26.6v12.8" fill="none"/><path fill="#f5cf96" d="M5.6 31.4l14 4.6 22.8-7.6v3.4L19.6 39.4 5.6 34.8z"/><path fill="#f7b6c8" d="M19.6 33l22.8-9.6v4.8L19.6 36z"/><circle fill="#e8553e" cx="26.4" cy="19.4" r="3"/><path d="M26.4 16.4c.4-2.4 1.8-4.4 4-5.4" fill="none"/><path fill="#ffffff" d="M10 26.8c2.6 1.2 2.4 3.4 4.6 3.4 1.6 0 1.6-2 3.4-2" stroke="#fff" stroke-width="1.6" fill="none"/></svg></span>
     <div class="dish-head">
@@ -515,7 +513,7 @@ font:italic 400 clamp(2.4rem,11vw,5rem)/1 var(--f-display);color:var(--choco)}
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Add to my picks: Grandma’s cake"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-pasticceria-p2" data-al="glutine uova latte" data-p="5" data-q="tiramisu by the spoon, mascarpone and ladyfingers tiramisu al cucchiaio, mascarpone e savoiardi gluten eggs milk">
+<li class="dish" id="d-s-pasticceria-p2" data-al="glutine uova latte" data-q="tiramisu by the spoon, mascarpone and ladyfingers tiramisu al cucchiaio, mascarpone e savoiardi gluten eggs milk">
   <article class="dish-in" aria-labelledby="d-s-pasticceria-p2-n">
     <span class="dish-ic" aria-hidden="true"><svg class="fi" viewBox="0 0 48 48" aria-hidden="true" focusable="false" fill="none" stroke="#4a3426" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path fill="#fff3dc" d="M8 18l18 6.4V40L8 33.6z"/><path fill="#fff3dc" d="M26 24.4 40 17v16l-14 7z"/><path fill="#df9f55" d="M8 22.4l18 6.4v4.4L8 26.8zM26 28.8l14-7.4v4.4l-14 7.4z"/><path fill="#6e4027" d="M8 18 22 11l18 6-14 7.4z"/><path fill="#72b84c" d="M23 12c-1.2-3 .4-5.6 3.4-6.6 1.2 3-.4 5.6-3.4 6.6z"/></svg></span>
     <div class="dish-head">
@@ -528,7 +526,7 @@ font:italic 400 clamp(2.4rem,11vw,5rem)/1 var(--f-display);color:var(--choco)}
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Add to my picks: Tiramisù"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-pasticceria-p3" data-al="glutine uova latte" data-p="4.5" data-q="berry cheesecake cheesecake ai frutti di bosco gluten eggs milk">
+<li class="dish" id="d-s-pasticceria-p3" data-al="glutine uova latte" data-q="berry cheesecake cheesecake ai frutti di bosco gluten eggs milk">
   <article class="dish-in" aria-labelledby="d-s-pasticceria-p3-n">
     <span class="dish-ic" aria-hidden="true"><svg class="fi" viewBox="0 0 48 48" aria-hidden="true" focusable="false" fill="none" stroke="#4a3426" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path fill="#fff3dc" d="M4.6 25.4 42.6 24v11.6l-38 1.4z"/><path fill="#df9f55" d="M4.6 32.6l38-1.2v4.2l-38 1.4z"/><path d="M10 34.4h.01M18 34.2h.01M26 34h.01M34 33.6h.01" stroke="#9a5532" stroke-width="1.6"/><path fill="#fff3dc" d="M4.6 25.4 34.4 12.2c5 1.4 8 5.8 8.2 11.8z"/><path fill="#e8553e" d="M7.4 24.6 33.6 13.4c4.2 1.4 6.6 5 7 10z"/><path fill="#e8553e" d="M14.6 24.4v3.4c0 1.4 2.2 1.4 2.2 0v-3.4zM25.6 24.2v5.4c0 1.4 2.2 1.4 2.2 0v-5.4zM35.4 24v2.6c0 1.4 2.2 1.4 2.2 0V24z"/><g transform="translate(33 11.4) scale(0.9)"><path fill="#e8553e" d="M0 -3.6c-3 0-4.4 2.2-3.4 4.8C-2.6 3.2-1 4.8 0 5.6c1-.8 2.6-2.4 3.4-4.4 1-2.6-.4-4.8-3.4-4.8z"/><path fill="#72b84c" d="M-2.6 -3.4c1.6.8 3.6.8 5.2 0-.6-1.6-1.6-2.4-2.6-2.6-1 .2-2 1-2.6 2.6z" stroke-width="1"/></g><path d="M16.6 21.4l5-2.2" stroke="#ff9d8c" stroke-width="1.6"/></svg></span>
     <div class="dish-head">
@@ -541,7 +539,7 @@ font:italic 400 clamp(2.4rem,11vw,5rem)/1 var(--f-display);color:var(--choco)}
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Add to my picks: Berry cheesecake"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-pasticceria-p4" data-al="glutine uova latte" data-p="4.5" data-q="sachertorte dark chocolate and apricot sacher cioccolato fondente e albicocca gluten eggs milk">
+<li class="dish" id="d-s-pasticceria-p4" data-al="glutine uova latte" data-q="sachertorte dark chocolate and apricot sacher cioccolato fondente e albicocca gluten eggs milk">
   <article class="dish-in" aria-labelledby="d-s-pasticceria-p4-n">
     <span class="dish-ic" aria-hidden="true"><svg class="fi" viewBox="0 0 48 48" aria-hidden="true" focusable="false" fill="none" stroke="#4a3426" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path fill="#fff3dc" d="M5.6 26.6 28.4 17l14 6.4v13.4L19.6 44 5.6 39.4z"/><path fill="#f7b6c8" d="M5.6 26.6 28.4 17l14 6.4L19.6 33z"/><path fill="#f7b6c8" d="M19.6 33v11M5.6 26.6v12.8" fill="none"/><path fill="#f5cf96" d="M5.6 31.4l14 4.6 22.8-7.6v3.4L19.6 39.4 5.6 34.8z"/><path fill="#f7b6c8" d="M19.6 33l22.8-9.6v4.8L19.6 36z"/><circle fill="#e8553e" cx="26.4" cy="19.4" r="3"/><path d="M26.4 16.4c.4-2.4 1.8-4.4 4-5.4" fill="none"/><path fill="#ffffff" d="M10 26.8c2.6 1.2 2.4 3.4 4.6 3.4 1.6 0 1.6-2 3.4-2" stroke="#fff" stroke-width="1.6" fill="none"/></svg></span>
     <div class="dish-head">
@@ -554,7 +552,7 @@ font:italic 400 clamp(2.4rem,11vw,5rem)/1 var(--f-display);color:var(--choco)}
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Add to my picks: Sachertorte"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-pasticceria-p5" data-al="glutine uova latte" data-p="1.5" data-q="assorted cream puffs custard, chocolate, coffee, each bigne assortiti crema, cioccolato, caffe, al pezzo gluten eggs milk">
+<li class="dish" id="d-s-pasticceria-p5" data-al="glutine uova latte" data-q="assorted cream puffs custard, chocolate, coffee, each bigne assortiti crema, cioccolato, caffe, al pezzo gluten eggs milk">
   <article class="dish-in" aria-labelledby="d-s-pasticceria-p5-n">
     <span class="dish-ic" aria-hidden="true"><svg class="fi" viewBox="0 0 48 48" aria-hidden="true" focusable="false" fill="none" stroke="#4a3426" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path fill="#9fd8f5" d="M11.4 25.6h25.2l-3.4 16.6c-.2 1.2-1.4 2.2-2.6 2.2H17.4c-1.2 0-2.4-1-2.6-2.2z"/><path d="M17.6 25.8l1.6 18.4M24 25.8v18.6M30.4 25.8l-1.6 18.4" stroke-width="1.3"/><path fill="#f7b6c8" d="M10 25.6c-1.8-2.6-.4-6 2.8-6.4.2-4.8 4.6-8.4 9.8-7.8 1.4-1.4 3.4-1.6 4.8-.4 4.2.2 7.6 3.8 7.4 8.2 3 .6 4.2 4 2.2 6.4z"/><circle fill="#e8553e" cx="27.4" cy="9.4" r="3"/><path d="M27.4 6.4c.4-1.8 1.4-3 3-3.8" fill="none"/><path d="M15.6 18.6l1.2-.4M21 15.6l1.2.4M30 18.4l1.2.2M24 20.6l1.2-.2" stroke="#fff" stroke-width="1.8"/></svg></span>
     <div class="dish-head">
@@ -567,7 +565,7 @@ font:italic 400 clamp(2.4rem,11vw,5rem)/1 var(--f-display);color:var(--choco)}
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Add to my picks: Assorted cream puffs"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-pasticceria-p6" data-al="glutine latte" data-p="3.5" data-q="sicilian cannolo sheep’s ricotta, orange peel cannolo siciliano ricotta di pecora, scorza d’arancia gluten milk">
+<li class="dish" id="d-s-pasticceria-p6" data-al="glutine latte" data-q="sicilian cannolo sheep’s ricotta, orange peel cannolo siciliano ricotta di pecora, scorza d’arancia gluten milk">
   <article class="dish-in" aria-labelledby="d-s-pasticceria-p6-n">
     <span class="dish-ic" aria-hidden="true"><svg class="fi" viewBox="0 0 48 48" aria-hidden="true" focusable="false" fill="none" stroke="#4a3426" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(-32 24 24)"><rect fill="#df9f55" x="10" y="16.4" width="28" height="15.2" rx="3"/><path d="M16.4 17l-2.6 14M23 16.4 20.4 31.6M29.6 16.4 27 31.6M36 17l-2.4 14" stroke="#c98a42" stroke-width="1.4"/><ellipse fill="#fff3dc" cx="8.6" cy="24" rx="4" ry="7.6"/><ellipse fill="#fff3dc" cx="39.4" cy="24" rx="4" ry="7.6"/><path d="M7 21h.01M9.4 26.6h.01M41 21.4h.01M38.4 27h.01" stroke="#5f3522" stroke-width="2.4"/><circle fill="#b9d77a" cx="5.6" cy="24" r="1.4" stroke="none"/><circle fill="#b9d77a" cx="42.4" cy="24" r="1.4" stroke="none"/></g></svg></span>
     <div class="dish-head">
@@ -580,7 +578,7 @@ font:italic 400 clamp(2.4rem,11vw,5rem)/1 var(--f-display);color:var(--choco)}
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Add to my picks: Sicilian cannolo"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-pasticceria-p7" data-al="glutine uova latte" data-p="3.5" data-q="cupcake of the day ask at the counter cupcake del giorno chiedi il gusto al banco gluten eggs milk">
+<li class="dish" id="d-s-pasticceria-p7" data-al="glutine uova latte" data-q="cupcake of the day ask at the counter cupcake del giorno chiedi il gusto al banco gluten eggs milk">
   <article class="dish-in" aria-labelledby="d-s-pasticceria-p7-n">
     <span class="dish-ic" aria-hidden="true"><svg class="fi" viewBox="0 0 48 48" aria-hidden="true" focusable="false" fill="none" stroke="#4a3426" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path fill="#9fd8f5" d="M11.4 25.6h25.2l-3.4 16.6c-.2 1.2-1.4 2.2-2.6 2.2H17.4c-1.2 0-2.4-1-2.6-2.2z"/><path d="M17.6 25.8l1.6 18.4M24 25.8v18.6M30.4 25.8l-1.6 18.4" stroke-width="1.3"/><path fill="#f7b6c8" d="M10 25.6c-1.8-2.6-.4-6 2.8-6.4.2-4.8 4.6-8.4 9.8-7.8 1.4-1.4 3.4-1.6 4.8-.4 4.2.2 7.6 3.8 7.4 8.2 3 .6 4.2 4 2.2 6.4z"/><circle fill="#e8553e" cx="27.4" cy="9.4" r="3"/><path d="M27.4 6.4c.4-1.8 1.4-3 3-3.8" fill="none"/><path d="M15.6 18.6l1.2-.4M21 15.6l1.2.4M30 18.4l1.2.2M24 20.6l1.2-.2" stroke="#fff" stroke-width="1.8"/></svg></span>
     <div class="dish-head">
@@ -603,7 +601,7 @@ font:italic 400 clamp(2.4rem,11vw,5rem)/1 var(--f-display);color:var(--choco)}
     <p class="sec-meta"><span>4 items</span></p>
   </header>
   <ul class="dishes" role="list">
-<li class="dish" id="d-s-biscotteria-g1" data-al="glutine uova frutta" data-p="6" data-q="almond cantucci 200 g bag cantucci alle mandorle sacchetto da 200 g gluten eggs tree nuts">
+<li class="dish" id="d-s-biscotteria-g1" data-al="glutine uova frutta" data-q="almond cantucci 200 g bag cantucci alle mandorle sacchetto da 200 g gluten eggs tree nuts">
   <article class="dish-in" aria-labelledby="d-s-biscotteria-g1-n">
     <span class="dish-ic" aria-hidden="true"><svg class="fi" viewBox="0 0 48 48" aria-hidden="true" focusable="false" fill="none" stroke="#4a3426" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle fill="#df9f55" cx="17" cy="27" r="12.4"/><circle fill="#df9f55" cx="31.6" cy="17.6" r="10"/><path fill="#5f3522" d="M12.6 22.6h.01M19.6 22h.01M15 30h.01M22 31h.01M18.4 26.4h.01M10.6 28.6h.01M28.4 14h.01M34.6 15.6h.01M30.6 20.6h.01M36.6 21h.01" stroke="#5f3522" stroke-width="3"/><path d="M8.4 24.4c.8-3 3.2-5.4 6.2-6.2" stroke="#fff3dc" stroke-width="1.6"/></svg></span>
     <div class="dish-head">
@@ -616,7 +614,7 @@ font:italic 400 clamp(2.4rem,11vw,5rem)/1 var(--f-display);color:var(--choco)}
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Add to my picks: Almond cantucci"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-biscotteria-g2" data-al="uova frutta" data-p="0.8" data-q="brutti ma buoni hazelnut and egg white, each brutti ma buoni nocciole e albume, al pezzo eggs tree nuts">
+<li class="dish" id="d-s-biscotteria-g2" data-al="uova frutta" data-q="brutti ma buoni hazelnut and egg white, each brutti ma buoni nocciole e albume, al pezzo eggs tree nuts">
   <article class="dish-in" aria-labelledby="d-s-biscotteria-g2-n">
     <span class="dish-ic" aria-hidden="true"><svg class="fi" viewBox="0 0 48 48" aria-hidden="true" focusable="false" fill="none" stroke="#4a3426" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle fill="#df9f55" cx="17" cy="27" r="12.4"/><circle fill="#df9f55" cx="31.6" cy="17.6" r="10"/><path fill="#5f3522" d="M12.6 22.6h.01M19.6 22h.01M15 30h.01M22 31h.01M18.4 26.4h.01M10.6 28.6h.01M28.4 14h.01M34.6 15.6h.01M30.6 20.6h.01M36.6 21h.01" stroke="#5f3522" stroke-width="3"/><path d="M8.4 24.4c.8-3 3.2-5.4 6.2-6.2" stroke="#fff3dc" stroke-width="1.6"/></svg></span>
     <div class="dish-head">
@@ -629,7 +627,7 @@ font:italic 400 clamp(2.4rem,11vw,5rem)/1 var(--f-display);color:var(--choco)}
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Add to my picks: Brutti ma buoni"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-biscotteria-g3" data-al="uova frutta latte" data-p="1.6" data-q="macaron six flavours, each macaron sei gusti, al pezzo eggs tree nuts milk">
+<li class="dish" id="d-s-biscotteria-g3" data-al="uova frutta latte" data-q="macaron six flavours, each macaron sei gusti, al pezzo eggs tree nuts milk">
   <article class="dish-in" aria-labelledby="d-s-biscotteria-g3-n">
     <span class="dish-ic" aria-hidden="true"><svg class="fi" viewBox="0 0 48 48" aria-hidden="true" focusable="false" fill="none" stroke="#4a3426" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path fill="#b9d77a" d="M20 17c0-3.4 4-5.4 10-5.4s10 2 10 5.4z"/><rect fill="#fff3dc" x="20.6" y="17" width="18.8" height="3.2" rx="1.6"/><path fill="#b9d77a" d="M20 20.2h20c0 3-4 5-10 5s-10-2-10-5z"/><path fill="#f7b6c8" d="M7 30c0-3.6 4.4-5.8 11-5.8s11 2.2 11 5.8z"/><rect fill="#fff3dc" x="7.6" y="30" width="20.8" height="3.4" rx="1.7"/><path fill="#f7b6c8" d="M7 33.4h22c0 3.2-4.4 5.4-11 5.4s-11-2.2-11-5.4z"/></svg></span>
     <div class="dish-head">
@@ -642,7 +640,7 @@ font:italic 400 clamp(2.4rem,11vw,5rem)/1 var(--f-display);color:var(--choco)}
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Add to my picks: Macaron"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-biscotteria-g4" data-al="glutine solfiti" data-diet="vegan" data-p="4.5" data-q="wine rings 150 g bag ciambelline al vino sacchetto da 150 g gluten sulphites">
+<li class="dish" id="d-s-biscotteria-g4" data-al="glutine solfiti" data-diet="vegan" data-q="wine rings 150 g bag ciambelline al vino sacchetto da 150 g gluten sulphites">
   <article class="dish-in" aria-labelledby="d-s-biscotteria-g4-n">
     <span class="dish-ic" aria-hidden="true"><svg class="fi" viewBox="0 0 48 48" aria-hidden="true" focusable="false" fill="none" stroke="#4a3426" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle fill="#df9f55" cx="24" cy="25" r="18.4"/><path fill="#f7b6c8" d="M7.4 22.6C8.6 13.8 15.6 7.6 24 7.6s15.4 6.2 16.6 15c.4 3-1.8 3.4-3.2 2-1 1.8-2.6 2.2-3.8.8-1 2.4-3.2 3-4.4 1-1.2 1.6-3 1.8-4.2.4-1.2 1.4-3 1.4-4.2-.2-1.2 1.8-3.6 1.6-4.4-.8-1.2 1.4-3 1.2-3.8-.6-1.6 1.4-3.8.6-3.6-1.6z"/><circle fill="#fff3dc" cx="24" cy="24.4" r="5.6"/><path d="M14 15l2 1M20.4 11.2l2.2.4M29 11.4l1.8 1.2M33.6 17l1 1.8M12.2 21l1.6-1.2M28.6 17.2l.6 2" stroke="#72b84c" stroke-width="2"/><path d="M17.6 13l.4 2M25 10.4l1.8-.8M35 13.4l1.6 1.4M16.6 19.4l1.8.4M31.2 20.6l1.8-.4" stroke="#f8c84a" stroke-width="2"/></svg></span>
     <div class="dish-head">
@@ -665,7 +663,7 @@ font:italic 400 clamp(2.4rem,11vw,5rem)/1 var(--f-display);color:var(--choco)}
     <p class="sec-meta"><span>3 items</span></p>
   </header>
   <ul class="dishes" role="list">
-<li class="dish" id="d-s-gelateria-i1" data-al="latte glutine" data-p="3" data-q="two-scoop cone whipped cream on request cono due gusti con panna a richiesta milk gluten">
+<li class="dish" id="d-s-gelateria-i1" data-al="latte glutine" data-q="two-scoop cone whipped cream on request cono due gusti con panna a richiesta milk gluten">
   <article class="dish-in" aria-labelledby="d-s-gelateria-i1-n">
     <span class="dish-ic" aria-hidden="true"><svg class="fi" viewBox="0 0 48 48" aria-hidden="true" focusable="false" fill="none" stroke="#4a3426" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path fill="#f5cf96" d="M14.6 23.6h18.8L24 44.4z"/><path d="M17.4 26.4 28.8 34M21.6 26.4l5 8.6M30.6 26.4 19.2 34M26.4 26.4l-5 8.6" stroke-width="1.2"/><path fill="#f7b6c8" d="M12.6 23.8c-2.2-1.4-2.6-4.4-.8-6.2.2-6 5.4-10.6 12.2-10.6s12 4.6 12.2 10.6c1.8 1.8 1.4 4.8-.8 6.2-1 .6-2.2.6-3.2 0-.8 1.2-2.4 1.6-3.6.8-1 1.2-2.8 1.4-4 .4-1.2 1-3 .8-4-.4-1.2.8-2.8.4-3.6-.8-1 .6-2.2.6-3.2 0z"/><path fill="#fff3dc" d="M16 14.4c1-2.4 3.2-4 5.8-4.4" stroke="#fff" stroke-width="1.6" fill="none"/></svg></span>
     <div class="dish-head">
@@ -678,7 +676,7 @@ font:italic 400 clamp(2.4rem,11vw,5rem)/1 var(--f-display);color:var(--choco)}
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Add to my picks: Two-scoop cone"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-gelateria-i2" data-al="latte" data-p="4" data-q="three-scoop cup coppetta tre gusti milk">
+<li class="dish" id="d-s-gelateria-i2" data-al="latte" data-q="three-scoop cup coppetta tre gusti milk">
   <article class="dish-in" aria-labelledby="d-s-gelateria-i2-n">
     <span class="dish-ic" aria-hidden="true"><svg class="fi" viewBox="0 0 48 48" aria-hidden="true" focusable="false" fill="none" stroke="#4a3426" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle fill="#b9d77a" cx="17.4" cy="20" r="6.4"/><circle fill="#f7b6c8" cx="30.6" cy="20" r="6.4"/><circle fill="#fff3dc" cx="24" cy="15.6" r="6.6"/><circle fill="#e8553e" cx="24" cy="9.2" r="2" /><path fill="#f5cf96" d="M36.6 8.6 30 19.4" stroke-width="3"/><path fill="#f39a3d" d="M10 22.6h28l-3.4 17.4c-.4 1.8-2 3-3.8 3H17.2c-1.8 0-3.4-1.2-3.8-3z"/><path fill="#fff3dc" d="M12 28.4h24l-.6 3.2H12.6z"/></svg></span>
     <div class="dish-head">
@@ -691,7 +689,7 @@ font:italic 400 clamp(2.4rem,11vw,5rem)/1 var(--f-display);color:var(--choco)}
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Add to my picks: Three-scoop cup"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-gelateria-i3" data-al="latte" data-p="4.5" data-q="affogato fior di latte and hot espresso affogato al caffe fiordilatte ed espresso caldo milk">
+<li class="dish" id="d-s-gelateria-i3" data-al="latte" data-q="affogato fior di latte and hot espresso affogato al caffe fiordilatte ed espresso caldo milk">
   <article class="dish-in" aria-labelledby="d-s-gelateria-i3-n">
     <span class="dish-ic" aria-hidden="true"><svg class="fi" viewBox="0 0 48 48" aria-hidden="true" focusable="false" fill="none" stroke="#4a3426" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path fill="#f5cf96" d="M14.6 23.6h18.8L24 44.4z"/><path d="M17.4 26.4 28.8 34M21.6 26.4l5 8.6M30.6 26.4 19.2 34M26.4 26.4l-5 8.6" stroke-width="1.2"/><path fill="#f7b6c8" d="M12.6 23.8c-2.2-1.4-2.6-4.4-.8-6.2.2-6 5.4-10.6 12.2-10.6s12 4.6 12.2 10.6c1.8 1.8 1.4 4.8-.8 6.2-1 .6-2.2.6-3.2 0-.8 1.2-2.4 1.6-3.6.8-1 1.2-2.8 1.4-4 .4-1.2 1-3 .8-4-.4-1.2.8-2.8.4-3.6-.8-1 .6-2.2.6-3.2 0z"/><path fill="#fff3dc" d="M16 14.4c1-2.4 3.2-4 5.8-4.4" stroke="#fff" stroke-width="1.6" fill="none"/></svg></span>
     <div class="dish-head">
@@ -714,7 +712,7 @@ font:italic 400 clamp(2.4rem,11vw,5rem)/1 var(--f-display);color:var(--choco)}
     <p class="sec-meta"><span>4 items</span></p>
   </header>
   <ul class="dishes" role="list">
-<li class="dish" id="d-s-aperitivo-a1" data-al="solfiti" data-p="7" data-q="spritz aperol or campari spritz aperol o campari sulphites">
+<li class="dish" id="d-s-aperitivo-a1" data-al="solfiti" data-q="spritz aperol or campari spritz aperol o campari sulphites">
   <article class="dish-in" aria-labelledby="d-s-aperitivo-a1-n">
     <span class="dish-ic" aria-hidden="true"><svg class="fi" viewBox="0 0 48 48" aria-hidden="true" focusable="false" fill="none" stroke="#4a3426" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M30.6 4.6 26 34" stroke-width="2.2"/><path fill="#ffffff" d="M10.4 12h27.2l-2.8 28.4c-.2 1.8-1.6 3.2-3.4 3.2H16.6c-1.8 0-3.2-1.4-3.4-3.2z"/><path fill="#f39a3d" d="M11.6 19h24.8l-2.2 21.2c-.2 1.4-1.2 2.4-2.6 2.4H16.4c-1.4 0-2.4-1-2.6-2.4z"/><circle fill="#f39a3d" cx="35.4" cy="13" r="6.4"/><circle fill="#f8c84a" cx="35.4" cy="13" r="4.2"/><path d="M35.4 8.8v8.4M31.2 13h8.4M32.4 10l6 6M38.4 10l-6 6" stroke="#fff3dc" stroke-width="1"/><path d="M17 24h.01M22 30h.01M27 26h.01M19 35h.01" stroke="#fff" stroke-width="2"/></svg></span>
     <div class="dish-head">
@@ -727,7 +725,7 @@ font:italic 400 clamp(2.4rem,11vw,5rem)/1 var(--f-display);color:var(--choco)}
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Add to my picks: Spritz"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-aperitivo-a2" data-al="solfiti" data-p="6" data-q="glass of prosecco calice di prosecco sulphites">
+<li class="dish" id="d-s-aperitivo-a2" data-al="solfiti" data-q="glass of prosecco calice di prosecco sulphites">
   <article class="dish-in" aria-labelledby="d-s-aperitivo-a2-n">
     <span class="dish-ic" aria-hidden="true"><svg class="fi" viewBox="0 0 48 48" aria-hidden="true" focusable="false" fill="none" stroke="#4a3426" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path fill="#ffffff" d="M16.6 44c0-1.4 3.4-2.4 7.4-2.4s7.4 1 7.4 2.4z"/><path d="M24 31v10.6"/><path fill="#ffffff" d="M18.6 4h10.8c.8 9 .8 16-.6 21-.8 3.6-2.6 6-4.8 6s-4-2.4-4.8-6c-1.4-5-1.4-12-.6-21z"/><path fill="#fbd862" d="M18.6 11h10.8c.2 5.6 0 10.2-.8 14-.8 3.6-2.4 6-4.6 6s-3.8-2.4-4.6-6c-.8-3.8-1-8.4-.8-14z"/><path d="M22 18.6h.01M25.4 22h.01M23 25.6h.01M26 14.6h.01" stroke="#fff" stroke-width="1.8"/></svg></span>
     <div class="dish-head">
@@ -740,7 +738,7 @@ font:italic 400 clamp(2.4rem,11vw,5rem)/1 var(--f-display);color:var(--choco)}
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Add to my picks: Glass of prosecco"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-aperitivo-a3" data-al="" data-p="5" data-q="fruit mocktail peach, lime, soda analcolico alla frutta pesca, lime, soda">
+<li class="dish" id="d-s-aperitivo-a3" data-al="" data-q="fruit mocktail peach, lime, soda analcolico alla frutta pesca, lime, soda">
   <article class="dish-in" aria-labelledby="d-s-aperitivo-a3-n">
     <span class="dish-ic" aria-hidden="true"><svg class="fi" viewBox="0 0 48 48" aria-hidden="true" focusable="false" fill="none" stroke="#4a3426" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M27.6 3.4 22.4 30" stroke="#e8553e" stroke-width="3"/><path fill="#ffffff" d="M10.4 10h27.2l-3 30.4c-.2 1.8-1.6 3.2-3.4 3.2H16.8c-1.8 0-3.2-1.4-3.4-3.2z"/><path fill="#e8553e" d="M11.4 17.6h25.2l-2.2 22.6c-.2 1.4-1.2 2.4-2.6 2.4H16.2c-1.4 0-2.4-1-2.6-2.4z"/><rect fill="#9fd8f5" x="15" y="20" width="6" height="6" rx="1.2" transform="rotate(-10 18 23)"/><rect fill="#9fd8f5" x="24" y="22" width="6" height="6" rx="1.2" transform="rotate(12 27 25)"/><path d="M18 33h.01M28 35h.01M23 38h.01" stroke="#fff" stroke-width="2"/></svg></span>
     <div class="dish-head">
@@ -753,7 +751,7 @@ font:italic 400 clamp(2.4rem,11vw,5rem)/1 var(--f-display);color:var(--choco)}
     <button type="button" class="dish-add" aria-pressed="false" aria-label="Add to my picks: Fruit mocktail"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M12 20.3S3.5 15.2 3.5 9.2A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8.5 2.2c0 6-8.5 11.1-8.5 11.1z"/></svg></button>
   </article>
 </li>
-<li class="dish" id="d-s-aperitivo-a4" data-al="" data-p="4" data-q="fresh orange juice spremuta d’arancia">
+<li class="dish" id="d-s-aperitivo-a4" data-al="" data-q="fresh orange juice spremuta d’arancia">
   <article class="dish-in" aria-labelledby="d-s-aperitivo-a4-n">
     <span class="dish-ic" aria-hidden="true"><svg class="fi" viewBox="0 0 48 48" aria-hidden="true" focusable="false" fill="none" stroke="#4a3426" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path fill="#ffffff" d="M11 8h22l-2.6 31.4c-.2 2.4-2.2 4.2-4.6 4.2h-7.6c-2.4 0-4.4-1.8-4.6-4.2z"/><path fill="#f39a3d" d="M11.8 16.4c3.4 1.2 6.8 1.2 10.2 0s6.8-1.2 10.2 0l-1.8 23c-.2 2.4-2.2 4.2-4.6 4.2h-7.6c-2.4 0-4.4-1.8-4.6-4.2z"/><path d="M16 22l.8 16" stroke="#ffd29e" stroke-width="1.8"/><path d="M21 28h.01M25.4 24.4h.01M26 33h.01M19.6 36h.01" stroke="#f8c84a" stroke-width="1.6"/><path d="M26 4 21.6 30" stroke-width="3.6"/><path d="M26 4 21.6 30" stroke="#72b84c" stroke-width="1.8"/><path fill="#f39a3d" d="M27.6 10.4a6.4 6.4 0 0 1 12.8 0z" transform="rotate(30 34 10.4)"/><path fill="#f8c84a" d="M29.4 10.4a4.6 4.6 0 0 1 9.2 0z" transform="rotate(30 34 10.4)" stroke="none"/><path fill="#f39a3d" d="M31 40.4a8 8 0 1 1 16 0z"/><path fill="#f8c84a" d="M33.2 40.4a5.8 5.8 0 1 1 11.6 0z" stroke-width="1"/><path d="M39 34.6v5.8M35 36.6l4 3.8M43 36.6l-4 3.8" stroke="#f39a3d" stroke-width="1"/><path d="M31 40.4h16"/></svg></span>
     <div class="dish-head">
@@ -830,12 +828,11 @@ font:italic 400 clamp(2.4rem,11vw,5rem)/1 var(--f-display);color:var(--choco)}
     <header class="sheet-h"><h2 id="picks-t">My picks</h2><button type="button" class="sheet-x" data-close aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button></header>
     <p class="picks-empty" data-picks-empty>You haven’t picked anything yet. Tap + next to a dish.</p>
     <ul class="picks" data-picks-list role="list"></ul>
-    <p class="picks-total" data-picks-total hidden><span>Estimated total</span><strong></strong></p>
     <p class="sheet-hint">Show this screen to our staff to order. This menu does not send orders.</p>
     <footer class="sheet-f"><button type="button" class="btn-ghost" data-picks-clear>Clear</button><button type="button" class="btn" data-close>Close</button></footer>
   </div>
 </dialog>
-<button type="button" class="picks-bar" data-picks-open hidden aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6h11M9 12h11M9 18h11"/><path d="M4.5 6h.01M4.5 12h.01M4.5 18h.01" stroke-width="2.6"/></svg><span>My picks</span><span class="picks-bar-n" data-picks-n></span><span class="picks-bar-t" data-picks-sum></span></button>
+<button type="button" class="picks-bar" data-picks-open hidden aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6h11M9 12h11M9 18h11"/><path d="M4.5 6h.01M4.5 12h.01M4.5 18h.01" stroke-width="2.6"/></svg><span>My picks</span><span class="picks-bar-n" data-picks-n></span></button>
 <aside class="lang-hint" data-lang-hint aria-label="Language" hidden></aside>
 <script>window.__DSM={"slug":"mdc-112","lang":"en","base":"it","sharePath":"/en/mdc-112","t":{"hidden1":"1 dish hidden","hiddenN":"{n} dishes hidden","allergens":"Allergens","noAllergens":"No allergens declared","add":"Add to my picks","added":"In your picks","remove":"Remove","noResults":"No dishes match. Try removing a filter or ask our staff.","readIn":{"it":"Leggi il menu in italiano","fr":"Lire le menu en français","en":"Read the menu in English","es":"Leer el menú en español"},"close":"Close","linkCopied":"Link copied","copyFailed":"Could not copy automatically. Select and copy the link."},"al":{"glutine":"Gluten","crostacei":"Crustaceans","uova":"Eggs","pesce":"Fish","arachidi":"Peanuts","soia":"Soy","latte":"Milk","frutta":"Tree nuts","sedano":"Celery","senape":"Mustard","sesamo":"Sesame","solfiti":"Sulphites","lupini":"Lupin","molluschi":"Molluscs"},"locale":"en","langUrls":{"it":"/mdc-112","fr":"/fr/mdc-112","en":"/en/mdc-112","es":"/es/mdc-112"}};</script>
 <script>/* Nome del locale sempre dentro lo schermo, in tutti i modelli (vecchi e v2).
@@ -902,9 +899,6 @@ font:italic 400 clamp(2.4rem,11vw,5rem)/1 var(--f-display);color:var(--choco)}
   var dishes = $$('.dish');
   var secs = $$('.sec');
   var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var nf;
-  try { nf = new Intl.NumberFormat({ it: 'it-IT', fr: 'fr-FR', en: 'en-GB', es: 'es-ES' }[C.lang] || 'it-IT', { style: 'currency', currency: 'EUR' }); } catch (e) { nf = { format: function (v) { return v.toFixed(2) + ' €'; } }; }
-  var money = function (v) { return nf.format(v).replace(/ /g, ' '); };
   var store = {
     get: function (k) { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } },
     set: function (k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* navigazione privata */ } }
@@ -1096,8 +1090,8 @@ font:italic 400 clamp(2.4rem,11vw,5rem)/1 var(--f-display);color:var(--choco)}
   function dishName(li) { var b = $('.dish-open', li); return b ? b.textContent.trim() : ''; }
   function renderPicks() {
     var ids = Object.keys(picks).filter(function (id) { return d.getElementById(id); });
-    var count = 0, sum = 0;
-    ids.forEach(function (id) { count += picks[id]; sum += picks[id] * (parseFloat(d.getElementById(id).getAttribute('data-p')) || 0); });
+    var count = 0;
+    ids.forEach(function (id) { count += picks[id]; });
     dishes.forEach(function (li) {
       var b = $('.dish-add', li); if (!b) return;
       var on = !!picks[li.id];
@@ -1107,14 +1101,12 @@ font:italic 400 clamp(2.4rem,11vw,5rem)/1 var(--f-display);color:var(--choco)}
     if (pBar) {
       pBar.hidden = !count;
       $('[data-picks-n]', pBar).textContent = count;
-      $('[data-picks-sum]', pBar).textContent = sum ? money(sum) : '';
     }
     if (!pDlg) return;
     var list = $('[data-picks-list]', pDlg);
     list.innerHTML = '';
     ids.forEach(function (id) {
       var li = d.getElementById(id), n = picks[id];
-      var p = parseFloat(li.getAttribute('data-p')) || 0;
       var row = d.createElement('li');
       var name = d.createElement('span'); name.className = 'pk-n'; name.textContent = dishName(li);
       var qty = d.createElement('span'); qty.className = 'pk-q';
@@ -1124,13 +1116,10 @@ font:italic 400 clamp(2.4rem,11vw,5rem)/1 var(--f-display);color:var(--choco)}
       minus.addEventListener('click', function () { if (--picks[id] <= 0) delete picks[id]; save(); });
       plus.addEventListener('click', function () { picks[id]++; save(); });
       qty.appendChild(minus); qty.appendChild(val); qty.appendChild(plus);
-      var pr = d.createElement('span'); pr.className = 'pk-p'; pr.textContent = p ? money(p * n) : '';
-      row.appendChild(name); row.appendChild(qty); row.appendChild(pr);
+      row.appendChild(name); row.appendChild(qty);
       list.appendChild(row);
     });
     $('[data-picks-empty]', pDlg).hidden = !!ids.length;
-    var tot = $('[data-picks-total]', pDlg);
-    tot.hidden = !sum; $('strong', tot).textContent = money(sum);
   }
   function save() { store.set(PKEY, picks); renderPicks(); }
   function toggle(li) {

@@ -1079,6 +1079,10 @@
 
               // telefoni d'esempio (accanto al modulo e sotto ai modelli): il modello vero, rimpicciolito,
               // con logo, colore e nome aggiornati in tempo reale
+              function previewUrl(t) {
+                var lang = document.documentElement.lang;
+                return (lang === 'it' ? '' : '/' + lang) + '/' + t[3] + '?anteprima';
+              }
               function liveFrame(screen, t, top) {
                 if (!screen) return;
                 var f = screen.querySelector('iframe.dsf-lf');
@@ -1099,7 +1103,7 @@
                 }
                 f.style.transform = 'scale(' + sc + ')'; f.style.height = Math.ceil((screen.clientHeight - top) / sc) + 'px';
                 f._t = t;
-                if (f.dataset.page !== t[3]) { f.style.opacity = '0'; f.dataset.page = t[3]; f.src = '/' + t[3] + '?anteprima'; }
+                if (f.dataset.page !== t[3]) { f.style.opacity = '0'; f.dataset.page = t[3]; f.src = previewUrl(t); }
                 else { try { personalize(f.contentDocument, t); } catch (e) {} }
               }
               var lfTimer;
@@ -1125,7 +1129,7 @@
                     personalize(d, t);
                   } catch (e) {}
                 });
-                frame.src = '/' + t[3] + '?anteprima'; frame.title = 'Preview of the template ' + t[1]; frame.loading = 'eager';
+                frame.src = previewUrl(t); frame.title = 'Preview of the template ' + t[1]; frame.loading = 'eager';
                 var x = el('button', 'dsf-pv-x', '×'); x.type = 'button'; x.setAttribute('aria-label', 'Close the preview and go back to the form');
                 var pick = el('button', 'dsf-pv-pick', '✓ I choose ' + t[1]); pick.type = 'button';
                 var phone = el('div', 'dsf-pv-phone'), scr = el('div', 'dsf-pv-scr'); scr.appendChild(frame); phone.appendChild(scr);

@@ -55,6 +55,16 @@ abbr[title]{text-decoration:none}
 .skip{position:absolute;left:var(--s-3);top:-60px;z-index:1000;background:var(--ink);color:var(--bg);padding:var(--s-3) var(--s-4);font:600 .9rem/1 var(--f-ui);text-decoration:none;border-radius:var(--r-2)}
 .skip:focus{top:var(--s-3)}
 .preview-band{position:sticky;top:0;z-index:60;background:#c2410c;color:#fff;text-align:center;font:600 13px/1.3 var(--f-ui);padding:8px 12px}
+.mast{position:relative}
+html.js .mast .mast-top{padding-right:52px;flex-wrap:wrap}
+.mast.mast>.share-open{position:absolute;z-index:5;top:var(--s-4);right:var(--gutter);display:grid;place-items:center;width:44px;max-width:none;height:44px;margin:0;border:0;border-radius:var(--r-pill);background:var(--ink);color:var(--bg)}
+.share-open svg{width:22px;height:22px}
+.share-options{display:grid;gap:var(--s-2)}
+.share-options a,.share-options button{display:flex;align-items:center;gap:var(--s-3);min-height:48px;width:100%;padding:var(--s-2) var(--s-3);border:1px solid var(--line);border-radius:var(--r-2);background:var(--bg);color:var(--ink);font:600 1rem/1.4 var(--f-ui);text-align:left;text-decoration:none}
+.share-options svg{width:22px;height:22px}
+.share-status{font:400 .9rem/1.4 var(--f-ui)}
+.share-status:not(:empty){margin-top:var(--s-3)}
+.share-link{width:100%;margin-top:var(--s-2);padding:var(--s-2);font:400 .9rem/1.4 var(--f-ui)}
 .bar{position:sticky;top:0;z-index:40;display:grid;grid-template-columns:1fr auto;align-items:center;min-height:var(--bar-h)}
 .idx{overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 28px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 28px),transparent)}
 .idx::-webkit-scrollbar{display:none}
@@ -138,7 +148,7 @@ abbr[title]{text-decoration:none}
 .act svg{width:18px;height:18px}
 .foot-soc a{display:grid;place-items:center;width:44px;height:44px}.foot-soc svg{width:20px;height:20px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
-@media print{.bar,.picks-bar,.lang-hint,.dish-add,dialog,.skip,.langs{display:none!important}.dish{break-inside:avoid}}
+@media print{.bar,.picks-bar,.lang-hint,.dish-add,dialog,.skip,.langs,.share-open{display:none!important}.dish{break-inside:avoid}}
 .dish-add.dish-add.dish-add{background:none;border:0;box-shadow:none;border-radius:50%;color:var(--ink-2);transform:none}
 .dish-add.dish-add.dish-add::before,.dish-add.dish-add.dish-add::after{content:none;display:none}
 .dish-add.dish-add.dish-add svg{position:static;width:24px;height:24px;stroke-width:1.8}
@@ -360,6 +370,7 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
 <a class="skip" href="#menu">Ir al menú</a>
 
 <header class="mast">
+  <button type="button" class="share-open" data-share-open aria-label="Compartir el menú" aria-haspopup="dialog" aria-controls="share" hidden><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="m8.2 10.8 7.6-4.6M8.2 13.2l7.6 4.6"/></svg></button>
   <div class="mast-top">
     <p class="mast-kicker">Cervezas artesanales de barril</p>
     <nav class="langs" aria-label="Idioma"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.4 2.4 3.4 5.2 3.4 8.5s-1 6.1-3.4 8.5c-2.4-2.4-3.4-5.2-3.4-8.5s1-6.1 3.4-8.5z"/></svg><ul><li><a href="/mdc-007" hreflang="it" lang="it" data-lang="it"><abbr title="Italiano">IT</abbr></a></li><li><a href="/fr/mdc-007" hreflang="fr" lang="fr" data-lang="fr"><abbr title="Français">FR</abbr></a></li><li><a href="/en/mdc-007" hreflang="en" lang="en" data-lang="en"><abbr title="English">EN</abbr></a></li><li><a href="/es/mdc-007" hreflang="es" lang="es" data-lang="es" aria-current="true"><abbr title="Español">ES</abbr></a></li></ul></nav>
@@ -773,6 +784,18 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
     <footer class="sheet-f"><button type="button" class="btn-ghost" data-filters-reset>Restablecer</button><button type="submit" value="apply" class="btn" data-filters-apply>Ver los platos</button></footer>
   </form>
 </dialog>
+<dialog class="sheet" id="share" aria-labelledby="share-t">
+  <div class="sheet-in">
+    <header class="sheet-h"><h2 id="share-t">Compartir el menú</h2><button type="button" class="sheet-x" data-close aria-label="Cerrar"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button></header>
+    <div class="share-options">
+      <a data-share-facebook target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M9.1 23.7v-8H6.6V12h2.5v-1.6c0-4.1 1.9-6 5.9-6l1.6.1v3.3h-1.3c-1.6 0-2.1.6-2.1 2.1V12h3.3l-.6 3.7h-2.7v8a12 12 0 1 0-4.1 0z"/></svg><span>Facebook</span></a>
+      <a data-share-whatsapp target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12.04 2a9.9 9.9 0 0 0-8.5 15l-1.3 4.8 4.9-1.3A9.9 9.9 0 1 0 12.04 2zm5.8 14.1c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1a17 17 0 0 1-1.7-.6 13.4 13.4 0 0 1-5.1-4.5c-.4-.5-1.3-1.7-1.3-3.3s.8-2.3 1.1-2.6c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.6 2.1 1.1 1 2.1 1.3 2.4 1.4.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.6.3.1.2.1.8-.1 1.4z"/></svg><span>WhatsApp</span></a>
+      <button type="button" data-share-copy><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4.2 4.2 0 0 0 6 0l3-3a4.2 4.2 0 0 0-6-6l-1 1"/><path d="M14 10a4.2 4.2 0 0 0-6 0l-3 3a4.2 4.2 0 0 0 6 6l1-1"/></svg><span>Copiar enlace</span></button>
+    </div>
+    <p class="share-status" data-share-status role="status" aria-live="polite"></p>
+    <input class="share-link" data-share-link aria-label="Copiar enlace" type="text" readonly hidden>
+  </div>
+</dialog>
 <dialog class="sheet sheet-dish" id="dish" aria-labelledby="dish-t">
   <div class="sheet-in">
     <header class="sheet-h"><p class="sd-k0" data-dish-sec></p><button type="button" class="sheet-x" data-close aria-label="Cerrar"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button></header>
@@ -791,7 +814,7 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
 </dialog>
 <button type="button" class="picks-bar" data-picks-open hidden aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6h11M9 12h11M9 18h11"/><path d="M4.5 6h.01M4.5 12h.01M4.5 18h.01" stroke-width="2.6"/></svg><span>Mi selección</span><span class="picks-bar-n" data-picks-n></span><span class="picks-bar-t" data-picks-sum></span></button>
 <aside class="lang-hint" data-lang-hint aria-label="Idioma" hidden></aside>
-<script>window.__DSM={"slug":"mdc-007","lang":"es","base":"it","t":{"hidden1":"1 plato oculto","hiddenN":"{n} platos ocultos","allergens":"Alérgenos","noAllergens":"Sin alérgenos declarados","add":"Añadir a mi selección","added":"En tu selección","remove":"Quitar","noResults":"Ningún plato coincide. Quita un filtro o pregunta al personal.","readIn":{"it":"Leggi il menu in italiano","fr":"Lire le menu en français","en":"Read the menu in English","es":"Leer el menú en español"},"close":"Cerrar"},"al":{"glutine":"Gluten","crostacei":"Crustáceos","uova":"Huevos","pesce":"Pescado","arachidi":"Cacahuetes","soia":"Soja","latte":"Leche","frutta":"Frutos de cáscara","sedano":"Apio","senape":"Mostaza","sesamo":"Sésamo","solfiti":"Sulfitos","lupini":"Altramuces","molluschi":"Moluscos"},"locale":"es","langUrls":{"it":"/mdc-007","fr":"/fr/mdc-007","en":"/en/mdc-007","es":"/es/mdc-007"}};</script>
+<script>window.__DSM={"slug":"mdc-007","lang":"es","base":"it","sharePath":"/es/mdc-007","t":{"hidden1":"1 plato oculto","hiddenN":"{n} platos ocultos","allergens":"Alérgenos","noAllergens":"Sin alérgenos declarados","add":"Añadir a mi selección","added":"En tu selección","remove":"Quitar","noResults":"Ningún plato coincide. Quita un filtro o pregunta al personal.","readIn":{"it":"Leggi il menu in italiano","fr":"Lire le menu en français","en":"Read the menu in English","es":"Leer el menú en español"},"close":"Cerrar","linkCopied":"Enlace copiado","copyFailed":"No se pudo copiar automáticamente. Selecciona y copia el enlace."},"al":{"glutine":"Gluten","crostacei":"Crustáceos","uova":"Huevos","pesce":"Pescado","arachidi":"Cacahuetes","soia":"Soja","latte":"Leche","frutta":"Frutos de cáscara","sedano":"Apio","senape":"Mostaza","sesamo":"Sésamo","solfiti":"Sulfitos","lupini":"Altramuces","molluschi":"Moluscos"},"locale":"es","langUrls":{"it":"/mdc-007","fr":"/fr/mdc-007","en":"/en/mdc-007","es":"/es/mdc-007"}};</script>
 <script>/* Nome del locale sempre dentro lo schermo, in tutti i modelli (vecchi e v2).
    Se la parola più lunga del titolo è più larga dello spazio, o il titolo occupa
    più di metà dello schermo, il carattere si riduce quanto basta (mai sotto 26 px).
@@ -882,6 +905,37 @@ body{background:var(--bg);font:400 1rem/1.55 var(--f-text)}
     dl.addEventListener('click', function (e) { if (e.target === dl) closeDlg(dl); });
     $$('[data-close]', dl).forEach(function (b) { b.addEventListener('click', function () { closeDlg(dl); }); });
   });
+
+  /* ---------- condivisione della pagina aperta ---------- */
+  var shareOpen = $('[data-share-open]'), shareDlg = $('#share');
+  if (shareOpen && shareDlg) {
+    var shareUrl = new URL(C.sharePath || location.href, location.href);
+    shareUrl.hash = '';
+    var shareLink = shareUrl.href;
+    var shareStatus = $('[data-share-status]', shareDlg), shareInput = $('[data-share-link]', shareDlg);
+    $('[data-share-facebook]', shareDlg).href = 'https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent(shareLink);
+    $('[data-share-whatsapp]', shareDlg).href = 'https://wa.me/?text=' + encodeURIComponent(shareLink);
+    shareInput.value = shareLink;
+    shareOpen.hidden = false;
+    shareOpen.addEventListener('click', function () {
+      shareStatus.textContent = '';
+      shareInput.hidden = true;
+      openDlg(shareDlg);
+    });
+    $('[data-share-copy]', shareDlg).addEventListener('click', function () {
+      function manualCopy() {
+        shareStatus.textContent = T.copyFailed;
+        shareInput.hidden = false;
+        shareInput.focus();
+        shareInput.select();
+      }
+      if (!navigator.clipboard || !navigator.clipboard.writeText) { manualCopy(); return; }
+      navigator.clipboard.writeText(shareLink).then(function () {
+        shareInput.hidden = true;
+        shareStatus.textContent = T.linkCopied;
+      }, manualCopy);
+    });
+  }
 
   /* ---------- indice: sezione attiva ---------- */
   var idxLinks = $$('.idx a');

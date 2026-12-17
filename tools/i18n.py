@@ -391,7 +391,7 @@ def extract():
 
 # ---------------------------------------------------------------- build
 
-LOCAL_PAGES = set(PAGES) - IT_ONLY
+LOCAL_PAGES = (set(PAGES) - IT_ONLY) | V2_DEMOS
 
 
 def absolutize(src, lang):
@@ -408,7 +408,7 @@ def absolutize(src, lang):
         path, sep, rest = re.match(r'^([^#?]*)([#?]?)(.*)$', url).groups()
         if path in ('', 'index') and attr == 'href':
             new = home + sep + rest if sep else home
-        elif path in LOCAL_PAGES and attr == 'href':
+        elif path in LOCAL_PAGES and attr in ('href', 'data-src'):
             new = pre + path + sep + rest
         else:
             new = '/' + url
@@ -522,7 +522,7 @@ def translate_page(src, page, lang, d):
     # canonical, og:url e indirizzi nel JSON puntano alla versione nella lingua
     res = re.sub(r'(<link rel="canonical" href=")[^"]*(">)', r'\g<1>%s\2' % page_url(page, lang), res)
     res = re.sub(r'(<meta property="og:url" content=")[^"]*(">)', r'\g<1>%s\2' % page_url(page, lang), res)
-    for p in PAGES:
+    for p in set(PAGES) | V2_DEMOS:
         res = res.replace('"%s"' % page_url(p, 'it'), '"%s"' % page_url(p, lang))
     # link assoluti a dsfabio.com (pagine Attiva e Assistenza): stessa pagina nella lingua scelta
     def absfix(m):
@@ -532,9 +532,9 @@ def translate_page(src, page, lang, d):
         if path in LOCAL_PAGES:
             return 'href="/%s/%s%s"' % (lang, path, rest)
         return m.group(0)
-    res = re.sub(r'href="https://dsfabio\.com/([a-z-]*)([#?][^"]*)?"', absfix, res)
+    res = re.sub(r'href="https://dsfabio\.com/([a-z0-9-]*)([#?][^"]*)?"', absfix, res)
     # link assoluti interni ("/", "/assistenza"): stessa pagina nella lingua
-    res = re.sub(r'href="/([a-z-]*)([#?][^"]*)?"', lambda m: ('href="/%s%s"' % (lang, m.group(2) or '')) if m.group(1) == '' else
+    res = re.sub(r'href="/([a-z0-9-]*)([#?][^"]*)?"', lambda m: ('href="/%s%s"' % (lang, m.group(2) or '')) if m.group(1) == '' else
                  ('href="/%s/%s%s"' % (lang, m.group(1), m.group(2) or '') if m.group(1) in LOCAL_PAGES else m.group(0)), res)
     # anteprime animate dei menu nella pagina Modelli (iframe data-src="/mdc-001")
     res = re.sub(r'data-src="/((?:mdc|demo)-[\w-]+)"', lambda m: 'data-src="/%s/%s"' % (lang, m.group(1)) if m.group(1) in LOCAL_PAGES else m.group(0), res)

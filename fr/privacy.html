@@ -196,6 +196,7 @@
       <li><a href="#dati">Données, finalités et durées</a></li>
       <li><a href="#attivazione">Formulaire d’activation</a></li>
       <li><a href="#assistenza">Formulaire d’assistance</a></li>
+      <li><a href="#prospecting">Contacts commerciaux</a></li>
       <li><a href="#fornitori">Prestataires et transferts</a></li>
       <li><a href="#sicurezza">Sécurité</a></li>
       <li><a href="#diritti">Vos droits</a></li>
@@ -360,6 +361,21 @@
       </ul>
     </section>
 
+    <section class="block" id="prospecting">
+      <h2>Contacts commerciaux avec les établissements</h2>
+      <p class="lead">Information pour les établissements qui ne sont pas nos clients et que nous contactons pour proposer le menu numérique (art. 14 RGPD).</p>
+      <ul>
+        <li><strong>Qui est concerné :</strong> restaurants, bars et autres établissements en France et en Irlande susceptibles d’être intéressés par nos menus numériques.</li>
+        <li><strong>Quelles données :</strong> nom, adresse, téléphone, site web et profils sociaux de l’établissement, note et nombre d’avis publics, l’adresse email publiée sur le site de l’établissement, ainsi que le menu et le logo publiés sur le site. Si l’établissement est une entreprise individuelle, certaines de ces données peuvent concerner l’exploitant.</li>
+        <li><strong>D’où elles viennent :</strong> de Google Maps (service Google Places), d’OpenStreetMap et du site web de l’établissement. Nous n’achetons pas de fichiers et n’écrivons pas aux adresses personnelles des salariés : uniquement à l’adresse que l’établissement publie pour être contacté.</li>
+        <li><strong>Pourquoi :</strong> pour vous proposer notre service par un email et un aperçu gratuit de votre menu numérique, préparé avec l’aide de l’intelligence artificielle (voir Prestataires) à partir du menu publié sur votre site. L’aperçu n’est visible qu’avec le lien, n’est pas indexé et expire au bout de 30 jours.</li>
+        <li><strong>Base juridique :</strong> notre intérêt légitime à proposer nos services à d’autres entreprises (art. 6.1.f RGPD), dans le respect des règles de prospection commerciale entre professionnels du pays de l’établissement. Nous utilisons uniquement des données publiées par l’établissement pour son activité et nous limitons les contacts : au maximum un email et deux brèves relances, puis nous ne vous écrivons plus si vous ne répondez pas.</li>
+        <li><strong>Opposition :</strong> chaque email contient un lien pour ne plus recevoir de messages ; vous pouvez aussi écrire à <a href="mailto:info@dsfabio.com">info@dsfabio.com</a>. Dès lors, nous ne vous contactons plus : nous conservons seulement l’adresse email, le domaine du site ou l’identifiant de l’établissement dans une liste d’exclusion, justement pour ne pas vous recontacter.</li>
+        <li><strong>Combien de temps :</strong> les établissements trouvés mais non contactés sont supprimés au bout de 6 mois ; ceux contactés, 12 mois après le dernier contact. Pour ne pas recontacter ceux que nous avons déjà sollicités, nous conservons sans limite de durée uniquement une empreinte chiffrée (illisible) de l’établissement ; la liste d’exclusion est conservée jusqu’à ce que vous demandiez son retrait. Si vous activez l’essai gratuit, les règles des clients s’appliquent.</li>
+        <li>Vous disposez de tous les droits indiqués dans « Vos droits », y compris l’accès aux données et leur effacement.</li>
+      </ul>
+    </section>
+
     <section class="block" id="fornitori">
       <h2>Qui voit les données : prestataires et transferts</h2>
       <p class="lead">Destinataires des données (art. 13.1.e RGPD) et transferts vers des pays tiers (art. 44 à 49 RGPD).</p>
@@ -374,7 +390,8 @@
             <tr><td>Vercel Inc. (États-Unis)</td><td>Hébergement du site, des menus numériques, des sites et applications des clients et de l’espace réservé</td><td>Réseau mondial, y compris des sites aux États-Unis</td><td>EU-US Data Privacy Framework et clauses contractuelles types</td></tr>
             <tr><td>Supabase Inc. (États-Unis)</td><td>Base de données clients, réception des demandes des formulaires d’activation et d’assistance et archive privée des pièces jointes</td><td>Union européenne (Francfort, Allemagne)</td><td>Données stockées dans l’UE ; clauses contractuelles types pour d’éventuels accès d’assistance</td></tr>
             <tr><td>Resend (Plus Five Five Inc., États-Unis)</td><td>Envoi des e-mails de service : confirmation de la demande d’essai gratuit, rappels d’échéance, confirmations de paiement, de renouvellement et de modifications effectuées</td><td>Union européenne (Irlande) pour l’envoi ; société basée aux États-Unis</td><td>EU-US Data Privacy Framework et accord de traitement des données du prestataire</td></tr>
-            <tr><td>Anthropic (Anthropic PBC, États-Unis)</td><td>Lecture par intelligence artificielle (Claude) des photos et PDF de la carte papier, pour préparer un brouillon du menu numérique. Il reçoit uniquement les pages du menu et les autres pièces jointes, les données publiques de l’établissement (nom, adresse, coordonnées et profils sociaux), les notes écrites dans le formulaire d’activation (également pour vérifier le document avant l’acceptation automatique de l’essai) et le texte des demandes du client concernant le menu. Il ne reçoit pas les coordonnées personnelles du titulaire. Le brouillon est toujours vérifié et publié par une personne</td><td>Serveurs du prestataire, y compris aux États-Unis</td><td>Accord de traitement des données du prestataire avec clauses contractuelles types ; selon les conditions commerciales du prestataire, les données envoyées via l’API ne sont pas utilisées pour entraîner les modèles</td></tr>
+            <tr><td>Anthropic (Anthropic PBC, États-Unis)</td><td>Lecture par intelligence artificielle (Claude) des photos et PDF de la carte papier, pour préparer un brouillon du menu numérique. Il reçoit uniquement les pages du menu et les autres pièces jointes, les données publiques de l’établissement (nom, adresse, coordonnées et profils sociaux), les notes écrites dans le formulaire d’activation (également pour vérifier le document avant l’acceptation automatique de l’essai) et le texte des demandes du client concernant le menu ; pour les contacts commerciaux, le menu et les données publiques de l’établissement repris de son site, pour préparer l’aperçu gratuit. Il ne reçoit pas les coordonnées personnelles du titulaire. Les brouillons des menus des clients sont toujours vérifiés et publiés par une personne</td><td>Serveurs du prestataire, y compris aux États-Unis</td><td>Accord de traitement des données du prestataire avec clauses contractuelles types ; selon les conditions commerciales du prestataire, les données envoyées via l’API ne sont pas utilisées pour entraîner les modèles</td></tr>
+            <tr><td>Google (Google Ireland Ltd. ; Google LLC, États-Unis)</td><td>Recherche des établissements à contacter via le service Google Places (uniquement pour les contacts commerciaux décrits ci-dessus) : il reçoit les mots de recherche, par exemple le type d’établissement et la ville, et renvoie les données publiques des établissements</td><td>Serveurs du prestataire, y compris aux États-Unis</td><td>EU-US Data Privacy Framework et clauses contractuelles types</td></tr>
             <tr><td>Telegram (Telegram FZ-LLC, Émirats arabes unis)</td><td>Notifications internes au titulaire et aux collaborateurs sur l’activité des clients (nouvelles demandes, échéances, paiements). Les notifications ne contiennent que le nom de l’établissement, la ville ou le code client et le type d’avis : aucune coordonnée et aucune note du client</td><td>Serveurs du prestataire, y compris hors de l’Union européenne</td><td>Données réduites au strict minimum ; les détails restent dans l’espace réservé, accessible uniquement avec des identifiants</td></tr>
           </tbody>
         </table>

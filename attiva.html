@@ -612,6 +612,11 @@
                   <span>Ho letto l'<a href="https://dsfabio.com/privacy#attivazione" target="_blank" rel="noopener">informativa privacy</a> e accetto i <a href="https://dsfabio.com/privacy#terms" target="_blank" rel="noopener">termini e condizioni</a> del servizio.</span>
                 </label>
 
+                <label class="dsf-consent">
+                  <input type="checkbox" id="dsf-clauses" required>
+                  <span>Approvo specificamente, ai sensi degli artt. 1341 e 1342 del Codice civile, questi punti dei <a href="https://dsfabio.com/privacy#terms" target="_blank" rel="noopener">termini e condizioni</a>: 5 (rinnovo automatico con pagamento a carta e termine di 30 giorni per disdire), 9 (limitazione di responsabilità), 10 (sospensione e archiviazione del servizio) e «Legge applicabile e controversie» (foro esclusivo di Forlì).</span>
+                </label>
+
                 <div class="dsf-actions">
                   <button class="dsf-btn dsf-btn-ghost" id="dsf-back" type="button"><span aria-hidden="true">←</span> Indietro</button>
                   <button class="dsf-btn" id="dsf-submit" type="submit">Richiedi la prova gratuita</button>
@@ -1246,11 +1251,12 @@
                   if (vat && !/^[A-Z0-9]{5,20}$/.test(vat)) throw ['Controlla il codice fiscale del locale. Se non lo hai sotto mano, lascia vuoto.', 'f-vat'];
                 } else if ((vat = vat.replace(/^IT/, '')) && !/^\d{11}$/.test(vat)) throw ['La partita IVA ha 11 cifre (es. 01234567890). Se non la hai sotto mano, lascia vuoto.', 'f-vat'];
                 if (!$('dsf-privacy').checked) throw ['Per inviare la richiesta accetta l\'informativa privacy e i termini del servizio.', 'dsf-privacy'];
+                if (!$('dsf-clauses').checked) throw ['Per inviare la richiesta approva anche i punti dei termini indicati nella seconda casella.', 'dsf-clauses'];
                 return {
                   business_name: business, owner_name: owner, address: address, postal_code: cap5, city: city, province: prov, country: country()[0],
                   mobile: mobile, email: email,
                   website_url: val('f-web') || null, instagram_url: val('f-ig') || null, facebook_url: val('f-fb') || null,
-                  notes: withLang($('f-notes').value.trim()) || null, lang: (document.documentElement.lang || 'it').slice(0, 2), theme: selectedTheme(), brand_color: brandColor(), privacy: true, vat: vat || null, tagline: $('f-tagline').value.trim() || null,
+                  notes: withLang($('f-notes').value.trim()) || null, lang: (document.documentElement.lang || 'it').slice(0, 2), theme: selectedTheme(), brand_color: brandColor(), privacy: true, clauses: true, vat: vat || null, tagline: $('f-tagline').value.trim() || null,
                   source: $('f-source').value || null, source_detail: arrivedFrom,
                   company_site: $('dsf-company').value || '', elapsed_ms: Date.now() - startedAt,
                 };
@@ -1345,7 +1351,7 @@
                 var okCap = val('f-cap') ? okField('f-cap', postalOk()) : true;
                 var okCity = okField('f-city', val('f-city').length >= 2);
                 var okProv = true;
-                var items = { 'c-name': s1, 'c-theme': true, 'c-menu': s3, 'c-contact': okOwner && okMob && okMail, 'c-addr': okAddr && okCap && okCity && okProv, 'c-privacy': $('dsf-privacy').checked };
+                var items = { 'c-name': s1, 'c-theme': true, 'c-menu': s3, 'c-contact': okOwner && okMob && okMail, 'c-addr': okAddr && okCap && okCity && okProv, 'c-privacy': $('dsf-privacy').checked && $('dsf-clauses').checked };
                 var done = 0, total = 0;
                 Object.keys(items).forEach(function (k) { total++; if (items[k]) done++; var li = $(k); if (li) li.classList.toggle('ok', items[k]); });
                 var pct = Math.round(100 * done / total);

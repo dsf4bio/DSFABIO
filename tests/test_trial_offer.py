@@ -37,3 +37,12 @@ class TrialOfferTest(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+class LlmsTxtOfferTest(unittest.TestCase):
+    def test_llms_txt_uses_current_trial(self):
+        text = (ROOT / 'llms.txt').read_text(encoding='utf-8')
+        self.assertNotRegex(text, r'\b30 giorni (di prova|gratis)|prova di 30 giorni')
+        self.assertIn('32 giorni', text)
+        self.assertIn('299 €', text)
+        self.assertIn('429 €', text)

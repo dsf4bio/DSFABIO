@@ -134,6 +134,9 @@
   .plan .p-tag { position: absolute; top: -12px; left: 50%; transform: translateX(-50%); white-space: nowrap; padding: 4px 12px; border-radius: 999px; background: var(--btn); color: #fff; font-size: .78em; font-weight: 800; }
   .plan .p-check { position: absolute; top: 12px; right: 12px; width: 22px; height: 22px; border-radius: 50%; border: 2px solid var(--line); display: grid; place-items: center; font-size: 13px; color: #fff; }
   .plan:has(input:checked) .p-check { background: var(--violet); border-color: var(--violet); }
+  .plan-note ol { margin: 6px 0 0; padding-left: 1.25em; }
+  .plan-note p { margin: 0; }
+  .plan-note ol + p { margin-top: 8px; }
   .plan-note { margin: 14px 0 0; padding: 12px 14px; border-radius: 14px; background: #f6f2ff; border: 1px solid #e4dbf7; line-height: 1.5; font-size: .95em; }
   .pay-btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; width: 100%; min-height: 58px; margin: 16px 0 0; border: 0; border-radius: 16px; background: var(--btn); background-size: 160% 100%; color: #fff; font: inherit; font-weight: 800; font-size: 1.1em; cursor: pointer; box-shadow: 0 14px 30px -12px rgba(123, 92, 255, .75); transition: background-position .4s, transform .12s; }
   .pay-btn:hover { background-position: 100% 0; }
@@ -189,6 +192,15 @@
         <form id="pl-form" hidden>
           <div class="plans" id="pl-list" role="radiogroup" aria-label="Plan"></div>
           <p class="plan-note" id="pl-note"></p>
+          <div class="plan-note" id="pl-cancel">
+            <p><strong>How to cancel the renewal, whenever you like</strong></p>
+            <ol>
+              <li>After paying you receive the email “thank you, your menu is active!”.</li>
+              <li>At the bottom of the email you will find your personal cancellation link.</li>
+              <li>Open it and press “I confirm the cancellation”: you immediately receive a confirmation by email.</li>
+            </ol>
+            <p>You can cancel up to 30 days before expiry and the service stays active until the end of the paid period. Can’t find the email? Write to <a href="mailto:info@dsfabio.com" style="text-decoration:underline">info@dsfabio.com</a> and we will send you the link again. All the details are in the <a href="/en/privacy#disdetta" style="text-decoration:underline">Terms and conditions</a>.</p>
+          </div>
           <button class="pay-btn" id="pl-go" type="submit">Continue to secure payment</button>
           <p class="pay-safe">🔒 Payment protected by Stripe · card, Apple Pay, Google Pay</p>
           <p class="pay-alt">Prefer to pay by bank transfer or in cash? Reply to our email or write to us at <a href="mailto:info@dsfabio.com" style="text-decoration:underline">info@dsfabio.com</a>.</p>
@@ -284,8 +296,8 @@
     function note() {
       var m = Number((document.querySelector('input[name="piano"]:checked') || {}).value || 12);
       var t = m > 12
-        ? fill('You pay once for {n} years. At the end, renewal becomes yearly at {a}: you can cancel it whenever you like up to 30 days before.', { n: Math.round(m / 12), a: money(annual) })
-        : 'Renewal is automatic every year: you can cancel it whenever you like up to 30 days before the expiry date.';
+        ? fill('You pay once for {n} years. At expiry the renewal becomes annual at {a}, charged automatically to your card: you can cancel up to 30 days before expiry, as explained below.', { n: Math.round(m / 12), a: money(annual) })
+        : 'Renewal is automatic every year, charged to your card: you can cancel up to 30 days before expiry, as explained below.';
       if (r.charge_on) t = fill('You pay nothing today: your card is charged on {d}, at your current expiry date.', { d: date(r.charge_on) }) + ' ' + t;
       $('pl-note').textContent = t;
     }

@@ -134,6 +134,9 @@
   .plan .p-tag { position: absolute; top: -12px; left: 50%; transform: translateX(-50%); white-space: nowrap; padding: 4px 12px; border-radius: 999px; background: var(--btn); color: #fff; font-size: .78em; font-weight: 800; }
   .plan .p-check { position: absolute; top: 12px; right: 12px; width: 22px; height: 22px; border-radius: 50%; border: 2px solid var(--line); display: grid; place-items: center; font-size: 13px; color: #fff; }
   .plan:has(input:checked) .p-check { background: var(--violet); border-color: var(--violet); }
+  .plan-note ol { margin: 6px 0 0; padding-left: 1.25em; }
+  .plan-note p { margin: 0; }
+  .plan-note ol + p { margin-top: 8px; }
   .plan-note { margin: 14px 0 0; padding: 12px 14px; border-radius: 14px; background: #f6f2ff; border: 1px solid #e4dbf7; line-height: 1.5; font-size: .95em; }
   .pay-btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; width: 100%; min-height: 58px; margin: 16px 0 0; border: 0; border-radius: 16px; background: var(--btn); background-size: 160% 100%; color: #fff; font: inherit; font-weight: 800; font-size: 1.1em; cursor: pointer; box-shadow: 0 14px 30px -12px rgba(123, 92, 255, .75); transition: background-position .4s, transform .12s; }
   .pay-btn:hover { background-position: 100% 0; }
@@ -189,6 +192,15 @@
         <form id="pl-form" hidden>
           <div class="plans" id="pl-list" role="radiogroup" aria-label="Plan"></div>
           <p class="plan-note" id="pl-note"></p>
+          <div class="plan-note" id="pl-cancel">
+            <p><strong>Cómo cancelar la renovación, cuando quieras</strong></p>
+            <ol>
+              <li>Después del pago recibes el correo «gracias, tu menú está activo».</li>
+              <li>Al final del correo encontrarás tu enlace personal para cancelar.</li>
+              <li>Ábrelo y pulsa «Confirmo la baja»: recibes enseguida la confirmación por correo.</li>
+            </ol>
+            <p>Puedes cancelar hasta 30 días antes del vencimiento y el servicio sigue activo hasta el final del periodo pagado. ¿No encuentras el correo? Escribe a <a href="mailto:info@dsfabio.com" style="text-decoration:underline">info@dsfabio.com</a> y te reenviamos el enlace. Todos los detalles están en los <a href="/es/privacy#disdetta" style="text-decoration:underline">Términos y condiciones</a>.</p>
+          </div>
           <button class="pay-btn" id="pl-go" type="submit">Continuar al pago seguro</button>
           <p class="pay-safe">🔒 Pago protegido por Stripe · tarjeta, Apple Pay, Google Pay</p>
           <p class="pay-alt">¿Prefieres pagar por transferencia o en efectivo? Responde a nuestro email o escríbenos a <a href="mailto:info@dsfabio.com" style="text-decoration:underline">info@dsfabio.com</a>.</p>
@@ -284,8 +296,8 @@
     function note() {
       var m = Number((document.querySelector('input[name="piano"]:checked') || {}).value || 12);
       var t = m > 12
-        ? fill('Pagas una sola vez por {n} años. Al vencimiento la renovación pasa a ser anual por {a}: puedes cancelarla cuando quieras hasta 30 días antes.', { n: Math.round(m / 12), a: money(annual) })
-        : 'La renovación es automática cada año: puedes cancelarla cuando quieras hasta 30 días antes del vencimiento.';
+        ? fill('Pagas una sola vez por {n} años. Al vencimiento la renovación pasa a ser anual por {a}, con cargo automático en tu tarjeta: puedes cancelar hasta 30 días antes del vencimiento, como se explica más abajo.', { n: Math.round(m / 12), a: money(annual) })
+        : 'La renovación es automática cada año, con cargo en tu tarjeta: puedes cancelar hasta 30 días antes del vencimiento, como se explica más abajo.';
       if (r.charge_on) t = fill('Hoy no pagas nada: la tarjeta se cargará el {d}, en el vencimiento actual.', { d: date(r.charge_on) }) + ' ' + t;
       $('pl-note').textContent = t;
     }

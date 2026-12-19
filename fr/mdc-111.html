@@ -962,9 +962,26 @@ background:#fff!important;border:1px solid rgba(0,0,0,.14)!important;box-shadow:
     shareOpen.hidden = false;
     // in linea con la testata: centrato in altezza sulle lingue quando sono sulla stessa riga del logo
     // (o non c'è logo, o il logo è al centro), altrimenti sul logo a sinistra
+    // scritta sotto il logo (es. «MENU»): centrata sotto il cerchio; se è più larga del logo resta
+    // allineata al margine della pagina. Accanto al logo (stessa riga) non si tocca.
+    var alignKicker = function () {
+      var kick = $('.mast-kicker'), logo = kick && $('img.mast-logo', kick);
+      var txt = kick && [].filter.call(kick.children || [], function (c) { return c !== logo; })[0];
+      if (!logo || !txt || typeof txt.getBoundingClientRect !== 'function') return;
+      txt.style.marginLeft = ''; txt.style.marginTop = '';
+      var lr = logo.getBoundingClientRect(), tr = txt.getBoundingClientRect();
+      if (d.createRange) { var rg = d.createRange(); rg.selectNodeContents(txt); var rr = rg.getBoundingClientRect(); if (rr.width) tr = rr; }   // larghezza vera del testo
+      if (!lr.width || !tr.width || tr.top < lr.bottom - 2) return;      // non è sotto il logo
+      var ls = parseFloat(getComputedStyle(txt).letterSpacing) || 0;       // spazio dopo l'ultima lettera
+      var shift = Math.round(lr.left + lr.width / 2 - (tr.width - ls) / 2 - tr.left);
+      if (shift > 0) txt.style.marginLeft = shift + 'px';
+      var gap = tr.top - lr.bottom;                                        // spazio tra logo e scritta: almeno 6 px
+      if (gap < 6) txt.style.marginTop = Math.ceil(6 - gap) + 'px';
+    };
     var placeShare = function () {
       var mast = shareOpen.parentNode, logo = $('img.mast-logo', mast), langs = $('.langs', mast);
       if (!mast || typeof mast.getBoundingClientRect !== 'function') return;
+      alignKicker();
       var mr = mast.getBoundingClientRect(), sr = shareOpen.getBoundingClientRect();
       var lr = logo && logo.offsetParent ? logo.getBoundingClientRect() : null;
       var centered = lr && Math.abs(lr.left + lr.width / 2 - (mr.left + mr.width / 2)) < 6;

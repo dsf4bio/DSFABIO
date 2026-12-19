@@ -343,8 +343,9 @@ main{outline:0}
 .picks-bar{font:500 .78rem/1 var(--f-ui);letter-spacing:.08em;text-transform:uppercase;box-shadow:0 14px 34px rgba(29,25,21,.35)}
 .picks-bar-t{font-weight:400;opacity:.85}
 .lang-hint{background:var(--bg);border-color:var(--ink);border-radius:2px;font-family:var(--f-ui);font-size:.78rem}
-.mast.mast>.share-open{width:38px;height:38px}
-.share-open svg{width:19px;height:19px}
+.mast.mast>.share-open{width:34px;height:34px;background:transparent!important;border:0!important;box-shadow:none!important;
+color:var(--ink)!important;filter:drop-shadow(0 0 2px var(--bg)) drop-shadow(0 0 1px var(--bg))}
+.share-open svg{width:20px;height:20px}
 .langs{font-size:.86rem}
 .langs>svg{width:16px;height:16px}
 .btn,.btn-ghost{min-height:40px;padding:0 var(--s-4)}
@@ -353,6 +354,10 @@ main{outline:0}
 img.mast-logo{width:auto!important;aspect-ratio:1/1!important;max-width:none!important;max-height:none!important;flex:none;box-sizing:border-box!important;
 border-radius:50%!important;object-fit:cover!important;object-position:center!important;padding:0!important;scale:1.05;
 background:#fff!important;border:1px solid rgba(0,0,0,.14)!important;box-shadow:0 1px 3px rgba(0,0,0,.12)!important;mix-blend-mode:normal!important;filter:none!important}
+[data-theme="mdc-103"] .mast-top,[data-theme="mdc-107"] .mast-top,[data-theme="mdc-114"] .mast-top{padding-inline:46px!important}
+[data-theme="mdc-103"] img.mast-logo{height:62px!important}
+[data-theme="mdc-107"] img.mast-logo{height:92px!important}
+[data-theme="mdc-114"] img.mast-logo{height:106px!important}
 .demo{background:var(--ink);color:var(--bg);text-align:center;font:500 .7rem/1.4 var(--f-ui);letter-spacing:.06em;padding:8px 12px}
 </style>
 

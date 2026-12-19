@@ -401,7 +401,7 @@ body{background:radial-gradient(80% 40% at 50% 0,rgba(159,227,255,.16),transpare
 .act{min-height:36px}
 .picks-bar{min-height:44px}
 img.mast-logo{width:auto!important;aspect-ratio:1/1!important;max-width:none!important;max-height:none!important;flex:none;box-sizing:border-box!important;
-border-radius:50%!important;object-fit:contain!important;object-position:center!important;padding:var(--logo-pad,6px)!important;
+border-radius:50%!important;object-fit:cover!important;object-position:center!important;padding:0!important;scale:1.05;
 background:#fff!important;border:1px solid rgba(0,0,0,.14)!important;box-shadow:0 1px 3px rgba(0,0,0,.12)!important;mix-blend-mode:normal!important;filter:none!important}
 .demo{background:var(--ink);color:var(--bg);text-align:center;font:500 .7rem/1.4 var(--f-ui);letter-spacing:.06em;padding:8px 12px}
 </style>
@@ -936,18 +936,6 @@ background:#fff!important;border:1px solid rgba(0,0,0,.14)!important;box-shadow:
   };
   var fold = function (s) { return String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').trim(); };
   d.documentElement.classList.add('js');
-
-  /* ---------- logo tondo: spazio interno in base alla forma, così il logo intero sta nel cerchio ---------- */
-  $$('img.mast-logo').forEach(function (img) {
-    function fit() {
-      var w = img.naturalWidth, h = img.naturalHeight, s = img.getBoundingClientRect().height;
-      if (!w || !h || !s) return;
-      var r = Math.min(w, h) / Math.max(w, h);           // 1 = quadrato, piccolo = molto allungato
-      var inner = s / Math.sqrt(1 + r * r);             // lato lungo che entra nel cerchio senza tagli
-      img.style.setProperty('--logo-pad', Math.max(2, Math.ceil((s - inner) / 2) + 1) + 'px');
-    }
-    if (img.complete) fit(); else img.addEventListener('load', fit);
-  });
 
   /* ---------- dialoghi (con ripiego per i browser vecchi) ---------- */
   function openDlg(dl) {

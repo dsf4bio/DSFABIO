@@ -76,7 +76,7 @@ a{color:inherit}
 .links a{display:block;text-decoration:none;padding:8px 12px;border-radius:999px;font-weight:700;font-size:.9rem;color:var(--sub);transition:color .2s,background .2s}
 .links a:hover,.links a[aria-current="page"]{color:var(--txt);background:var(--tint)}
 .nav-right{display:flex;gap:10px;align-items:center}
-.nav .btn{min-height:42px;padding:10px 16px;border-radius:12px;font-size:.9rem}
+.nav .btn{min-height:36px;padding:7px 16px;border-radius:10px;font-size:.86rem;font-weight:700}
 .lang{position:relative;flex:0 0 auto;margin-left:auto}
 .nav-cta+.lang,.lang+.burger{margin-left:0}
 .lang summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:6px;height:40px;padding:0 12px;border-radius:12px;background:#fff;border:1px solid var(--line);font-weight:800;font-size:.9rem;color:var(--txt);user-select:none}

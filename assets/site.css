@@ -2,7 +2,7 @@
    DS Service · stile comune a tutte le pagine
    ========================================================= */
 @property --ang{syntax:'<angle>';inherits:false;initial-value:0deg}
-:root{
+:root{color-scheme:light;
   /* stesso stile chiaro di Attiva, Assistenza e dsmenu.it */
   --bg:#f4f6f9;--bg2:#ffffff;--card:#ffffff;--card-h:#f6f8fb;--line:#e2e8f0;--line-h:#c7d6f3;
   --txt:#111c2b;--sub:#5a6678;--pink:#38bdf8;--violet:#2563eb;--cyan:#0891b2;--lime:#16a34a;--amber:#f59e0b;--ok:#16a34a;

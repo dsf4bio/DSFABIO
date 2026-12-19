@@ -407,6 +407,15 @@
                 padding: 7px 14px; border-radius: 999px; background: rgba(17, 28, 43, .62); color: #fff; font: 700 13px 'Manrope', system-ui, sans-serif;
                 white-space: nowrap; overflow: hidden; text-overflow: ellipsis; backdrop-filter: blur(6px); pointer-events: none; }
               .dsf-pv-name small { font-weight: 500; opacity: .8; margin-left: 6px; }
+              /* da telefono: barra scura in alto con il nome del modello e la x, il menu sotto:
+                 la x non copre più il pulsante di condivisione del menu */
+              @media (max-width: 760px) {
+                .dsf-pv { background: #111c2b; padding-top: calc(52px + env(safe-area-inset-top)); }
+                .dsf-pv iframe { height: calc(100vh - 52px); height: calc(100dvh - 52px - env(safe-area-inset-top)); }
+                .dsf-pv-x { top: calc(8px + env(safe-area-inset-top)); background: rgba(255, 255, 255, .16); box-shadow: none; }
+                .dsf-pv-name { top: calc(9px + env(safe-area-inset-top)); bottom: auto; left: 14px; transform: none; max-width: calc(100% - 70px);
+                  background: transparent; padding: 7px 0; font-size: 15px; }
+              }
               @media (min-width: 761px) {
                 .dsf-pv-nav { width: 52px; height: 52px; font-size: 28px; background: rgba(255, 255, 255, .16); }
                 .dsf-pv-nav:hover { background: rgba(255, 255, 255, .28); }

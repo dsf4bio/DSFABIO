@@ -396,6 +396,24 @@
               .dsf-pv-pick { position: absolute; left: 50%; bottom: calc(14px + env(safe-area-inset-bottom)); transform: translateX(-50%); padding: 10px 18px; border: 0; border-radius: 999px;
                 background: linear-gradient(120deg, #1d4ed8, #2563eb); color: #fff; font: 800 14px 'Manrope', system-ui, sans-serif; cursor: pointer; white-space: nowrap;
                 box-shadow: 0 10px 24px -8px rgba(37, 99, 235, .7); }
+              /* frecce per passare da un modello all'altro senza chiudere l'anteprima */
+              .dsf-pv-nav { position: absolute; z-index: 3; top: 50%; transform: translateY(-50%); width: 42px; height: 42px; border-radius: 50%; border: 0;
+                background: rgba(17, 28, 43, .62); color: #fff; font: 700 24px/1 system-ui, sans-serif; cursor: pointer; display: grid; place-items: center;
+                backdrop-filter: blur(6px); box-shadow: 0 4px 14px rgba(0, 0, 0, .3); }
+              .dsf-pv-nav:hover { background: rgba(17, 28, 43, .85); }
+              .dsf-pv-prev { left: calc(8px + env(safe-area-inset-left)); }
+              .dsf-pv-next { right: calc(8px + env(safe-area-inset-right)); }
+              .dsf-pv-name { position: absolute; z-index: 3; bottom: calc(66px + env(safe-area-inset-bottom)); left: 50%; transform: translateX(-50%); max-width: calc(100% - 120px);
+                padding: 7px 14px; border-radius: 999px; background: rgba(17, 28, 43, .62); color: #fff; font: 700 13px 'Manrope', system-ui, sans-serif;
+                white-space: nowrap; overflow: hidden; text-overflow: ellipsis; backdrop-filter: blur(6px); pointer-events: none; }
+              .dsf-pv-name small { font-weight: 500; opacity: .8; margin-left: 6px; }
+              @media (min-width: 761px) {
+                .dsf-pv-nav { width: 52px; height: 52px; font-size: 28px; background: rgba(255, 255, 255, .16); }
+                .dsf-pv-nav:hover { background: rgba(255, 255, 255, .28); }
+                .dsf-pv-prev { left: calc(50% - 195px * var(--pv-s, 1) - 12px - 76px); }
+                .dsf-pv-next { right: calc(50% - 195px * var(--pv-s, 1) - 12px - 76px); }
+                .dsf-pv-name { position: static; transform: none; max-width: none; order: -1; font-size: 15px; background: rgba(255, 255, 255, .14); }
+              }
               body.dsf-pv-open { overflow: hidden; }
               @media (prefers-reduced-motion: reduce) {
                 #dsf-assistenza .dsf-step, #dsf-assistenza .dsf-thumb, #dsf-assistenza .dsf-invalid { animation: none; }
@@ -1143,7 +1161,7 @@
 
               function openPreview(t, from) {
                 lastFocus = from;
-                var ov = el('div', 'dsf-pv'); ov.setAttribute('role', 'dialog'); ov.setAttribute('aria-modal', 'true'); ov.setAttribute('aria-label', 'Vorschau der Vorlage ' + t[1]);
+                var ov = el('div', 'dsf-pv'); ov.setAttribute('role', 'dialog'); ov.setAttribute('aria-modal', 'true');
                 var frame = document.createElement('iframe');
                 frame.addEventListener('load', function () {
                   try {
@@ -1153,16 +1171,38 @@
                     personalize(d, t);
                   } catch (e) {}
                 });
-                frame.src = previewUrl(t); frame.title = 'Vorschau der Vorlage ' + t[1]; frame.loading = 'eager';
+                frame.loading = 'eager';
                 var x = el('button', 'dsf-pv-x', '×'); x.type = 'button'; x.setAttribute('aria-label', 'Vorschau schließen und zurück zum Formular');
-                var pick = el('button', 'dsf-pv-pick', '✓ Ich wähle ' + t[1]); pick.type = 'button';
+                var pick = el('button', 'dsf-pv-pick', ''); pick.type = 'button';
+                // frecce: modello precedente e successivo, senza chiudere l'anteprima
+                var prev = el('button', 'dsf-pv-nav dsf-pv-prev', '‹'); prev.type = 'button'; prev.setAttribute('aria-label', 'Vorherige Vorlage');
+                var next = el('button', 'dsf-pv-nav dsf-pv-next', '›'); next.type = 'button'; next.setAttribute('aria-label', 'Nächste Vorlage');
+                var name = el('div', 'dsf-pv-name', ''); name.setAttribute('aria-live', 'polite');
                 var phone = el('div', 'dsf-pv-phone'), scr = el('div', 'dsf-pv-scr'); scr.appendChild(frame); phone.appendChild(scr);
-                function fit() { phone.style.setProperty('--pv-s', Math.min(1, (innerHeight - 140) / 844).toFixed(4)); }
+                function show(nt) {
+                  t = nt;
+                  var i = THEMES.indexOf(t);
+                  ov.setAttribute('aria-label', 'Vorschau der Vorlage ' + t[1]);
+                  frame.title = 'Vorschau der Vorlage ' + t[1];
+                  frame.src = previewUrl(t);
+                  pick.textContent = '✓ Ich wähle ' + t[1];
+                  name.textContent = t[1];
+                  name.appendChild(el('small', '', (i + 1) + ' / ' + THEMES.length));
+                }
+                function step(d) { var i = THEMES.indexOf(t); show(THEMES[(i + d + THEMES.length) % THEMES.length]); }
+                prev.addEventListener('click', function () { step(-1); });
+                next.addEventListener('click', function () { step(1); });
+                show(t);
+                function fit() { ov.style.setProperty('--pv-s', Math.min(1, (innerHeight - 140) / 844).toFixed(4)); }
                 fit(); addEventListener('resize', fit);
-                ov.appendChild(phone); ov.appendChild(x); ov.appendChild(pick);
+                ov.appendChild(name); ov.appendChild(phone); ov.appendChild(prev); ov.appendChild(next); ov.appendChild(x); ov.appendChild(pick);
                 ov.addEventListener('click', function (e) { if (e.target === ov) done(); });
                 function done() { document.removeEventListener('keydown', onKey); removeEventListener('resize', fit); ov.remove(); document.body.classList.remove('dsf-pv-open'); if (lastFocus) lastFocus.focus({ preventScroll: true }); }
-                function onKey(e) { if (e.key === 'Escape') done(); }
+                function onKey(e) {
+                  if (e.key === 'Escape') done();
+                  else if (e.key === 'ArrowLeft') step(-1);
+                  else if (e.key === 'ArrowRight') step(1);
+                }
                 x.addEventListener('click', done);
                 pick.addEventListener('click', function () { pickTheme(t[0], false); done(); });
                 document.addEventListener('keydown', onKey);

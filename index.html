@@ -2,6 +2,9 @@
 <html lang="it">
 <head>
 <meta charset="UTF-8">
+<meta name="color-scheme" content="light">
+<meta name="supported-color-schemes" content="light">
+<meta name="darkreader-lock">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Menu digitale con QR code per ristoranti · 32 giorni gratis</title>
 <meta name="description" content="Menu digitale con QR code per locali e attività: allergeni e menu in 4 lingue. Pronto in 1 ora, 32 giorni gratis, poi 169 € all'anno tutto incluso.">
@@ -43,8 +46,8 @@
       "email": "info@dsfabio.com",
       "image": "https://dsfabio.com/og-image.png",
       "description": "Menu digitali con QR code per locali e attività in Italia e in Europa: 32 giorni di prova gratuita, poi 169 € all'anno tutto incluso.",
-      "founder": {"@type": "Person", "name": "Fabio Dos Santos Souza", "url": "https://dsfabio.com/about"},
-      "address": {"@type": "PostalAddress", "streetAddress": "Via Antonio Maria Valsalva 31", "postalCode": "47014", "addressLocality": "Meldola", "addressRegion": "FC", "addressCountry": "IT"},
+      "founder": {"@type": "Person", "name": "Fabio", "url": "https://dsfabio.com/about"},
+      "address": {"@type": "PostalAddress", "addressCountry": "IT"},
       "telephone": "+39-344-030-1412",
       "areaServed": ["IT", "SM", "CH", "LI", "AT", "DE", "LU", "BE", "FR", "MC", "ES", "AD", "PT", "GB", "IE", "MT", "US", "CA"],
       "knowsAbout": ["Menu digitale", "QR code per ristoranti", "Allergeni nel menu", "Menu multilingua"],
@@ -105,9 +108,9 @@
 /* ---------- HERO ---------- */
 .hero{position:relative;overflow-x:clip;padding:clamp(30px,6vw,70px) 0 clamp(60px,9vw,110px)}
 .hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(30px,5vw,70px);align-items:center}
-.pill{display:inline-flex;align-items:center;gap:10px;padding:7px 14px 7px 8px;border-radius:999px;background:#fff;box-shadow:0 4px 16px rgba(109,74,255,.08);border:1px solid var(--line);font-size:.85rem;font-weight:700;color:var(--sub)}
+.pill{display:inline-flex;align-items:center;gap:10px;padding:7px 14px 7px 8px;border-radius:999px;background:#fff;box-shadow:0 4px 16px rgba(37, 99, 235,.08);border:1px solid var(--line);font-size:.85rem;font-weight:700;color:var(--sub)}
 .pill b{background:var(--btn);color:#fff;white-space:nowrap;padding:3px 10px;border-radius:999px;font-size:.75rem}
-h1{font-family:Syne,sans-serif;font-weight:800;font-size:clamp(2.3rem,6vw,4.2rem);line-height:1.04;letter-spacing:-.02em;margin:22px 0 20px}
+h1{font-family:Manrope,sans-serif;font-weight:800;font-size:clamp(2.3rem,6vw,4.2rem);line-height:1.04;letter-spacing:-.02em;margin:22px 0 20px}
 h1 .w{display:inline-block}
 .hero p.lead{font-size:clamp(1.05rem,2.4vw,1.25rem)}
 .hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin:30px 0 26px}
@@ -118,21 +121,21 @@ h1 .w{display:inline-block}
 /* Telefono animato */
 .stage{position:relative;display:grid;place-items:center;min-height:600px}
 .halo{position:absolute;width:115%;aspect-ratio:1;border-radius:50%;background:conic-gradient(from var(--ang),var(--pink),var(--violet),var(--cyan),var(--lime),var(--pink));filter:blur(80px);opacity:.22;animation:rot 12s linear infinite}
-.phone{position:relative;width:290px;height:590px;border-radius:46px;padding:12px;background:#1d1630;box-shadow:0 40px 80px -30px rgba(60,30,120,.55),inset 0 0 0 2px #3a3052;transform:rotate(-4deg);animation:bob 6s ease-in-out infinite}
+.phone{position:relative;width:290px;height:590px;border-radius:46px;padding:12px;background:#111c2b;box-shadow:0 40px 80px -30px rgba(17, 28, 43,.55),inset 0 0 0 2px #3a3052;transform:rotate(-4deg);animation:bob 6s ease-in-out infinite}
 @keyframes bob{50%{transform:rotate(-2deg) translateY(-12px)}}
 .screen{position:relative;width:100%;height:100%;border-radius:36px;overflow:hidden;background:#0d0a1f;color:#f4f1ff}
 .notch{position:absolute;top:10px;left:50%;transform:translateX(-50%);width:92px;height:24px;border-radius:14px;background:#000;z-index:3}
-.scr-bg{position:absolute;inset:0;background:radial-gradient(90% 50% at 20% 0%,rgba(255,60,172,.45),transparent 60%),radial-gradient(80% 50% at 100% 40%,rgba(34,211,238,.3),transparent 60%),#0d0a1f}
+.scr-bg{position:absolute;inset:0;background:radial-gradient(90% 50% at 20% 0%,rgba(56, 189, 248,.45),transparent 60%),radial-gradient(80% 50% at 100% 40%,rgba(34,211,238,.3),transparent 60%),#0d0a1f}
 .scr{position:relative;z-index:2;padding:46px 16px 16px;height:100%;display:flex;flex-direction:column}
 .scr-top{display:flex;align-items:center;gap:10px;margin-bottom:12px}
 .scr-logo{width:34px;height:34px;border-radius:11px;background:var(--grad);display:grid;place-items:center;font-weight:800;font-size:.95rem}
-.scr-top strong{font-family:Syne,sans-serif;font-size:1.05rem;line-height:1}
+.scr-top strong{font-family:Manrope,sans-serif;font-size:1.05rem;line-height:1}
 .scr-top small{display:block;color:#b9b2d8;font-size:.66rem}
 .scr-lang{margin-left:auto;font-size:.62rem;font-weight:800;padding:4px 8px;border-radius:999px;border:1px solid rgba(255,255,255,.3)}
 .scr-tabs{display:flex;gap:6px;margin-bottom:12px}
 .scr-tab{flex:1;text-align:center;font-size:.62rem;font-weight:800;padding:7px 0;border-radius:12px;background:rgba(255,255,255,.07);color:#b9b2d8;transition:background .4s,color .4s}
 .scr-tab.on{background:var(--grad);color:#0d0a1f}
-.scr-title{font-family:Syne,sans-serif;font-size:1.6rem;line-height:1;margin:2px 0 10px;text-transform:uppercase}
+.scr-title{font-family:Manrope,sans-serif;font-size:1.6rem;line-height:1;margin:2px 0 10px;text-transform:uppercase}
 .scr-list{display:flex;flex-direction:column;gap:8px}
 .scr-item{display:flex;align-items:center;gap:10px;padding:9px;border-radius:16px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.08);animation:slideIn .55s cubic-bezier(.2,.9,.2,1) both}
 .scr-item:nth-child(2){animation-delay:.08s}.scr-item:nth-child(3){animation-delay:.16s}.scr-item:nth-child(4){animation-delay:.24s}
@@ -140,11 +143,11 @@ h1 .w{display:inline-block}
 .scr-orb{width:42px;height:42px;flex:0 0 auto;border-radius:13px;display:grid;place-items:center;font-size:1.35rem;background:linear-gradient(140deg,hsl(var(--h) 90% 62%),hsl(calc(var(--h) + 60) 90% 55%))}
 .scr-item b{display:block;font-size:.74rem;line-height:1.2}
 .scr-item i{font-style:normal;font-size:.6rem;color:#b9b2d8}
-.scr-item em{margin-left:auto;font-style:normal;font-family:Syne,sans-serif;font-weight:800;font-size:.8rem}
+.scr-item em{margin-left:auto;font-style:normal;font-family:Manrope,sans-serif;font-weight:800;font-size:.8rem}
 .scr-al{display:flex;gap:3px;margin-top:3px;font-size:.55rem;opacity:.75}
 .scr-orb .fi{width:30px;height:30px;color:#2b1a12}.scr-orb .fi .f{fill:#f6d7a4}.scr-orb .fi .k{fill:#c46a2c}.scr-orb .fi .r{fill:#e8603c}.scr-orb .fi .y{fill:#f2b33d}.scr-orb .fi .w{fill:#fffaf0}.scr-orb .fi .g{fill:#8aa43f}
-.scr-fab{margin-top:auto;align-self:flex-end;font-size:.66rem;font-weight:800;padding:8px 12px;border-radius:999px;background:var(--grad);color:#0d0a1f;box-shadow:0 8px 20px rgba(255,60,172,.4)}
-.float{position:absolute;z-index:4;border-radius:20px;background:rgba(255,255,255,.95);color:var(--txt);border:1px solid var(--line);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 20px 50px -18px rgba(60,30,120,.4)}
+.scr-fab{margin-top:auto;align-self:flex-end;font-size:.66rem;font-weight:800;padding:8px 12px;border-radius:999px;background:var(--grad);color:#0d0a1f;box-shadow:0 8px 20px rgba(56, 189, 248,.4)}
+.float{position:absolute;z-index:4;border-radius:20px;background:rgba(255,255,255,.95);color:var(--txt);border:1px solid var(--line);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 20px 50px -18px rgba(17, 28, 43,.4)}
 .qr-card{left:-6px;bottom:70px;padding:14px;width:164px;text-align:center;animation:bob2 7s ease-in-out infinite}
 .qr-box{background:#fff;border-radius:12px;padding:10px;color:#0d0a1f}
 .qr-box svg,.qr-box canvas{width:100%;height:auto}
@@ -153,7 +156,7 @@ h1 .w{display:inline-block}
 .al-card{right:-8px;top:90px;padding:12px 14px;font-size:.72rem;font-weight:800;animation:bob2 8s ease-in-out infinite reverse}
 .al-card div{display:flex;gap:4px;margin-top:6px;font-size:1rem}
 .price-card{right:4px;bottom:24px;padding:12px 16px;animation:bob2 6s ease-in-out infinite}
-.price-card b{display:block;font-family:Syne,sans-serif;font-size:1.3rem;line-height:1}
+.price-card b{display:block;font-family:Manrope,sans-serif;font-size:1.3rem;line-height:1}
 .price-card small{color:var(--sub);font-size:.68rem;font-weight:700}
 @keyframes bob2{50%{transform:translateY(-14px)}}
 @media (max-width:960px){
@@ -171,7 +174,7 @@ h1 .w{display:inline-block}
 .mq-wrap{overflow:hidden;padding:14px 0}
 .marquee{overflow:hidden;border-block:1px solid var(--line);background:#fff;transform:rotate(-2deg) scale(1.05);margin:10px 0}
 .mq{display:flex;width:max-content;animation:mq 30s linear infinite}
-.mq span{padding:14px 0;font-family:Syne,sans-serif;font-weight:800;font-size:clamp(1rem,2.6vw,1.4rem);letter-spacing:.06em;white-space:nowrap;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.mq span{padding:14px 0;font-family:Manrope,sans-serif;font-weight:800;font-size:clamp(1rem,2.6vw,1.4rem);letter-spacing:.06em;white-space:nowrap;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
 @keyframes mq{to{transform:translateX(-50%)}}
 
 /* ---------- Come funziona ---------- */
@@ -179,8 +182,8 @@ h1 .w{display:inline-block}
 .steps::before{content:"";position:absolute;top:44px;left:8%;right:8%;height:2px;background:linear-gradient(90deg,transparent,var(--line),var(--line),transparent)}
 .step{position:relative;text-align:center;padding:0 8px}
 .step-n{position:relative;width:88px;height:88px;margin:0 auto 18px;border-radius:28px;display:grid;place-items:center;font-size:2.1rem;background:#fff;border:1px solid var(--line);box-shadow:var(--shadow)}
-.step-n::after{counter-increment:s;content:counter(s);position:absolute;top:-8px;right:-8px;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-family:Syne,sans-serif;font-size:.85rem;font-weight:800;background:var(--btn);color:#fff}
-.step h3{font-family:Syne,sans-serif;font-size:1.15rem;margin-bottom:6px}
+.step-n::after{counter-increment:s;content:counter(s);position:absolute;top:-8px;right:-8px;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-family:Manrope,sans-serif;font-size:.85rem;font-weight:800;background:var(--btn);color:#fff}
+.step h3{font-family:Manrope,sans-serif;font-size:1.15rem;margin-bottom:6px}
 .step p{color:var(--sub);font-size:.93rem}
 @media (max-width:860px){
   .steps{grid-template-columns:1fr 1fr;row-gap:34px}
@@ -193,12 +196,12 @@ h1 .w{display:inline-block}
 .bento .card{grid-column:span 2;display:flex;flex-direction:column;align-items:flex-start;gap:8px;text-align:left}
 .bento .wide{grid-column:span 3}
 .bento .ic{width:52px;height:52px;flex:0 0 52px;border-radius:16px;display:grid;place-items:center;font-size:1.6rem;margin-bottom:6px;background:linear-gradient(140deg,hsl(var(--h) 90% 62%),hsl(calc(var(--h) + 60) 90% 55%));box-shadow:0 10px 22px -6px hsl(var(--h) 90% 50% / .45)}
-.bento h3{font-family:Syne,sans-serif;font-size:1.2rem;line-height:1.2}
+.bento h3{font-family:Manrope,sans-serif;font-size:1.2rem;line-height:1.2}
 .bento p{color:var(--sub);font-size:.95rem}
 .al-row{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
 .al-row span{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:var(--tint);font-size:1rem;transition:transform .3s cubic-bezier(.3,1.6,.5,1)}
 .al-row span:hover{transform:translateY(-4px) scale(1.12)}
-.lang-demo{display:flex;align-items:stretch;gap:10px;margin-top:10px;width:100%;font-family:Syne,sans-serif;font-weight:800;font-size:1.02rem}
+.lang-demo{display:flex;align-items:stretch;gap:10px;margin-top:10px;width:100%;font-family:Manrope,sans-serif;font-weight:800;font-size:1.02rem}
 .lang-demo .lg-dish{flex:0 0 auto;display:grid;place-items:center;width:46px;border-radius:12px;background:var(--tint);font-size:1.3rem}
 .lang-demo .sw{flex:1;min-width:0;display:grid;padding:10px 14px;border-radius:12px;background:var(--tint)}
 .lang-demo .sw>span{grid-area:1 / 1;display:flex;flex-direction:column;justify-content:center;line-height:1.25;opacity:0;transform:translateY(8px);transition:opacity .45s,transform .45s}
@@ -221,9 +224,9 @@ h1 .w{display:inline-block}
 /* anteprime vere dentro telefono e tablet: il menu scorre piano da solo */
 .demo-prev{position:relative;height:420px;display:grid;place-items:end center;padding-top:28px;overflow:hidden;border-bottom:1px solid var(--line);background:radial-gradient(70% 60% at 50% 100%,#efe8ff,transparent 70%),linear-gradient(180deg,#fff,#f7f3fd)}
 .dv-tablet{background:radial-gradient(70% 60% at 50% 100%,#ffe6d6,transparent 70%),linear-gradient(180deg,#fff,#fdf5ef)}
-.dev{position:relative;display:block;margin-bottom:-38px;background:#1d1630;box-shadow:0 30px 60px -24px rgba(60,30,120,.55),inset 0 0 0 2px #3a3052;transition:transform .5s cubic-bezier(.3,1.4,.5,1)}
+.dev{position:relative;display:block;margin-bottom:-38px;background:#111c2b;box-shadow:0 30px 60px -24px rgba(17, 28, 43,.55),inset 0 0 0 2px #3a3052;transition:transform .5s cubic-bezier(.3,1.4,.5,1)}
 .dev-phone{width:196px;height:410px;padding:8px;border-radius:34px}
-.dev-phone::before{content:"";position:absolute;z-index:3;top:12px;left:50%;width:48px;height:11px;margin-left:-24px;border-radius:8px;background:#1d1630}
+.dev-phone::before{content:"";position:absolute;z-index:3;top:12px;left:50%;width:48px;height:11px;margin-left:-24px;border-radius:8px;background:#111c2b}
 .dev-tablet{width:300px;height:410px;padding:11px;border-radius:26px}
 .dev-scr{position:relative;display:block;width:100%;height:100%;overflow:hidden;border-radius:26px;background:#fff}
 .dev-tablet .dev-scr{border-radius:16px}
@@ -233,7 +236,7 @@ h1 .w{display:inline-block}
 .demo:hover .dev{transform:translateY(-8px)}
 @media (max-width:600px){.demo-prev{height:400px}}
 .demo-body{padding:20px 22px 22px;display:flex;flex-direction:column;gap:6px;flex:1}
-.demo-body h3{font-family:Syne,sans-serif;font-size:1.25rem}
+.demo-body h3{font-family:Manrope,sans-serif;font-size:1.25rem}
 .demo-body p{color:var(--sub);font-size:.92rem}
 .demo-body .go{margin-top:auto;padding-top:10px;font-weight:800;color:var(--violet)}
 .tagline{display:flex;flex-wrap:wrap;gap:6px}
@@ -242,7 +245,7 @@ h1 .w{display:inline-block}
 @media (max-width:900px){.demos{grid-template-columns:1fr 1fr}}
 @media (max-width:600px){.demos{grid-template-columns:1fr}}
 
-.types-t{font-family:Syne,sans-serif;font-size:1.3rem;text-align:center;margin:44px 0 18px}
+.types-t{font-family:Manrope,sans-serif;font-size:1.3rem;text-align:center;margin:44px 0 18px}
 .types{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
 .types a{display:flex;align-items:center;gap:14px;height:100%;padding:16px 18px;border-radius:20px;background:var(--card);border:1px solid var(--line);text-decoration:none;transition:border-color .3s,background .3s,transform .3s}
 .types a:hover{border-color:var(--line-h);background:var(--card-h);transform:translateY(-3px)}
@@ -257,8 +260,8 @@ h1 .w{display:inline-block}
 .me{display:grid;grid-template-columns:220px 1fr;gap:clamp(22px,4vw,44px);align-items:center;max-width:920px;margin:0 auto;padding:clamp(22px,4vw,36px)}
 .me-ph{position:relative;width:100%;aspect-ratio:4/5;border-radius:28px;padding:4px;background:conic-gradient(from var(--ang),var(--pink),var(--violet),var(--cyan),var(--lime),var(--pink));animation:rot 8s linear infinite}
 .me-ph img{display:block;width:100%;height:100%;object-fit:cover;border-radius:24px;background:var(--tint)}
-.me-ph.noimg{display:grid;place-items:center;font-family:Syne,sans-serif;font-size:5rem;font-weight:800;color:#fff}
-.me blockquote{font-family:Syne,sans-serif;font-size:clamp(1.25rem,2.6vw,1.6rem);line-height:1.25;margin:10px 0 14px}
+.me-ph.noimg{display:grid;place-items:center;font-family:Manrope,sans-serif;font-size:5rem;font-weight:800;color:#fff}
+.me blockquote{font-family:Manrope,sans-serif;font-size:clamp(1.25rem,2.6vw,1.6rem);line-height:1.25;margin:10px 0 14px}
 .me p{color:var(--sub)}
 .me ul{list-style:none;display:grid;gap:8px;margin:16px 0 22px}
 .me li{display:flex;gap:10px;align-items:flex-start;font-weight:600}
@@ -267,11 +270,11 @@ h1 .w{display:inline-block}
 @media (max-width:700px){.me{grid-template-columns:1fr;text-align:left}.me-ph{max-width:200px}}
 
 /* ---------- Confronto ---------- */
-.cmp-head{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:14px;padding:0 18px 10px;font-family:Syne,sans-serif;font-weight:800}
+.cmp-head{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:14px;padding:0 18px 10px;font-family:Manrope,sans-serif;font-weight:800}
 .cmp-head .h-old{color:#c02b52}.cmp-head .h-new{color:var(--lime)}
 .cmp{list-style:none;display:grid;gap:10px}
 .cmp li{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:14px;align-items:center;padding:16px 18px;border-radius:20px;background:var(--card);border:1px solid var(--line)}
-.cmp .k{font-family:Syne,sans-serif;font-size:1.05rem}
+.cmp .k{font-family:Manrope,sans-serif;font-size:1.05rem}
 .cmp .old,.cmp .new{display:flex;gap:10px;align-items:flex-start;font-size:.95rem;line-height:1.45}
 .cmp .old{color:var(--sub)}
 .cmp .old::before,.cmp .new::before{flex:0 0 24px;height:24px;border-radius:50%;display:grid;place-items:center;font-size:.72rem;font-weight:800;margin-top:1px}
@@ -290,30 +293,29 @@ h1 .w{display:inline-block}
 }
 
 /* ---------- Offerta ---------- */
-.offer-wrap{position:relative;max-width:880px;margin:0 auto;border-radius:34px;padding:2px;background:conic-gradient(from var(--ang),var(--pink),var(--violet),var(--cyan),var(--lime),var(--pink));animation:rot 6s linear infinite;box-shadow:0 30px 70px -30px rgba(123,92,255,.55)}
-.offer{border-radius:32px;background:#fff;padding:clamp(26px,5vw,52px);display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,44px)}
+.offer-wrap{position:relative;max-width:880px;margin:0 auto;border-radius:34px;padding:2px;background:conic-gradient(from var(--ang),var(--pink),var(--violet),var(--cyan),var(--lime),var(--pink));animation:rot 6s linear infinite;box-shadow:0 30px 70px -30px rgba(37, 99, 235,.55)}
+.offer{border-radius:32px;background:#fff;padding:clamp(22px,4vw,38px);display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,3vw,34px)}
 .badge{display:inline-block;padding:6px 14px;border-radius:999px;font-weight:800;font-size:.8rem;background:#e8f7ee;color:var(--ok);border:1px solid #c6ebd3}
-.price-big{font-family:Syne,sans-serif;line-height:.9;margin:18px 0 6px}
-.price-big .free{display:block;font-size:clamp(2.6rem,7vw,4rem)}
-.price-big .then{display:block;font-size:1rem;font-weight:700;color:var(--sub);font-family:Manrope,sans-serif;margin:16px 0 4px}
-.price-big .num{font-size:clamp(2.8rem,8vw,4.4rem)}
+.price-big{font-family:Manrope,sans-serif;line-height:.9;margin:18px 0 6px}
+.price-big .free{display:block;font-size:clamp(1.9rem,5vw,2.5rem);line-height:1.15}
+.price-big .then{display:block;font-size:1rem;font-weight:700;color:var(--sub);font-family:Manrope,sans-serif;margin:10px 0 2px}
+.price-big .num{font-size:clamp(2.4rem,6vw,3.3rem)}
 .price-big .per{font-size:1.1rem;color:var(--sub)}
-.price-big .was{font-size:clamp(1.5rem,4.5vw,2.2rem);color:var(--sub);text-decoration:line-through;text-decoration-thickness:3px;text-decoration-color:var(--pink);display:block;width:max-content;margin:0 0 2px;opacity:.85}
-.offer .note{color:var(--sub);font-size:.9rem;margin:10px 0 22px}
+.offer .note{color:var(--sub);font-size:.88rem;margin:8px 0 16px}
 .offer .note strong{color:var(--txt)}
 .offer .risk{margin-top:14px;padding:12px 14px;border-radius:16px;background:#f1faf4;border:1px solid #c6ebd3;font-size:.88rem;color:var(--sub);line-height:1.45}
 .offer .risk strong{color:var(--ok)}
-.inc{list-style:none;display:grid;gap:12px}
+.inc{list-style:none;display:grid;gap:10px;align-content:start;font-size:.95rem}
 .inc li{display:flex;gap:12px;align-items:flex-start}
 .inc li::before{content:"✓";flex:0 0 24px;height:24px;border-radius:50%;display:grid;place-items:center;font-size:.75rem;font-weight:800;background:var(--btn);color:#fff;margin-top:2px}
-.terms{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,1fr);gap:12px;padding-top:22px;border-top:1px solid var(--line)}
+.terms{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,1fr);gap:12px;padding-top:16px;border-top:1px solid var(--line)}
 .terms div{font-size:.85rem;color:var(--sub)}
 .terms b{display:block;color:var(--txt);font-size:.95rem}
 @media (max-width:760px){.offer{grid-template-columns:1fr}.terms{grid-template-columns:1fr}}
 
 /* ---------- FAQ ---------- */
 .faq{max-width:820px;margin:0 auto;display:grid;gap:12px}
-.faq details{border-radius:20px;background:var(--card);border:1px solid var(--line);box-shadow:0 10px 30px -24px rgba(60,30,120,.35);transition:border-color .3s,background .3s}
+.faq details{border-radius:20px;background:var(--card);border:1px solid var(--line);box-shadow:0 10px 30px -24px rgba(17, 28, 43,.35);transition:border-color .3s,background .3s}
 .faq details[open]{background:#fff;border-color:var(--line-h)}
 .faq summary{list-style:none;cursor:pointer;padding:20px 22px;font-weight:800;font-size:1.03rem;display:flex;justify-content:space-between;gap:16px;align-items:center}
 .faq summary::-webkit-details-marker{display:none}
@@ -364,11 +366,11 @@ h1 .w{display:inline-block}
 <section class="hero" aria-labelledby="h1">
   <div class="wrap hero-grid">
     <div>
-      <span class="pill"><b>🎁 GRATIS</b> 32 giorni, nessun pagamento anticipato</span>
-      <h1 id="h1"><span class="w" style="--d:0">Menu</span> <span class="w" style="--d:1">digitale</span> <span class="w" style="--d:2">con</span> <span class="w grad-text" style="--d:3">QR&nbsp;code</span> <span class="w" style="--d:4">per</span> <span class="w" style="--d:5">il</span> <span class="w" style="--d:6">tuo</span> <span class="w" style="--d:7">ristorante</span></h1>
-      <p class="lead">I clienti inquadrano il QR sul tavolo e sfogliano il tuo menu: allergeni, 4 lingue e prezzi sempre aggiornati. <strong>Lo prepariamo noi in 1 ora</strong>: ci mandi una foto del menu cartaceo e al resto pensiamo noi.</p>
+      <span class="pill"><b>GRATIS</b> 32 giorni, nessun pagamento anticipato</span>
+      <h1 id="h1"><span class="w" style="--d:0">Un</span> <span class="w" style="--d:1">menu</span> <span class="w" style="--d:2">digitale</span> <span class="w grad-text" style="--d:3">all'altezza</span> <span class="w" style="--d:4">del</span> <span class="w" style="--d:5">tuo</span> <span class="w" style="--d:6">locale</span></h1>
+      <p class="lead">Personalizzato con lo stile del tuo locale, in 4 lingue, con allergeni e prezzi sempre aggiornati. I clienti lo aprono dal telefono inquadrando il QR sul tavolo. <strong>Tu ci mandi il menu, noi pensiamo al resto</strong>: lo prepariamo in circa 1 ora.</p>
       <div class="hero-cta">
-        <a class="btn btn-main" href="attiva" data-open>🚀 Prova gratis 32 giorni</a>
+        <a class="btn btn-main" href="attiva" data-open>Prova gratis 32 giorni</a>
         <a class="btn btn-ghost" href="#esempi">Guarda gli esempi</a>
       </div>
       <ul class="chips" aria-label="In breve">
@@ -505,8 +507,8 @@ h1 .w{display:inline-block}
       </article>
       <article class="card rv" style="--d:2">
         <div class="ic" style="--h:10" aria-hidden="true">⭐</div>
-        <h3>Social e recensioni</h3>
-        <p>Pulsanti per chiamarti, WhatsApp, Maps, Instagram e lasciare una recensione.</p>
+        <h3>Condividilo ovunque</h3>
+        <p>Un link e un QR da mostrare dove vuoi: Instagram, Facebook, WhatsApp, Google Maps e il tuo sito. Con i pulsanti per chiamarti, scriverti e lasciare una recensione.</p>
       </article>
     </div>
   </div>
@@ -545,27 +547,25 @@ h1 .w{display:inline-block}
     <div class="offer-wrap rv">
       <div class="offer">
         <div>
-          <span class="badge">🎁 Prova gratuita</span>
-          <p class="price-big"><span class="free grad-text">32 giorni gratis</span><span class="then">poi, solo se vuoi continuare</span><span class="was">199 €</span> <span class="num">169 €</span> <span class="per">/ anno</span></p>
+          <span class="badge">Prova gratuita</span>
+          <p class="price-big"><span class="free grad-text">32 giorni gratis</span><span class="then">poi, solo se vuoi continuare</span><span class="num">169 €</span> <span class="per">/ anno</span></p>
           <p class="note">Meno di 15 € al mese, circa 0,46 € al giorno. <strong>Nessun costo di attivazione.</strong></p>
           <p class="note">Vuoi risparmiare? Paga <strong>2 anni a 299 €</strong> (−12%) o <strong>3 anni a 429 €</strong> (−15%).</p>
-          <a class="btn btn-main" href="attiva" data-open style="width:100%">🚀 Inizia la prova gratuita</a>
-          <p class="risk">🛡️ <strong>Rischio zero:</strong> oggi non paghi nulla. Decidi solo dopo 32 giorni, quando il menu l'hai già visto all'opera con i tuoi clienti.</p>
+          <a class="btn btn-main" href="attiva" data-open style="width:100%">Inizia la prova gratuita</a>
+          <p class="risk"><strong>Rischio zero:</strong> oggi non paghi nulla. Decidi solo dopo 32 giorni, quando il menu l'hai già visto all'opera con i tuoi clienti.</p>
         </div>
         <ul class="inc" aria-label="Cosa include">
-          <li>Menu personalizzato con il tuo nome, logo e piatti</li>
-          <li>QR code in diverse dimensioni, pronti da stampare per tavoli, bancone e vetrina</li>
-          <li>Icone dei 14 allergeni con legenda</li>
-          <li>Modifiche illimitate a piatti e prezzi</li>
-          <li>Indirizzo web dedicato (es. dsmenu.it/nomelocale), hosting e SSL</li>
-          <li>Pulsanti per chiamare, WhatsApp, Maps e social</li>
-          <li>Scheda cliente e area riservata per chiedere le modifiche: le verifica il nostro staff e sono online in pochi minuti, con notifica (7 giorni su 7, 8:00–22:30)</li>
-          <li>Resoconto mensile gratuito: quante persone aprono il tuo menu, i giorni più forti e un consiglio per farlo vedere di più</li>
+          <li>Menu personalizzato con nome, logo e stile del tuo locale</li>
+          <li><span><strong>Condivisibile ovunque</strong>: link e QR per social, WhatsApp, Google Maps e sito</span></li>
+          <li>4 lingue e 14 allergeni, sempre in regola</li>
+          <li>Modifiche illimitate a piatti e prezzi, online in pochi minuti (7 giorni su 7, 8:00–22:30)</li>
+          <li>QR code pronti da stampare, indirizzo dedicato (es. dsmenu.it/nomelocale), hosting e SSL</li>
+          <li>Resoconto mensile gratuito delle visite al tuo menu</li>
         </ul>
         <div class="terms">
-          <div><b>⏱️ Pronto in 1 ora</b>da quando ci mandi il menu</div>
-          <div><b>🔁 Rinnovo automatico</b>il tuo menu resta sempre online, senza pensieri</div>
-          <div><b>⏸️ Se non continui</b>il menu va in pausa, senza costi né penali</div>
+          <div><b>Pronto in circa 1 ora</b>da quando ci mandi il menu</div>
+          <div><b>Rinnovo automatico</b>il tuo menu resta sempre online, senza pensieri</div>
+          <div><b>Se non continui</b>il menu va in pausa, senza costi né penali</div>
         </div>
       </div>
     </div>
@@ -682,7 +682,7 @@ h1 .w{display:inline-block}
       </div>
     </div>
     <div class="legal">
-      <span>© <span data-year>2026</span> DS Service di Fabio Dos Santos Souza · Meldola (FC) · <a href="mailto:info@dsfabio.com">info@dsfabio.com</a></span>
+      <span>© <span data-year>2026</span> DS Service · <a href="mailto:info@dsfabio.com">info@dsfabio.com</a></span>
       <span>Menu digitali con QR code · Italia ed Europa</span>
     </div>
   </div>

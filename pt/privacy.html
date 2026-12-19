@@ -2,9 +2,12 @@
 <html lang="pt">
 <head>
 <meta charset="UTF-8">
+<meta name="color-scheme" content="light">
+<meta name="supported-color-schemes" content="light">
+<meta name="darkreader-lock">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacidade, cookies e termos – DS Service</title>
-<meta name="description" content="Política de privacidade, política de cookies, termos e condições e informações legais da DS Service di Fabio Dos Santos Souza, Meldola (FC), Itália: menus digitais, sites, aplicações, software e sistemas de gestão.">
+<meta name="description" content="Política de privacidade, política de cookies, termos e condições e informações legais da DS Service: menus digitais, sites, aplicações, software e sistemas de gestão.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://dsfabio.com/pt/privacy">
 <link rel="alternate" hreflang="it" href="https://dsfabio.com/privacy">
@@ -18,7 +21,7 @@
 <meta property="og:locale" content="pt_PT">
 <meta property="og:site_name" content="DS Service">
 <meta property="og:title" content="Privacidade, cookies e termos – DS Service">
-<meta property="og:description" content="Política de privacidade, política de cookies, termos e condições e informações legais da DS Service di Fabio Dos Santos Souza, Meldola (FC), Itália: menus digitais, sites, aplicações, software e sistemas de gestão.">
+<meta property="og:description" content="Política de privacidade, política de cookies, termos e condições e informações legais da DS Service: menus digitais, sites, aplicações, software e sistemas de gestão.">
 <meta property="og:url" content="https://dsfabio.com/pt/privacy">
 <meta property="og:image" content="https://dsfabio.com/og-image-pt.png">
 <meta property="og:image:width" content="1200">
@@ -29,18 +32,18 @@
 <style>
   :root {
     /* stesso stile chiaro di Attiva, Assistenza e dsmenu.it */
-    --bg: #fbf8f4;
+    --bg: #f4f6f9;
     --paper: #ffffff;
-    --ink: #1d1630;
-    --sub: #6b6480;
-    --line: #ece6f2;
-    --accent: #6d4aff;
-    --accent-soft: #f3eefc;
+    --ink: #111c2b;
+    --sub: #5a6678;
+    --line: #e2e8f0;
+    --accent: #2563eb;
+    --accent-soft: #eef2f8;
     --warn-soft: #fff7e6;
     --radius: 22px;
-    --shadow: 0 24px 60px -32px rgba(60,30,120,.25);
-    --grad: linear-gradient(120deg, #ff3cac, #7b5cff 55%, #22d3ee);
-    --btn: linear-gradient(120deg, #7b5cff, #b44cff 60%, #ff3cac);
+    --shadow: 0 24px 60px -32px rgba(17, 28, 43,.25);
+    --grad: linear-gradient(120deg, #2563eb, #38bdf8);
+    --btn: linear-gradient(120deg, #1d4ed8, #2563eb);
   }
   * { box-sizing: border-box; }
   html { scroll-behavior: smooth; }
@@ -52,7 +55,7 @@
     -webkit-font-smoothing: antialiased;
   }
   body::before, body::after { content: ""; position: fixed; z-index: -1; border-radius: 50%; filter: blur(80px); opacity: .45; pointer-events: none; }
-  body::before { width: 520px; height: 520px; top: -180px; left: -160px; background: #ffd0ec; }
+  body::before { width: 520px; height: 520px; top: -180px; left: -160px; background: #dbeafe; }
   body::after { width: 560px; height: 560px; top: 180px; right: -220px; background: #cfe9ff; }
   a { color: var(--accent); text-underline-offset: 3px; }
   a:hover { text-decoration-thickness: 2px; }
@@ -60,7 +63,7 @@
   /* Barra in alto */
   .topbar {
     position: sticky; top: 0; z-index: 10;
-    background: rgba(251,248,244,.85);
+    background: rgba(244, 246, 249,.85);
     backdrop-filter: saturate(160%) blur(10px);
     -webkit-backdrop-filter: saturate(160%) blur(10px);
     border-bottom: 1px solid var(--line);
@@ -74,7 +77,7 @@
   .home-btn {
     display: inline-flex; align-items: center; gap: 8px;
     background: var(--btn); background-size: 160% 100%; color: #fff; text-decoration: none;
-    padding: 10px 16px; border-radius: 12px; font-weight: 800; font-size: .92rem; box-shadow: 0 12px 26px -12px rgba(123,92,255,.75);
+    padding: 10px 16px; border-radius: 12px; font-weight: 800; font-size: .92rem; box-shadow: 0 12px 26px -12px rgba(37, 99, 235,.75);
     transition: background-position .4s ease, transform .15s ease;
   }
   .home-btn:hover { background-position: 100% 0; transform: translateY(-1px); }
@@ -82,7 +85,7 @@
 
   /* Intestazione */
   .hero { max-width: 1120px; margin: 0 auto; padding: 48px 20px 24px; }
-  .eyebrow { display: inline-block; text-transform: uppercase; letter-spacing: .06em; font-size: .78rem; font-weight: 800; color: var(--accent); margin: 0 0 14px; padding: 6px 14px; border-radius: 999px; background: #fff; border: 1px solid var(--line); box-shadow: 0 4px 16px rgba(109,74,255,.08); }
+  .eyebrow { display: inline-block; text-transform: uppercase; letter-spacing: .06em; font-size: .78rem; font-weight: 800; color: var(--accent); margin: 0 0 14px; padding: 6px 14px; border-radius: 999px; background: #fff; border: 1px solid var(--line); box-shadow: 0 4px 16px rgba(37, 99, 235,.08); }
   .hero h1 { font-family: Syne, Manrope, sans-serif; font-weight: 800; font-size: clamp(1.9rem, 4.5vw, 2.8rem); line-height: 1.1; margin: 0 0 12px; letter-spacing: -.02em; }
   .hero p { color: var(--sub); margin: 0; max-width: 760px; }
   .meta { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
@@ -111,7 +114,7 @@
   li { margin: 4px 0; }
 
   .card-id { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin: 8px 0 4px; }
-  .card-id div { background: #faf8fd; border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; }
+  .card-id div { background: #f6f8fb; border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; }
   .card-id small { display: block; text-transform: uppercase; letter-spacing: .08em; font-size: .72rem; color: var(--sub); font-weight: 700; }
   .card-id b { display: block; color: var(--ink); font-weight: 600; word-break: break-word; }
 
@@ -149,11 +152,11 @@
   }
   /* Selettore lingua e avviso traduzione */
   .lang { position: relative; flex: 0 0 auto; margin-left: auto; }
-  .lang summary { list-style: none; cursor: pointer; display: flex; align-items: center; gap: 6px; height: 40px; padding: 0 12px; border-radius: 12px; background: #fff; border: 1px solid var(--line); font-weight: 800; font-size: .8rem; color: var(--ink); user-select: none; }
+  .lang summary { list-style: none; cursor: pointer; display: flex; align-items: center; gap: 6px; height: 40px; padding: 0 12px; border-radius: 12px; background: #fff; border: 1px solid var(--line); font-weight: 800; font-size:.9rem; color: var(--ink); user-select: none; }
   .lang summary::-webkit-details-marker { display: none; }
   .lang[open] summary { border-color: var(--accent); }
-  .lang-list { position: absolute; right: 0; top: calc(100% + 8px); z-index: 130; min-width: 170px; display: grid; padding: 6px; border-radius: 16px; background: #fff; border: 1px solid var(--line); box-shadow: 0 18px 50px rgba(60,30,120,.18); }
-  .lang-list a { padding: 10px 12px; border-radius: 10px; text-decoration: none; color: var(--sub); font-weight: 700; font-size: .92rem; }
+  .lang-list { position: absolute; right: 0; top: calc(100% + 8px); z-index: 130; min-width: 170px; display: grid; padding: 6px; border-radius: 16px; background: #fff; border: 1px solid var(--line); box-shadow: 0 18px 50px rgba(17, 28, 43,.18); }
+  .lang-list a { padding: 10px 12px; border-radius: 10px; text-decoration: none; color: var(--sub); font-weight: 700; font-size:.97rem; }
   .lang-list a:hover, .lang-list a[aria-current] { background: var(--accent-soft); color: var(--accent); }
   .tr-note { margin: 18px 0 0; max-width: 720px; padding: 12px 16px; border-radius: 14px; background: var(--warn-soft); border: 1px solid #f3e0b5; color: var(--ink); font-size: .92rem; }
   @media (max-width: 480px) { .home-btn span { display: none; } .home-btn { padding: 10px 12px; } }
@@ -527,9 +530,9 @@
         <li>Peça o período de teste gratuito através do <a href="/pt/attiva">formulário de ativação</a> e confirme o seu email pelo link que enviamos. Podemos recusar o pedido, por exemplo se os dados estiverem incompletos ou não corresponderem a um negócio real, sem qualquer obrigação para si.</li>
         <li>O teste gratuito dura 32 dias a partir da entrega do menu e não exige dados de pagamento.</li>
         <li>No fim do teste, se não continuar, não paga nada e não tem nada a cancelar: o menu é colocado em pausa (quem ler o QR vê um aviso de que o menu de momento não está disponível) e pode reativá-lo pagando a subscrição, dentro dos prazos indicados no ponto 10.</li>
-        <li>Após o teste o serviço custa <strong>169 € por ano</strong> (preço promocional; preço de tabela 199 €), tudo incluído, pagos antecipadamente a cada ano. O preço indicado no seu link de pagamento permanece igual nas renovações: eventuais alterações são comunicadas pelo menos 60 dias antes do vencimento e, se não as aceitar, pode cancelar sem custos.</li>
+        <li>Após o teste o serviço custa <strong>169 € por ano</strong>, tudo incluído, pagos antecipadamente a cada ano. O preço indicado no seu link de pagamento permanece igual nas renovações: eventuais alterações são comunicadas pelo menos 60 dias antes do vencimento e, se não as aceitar, pode cancelar sem custos.</li>
         <li>Para o menu digital também pode pagar adiantado <strong>2 anos por 299 €</strong> (poupa 39 €, −12%) ou <strong>3 anos por 429 €</strong> (poupa 78 €, −15%) em relação ao preço anual. No fim do período escolhido, a renovação volta a ser anual pelo preço anual indicado no seu link de pagamento.</li>
-        <li>Para os estabelecimentos com sede nos Estados Unidos ou no Canadá a faturação é em dólares americanos, com preços convertidos à taxa de câmbio: <strong>187 US$ por ano</strong> (preço de tabela 220 US$), 2 anos 330 US$ e 3 anos 474 US$, nas mesmas condições. Em todos os outros países paga-se em euros.</li>
+        <li>Para os estabelecimentos com sede nos Estados Unidos ou no Canadá a faturação é em dólares americanos, com preços convertidos à taxa de câmbio: <strong>187 US$ por ano</strong>, 2 anos 330 US$ e 3 anos 474 US$, nas mesmas condições. Em todos os outros países paga-se em euros.</li>
         <li>Pode pagar com cartão pelo link de pagamento seguro que enviamos, gerido pela Stripe (não vemos nem guardamos os dados do cartão), ou por transferência bancária ou em dinheiro, mediante acordo prévio.</li>
         <li>O teste gratuito não vincula: se não pagar, não há custos nem penalizações. A relação paga começa com o pagamento da primeira anuidade; o documento fiscal é emitido após o pagamento.</li>
         <li><strong>Antes de pagar com cartão</strong> mostramos-lhe sempre, na página de escolha do plano e no pagamento seguro da Stripe, o valor, a duração, a renovação automática e como cancelar (ponto 5).</li>

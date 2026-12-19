@@ -386,6 +386,12 @@ color:var(--ink)!important;filter:drop-shadow(0 0 2px var(--bg)) drop-shadow(0 0
 .share-open svg{width:20px;height:20px}
 .langs{font-size:.86rem}
 .langs>svg{width:16px;height:16px}
+.langs-dd{cursor:pointer}
+.langs-dd:not(.open) li:not(.is-cur){display:none}
+.langs-dd::after{content:"";flex:none;align-self:center;display:inline-block;width:5px;height:5px;margin:0 4px 3px 8px;
+border-right:1.6px solid currentColor;border-bottom:1.6px solid currentColor;transform:rotate(45deg);transition:transform .2s;opacity:.75}
+.langs-dd.open::after{transform:rotate(-135deg);margin-bottom:-3px}
+@media (prefers-reduced-motion:reduce){.langs-dd::after{transition:none}}
 .btn,.btn-ghost{min-height:40px;padding:0 var(--s-4)}
 .act{min-height:36px}
 .picks-bar{min-height:44px}
@@ -842,6 +848,25 @@ background:#fff!important;border:1px solid rgba(0,0,0,.14)!important;box-shadow:
   };
   var fold = function (s) { return String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').trim(); };
   d.documentElement.classList.add('js');
+
+  /* ---------- lingue a scomparsa: chiuso si vede solo la lingua in uso, toccandola si aprono le altre ---------- */
+  (function () {
+    var nav = $('.langs');
+    var cur = nav && $('a[aria-current]', nav);
+    if (!nav || !cur || $$('li', nav).length < 2) return;
+    cur.parentNode.classList.add('is-cur');
+    nav.classList.add('langs-dd');
+    cur.setAttribute('aria-expanded', 'false');
+    function set(open) { nav.classList.toggle('open', open); cur.setAttribute('aria-expanded', String(open)); }
+    nav.addEventListener('click', function (e) {
+      var a = e.target.closest ? e.target.closest('a') : null;
+      if (a && a !== cur) return;                 // un'altra lingua: si cambia pagina
+      e.preventDefault();                         // lingua in uso o mappamondo: apre o chiude
+      set(!nav.classList.contains('open'));
+    });
+    d.addEventListener('click', function (e) { if (!nav.contains(e.target)) set(false); });
+    d.addEventListener('keydown', function (e) { if (e.key === 'Escape' && nav.classList.contains('open')) { set(false); cur.focus(); } });
+  })();
 
   /* ---------- dialoghi (con ripiego per i browser vecchi) ---------- */
   function openDlg(dl) {

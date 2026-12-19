@@ -244,6 +244,7 @@ body{font-stretch:100%}
 .mast::before{content:"";display:block;height:14px;margin:0 calc(-1 * var(--gutter)) var(--s-4);background:var(--accent)}
 .mast-kicker{color:var(--ink)}
 .mast-kicker::before{content:"M";display:grid;place-items:center;width:28px;height:28px;border-radius:4px;background:var(--accent);color:#fff;font:900 1rem/1 var(--f-display);letter-spacing:0}
+.mast-kicker:has(.mast-logo)::before{display:none}
 .mast-name{margin-top:clamp(28px,8vw,64px);font:850 clamp(3.2rem,16vw,8.4rem)/.88 var(--f-display);letter-spacing:-.045em}
 .mast-rule{position:relative;height:6px;margin-top:var(--s-5);background:var(--accent);border-radius:3px}
 .mast-rule::before,.mast-rule::after{content:"";position:absolute;top:50%;width:18px;height:18px;margin-top:-9px;border-radius:50%;background:var(--bg);border:5px solid var(--accent)}
@@ -280,6 +281,7 @@ color:var(--ink)!important;filter:drop-shadow(0 0 2px var(--bg)) drop-shadow(0 0
 .share-open svg{width:20px;height:20px}
 .langs{font-size:.86rem}
 .langs>svg{width:16px;height:16px}
+.mast-kicker:has(.mast-logo)>:not(.mast-logo){text-box:trim-both cap alphabetic}
 .langs-dd{cursor:pointer}
 .langs-dd:not(.open) li:not(.is-cur){display:none}
 .langs-dd::after{content:"";flex:none;align-self:center;display:inline-block;width:5px;height:5px;margin:0 4px 3px 8px;

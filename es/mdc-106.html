@@ -955,6 +955,23 @@ background:#fff!important;border:1px solid rgba(0,0,0,.14)!important;box-shadow:
     $('[data-share-whatsapp]', shareDlg).href = 'https://wa.me/?text=' + encodeURIComponent(shareLink);
     shareInput.value = shareLink;
     shareOpen.hidden = false;
+    // in linea con la testata: centrato in altezza sul logo (se è a sinistra) o sul selettore delle lingue;
+    // nei modelli con il logo al centro si allinea alle lingue
+    var placeShare = function () {
+      var mast = shareOpen.parentNode, logo = $('img.mast-logo', mast), langs = $('.langs', mast);
+      if (!mast || typeof mast.getBoundingClientRect !== 'function') return;
+      var mr = mast.getBoundingClientRect(), sr = shareOpen.getBoundingClientRect();
+      var lr = logo && logo.offsetParent ? logo.getBoundingClientRect() : null;
+      var centered = lr && Math.abs(lr.left + lr.width / 2 - (mr.left + mr.width / 2)) < 6;
+      var target = lr && !centered ? lr : (langs && langs.offsetParent ? langs.getBoundingClientRect() : null);
+      if (!target || !sr.height) return;
+      shareOpen.style.top = Math.round(target.top - mr.top + (target.height - sr.height) / 2) + 'px';
+    };
+    placeShare();
+    var shareLogo = $('img.mast-logo');
+    if (shareLogo && !shareLogo.complete) shareLogo.addEventListener('load', placeShare);
+    addEventListener('resize', placeShare);
+    if (d.fonts && d.fonts.ready) d.fonts.ready.then(placeShare);
     shareOpen.addEventListener('click', function () {
       shareStatus.textContent = '';
       shareInput.hidden = true;

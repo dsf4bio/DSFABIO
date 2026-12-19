@@ -154,7 +154,7 @@
  "L'offerta": "Das Angebot",
  "Prova il tuo menu per 32 giorni senza pagare nulla. Se ti piace, continui.": "Teste deine Speisekarte 32 Tage lang, ohne etwas zu bezahlen. Wenn sie dir gefällt, machst du weiter.",
  "🎁 Prova gratuita": "🎁 Kostenloser Test",
- "<1>32 giorni gratis</1><2>poi, solo se vuoi continuare</2><3>169 €</3> <4>/ anno</4>": "<1>32 Tage gratis</1><2>danach, nur wenn du weitermachen willst</2><3>169 €</3> <4>/ Jahr</4>",
+ "<1>32 giorni gratis</1><2>poi, solo se vuoi continuare</2><3>169 €</3> <4>/ anno</4>": "<1>32 Tage gratis</1><2>danach nur, wenn du weitermachen willst</2><3>169 €</3> <4>/ Jahr</4>",
  "Meno di 15 € al mese, circa 0,46 € al giorno. <1>Nessun costo di attivazione.</1>": "Weniger als 15 € im Monat, etwa 0,46 € am Tag. <1>Keine Einrichtungsgebühr.</1>",
  "🚀 Inizia la prova gratuita": "🚀 Kostenlosen Test starten",
  "🛡️ <1>Rischio zero:</1> oggi non paghi nulla. Decidi solo dopo 32 giorni, quando il menu l'hai già visto all'opera con i tuoi clienti.": "🛡️ <1>Null Risiko:</1> Heute zahlst du nichts. Du entscheidest erst nach 32 Tagen, wenn du die Speisekarte schon mit deinen Gästen im Einsatz gesehen hast.",
@@ -1143,7 +1143,6 @@
  "La prova gratuita si richiede dal <1>modulo di attivazione</1>, confermando l'indirizzo email dal link che ti inviamo. Ogni richiesta viene verificata a mano: possiamo non accettarla, per esempio se i dati sono incompleti o non riferibili a un'attività reale, senza alcun obbligo per te.": "Der kostenlose Test wird über das <1>Aktivierungsformular</1> angefragt, indem Sie Ihre E-Mail-Adresse über den Link bestätigen, den wir Ihnen senden. Jede Anfrage wird manuell geprüft: Wir können sie ablehnen, zum Beispiel wenn die Daten unvollständig sind oder keinem echten Betrieb zugeordnet werden können, ohne jede Verpflichtung für Sie.",
  "La prova gratuita dura 32 giorni dalla consegna del menu e non richiede dati di pagamento.": "Der kostenlose Test dauert 32 Tage ab Übergabe der Speisekarte und erfordert keine Zahlungsdaten.",
  "Alla fine della prova, se non prosegui, non paghi nulla: il menu viene messo in pausa (chi inquadra il QR vede un avviso che il menu al momento non è disponibile) e puoi riattivarlo quando vuoi pagando l'abbonamento.": "Wenn Sie nach dem Test nicht weitermachen, zahlen Sie nichts: Die Speisekarte wird pausiert (wer den QR-Code scannt, sieht einen Hinweis, dass die Speisekarte derzeit nicht verfügbar ist), und Sie können sie jederzeit durch Zahlung des Abonnements wieder aktivieren.",
- "Dopo la prova il servizio costa <1>169 € all'anno</1> (prezzo promozionale; prezzo di listino 199 €), tutto incluso, da pagare in anticipo per ogni annualità. Il prezzo indicato nel tuo link di pagamento resta lo stesso anche ai rinnovi: eventuali variazioni ti vengono comunicate almeno 60 giorni prima della scadenza e, se non le accetti, puoi disdire senza costi.": "Nach dem Test kostet die Leistung <1>169 € pro Jahr</1> (Aktionspreis; Listenpreis 199 €), alles inklusive, jährlich im Voraus zu zahlen. Der in Ihrem Zahlungslink angegebene Preis bleibt bei Verlängerungen gleich: Etwaige Änderungen teilen wir Ihnen mindestens 60 Tage vor Ablauf mit, und wenn Sie sie nicht akzeptieren, können Sie kostenlos kündigen.",
  "Puoi pagare con carta tramite il link di pagamento sicuro che ti inviamo, gestito da Stripe (non vediamo né conserviamo i dati della tua carta), oppure con bonifico o in contanti, previo accordo.": "Sie können per Karte über den sicheren Zahlungslink zahlen, den wir Ihnen senden und der von Stripe abgewickelt wird (wir sehen und speichern die Kartendaten nicht), oder nach Absprache per Überweisung oder bar.",
  "Il contratto si intende concluso con il pagamento della prima annualità; il documento fiscale viene emesso a seguito del pagamento.": "Der Vertrag kommt mit der Zahlung des ersten Jahres zustande; der Steuerbeleg wird nach der Zahlung ausgestellt.",
  "5. Menu digitali: durata, rinnovo e disdetta": "5. Digitale Speisekarten: Laufzeit, Verlängerung und Kündigung",
@@ -2360,7 +2359,6 @@
  "Controlla il codice postale.": "Prüfe die Postleitzahl.",
  "Scegli lo stato o la provincia.": "Wähle den Bundesstaat oder die Provinz.",
  "Controlla il codice fiscale del locale. Se non lo hai sotto mano, lascia vuoto.": "Prüfe die Steuernummer des Lokals. Wenn du sie nicht zur Hand hast, lass das Feld leer.",
- "Per i locali con sede negli Stati Uniti o in Canada la fatturazione è in dollari USA, con prezzi convertiti al cambio: <1>187 $ all'anno</1> (prezzo di listino 220 $), 2 anni 330 $ e 3 anni 474 $, alle stesse condizioni. In tutti gli altri paesi si paga in euro.": "Für Lokale mit Sitz in den USA oder in Kanada erfolgt die Abrechnung in US-Dollar, mit zum Wechselkurs umgerechneten Preisen: <1>187 $ pro Jahr</1> (Listenpreis 220 $), 2 Jahre 330 $ und 3 Jahre 474 $, zu denselben Bedingungen. In allen anderen Ländern wird in Euro bezahlt.",
  "Liechtenstein": "Liechtenstein",
  "Lussemburgo": "Luxemburg",
  "Belgio": "Belgien",
@@ -2958,5 +2956,7 @@
  "Niente call center: ti risponde una persona che conosce il servizio.": "Kein Callcenter: Dir antwortet eine Person, die den Service kennt.",
  "Cosa include il servizio": "Das ist im Service enthalten",
  "Guarda i modelli di menu": "Alle Speisekarten-Vorlagen ansehen",
- "Anteprima dal vivo": "Live-Vorschau"
+ "Anteprima dal vivo": "Live-Vorschau",
+ "Dopo la prova il servizio costa <1>169 € all'anno</1>, tutto incluso, da pagare in anticipo per ogni annualità. Il prezzo indicato nel tuo link di pagamento resta lo stesso anche ai rinnovi: eventuali variazioni ti vengono comunicate almeno 60 giorni prima della scadenza e, se non le accetti, puoi disdire senza costi.": "Nach dem Test kostet die Leistung <1>169 € pro Jahr</1>, alles inklusive, jährlich im Voraus zu zahlen. Der in Ihrem Zahlungslink angegebene Preis bleibt bei Verlängerungen gleich: Etwaige Änderungen teilen wir Ihnen mindestens 60 Tage vor Ablauf mit, und wenn Sie sie nicht akzeptieren, können Sie kostenlos kündigen.",
+ "Per i locali con sede negli Stati Uniti o in Canada la fatturazione è in dollari USA, con prezzi convertiti al cambio: <1>187 $ all'anno</1>, 2 anni 330 $ e 3 anni 474 $, alle stesse condizioni. In tutti gli altri paesi si paga in euro.": "Für Lokale mit Sitz in den USA oder in Kanada erfolgt die Abrechnung in US-Dollar, mit zum Wechselkurs umgerechneten Preisen: <1>187 $ pro Jahr</1>, 2 Jahre 330 $ und 3 Jahre 474 $, zu denselben Bedingungen. In allen anderen Ländern wird in Euro bezahlt."
 }

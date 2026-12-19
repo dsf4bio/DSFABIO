@@ -336,7 +336,10 @@ color-scheme:dark}
 background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22360%22 height=%22104%22%3E%3Crect x=%2220%22 y=%224%22 width=%2220%22 height=%2254%22 rx=%227%22 fill=%22%23f2b33d%22/%3E%3Crect x=%2224%22 y=%2210%22 width=%2212%22 height=%222%22 fill=%22%23141a1a%22 opacity=%22.35%22/%3E%3Crect x=%2223%22 y=%2258%22 width=%2214%22 height=%228%22 rx=%222%22 fill=%22%238d969b%22/%3E%3Crect x=%2218%22 y=%2266%22 width=%2224%22 height=%2222%22 rx=%225%22 fill=%22%23c9cdd0%22/%3E%3Cpath d=%22M30 88v10%22 stroke=%22%23c9cdd0%22 stroke-width=%227%22 stroke-linecap=%22round%22/%3E%3Crect x=%2280%22 y=%224%22 width=%2220%22 height=%2254%22 rx=%227%22 fill=%22%239bbf5a%22/%3E%3Crect x=%2284%22 y=%2210%22 width=%2212%22 height=%222%22 fill=%22%23141a1a%22 opacity=%22.35%22/%3E%3Crect x=%2283%22 y=%2258%22 width=%2214%22 height=%228%22 rx=%222%22 fill=%22%238d969b%22/%3E%3Crect x=%2278%22 y=%2266%22 width=%2224%22 height=%2222%22 rx=%225%22 fill=%22%23c9cdd0%22/%3E%3Cpath d=%22M90 88v10%22 stroke=%22%23c9cdd0%22 stroke-width=%227%22 stroke-linecap=%22round%22/%3E%3Crect x=%22140%22 y=%224%22 width=%2220%22 height=%2254%22 rx=%227%22 fill=%22%23d08a4a%22/%3E%3Crect x=%22144%22 y=%2210%22 width=%2212%22 height=%222%22 fill=%22%23141a1a%22 opacity=%22.35%22/%3E%3Crect x=%22143%22 y=%2258%22 width=%2214%22 height=%228%22 rx=%222%22 fill=%22%238d969b%22/%3E%3Crect x=%22138%22 y=%2266%22 width=%2224%22 height=%2222%22 rx=%225%22 fill=%22%23c9cdd0%22/%3E%3Cpath d=%22M150 88v10%22 stroke=%22%23c9cdd0%22 stroke-width=%227%22 stroke-linecap=%22round%22/%3E%3Crect x=%22200%22 y=%224%22 width=%2220%22 height=%2254%22 rx=%227%22 fill=%22%23efe6d6%22/%3E%3Crect x=%22204%22 y=%2210%22 width=%2212%22 height=%222%22 fill=%22%23141a1a%22 opacity=%22.35%22/%3E%3Crect x=%22203%22 y=%2258%22 width=%2214%22 height=%228%22 rx=%222%22 fill=%22%238d969b%22/%3E%3Crect x=%22198%22 y=%2266%22 width=%2224%22 height=%2222%22 rx=%225%22 fill=%22%23c9cdd0%22/%3E%3Cpath d=%22M210 88v10%22 stroke=%22%23c9cdd0%22 stroke-width=%227%22 stroke-linecap=%22round%22/%3E%3Crect x=%22260%22 y=%224%22 width=%2220%22 height=%2254%22 rx=%227%22 fill=%22%23c4552b%22/%3E%3Crect x=%22264%22 y=%2210%22 width=%2212%22 height=%222%22 fill=%22%23141a1a%22 opacity=%22.35%22/%3E%3Crect x=%22263%22 y=%2258%22 width=%2214%22 height=%228%22 rx=%222%22 fill=%22%238d969b%22/%3E%3Crect x=%22258%22 y=%2266%22 width=%2224%22 height=%2222%22 rx=%225%22 fill=%22%23c9cdd0%22/%3E%3Cpath d=%22M270 88v10%22 stroke=%22%23c9cdd0%22 stroke-width=%227%22 stroke-linecap=%22round%22/%3E%3Crect x=%22320%22 y=%224%22 width=%2220%22 height=%2254%22 rx=%227%22 fill=%22%23f2b33d%22/%3E%3Crect x=%22324%22 y=%2210%22 width=%2212%22 height=%222%22 fill=%22%23141a1a%22 opacity=%22.35%22/%3E%3Crect x=%22323%22 y=%2258%22 width=%2214%22 height=%228%22 rx=%222%22 fill=%22%238d969b%22/%3E%3Crect x=%22318%22 y=%2266%22 width=%2224%22 height=%2222%22 rx=%225%22 fill=%22%23c9cdd0%22/%3E%3Cpath d=%22M330 88v10%22 stroke=%22%23c9cdd0%22 stroke-width=%227%22 stroke-linecap=%22round%22/%3E%3C/svg%3E") 50% 0/360px 104px repeat-x,linear-gradient(#e0a060,var(--copper) 40%,#8a4f24) 0 104px/100% 18px no-repeat;
 -webkit-mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
 .mast-top{position:absolute;top:var(--s-3);left:var(--gutter);right:var(--gutter);max-width:none;z-index:1}
-.mast-kicker{display:none}
+.mast-kicker{font-size:0;gap:0;margin-top:var(--s-3)}
+.mast-kicker>:not(.mast-logo){display:none}
+.mast-kicker:not(:has(.mast-logo)){display:none}
+.mast-kicker .mast-logo{--logo:46px}
 .langs{margin-left:auto;background:rgba(13,17,17,.85);border-radius:999px;padding:2px}
 .langs a{color:var(--ink)}.langs a[aria-current]{background:var(--accent);color:#141a1a}
 .mast-name{margin-top:var(--s-4);font:800 clamp(3.6rem,19vw,9rem)/.86 var(--f-display);text-transform:uppercase;color:var(--ink);letter-spacing:.01em}
@@ -364,6 +367,16 @@ background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22
 .f-consigliato{background:var(--hop);color:#141a1a}
 .btn{background:var(--accent);color:#141a1a}
 .foot-name{font:800 clamp(3rem,15vw,5.4rem)/.9 var(--f-display);text-transform:uppercase}
+.mast.mast>.share-open{width:38px;height:38px}
+.share-open svg{width:19px;height:19px}
+.langs{font-size:.86rem}
+.langs>svg{width:16px;height:16px}
+.btn,.btn-ghost{min-height:40px;padding:0 var(--s-4)}
+.act{min-height:36px}
+.picks-bar{min-height:44px}
+img.mast-logo{width:auto!important;aspect-ratio:1/1!important;max-width:none!important;max-height:none!important;flex:none;box-sizing:border-box!important;
+border-radius:50%!important;object-fit:contain!important;object-position:center!important;padding:var(--logo-pad,6px)!important;
+background:#fff!important;border:1px solid rgba(0,0,0,.14)!important;box-shadow:0 1px 3px rgba(0,0,0,.12)!important;mix-blend-mode:normal!important;filter:none!important}
 .demo{background:var(--ink);color:var(--bg);text-align:center;font:500 .7rem/1.4 var(--f-ui);letter-spacing:.06em;padding:8px 12px}
 </style>
 
@@ -373,7 +386,7 @@ background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22
 <a class="skip" href="#menu">Skip to menu</a>
 
 <header class="mast">
-  <button type="button" class="share-open" data-share-open aria-label="Speisekarte teilen" aria-haspopup="dialog" aria-controls="share" hidden><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="m8.2 10.8 7.6-4.6M8.2 13.2l7.6 4.6"/></svg></button>
+  <button type="button" class="share-open" data-share-open aria-label="Speisekarte teilen" aria-haspopup="dialog" aria-controls="share" hidden><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15.5V4"/><path d="m8 8 4-4 4 4"/><path d="M5.5 11.5v6.8c0 .9.7 1.7 1.7 1.7h9.6c1 0 1.7-.8 1.7-1.7v-6.8"/></svg></button>
   <div class="mast-top">
     <p class="mast-kicker"><img class="mast-logo" src="/assets/loghi/mdc-113.svg" alt="" width="64" height="64" decoding="async">Craft beer on tap</p>
     <nav class="langs" aria-label="Language"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.4 2.4 3.4 5.2 3.4 8.5s-1 6.1-3.4 8.5c-2.4-2.4-3.4-5.2-3.4-8.5s1-6.1 3.4-8.5z"/></svg><ul><li><a href="/mdc-113" hreflang="it" lang="it" data-lang="it"><abbr title="Italiano">IT</abbr></a></li><li><a href="/fr/mdc-113" hreflang="fr" lang="fr" data-lang="fr"><abbr title="Français">FR</abbr></a></li><li><a href="/en/mdc-113" hreflang="en" lang="en" data-lang="en" aria-current="true"><abbr title="English">EN</abbr></a></li><li><a href="/es/mdc-113" hreflang="es" lang="es" data-lang="es"><abbr title="Español">ES</abbr></a></li></ul></nav>
@@ -912,6 +925,18 @@ background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22
   };
   var fold = function (s) { return String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').trim(); };
   d.documentElement.classList.add('js');
+
+  /* ---------- logo tondo: spazio interno in base alla forma, così il logo intero sta nel cerchio ---------- */
+  $$('img.mast-logo').forEach(function (img) {
+    function fit() {
+      var w = img.naturalWidth, h = img.naturalHeight, s = img.getBoundingClientRect().height;
+      if (!w || !h || !s) return;
+      var r = Math.min(w, h) / Math.max(w, h);           // 1 = quadrato, piccolo = molto allungato
+      var inner = s / Math.sqrt(1 + r * r);             // lato lungo che entra nel cerchio senza tagli
+      img.style.setProperty('--logo-pad', Math.max(2, Math.ceil((s - inner) / 2) + 1) + 'px');
+    }
+    if (img.complete) fit(); else img.addEventListener('load', fit);
+  });
 
   /* ---------- dialoghi (con ripiego per i browser vecchi) ---------- */
   function openDlg(dl) {
